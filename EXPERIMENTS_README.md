@@ -2,6 +2,8 @@
 
 Start at [the evidence index](RESEARCH_INDEX.md). The following cold-start commands are historical reproductions, not instructions to start a new run.
 
+**扩散采样审计（已收口）：** [结论与零模型复现](experiments/diffusion_audit/README.md)。
+
 **MBPP56 stored receipt:** [stdlib-only replay](results/first_passage/mbpp56_audit/README.md).
 
 `ICML_2027 repository root` · git `https://github.com/misaya-yang/ML_Research.git` (`main`)
