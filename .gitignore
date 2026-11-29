@@ -13,7 +13,7 @@ __pycache__/
 *.swp
 *~
 
-.venv/
+.venv*/
 venv/
 env/
 *.egg-info/
