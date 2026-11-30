@@ -1,0 +1,83 @@
+{
+  "source": {
+    "cache": "qmath-4bit",
+    "repo": "mlx-community/Qwen2.5-Math-1.5B-Instruct-4bit",
+    "revision": "ab004e134e47042c3db99d1721371626b520ac73",
+    "weight_sha256": "f1bb1f8de261af170ae9ca875bc4e3df74dc25a639fade0aa61a28bee7525c97",
+    "tokenizer_sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf"
+  },
+  "eos_ids": [
+    151643,
+    151645
+  ],
+  "cap": 192,
+  "batch_size": 8,
+  "batches": [
+    {
+      "start_doc": 0,
+      "count": 8,
+      "wall_seconds": 2.060053958091885,
+      "charged_tokens": 1530,
+      "prompt_tokens": 990
+    },
+    {
+      "start_doc": 8,
+      "count": 8,
+      "wall_seconds": 1.2754999999888241,
+      "charged_tokens": 1531,
+      "prompt_tokens": 734
+    },
+    {
+      "start_doc": 16,
+      "count": 8,
+      "wall_seconds": 1.5792521249968559,
+      "charged_tokens": 1536,
+      "prompt_tokens": 901
+    },
+    {
+      "start_doc": 24,
+      "count": 8,
+      "wall_seconds": 1.3501640418544412,
+      "charged_tokens": 1536,
+      "prompt_tokens": 773
+    },
+    {
+      "start_doc": 32,
+      "count": 8,
+      "wall_seconds": 1.5822495829779655,
+      "charged_tokens": 1536,
+      "prompt_tokens": 903
+    },
+    {
+      "start_doc": 40,
+      "count": 8,
+      "wall_seconds": 2.3427637920249254,
+      "charged_tokens": 1536,
+      "prompt_tokens": 898
+    },
+    {
+      "start_doc": 48,
+      "count": 8,
+      "wall_seconds": 1.6720135419163853,
+      "charged_tokens": 1536,
+      "prompt_tokens": 925
+    },
+    {
+      "start_doc": 56,
+      "count": 8,
+      "wall_seconds": 2.26395370811224,
+      "charged_tokens": 1527,
+      "prompt_tokens": 830
+    }
+  ],
+  "generation_wall_seconds": 14.137503000209108,
+  "prompt_tokens": 6954,
+  "returned_tokens": 12265,
+  "charged_generated_tokens": 12268,
+  "termination": {
+    "length": 61,
+    "eos": 3
+  },
+  "drafts_sha256": "e2ed64c22fc265699a2d595c41c59dbdec66510619e7dd565eb20f68d0e7dfad",
+  "peak_mlx_bytes": 1839009576
+}

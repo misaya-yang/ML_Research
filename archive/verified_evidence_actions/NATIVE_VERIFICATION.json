@@ -1,0 +1,81 @@
+{
+  "quick_audits": {
+    "machine": "Apple M4 Max / Darwin / arm64",
+    "checks": [
+      {
+        "script": "root_validation/audit_summary.py",
+        "returncode": 0,
+        "wall_seconds": 0.05606170790269971,
+        "stdout": "{\n  \"guardian_holdout\": {\n    \"archive_3sc\": 202,\n    \"answer_line_3sc\": 247,\n    \"literal_reread\": 258,\n    \"protected_literal\": 260,\n    \"ordinary_wordplay\": 271,\n    \"protected_wordplay\": 272,\n    \"pooled_parts\": 290,\n    \"same_trace\": 289,\n    \"literal_and_clue\": 286,\n    \"clue_grammar\": 95,\n    \"literal\": 259\n  },\n  \"guardian_cross_trace_vs_same_trace\": {\n    \"n\": 1000,\n    \"wins\": 4,\n    \"losses\": 3,\n    \"ties\": 993,\n    \"difference_pp\": 0.1,\n    \"paired_percentile_95_pp\": [\n      -0.4,\n      0.6\n    ],\n    \"exact_discordant_sign_p\": 1.0\n  },\n  \"guardian_cross_trace_exclusive_delivered\": 0,\n  \"planning_majority_of_three\": {\n    \"bridge_shuffle\": 89,\n    \"colour_prefix\": 89,\n    \"bridge_tail\": 89,\n    \"bridge_reverse\": 85\n  },\n  \"planning_bridge_vs_prefix\": {\n    \"wins\": 0,\n    \"losses\": 0,\n    \"ties\": 141\n  },\n  \"scope\": \"Recalculation from saved per-item outputs; not new model inference.\"\n}\n",
+        "stderr": ""
+      },
+      {
+        "script": "root_validation/verify_planning.py",
+        "returncode": 0,
+        "wall_seconds": 0.1582731669768691,
+        "stdout": "{\n  \"independent_implementation\": \"coordinate dictionaries, no search imports\",\n  \"raw_replayed\": 160,\n  \"native_success\": 19,\n  \"distinct_archive_boards\": 20,\n  \"other_classical_boards\": 8,\n  \"receipts\": [\n    {\n      \"file\": \"boxoban_classical8.json\",\n      \"sha256\": \"d7b2414b306de39f72fa3526dcc86052e005fc6c5aae9d70aef733442aa2a571\",\n      \"delivered_witnesses_rechecked\": 8\n    },\n    {\n      \"file\": \"colour50.json\",\n      \"sha256\": \"eefef9402802a826b959b7215f10493d887e173d51b2d0b152c16de1f0c7e0a8\",\n      \"delivered_witnesses_rechecked\": 351\n    },\n    {\n      \"file\": \"colour50_repeats.json\",\n      \"sha256\": \"9d1cbffa7056c6caf9e7559e03ac3ad41534f8be9cb4fe801a9ee6f40d5f34ef\",\n      \"delivered_witnesses_rechecked\": 1308\n    },\n    {\n      \"file\": \"conclave_single.json\",\n      \"sha256\": \"a72c76a4431148e94c6dba184624de55ce74231dd905846e0198cf3b48d9e0bc\",\n      \"delivered_witnesses_rechecked\": 0\n    },\n    {\n      \"file\": \"exact50.json\",\n      \"sha256\": \"05d844ebfb20990e5737d349201038d509cd9a9adcbf8b17d4cbcb0a4575978e\",\n      \"delivered_witnesses_rechecked\": 1051\n    },\n    {\n      \"file\": \"from_scratch_2s.json\",\n      \"sha256\": \"17d3764e422535be378c56ff6a450368d57c53dcaa12f59fb1ffc393fe7fad10\",\n      \"delivered_witnesses_rechecked\": 19\n    },\n    {\n      \"file\": \"matched250.json\",\n      \"sha256\": \"94a85b2b855a5e652c4d9a490db1733608d7dbbbfbe4c0f6ba935ec3849d2d5f\",\n      \"delivered_witnesses_rechecked\": 160\n    },\n    {\n      \"file\": \"matched50.json\",\n      \"sha256\": \"8011e08bc50cf1df0193eb6c3577b19b44faa3f984d936610fd9447ba0faf671\",\n      \"delivered_witnesses_rechecked\": 148\n    },\n    {\n      \"file\": \"ordering_controls.json\",\n      \"sha256\": \"e4aebfb6812e1f0fb812731e7b29c5d2f35cba8b8de5a511d6d3fdd36448f612\",\n      \"delivered_witnesses_rechecked\": 0\n    },\n    {\n      \"file\": \"regression_census.json\",\n      \"sha256\": \"620ec38d8c1479f4f2d5f72fe9296bb9cdec8c15c1ce8c23125f4d91a2083f77\",\n      \"delivered_witnesses_rechecked\": 0\n    },\n    {\n      \"file\": \"start_compatible_census.json\",\n      \"sha256\": \"75199d110679d5e95d30763dba3522cfb36112072006bd7b551f836747404d88\",\n      \"delivered_witnesses_rechecked\": 0\n    },\n    {\n      \"file\": \"strict_colour50.json\",\n      \"sha256\": \"557b6b6733a15a29e2bdc72c006ba5c345ff14892f9561e51c75034af113b17b\",\n      \"delivered_witnesses_rechecked\": 1314\n    },\n    {\n      \"file\": \"targeted50.json\",\n      \"sha256\": \"c850b47527351db86702a89649c76c8d3a2c7498e5f43c0d37dbda8e45251b3f\",\n      \"delivered_witnesses_rechecked\": 1013\n    }\n  ],\n  \"all_witnesses_rechecked\": 5372,\n  \"concrete_suffix_contracts_rechecked\": 145,\n  \"suffix_scope\": \"begins at or after the first unexecuted action, including that action\"\n}\n",
+        "stderr": ""
+      },
+      {
+        "script": "validation_agent/audit.py",
+        "returncode": 0,
+        "wall_seconds": 0.028657875023782253,
+        "stdout": "mknap1-1 initial= 3800 optimum= 3800 delivered= 3800 / 3800 / 3800\nmknap1-2 initial= 8336.9 optimum= 8706.1 delivered= 8706.1 / 8706.1 / 8706.1\nmknap1-3 initial= 3825 optimum= 4015 delivered= 4015 / 4015 / 4015\nmknap1-4 initial= 5455 optimum= 6120 delivered= 6120 / 6120 / 6120\nmknap1-5 initial= 11970 optimum= 12400 delivered= 12400 / 12400 / 12400\nmknap1-6 initial= 9888 optimum= 10618 delivered= 10618 / 10618 / 10618\nmknap1-7 initial= 15540 optimum= 16537 delivered= 16537 / 16537 / 16537\nIndependently verified 7 incumbents, 7 full certificate identities and 21 delivered vectors.\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "reproduction": {
+    "verification": "All frozen prediction values, semantic coverage and item-level grades match.",
+    "independent_readout_semantic_sha256": "f5d173782ffa0cabbbfea1fa523cf605b58236954edd9c39a19670941e1ee38f",
+    "treatment_prediction_sha256": "fdfc4abd6230155a6ce2f3d417f1cb9fd001911d40330605c9c8c168d9efc572",
+    "verified_sha256": {
+      "item_scores.jsonl": "edf5727caf73e83aa1453005700f1e1371db7fb3297daa0c8abd015846f4a4e5",
+      "item_supports.jsonl": "4ba77ec6637b99cdc27ff81d05229c5da5f304e4f5b35cb4492d239b13741af3",
+      "token_ledger.jsonl": "460e078aa2214e6af9fa3a084784ed8df993cf286a9c52e448d29e4febdcd941",
+      "coverage.jsonl": "69e58dc7aac72bca43670eb255a6fbc871368438e6edd0eb98bccf774042a6de"
+    },
+    "measured_stages": {
+      "project_archive": {
+        "wall_seconds": 10.639836292015389,
+        "user_cpu_seconds": 0.184166,
+        "system_cpu_seconds": 0.099908
+      },
+      "prepare_lexicon": {
+        "wall_seconds": 13.098172415979207,
+        "user_cpu_seconds": 0.173024,
+        "system_cpu_seconds": 0.146525
+      },
+      "treatment_and_infamily_controls": {
+        "wall_seconds": 29.689802292035893,
+        "user_cpu_seconds": 25.325838,
+        "system_cpu_seconds": 1.891316
+      },
+      "independent_readers": {
+        "wall_seconds": 3.431701709050685,
+        "user_cpu_seconds": 3.172262,
+        "system_cpu_seconds": 0.13228099999999987
+      },
+      "paired_scoring": {
+        "wall_seconds": 0.5621072920039296,
+        "user_cpu_seconds": 0.49589399999999983,
+        "system_cpu_seconds": 0.058732000000000006
+      },
+      "support_attribution": {
+        "wall_seconds": 0.4506345421541482,
+        "user_cpu_seconds": 0.439824999999999,
+        "system_cpu_seconds": 0.008405000000000218
+      },
+      "text_token_audit": {
+        "wall_seconds": 0.7060765831265599,
+        "user_cpu_seconds": 0.669157000000002,
+        "system_cpu_seconds": 0.025097000000000147
+      }
+    },
+    "scope": "darwin subprocess wall, user and system CPU, including interpreter startup, file loading and writes. Model serving is outside this replay.",
+    "original_scope_label": "Linux subprocess wall, user and system CPU, including interpreter startup, file loading and writes. Model serving is outside this replay."
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:11:32) [Clang 20.1.8 ]",
+  "metadata_correction": "The original tool receipt used a hard-coded Linux scope label. Runtime platform and all measured values identify the native macOS run. Only the scope label is corrected here; original text is retained."
+}

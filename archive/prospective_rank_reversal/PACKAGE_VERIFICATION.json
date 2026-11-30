@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scientific_verdict": "KILL_G1",
+  "independently_agreed": true,
+  "typed_claims": 78,
+  "reports_checked": 5,
+  "completed_scientific_and_audit_jobs": 7,
+  "total_attempts": 8,
+  "all_children_reaped": true,
+  "device_lock_released": true,
+  "forecasts_preceded_holdout": true,
+  "cumulative_supervised_wall_seconds": 533.3862827480771,
+  "utc": "2026-11-30T02:01:52.960200+00:00",
+  "verifier_sha256": "0671cea156f8fbc85f3c8136ece36b98811bef87c1065ca8896df2ec88ec5b7a"
+}

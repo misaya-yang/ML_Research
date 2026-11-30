@@ -1,0 +1,4 @@
+colour_prefix Counter({'solved': 87, 'timeout': 54})
+targeted_tail Counter({'solved': 85, 'timeout': 56})
+targeted_shuffle Counter({'solved': 86, 'timeout': 55})
+targeted_reverse Counter({'solved': 80, 'timeout': 61})

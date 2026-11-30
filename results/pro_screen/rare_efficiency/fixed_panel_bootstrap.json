@@ -1,0 +1,33 @@
+{
+  "analysis": "post-hoc robustness, fixed seven documents, within-document nonparametric bootstrap",
+  "seed": 2026112704,
+  "resamples": 8192,
+  "queries": 0,
+  "existing_outputs": 224,
+  "fixed_doc_ids": [
+    81,
+    160,
+    194,
+    217,
+    233,
+    236,
+    333
+  ],
+  "sampled_with_replacement_per_doc": 32,
+  "statistic": "macro mean total queries divided by macro analytic balanced floor",
+  "point": 0.8553145011947528,
+  "original_t_interval": [
+    0.7151049842614939,
+    0.9955240181280116
+  ],
+  "percentile_95_hyndman_fan_7": [
+    0.7304865950608006,
+    0.9911048574492033
+  ],
+  "includes_one": false,
+  "sd_bootstrap": 0.06675316786302227,
+  "wall_seconds": 2.0780986251775175,
+  "cpu_seconds": 0.16614099999999998,
+  "cpu_percent_one_core": 7.994856355087944,
+  "peak_rss_mib": 17.875
+}

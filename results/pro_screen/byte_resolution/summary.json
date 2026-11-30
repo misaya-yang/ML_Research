@@ -1,0 +1,757 @@
+{
+  "run": {
+    "reps": 1024,
+    "seed": 2026112708,
+    "methods": [
+      "pair",
+      "marked_cftp",
+      "generic_ers",
+      "adaptive_block"
+    ],
+    "fields": [
+      "label",
+      "p_calls",
+      "q_calls",
+      "attempts",
+      "blocks"
+    ],
+    "laws_sha256": "0864b288cd2f29f19f217e0196ffbe98f41d9542b40c64e34153b296cbb0095f",
+    "documents_sha256": "b528cda75a0b3cbec7b4ef62827e36f59a46255a20c512d3f3f33fb6f5335a76",
+    "numpy": "2.4.1",
+    "python": "3.13.11",
+    "source_sha256": {
+      "baselines.py": "9d9d92753d55d6a2c615c06d20d2ee6867ac639e5af264011455b57ac69e3835",
+      "sampler.py": "fd91d53c7015f905e579881d39f355bbefc6d7577fd226d5810ec99193143a9b",
+      "evaluate.py": "6cc08b349909ef477c37816659d146ce480781e5375213975c4d9062ea7e86a3",
+      "oracle.py": "2c6f7477d63b991c6710ac32608cf573cb539a7d107fa24ae9ff21ca919b1a2b"
+    }
+  },
+  "documents": 64,
+  "union_labels": 542,
+  "metric": "All requested source labels per completed output, including rejected pairs, maps, and both sides of every batch.",
+  "method_seconds_definition": "Single-process sampling loops, including exact random label draws, wrapper accounting and trace storage. Excludes model inference, source table construction, I/O and summary computation.",
+  "cdf_setup_seconds": 0.027181543176993728,
+  "sampling_seconds": 9.183606748236343,
+  "methods": {
+    "pair": {
+      "outputs": 65536,
+      "total_source_labels": 1536906,
+      "mean_calls": 23.451324462890625,
+      "mean_p_calls": 11.725662231445312,
+      "mean_q_calls": 11.725662231445312,
+      "q50": 2,
+      "q90": 8,
+      "q95": 20,
+      "q99": 510,
+      "max": 10374,
+      "sampler_seconds": 0.8054133378900588,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.9318779617018343,
+          "observed": 0.9314422607421875,
+          "null_mc_se": 0.0008078705499638972,
+          "max_document_absolute_error": 0.037041951723925326
+        },
+        "top5": {
+          "expected": 0.9970042873922519,
+          "observed": 0.9969024658203125,
+          "null_mc_se": 0.00020377656110864766,
+          "max_document_absolute_error": 0.007368241779164064
+        },
+        "top20": {
+          "expected": 0.9999720584420244,
+          "observed": 0.9999847412109375,
+          "null_mc_se": 2.0642497752300433e-05,
+          "max_document_absolute_error": 0.00022009912531961717
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 2.8510844100434335e-05,
+        "null_mc_se": 2.8969561664148225e-05,
+        "null_z": 0.9841655331540075
+      }
+    },
+    "marked_cftp": {
+      "outputs": 65536,
+      "total_source_labels": 3775370,
+      "mean_calls": 57.607574462890625,
+      "mean_p_calls": 28.800674438476562,
+      "mean_q_calls": 28.806900024414062,
+      "q50": 4,
+      "q90": 19,
+      "q95": 40,
+      "q99": 1393,
+      "max": 23109,
+      "sampler_seconds": 6.879261081572622,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.9318779617018343,
+          "observed": 0.93206787109375,
+          "null_mc_se": 0.0008078705499638972,
+          "max_document_absolute_error": 0.017630901377566066
+        },
+        "top5": {
+          "expected": 0.9970042873922519,
+          "observed": 0.9966888427734375,
+          "null_mc_se": 0.00020377656110864766,
+          "max_document_absolute_error": 0.013139570720835936
+        },
+        "top20": {
+          "expected": 0.9999720584420244,
+          "observed": 1.0,
+          "null_mc_se": 2.0642497752300433e-05,
+          "max_document_absolute_error": 0.0009331678636239626
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": -2.674750649919299e-05,
+        "null_mc_se": 2.8969561664148225e-05,
+        "null_z": -0.9232969007016362
+      }
+    },
+    "generic_ers": {
+      "outputs": 65536,
+      "total_source_labels": 4821256,
+      "mean_calls": 73.5665283203125,
+      "mean_p_calls": 36.78326416015625,
+      "mean_q_calls": 36.78326416015625,
+      "q50": 2,
+      "q90": 14,
+      "q95": 62,
+      "q99": 2046,
+      "max": 131070,
+      "sampler_seconds": 0.8810175405815244,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.9318779617018343,
+          "observed": 0.9320068359375,
+          "null_mc_se": 0.0008078705499638972,
+          "max_document_absolute_error": 0.031197223622433934
+        },
+        "top5": {
+          "expected": 0.9970042873922519,
+          "observed": 0.9967803955078125,
+          "null_mc_se": 0.00020377656110864766,
+          "max_document_absolute_error": 0.008256758220835936
+        },
+        "top20": {
+          "expected": 0.9999720584420244,
+          "observed": 0.9999847412109375,
+          "null_mc_se": 2.0642497752300433e-05,
+          "max_document_absolute_error": 0.00022009912531961717
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 9.745674900515922e-06,
+        "null_mc_se": 2.8969561664148225e-05,
+        "null_z": 0.3364108512755596
+      }
+    },
+    "adaptive_block": {
+      "outputs": 65536,
+      "total_source_labels": 2217996,
+      "mean_calls": 33.84393310546875,
+      "mean_p_calls": 16.921966552734375,
+      "mean_q_calls": 16.921966552734375,
+      "q50": 2,
+      "q90": 14,
+      "q95": 30,
+      "q99": 1022,
+      "max": 16382,
+      "sampler_seconds": 0.6179147881921381,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.9318779617018343,
+          "observed": 0.9305877685546875,
+          "null_mc_se": 0.0008078705499638972,
+          "max_document_absolute_error": 0.035151765673228086
+        },
+        "top5": {
+          "expected": 0.9970042873922519,
+          "observed": 0.9968414306640625,
+          "null_mc_se": 0.00020377656110864766,
+          "max_document_absolute_error": 0.014116133220835936
+        },
+        "top20": {
+          "expected": 0.9999720584420244,
+          "observed": 0.9999542236328125,
+          "null_mc_se": 2.0642497752300433e-05,
+          "max_document_absolute_error": 0.0010199571363760374
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 5.216089460522051e-05,
+        "null_mc_se": 2.8969561664148225e-05,
+        "null_z": 1.800541382363169
+      }
+    }
+  },
+  "comparisons": {
+    "all": {
+      "documents": 64,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.4431565756136029,
+          "ratio_ci95": [
+            1.1302916368731482,
+            1.4911052949949253
+          ],
+          "adaptive_minus_baseline_mean": 10.392608642578125,
+          "difference_ci95": [
+            0.4636810302734375,
+            29.926514434814454
+          ],
+          "document_mean_wins": 1,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Robert Boulter",
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "1933 Treasure Coast hurricane",
+            "Second Battle of Naktong Bulge",
+            "Hed PE",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "The Portage to San Cristobal of A.H.",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "New York State Route 31B",
+            "Ben Amos",
+            "Clayton Kershaw",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Imagism",
+            "Operation Eastern Exit",
+            "2010 Claxton Shield",
+            "Independiente ( Ricardo Arjona album )",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "Brock Lesnar",
+            "Constant k filter",
+            "The Snowmen",
+            "No. 20 Squadron RAAF",
+            "Light Tank Mk VII Tetrarch",
+            "QuackShot",
+            "Olmec colossal heads",
+            "Brad Stevens",
+            "Shackleton ( crater )",
+            "American Beauty ( 1999 film )",
+            "Christopher Gore",
+            "Nero",
+            "Manila",
+            "Attalea ( palm )",
+            "The Heart of Ezra Greer",
+            "Free Derry",
+            "Come What ( ever ) May",
+            "Chad at the 2008 Summer Olympics",
+            "View of the World from 9th Avenue",
+            "Bintulu",
+            "Zrinski Battalion",
+            "Weevils Wobble But They Don 't Go Down",
+            "Temple Beth Israel ( Eugene , Oregon )",
+            "New York State Route 93",
+            "Operation USA",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Hannah Dodd",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "German Type UB I submarine",
+            "Military history of Gibraltar during World War II",
+            "The Hustler ( film )",
+            "Homarus gammarus",
+            "Frank Headlam",
+            "M @-@ 82 ( Michigan highway )",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 19,
+          "document_q95_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "1933 Treasure Coast hurricane",
+            "Hed PE",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "New York State Route 31B",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "QuackShot",
+            "Christopher Gore",
+            "Manila",
+            "The Heart of Ezra Greer",
+            "Come What ( ever ) May",
+            "View of the World from 9th Avenue",
+            "Zrinski Battalion",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Hannah Dodd",
+            "Military history of Gibraltar during World War II"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.5874910273695029,
+          "ratio_ci95": [
+            0.5483956875676295,
+            0.590579935268824
+          ],
+          "adaptive_minus_baseline_mean": -23.763641357421875,
+          "difference_ci95": [
+            -64.18816184997559,
+            -2.971260833740235
+          ],
+          "document_mean_wins": 64,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.4600452662127877,
+          "ratio_ci95": [
+            0.43149786132883416,
+            0.6873991298746679
+          ],
+          "adaptive_minus_baseline_mean": -39.72259521484375,
+          "difference_ci95": [
+            -112.41150970458985,
+            -1.6602706909179696
+          ],
+          "document_mean_wins": 42,
+          "document_mean_ties": 2,
+          "document_mean_losses": [
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Operation Eastern Exit",
+            "Oxaziridine",
+            "Shackleton ( crater )",
+            "Christopher Gore",
+            "Free Derry",
+            "Chad at the 2008 Summer Olympics",
+            "Bintulu",
+            "Operation USA",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "The Hustler ( film )",
+            "Frank Headlam",
+            "M @-@ 82 ( Michigan highway )",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 39,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "official_test_only": {
+      "documents": 60,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.4454623720067306,
+          "ratio_ci95": [
+            1.1355216243022945,
+            1.4924359297514764
+          ],
+          "adaptive_minus_baseline_mean": 11.082877604166667,
+          "difference_ci95": [
+            0.5081013997395836,
+            31.895113118489583
+          ],
+          "document_mean_wins": 1,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Robert Boulter",
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "1933 Treasure Coast hurricane",
+            "Second Battle of Naktong Bulge",
+            "Hed PE",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "The Portage to San Cristobal of A.H.",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "New York State Route 31B",
+            "Ben Amos",
+            "Clayton Kershaw",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Imagism",
+            "Operation Eastern Exit",
+            "2010 Claxton Shield",
+            "Independiente ( Ricardo Arjona album )",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "Brock Lesnar",
+            "Constant k filter",
+            "The Snowmen",
+            "No. 20 Squadron RAAF",
+            "Light Tank Mk VII Tetrarch",
+            "QuackShot",
+            "Olmec colossal heads",
+            "Brad Stevens",
+            "Shackleton ( crater )",
+            "American Beauty ( 1999 film )",
+            "Christopher Gore",
+            "Nero",
+            "Manila",
+            "Attalea ( palm )",
+            "The Heart of Ezra Greer",
+            "Free Derry",
+            "Come What ( ever ) May",
+            "Chad at the 2008 Summer Olympics",
+            "View of the World from 9th Avenue",
+            "Bintulu",
+            "Zrinski Battalion",
+            "Weevils Wobble But They Don 't Go Down",
+            "Temple Beth Israel ( Eugene , Oregon )",
+            "New York State Route 93",
+            "Operation USA",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Hannah Dodd",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "German Type UB I submarine",
+            "Military history of Gibraltar during World War II",
+            "The Hustler ( film )"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 18,
+          "document_q95_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "1933 Treasure Coast hurricane",
+            "Hed PE",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "New York State Route 31B",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "QuackShot",
+            "Christopher Gore",
+            "Manila",
+            "The Heart of Ezra Greer",
+            "Come What ( ever ) May",
+            "View of the World from 9th Avenue",
+            "Zrinski Battalion",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Hannah Dodd",
+            "Military history of Gibraltar during World War II"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.5877682964006531,
+          "ratio_ci95": [
+            0.5495839559844089,
+            0.5907592070821229
+          ],
+          "adaptive_minus_baseline_mean": -25.222233072916666,
+          "difference_ci95": [
+            -68.31357584635417,
+            -3.09868896484375
+          ],
+          "document_mean_wins": 60,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.45908874065627564,
+          "ratio_ci95": [
+            0.42733697384961417,
+            0.6695491790685226
+          ],
+          "adaptive_minus_baseline_mean": -42.371875,
+          "difference_ci95": [
+            -119.78763020833334,
+            -1.9197867838541678
+          ],
+          "document_mean_wins": 42,
+          "document_mean_ties": 1,
+          "document_mean_losses": [
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Operation Eastern Exit",
+            "Oxaziridine",
+            "Shackleton ( crater )",
+            "Christopher Gore",
+            "Free Derry",
+            "Chad at the 2008 Summer Olympics",
+            "Bintulu",
+            "Operation USA",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "The Hustler ( film )"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 36,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_agrees": {
+      "documents": 56,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.1111167830115238,
+          "ratio_ci95": [
+            1.0746080545390122,
+            1.1469016523246922
+          ],
+          "adaptive_minus_baseline_mean": 0.30367606026785715,
+          "difference_ci95": [
+            0.1804547991071428,
+            0.44733712332589315
+          ],
+          "document_mean_wins": 1,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Robert Boulter",
+            "Kiss You ( One Direction song )",
+            "1933 Treasure Coast hurricane",
+            "Second Battle of Naktong Bulge",
+            "Hed PE",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "The Portage to San Cristobal of A.H.",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "New York State Route 31B",
+            "Ben Amos",
+            "Clayton Kershaw",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Imagism",
+            "Operation Eastern Exit",
+            "2010 Claxton Shield",
+            "Independiente ( Ricardo Arjona album )",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "Brock Lesnar",
+            "Constant k filter",
+            "The Snowmen",
+            "No. 20 Squadron RAAF",
+            "Light Tank Mk VII Tetrarch",
+            "Olmec colossal heads",
+            "Brad Stevens",
+            "Shackleton ( crater )",
+            "American Beauty ( 1999 film )",
+            "Christopher Gore",
+            "Nero",
+            "Manila",
+            "Attalea ( palm )",
+            "The Heart of Ezra Greer",
+            "Free Derry",
+            "Chad at the 2008 Summer Olympics",
+            "View of the World from 9th Avenue",
+            "Bintulu",
+            "Weevils Wobble But They Don 't Go Down",
+            "Temple Beth Israel ( Eugene , Oregon )",
+            "New York State Route 93",
+            "Operation USA",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "German Type UB I submarine",
+            "Military history of Gibraltar during World War II",
+            "The Hustler ( film )",
+            "Homarus gammarus",
+            "Frank Headlam",
+            "M @-@ 82 ( Michigan highway )",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 19,
+          "document_q95_losses": [
+            "Kiss You ( One Direction song )",
+            "1933 Treasure Coast hurricane",
+            "Hed PE",
+            "Little Gidding ( poem )",
+            "Osbert de Bayeux",
+            "New York State Route 31B",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "2003 Pacific typhoon season",
+            "Oxaziridine",
+            "Battle of D\u00fcrenstein",
+            "Christopher Gore",
+            "Manila",
+            "The Heart of Ezra Greer",
+            "View of the World from 9th Avenue",
+            "Typhoon Krosa ( 2013 )",
+            "Kirby 's Block Ball",
+            "Military history of Gibraltar during World War II"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.5362263500197083,
+          "ratio_ci95": [
+            0.5193397485385344,
+            0.5571553519918866
+          ],
+          "adaptive_minus_baseline_mean": -2.6263253348214284,
+          "difference_ci95": [
+            -3.014929635184152,
+            -2.311754063197545
+          ],
+          "document_mean_wins": 56,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.7585600027879909,
+          "ratio_ci95": [
+            0.637531557604668,
+            0.9138193983473667
+          ],
+          "adaptive_minus_baseline_mean": -0.9665178571428571,
+          "difference_ci95": [
+            -2.068399483816964,
+            -0.24167131696428612
+          ],
+          "document_mean_wins": 34,
+          "document_mean_ties": 2,
+          "document_mean_losses": [
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Osbert de Bayeux",
+            "Dvorak technique",
+            "Josepha Petrick Kemarre",
+            "Head VI",
+            "Operation Eastern Exit",
+            "Oxaziridine",
+            "Shackleton ( crater )",
+            "Christopher Gore",
+            "Free Derry",
+            "Chad at the 2008 Summer Olympics",
+            "Bintulu",
+            "Operation USA",
+            "Commonwealth War Graves Commission",
+            "Tatwine",
+            "The Hustler ( film )",
+            "Frank Headlam",
+            "M @-@ 82 ( Michigan highway )",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 39,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_differs": {
+      "documents": 8,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.4808591293360036,
+          "ratio_ci95": [
+            1.1707421332322967,
+            1.5076050839847224
+          ],
+          "adaptive_minus_baseline_mean": 81.01513671875,
+          "difference_ci95": [
+            2.97900390625,
+            234.57692260742186
+          ],
+          "document_mean_wins": 0,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Du Fu",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "Temnospondyli",
+            "QuackShot",
+            "Come What ( ever ) May",
+            "Zrinski Battalion",
+            "Hannah Dodd"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": [
+            "Du Fu",
+            "Ise @-@ class battleship",
+            "Dick Rifenburg",
+            "Temnospondyli",
+            "QuackShot",
+            "Come What ( ever ) May",
+            "Zrinski Battalion",
+            "Hannah Dodd"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.5923154991227699,
+          "ratio_ci95": [
+            0.5859860641640393,
+            0.6266459435120184
+          ],
+          "adaptive_minus_baseline_mean": -171.724853515625,
+          "difference_ci95": [
+            -484.443359375,
+            -8.6234130859375
+          ],
+          "document_mean_wins": 8,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.44512141472657185,
+          "ratio_ci95": [
+            0.3469861479589675,
+            0.49960636724975516
+          ],
+          "adaptive_minus_baseline_mean": -311.01513671875,
+          "difference_ci95": [
+            -862.15478515625,
+            -14.251953125
+          ],
+          "document_mean_wins": 8,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        }
+      }
+    }
+  },
+  "bootstrap": "10,000 paired resamples of document IDs, percentile 95% intervals, equal weight per document. The within-document estimates remain fixed in this bootstrap. Conditional Monte Carlo errors are separately reported. Seed 832377.",
+  "baseline_identities": {
+    "pair_mean_calls_exhaustive": 23.564317011533884,
+    "paired_mean_calls_measured": 23.451324462890625,
+    "marked_mean_attempts_exhaustive": 11.72303042217575,
+    "marked_mean_attempts_measured": 11.881622314453125
+  }
+}

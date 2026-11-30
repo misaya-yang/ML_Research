@@ -1,0 +1,71 @@
+Collecting numpy==2.3.5 (from -r requirements.txt (line 1))
+  Downloading numpy-2.3.5-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting scipy==1.17.0 (from -r requirements.txt (line 2))
+  Using cached scipy-1.17.0-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting scikit-learn==1.8.0 (from -r requirements.txt (line 3))
+  Using cached scikit_learn-1.8.0-cp312-cp312-macosx_12_0_arm64.whl.metadata (11 kB)
+Collecting threadpoolctl==3.6.0 (from -r requirements.txt (line 4))
+  Using cached threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+Collecting joblib>=1.3.0 (from scikit-learn==1.8.0->-r requirements.txt (line 3))
+  Using cached joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.3.0->scikit-learn==1.8.0->-r requirements.txt (line 3))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Downloading numpy-2.3.5-cp312-cp312-macosx_14_0_arm64.whl (5.1 MB)
+[?25l   [38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/5.1 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [38;2;249;38;114m━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.8/5.1 MB[0m [31m7.5 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.8/5.1 MB[0m [31m7.5 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.0/5.1 MB[0m [31m2.1 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.3/5.1 MB[0m [31m1.7 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.6/5.1 MB[0m [31m1.6 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.6/5.1 MB[0m [31m1.6 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m2.1/5.1 MB[0m [31m1.4 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m2.1/5.1 MB[0m [31m1.4 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━[0m [32m2.4/5.1 MB[0m [31m1.3 MB/s[0m eta [36m0:00:03[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━[0m [32m2.6/5.1 MB[0m [31m1.3 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━[0m [32m2.9/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━[0m [32m2.9/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━[0m [32m3.4/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━[0m [32m3.4/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m3.7/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m [32m3.7/5.1 MB[0m [31m1.2 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━[0m [32m3.9/5.1 MB[0m [31m1.1 MB/s[0m eta [36m0:00:02[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━[0m [32m4.2/5.1 MB[0m [31m1.1 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━[0m [32m4.2/5.1 MB[0m [31m1.1 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━[0m [32m4.5/5.1 MB[0m [31m1.1 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━[0m [32m4.7/5.1 MB[0m [31m1.0 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━[0m [32m4.7/5.1 MB[0m [31m1.0 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m5.1/5.1 MB[0m [31m1.0 MB/s[0m eta [36m0:00:00[0m
+[?25hUsing cached scipy-1.17.0-cp312-cp312-macosx_14_0_arm64.whl (20.1 MB)
+Using cached scikit_learn-1.8.0-cp312-cp312-macosx_12_0_arm64.whl (8.1 MB)
+Using cached threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Installing collected packages: threadpoolctl, numpy, cloudpickle, scipy, joblib, scikit-learn
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 numpy-2.3.5 scikit-learn-1.8.0 scipy-1.17.0 threadpoolctl-3.6.0
+{
+  "verification": "All frozen prediction values, semantic coverage and item-level grades match.",
+  "independent_readout_semantic_sha256": "f5d173782ffa0cabbbfea1fa523cf605b58236954edd9c39a19670941e1ee38f",
+  "treatment_prediction_sha256": "fdfc4abd6230155a6ce2f3d417f1cb9fd001911d40330605c9c8c168d9efc572",
+  "verified_sha256": {
+    "item_scores.jsonl": "edf5727caf73e83aa1453005700f1e1371db7fb3297daa0c8abd015846f4a4e5",
+    "item_supports.jsonl": "4ba77ec6637b99cdc27ff81d05229c5da5f304e4f5b35cb4492d239b13741af3",
+    "token_ledger.jsonl": "460e078aa2214e6af9fa3a084784ed8df993cf286a9c52e448d29e4febdcd941",
+    "coverage.jsonl": "69e58dc7aac72bca43670eb255a6fbc871368438e6edd0eb98bccf774042a6de"
+  },
+  "measured_stages": {
+    "project_archive": {
+      "wall_seconds": 10.639836292015389,
+      "user_cpu_seconds": 0.184166,
+      "system_cpu_seconds": 0.099908
+    },
+    "prepare_lexicon": {
+      "wall_seconds": 13.098172415979207,
+      "user_cpu_seconds": 0.173024,
+      "system_cpu_seconds": 0.146525
+    },
+    "treatment_and_infamily_controls": {
+      "wall_seconds": 29.689802292035893,
+      "user_cpu_seconds": 25.325838,
+      "system_cpu_seconds": 1.891316
+    },
+    "independent_readers": {
+      "wall_seconds": 3.431701709050685,
+      "user_cpu_seconds": 3.172262,
+      "system_cpu_seconds": 0.13228099999999987
+    },
+    "paired_scoring": {
+      "wall_seconds": 0.5621072920039296,
+      "user_cpu_seconds": 0.49589399999999983,
+      "system_cpu_seconds": 0.058732000000000006
+    },
+    "support_attribution": {
+      "wall_seconds": 0.4506345421541482,
+      "user_cpu_seconds": 0.439824999999999,
+      "system_cpu_seconds": 0.008405000000000218
+    },
+    "text_token_audit": {
+      "wall_seconds": 0.7060765831265599,
+      "user_cpu_seconds": 0.669157000000002,
+      "system_cpu_seconds": 0.025097000000000147
+    }
+  },
+  "scope": "Linux subprocess wall, user and system CPU, including interpreter startup, file loading and writes. Model serving is outside this replay."
+}
+NATIVE_FULL_REPRODUCTION_DONE /Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/e1p-20261125/research_continuation/verified_evidence_actions_native_replay

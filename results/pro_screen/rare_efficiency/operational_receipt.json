@@ -1,0 +1,37 @@
+{
+  "first_attempt": {
+    "last_completed_ids": [
+      81,
+      160,
+      194,
+      217,
+      233
+    ],
+    "distinct_statistical_outputs_duplicated": 160,
+    "real_queries_replayed": {
+      "p_calls": 6741706,
+      "q_calls": 5504702,
+      "total_calls": 12246408
+    },
+    "stop": "80 MiB RSS monitor fired during construction of q table of doc 236, before drawing any labels for doc 236",
+    "peak_rss_exact_mib": "not recorded by the aborted process"
+  },
+  "final_run": {
+    "statistical_outputs": 224,
+    "real_queries": {
+      "p_calls": 12578453,
+      "q_calls": 6954932,
+      "total_calls": 19533385
+    },
+    "wall_seconds": 295.0374945830554,
+    "peak_rss_mib": 52.921875,
+    "cpu_percent_one_core": 7.983056876647127
+  },
+  "operational_queries_including_replay": {
+    "p_calls": 19320159,
+    "q_calls": 12459634,
+    "total_calls": 31779793
+  },
+  "statistical_outputs_inference": 224,
+  "additional_replications_for_inference": 0
+}

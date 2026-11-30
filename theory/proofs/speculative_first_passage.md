@@ -1,6 +1,6 @@
 # Speculative first passage: what cheap information can skip, and what it cannot
 
-Drafted by Claude on 2026-11-23. Status: statements and proofs written. The algebra is machine-checked by `experiments/speculative_mh/tests/test_spec.py`: identities on random arrays, and pathwise parity on 40 random tapes through the real HF KV-cache path. The online assertion in `spec_engine.py` checks the cap at run time. Human check pending.
+Drafted by Claude on 2026-11-23. Status: statements and proofs written. The algebra is machine-checked by `archive/speculative_mh/tests/test_spec.py`: identities on random arrays, and pathwise parity on 40 random tapes through the real HF KV-cache path. The online assertion in `spec_engine.py` checks the cap at run time. Human check pending.
 
 **Native check, MATH-500 rows 0–9, Qwen2.5-Math-1.5B.**
 - 50/50 runs are pathwise identical.
@@ -9,7 +9,7 @@ Drafted by Claude on 2026-11-23. Status: statements and proofs written. The alge
 - C4 holds exactly: all 3,213 ticks saved by certificate-time decisions come from units containing a realized rejection, and accept–accept pairs save 0.
 - C3's prediction holds: 3 cap events among 11 accept children and 37 shared children.
 
-Paths and the verdict are in `paper/research_notes/speculative_first_passage_20261123.md`.
+Paths and the verdict are in `archive/paper/research_notes/speculative_first_passage_20261123.md`.
 
 This note extends [certified thinning](certified_thinning.md) from paid work to **speculative execution**: work done ahead of a decision. Certified thinning says which work any exact simulator must pay for. It says nothing about work spent before a decision on branches that may be discarded, which is the source of PreSTO's speedup and its waste. Notation follows [lazy_power_mh](lazy_power_mh.md).
 

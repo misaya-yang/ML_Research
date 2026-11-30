@@ -1,0 +1,11 @@
+Solve the following British cryptic clue. Produce one proposed answer and one independent description of the wordplay. The description may fail. Copy exact spans of the clue, preserving their words. Use NONE if a field has no justified value. Do not change the clue or invent a clue word. Use one line per field, nothing else.
+
+ANSWER = a single proposed crossword entry, without spaces
+DEFINITION = exact clue span naming the answer's ordinary meaning
+INDICATOR = exact clue span suggesting an operation
+OPERATION = ANAGRAM or HIDDEN or REVERSE_HIDDEN or INITIALS or FINALS or ALTERNATE_EVEN or ALTERNATE_ODD or OTHER
+FODDER = exact, consecutive clue words supplying the letters
+
+Clue: {clue}
+Enumeration: {enumeration}
+Orientation: {orientation}

@@ -1,0 +1,52 @@
+{
+  "wordnet.zip": {
+    "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/wordnet.zip",
+    "nbytes": 10775600,
+    "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+  },
+  "cmudict.dict": {
+    "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+    "nbytes": 3618488,
+    "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+  },
+  "abbreviations.json": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/abbreviations.json",
+    "nbytes": 21375,
+    "sha256": "c59c53da9a5851d5b1919894af986747af856018558ad4e151a414de417448bf"
+  },
+  "indicators_Anagram": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/Anagram",
+    "nbytes": 10427,
+    "sha256": "254fcf0acf648d088a683a58636c6d077176385227802ff5d52279b932fcb8d6"
+  },
+  "indicators_Initials": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/Initials",
+    "nbytes": 90,
+    "sha256": "e7249414e3958069e51980966bba7dc101f1ae19ba9ebaec3981ed4cd4ecb127"
+  },
+  "indicators_Reversal": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/Reversal",
+    "nbytes": 1097,
+    "sha256": "e2c34d6fec86d4be953fb1c2e14c35ad6887ede91430e728b202199f89566b65"
+  },
+  "indicators_InsertAB": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/InsertAB",
+    "nbytes": 1452,
+    "sha256": "6f25b3c7216f64c4290fc9e1587e5eea6a257a1837ab8b0b53f4772fa97d6c23"
+  },
+  "indicators_InsertBA": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/InsertBA",
+    "nbytes": 1445,
+    "sha256": "1f0566d24f25d535a1a59e774a114fae6b6551c788974514d7fea3e3db9b0a70"
+  },
+  "indicators_InitialSubstring": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/InitialSubstring",
+    "nbytes": 464,
+    "sha256": "c6b02ac6cd4d7480dd37d510199febafae8274c2ae877e4a5e9df9dabe058114"
+  },
+  "indicators_FinalSubstring": {
+    "url": "https://raw.githubusercontent.com/rdeits/CrypticCrosswords.jl/28c640ff2e4805851242ad1f00fbfd831051c711/corpora/indicators/FinalSubstring",
+    "nbytes": 424,
+    "sha256": "c68d3fde6c3aa7fdb3a9ddbf4eacde0add54405d83c7cde3082ce486fc0b6071"
+  }
+}

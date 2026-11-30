@@ -1,6 +1,6 @@
 # Fixed-target power: general audits, rates, and the disclosure dichotomy
 
-Status: derivation by Claude, 2026-11-22, extending Part I of [fixed_target_power.md](fixed_target_power.md). Needs an independent audit. A Monte Carlo check of the identity E B₊=μ^p for real-valued h is described in §1; the numerical checks are X2 and X3 in [the experiment plan](../../experiments/EXPERIMENT_PLAN_zh.md).
+Status: derivation by Claude, 2026-11-22, extending Part I of [fixed_target_power.md](fixed_target_power.md). Needs an independent audit. A Monte Carlo check of the identity E B₊=μ^p for real-valued h is described in §1; the numerical checks are X2 and X3 in [the experiment plan](../../archive/plans/EXPERIMENT_PLAN_zh.md).
 
 Notation follows Part I: p scored target draws, q proposal draws or named scores, unknown raw scale Z, and B₊=e_p(Sh)/e_p(S), B₋=e_p(S(1−h))/e_p(S) over the pooled rows.
 

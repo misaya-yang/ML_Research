@@ -1,0 +1,34 @@
+{"event": "start", "prefix_bytes": 1593835520, "chunks": 23, "workers": 4}
+{"event": "chunk", "start": 1593835520, "end": 1728053247, "wall_seconds": 626.3665090419818}
+{"event": "chunk", "start": 1728053248, "end": 1862270975, "wall_seconds": 892.5440510418266}
+{"event": "chunk", "start": 2533359616, "end": 2667577343, "wall_seconds": 1257.7472748749424}
+Traceback (most recent call last):
+  File [35m"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/verified_evidence_actions_round2/root/native_weight_download.py"[0m, line [35m109[0m, in [35m<module>[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/verified_evidence_actions_round2/root/native_weight_download.py"[0m, line [35m89[0m, in [35mmain[0m
+    parts = list(ex.map(fetch, chunks))
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/concurrent/futures/_base.py"[0m, line [35m619[0m, in [35mresult_iterator[0m
+    yield [31m_result_or_cancel[0m[1;31m(fs.pop())[0m
+          [31m~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^[0m
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/concurrent/futures/_base.py"[0m, line [35m317[0m, in [35m_result_or_cancel[0m
+    return [31mfut.result[0m[1;31m(timeout)[0m
+           [31m~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/concurrent/futures/_base.py"[0m, line [35m449[0m, in [35mresult[0m
+    return [31mself.__get_result[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/concurrent/futures/_base.py"[0m, line [35m401[0m, in [35m__get_result[0m
+    raise self._exception
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/concurrent/futures/thread.py"[0m, line [35m59[0m, in [35mrun[0m
+    result = self.fn(*self.args, **self.kwargs)
+  File [35m"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/verified_evidence_actions_round2/root/native_weight_download.py"[0m, line [35m86[0m, in [35mfetch[0m
+    raise RuntimeError(f"Could not fetch verified range starting at {start}")
+[1;35mRuntimeError[0m: [35mCould not fetch verified range starting at 1862270976[0m
+Traceback (most recent call last):
+  File [35m"<string>"[0m, line [35m2[0m, in [35m<module>[0m
+    [31msubprocess.run[0m[1;31m([sys.executable,'/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/verified_evidence_actions_round2/root/native_weight_download.py','--directory','/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/ancestry-budget-20261125/models/qwen3-8b-4bit','--workers','4'],check=True)[0m
+    [31m~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/Users/misaya.yanghejazfs.com.au/miniconda3/envs/aidemo/lib/python3.13/subprocess.py"[0m, line [35m577[0m, in [35mrun[0m
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+[1;35msubprocess.CalledProcessError[0m: [35mCommand '['/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/ancestry-budget-20261125/mlx_env/bin/python', '/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/verified_evidence_actions_round2/root/native_weight_download.py', '--directory', '/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/ancestry-budget-20261125/models/qwen3-8b-4bit', '--workers', '4']' returned non-zero exit status 1.[0m

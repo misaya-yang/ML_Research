@@ -1,0 +1,24 @@
+{
+  "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.11",
+  "mlx": "0.32.5",
+  "mlx_lm": "0.32.2",
+  "model_path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/ancestry-budget-20261125/models/qwen3-1.7b-4bit",
+  "request_file_sha256": "d259c8becb73878cba0a20857eba081be7af58e289e6112cddaa01e1eef63d92",
+  "model_metadata_sha256": {
+    "config.json": "507a6701220524eb8b283425bf0856a9ae4f21f4052e563896ddd668994b1dc7",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+  },
+  "model_load_wall_seconds": 0.5394461250398308,
+  "accelerator_lock_wait_seconds": 3.2498501241207123e-06,
+  "runner_sha256": "01a3a2c9f32d47998b9c1a55d0de0a26363962904716626ed0c08d68f9d2151b",
+  "new_token_budget": 3072,
+  "existing_charged_generated_tokens": 0,
+  "execution": "serial fresh cache per request; no prompt or prefix reuse",
+  "environment_threads": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  }
+}

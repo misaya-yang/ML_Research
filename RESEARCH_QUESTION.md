@@ -1,6 +1,8 @@
 # ICML 2027: When should a frozen decoder branch or restart?
 
-**Decision date: 2026-11-25.** Follow the Claude audit's new main line. The [previous first-hit acceleration question](paper/research_notes/first_hit_research_question_20261123.md) is retained for provenance, not an active research track. Keep its verified receipts; do not extend native SMC acceleration or CompletionDebt.
+> **状态（2026-11-30）：已被实验否定，原文保留作记录。** 长 CoT 上的重启、分叉和相关采样，相对独立重抽没有测到可用增益，证据见 [RESEARCH_INDEX.md 第 4 节](RESEARCH_INDEX.md#4-前缀分叉重启与相关采样)。新主线尚未确定，见 [README.md](README.md)。
+
+**Decision date: 2026-11-25.** Follow the Claude audit's new main line. The [previous first-hit acceleration question](archive/paper/research_notes/first_hit_research_question_20261123.md) is retained for provenance, not an active research track. Keep its verified receipts; do not extend native SMC acceleration or CompletionDebt.
 
 ## Main question
 
@@ -16,4 +18,4 @@ Claude's archived Thought Anchors analysis measured median midpoint-resume effic
 - For independent retries of deterministic cost, the exact quantity is the failure exponent per unit cost, not simply success probability divided by cost. For coupled retries the relevant joint failure probabilities must be measured or modeled separately.
 - Use the M4 for the first decision. Keep the old run evidence and do not interrupt a running old job; do not queue new old-line work. Only scale to GPUs after a local, held-out quality–cost gain against strong alternatives.
 
-See the [audited evidence](results/prefix_sampling/README.md), [theory](theory/proofs/prefix_sampling.md) and [reproduction entry points](experiments/prefix_sampling/README.md). Raw banks remain local. [Evidence index](RESEARCH_INDEX.md).
+See the [audited evidence](results/prefix_sampling/README.md), [theory](theory/proofs/prefix_sampling.md) and [reproduction entry points](archive/prefix_sampling/README.md). Raw banks remain local. [Evidence index](RESEARCH_INDEX.md).

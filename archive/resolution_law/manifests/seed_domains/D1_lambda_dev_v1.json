@@ -1,0 +1,41 @@
+{
+  "logical_manifest": "D1_lambda_dev_v1.json",
+  "manifest_sha256": "c7e669e2bfe7fe9027fb888c4158109345dcb474e54dadf407ad699b95ef0e02",
+  "run_id": "D1_lambda_dev_v1_rng2",
+  "original_name": "D1_lambda_dev_v1",
+  "candidate_index": 2,
+  "original_internal_effective_collisions": 0,
+  "original_cross_domain_collisions": 1,
+  "unique_streams": 5120,
+  "reserved_before": 248705,
+  "effective_keys_file": "results/local_runs/resolution_law_20261128/archives/seed_domains/D1_lambda_dev_v1.u32le",
+  "effective_keys_sha256": "61a544834fdf3958d287f3977021686b19270815f3c9712e9f21c07558c48641",
+  "prior_domains": [
+    {
+      "run_id": "B_cal_D1_events_dev_v1",
+      "manifest_sha256": "354ab20a42e889fe5d8f7b954179f9743eda9b9efc886e21d85d31ee8b7bf189",
+      "effective_keys_sha256": "16af651ad9d222486a191b6672ef4518c4e3cd8c4663e04c602e67083a1ff280"
+    },
+    {
+      "run_id": "G0_D1_dev_v1",
+      "manifest_sha256": "bae9084fc28d4c2eaa2d862af2ce515f4687e93d17ca63db72709cbf0866c3aa",
+      "effective_keys_sha256": "d926f0183813011dda337f15d76b8f9bef900bb44eaa207bbcafe6ddfe3e3264"
+    },
+    {
+      "run_id": "B_cal_D2_events_dev_v1",
+      "manifest_sha256": "bfff4fb89d5832f1e80a15fbb8c0935d1dfb9fc541542ce0ec2000fdf3564aa6",
+      "effective_keys_sha256": "a9a435613f1ef31bd68d99f2a2c927eb84b98b41ca2a753692aff1557f658c52"
+    },
+    {
+      "run_id": "D1_bank_dev_v1_rng25",
+      "reservation_sha256": "11f3b50b50d33dfe4679f9f57bcd4aa44eb013e530d60460c5544db2c11c43b9"
+    },
+    {
+      "run_id": "D1_bank_test_v1_rng460",
+      "reservation_sha256": "13d8f12385a453b2d36dab14edd49cf6fa357d4e18f16c795e9671cc1f57124b"
+    }
+  ],
+  "created_utc": "2026-11-27T15:15:42+00:00",
+  "rule": "First physical run ID in [original, original_rng1, ...] whose original frozen seed rule yields unique Torch CPU low-32-bit keys disjoint from all prior reserved streams. No outcomes enter this operation.",
+  "intentional_common_random_numbers": true
+}

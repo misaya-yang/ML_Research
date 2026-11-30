@@ -1,0 +1,95 @@
+{
+  "study": "prospective_rank_reversal",
+  "version": 1,
+  "budget": {
+    "max_elapsed_hours_from_start": 3,
+    "max_cumulative_job_wall_seconds": 3600,
+    "max_per_job_seconds": 900,
+    "max_rss_gib": 8,
+    "max_new_storage_gib": 4,
+    "max_threads": 4,
+    "gpu_model_compute_hours": 0,
+    "external_compute": false,
+    "max_execution_attempts_per_job": 3
+  },
+  "source": {
+    "publisher": "LiveBench authors",
+    "judgment_revision": "5896e3b11081702c7f93f4733605fa4f5a072a11",
+    "judgment_sha256": "8f490d557d86b5dab0da9db1169142f69ebe69907fbaba361b4f00e4fe4f171d",
+    "question_revisions": {
+      "reasoning": "2335f69aecfbe07126abe9b333ba04def8515c9c",
+      "coding": "204020a05f23d75e8a61d3e0373bdc9ee9f12bb0",
+      "math": "17808a1857c4504ca390b380c40ab6dc604fd8c4",
+      "data_analysis": "9b73ab813303e71fa34e71598e3108df14c1222c",
+      "language": "1561feebcfa3a5adaf8ecb3a0bc3b01536af5710",
+      "instruction_following": "4f7ab12f0d47848da31de92bd7cc3d7d4acfe695"
+    },
+    "metric": "Publisher turn-1 score on [0,1], including all partial credit. Never threshold it into a binary grade. Use the latest finite timestamp per (category,task,question_id,model,turn); if this timestamp is tied the cell is structurally unavailable.",
+    "exposure": "Only public provenance, task/model IDs, timestamp/turn, question texts and coverage before registration. No study-specific pair scores or grader values inspected. Original response texts, model calls and code execution of benchmark submissions are unnecessary.",
+    "excluded_task_names": [
+      "web_of_lies_v2"
+    ],
+    "reason": "Published direct descendant of the old BBH Web of Lies. Changing source is insufficient to remove this task lineage."
+  },
+  "design": {
+    "unit": "unique official question; named historical model configurations are fixed",
+    "normalization": "Unicode NFKC, casefold, collapse whitespace. Remove unresolved/mismatched identifiers or conflicting official texts. Exclude every member of a normalized duplicate group, and reused source problem identifiers when explicitly qualified or uniquely interpretable, including across tasks. Embedded exact old stems in either direction when at least 64 characters also exclude; exact matches at any length. Cross-check all original MMLU-Pro and BBH questions including those removed in the first study. Audit text-template risk.",
+    "near_duplicate": "Within the new archive, compare overlapping eight-word shingles after removing shingles in more than max(5,ceil(1 percent of candidate questions)) texts. Remove both questions if at least ten remaining shingles match, at least 80 percent of the smaller filtered shingle set matches, and the smaller raw text has at least 20 words. This is an additional content filter, not a guarantee of semantic independence.",
+    "minimum_task_questions": 40,
+    "minimum_tasks": 12,
+    "minimum_categories": 5,
+    "minimum_models": 30,
+    "minimum_holdout_questions": 330,
+    "cohort": "Include all eligible tasks and all native model IDs with one unambiguous score row on every eligible question, using only metadata. Never exclude a model by its performance. All unordered pairs, both directed witnesses. Per-model configurations may be related.",
+    "salt": "livebench-independent-pair-flips-v1-20261129",
+    "partition": "Within each retained task sort by SHA256(salt|category|task|native question id|normalized full prompt sha256), tie by string ID. First floor(n/4) A, next floor(n/4) B, remainder H. Task identity is category/task.",
+    "missing": "Missing/null, nonfinite, or out-of-range scores discovered when decoding an authorized role drop that question for all selected models in that role. More than 5 percent dropped within any task-role, or fewer than 8 valid A or B, 18 valid H per task, or 330 actual combined H questions, fails data integrity and stops. Missing values cannot change the roster, split, thresholds or call budget after selection. All excluded cases must be counted."
+  },
+  "witness": {
+    "uniform": "u=1/T; each task has equal weight. This operating scale differs from the official global leaderboard.",
+    "fit": "From A only, fit one maximum-gap endpoint w for each lexicographically oriented model pair. Assign 3/(2T) to the largest floor(T/2) A task gaps, 1/(2T) to the smallest floor(T/2), and 1/T to an odd middle. Average rank slots across exactly tied values. Opposite direction uses 2u-w. Use exact fractions of the stored binary64 scores for weights and for official strict census signs.",
+    "truth": "Every oriented row is a candidate whether or not discovery showed a flip. With orientation s=+1 for left overtaking right, s=-1 for right overtaking left, success requires s*U_H<0 and s*W_H>0 for the SAME frozen endpoint. Strict ties are negative. Wrong direction is a false alarm and also misses the true direction when such exists. H is the whole fixed unobserved residual pool; no reoptimization on H."
+  },
+  "forecast": {
+    "primary": "heldout_increment",
+    "raw_utility": "For a pair, let d_t be the itemwise left-right score difference. U is the equal-task gap pooled across all A and B items per task. I_B=sum_t(w_t-u_t)*mean_B(d_t); estimate the weighted gap by U+I_B. Only the ordinary gap uses discovery items; estimate the weight-selected increment on B.",
+    "ranking": "Rank a direction s by min(-s*U/SEu, s*(U+I_B)/SEw). Define v_t=(sum of squared deviations of the A+B paired differences about their pooled mean + 1)/(nA+nB). Define a_t=u_t*nA/(nA+nB). SEu^2=sum v_t*u_t^2*(1/(nA+nB)+1/nH); SEw^2=sum v_t*(a_t^2/nA+(w_t-a_t)^2/nB+w_t^2/nH). nH is its metadata-defined size, never actual scores. Standardization is for ranking, not a posterior probability or a guaranteed confidence interval.",
+    "controls": {
+      "pooled_margin": "Same endpoint; raw minimum of the signed uniform and weighted margins estimated on pooled A+B.",
+      "pooled_standardized": "Same pooled raw estimates standardized with pooled/holdout sampling variability and task weights.",
+      "validation_margin": "Honest exchange baseline using only B for both margins of the A-fitted endpoint.",
+      "validation_standardized": "Same honest B margins standardized for B and target H.",
+      "discovery_margin": "Same-panel apparent raw margins on A.",
+      "consensus_margin": "Minimum of the A and B raw directional bottleneck margins."
+    },
+    "alerts_fraction_of_unordered_pairs": 0.02,
+    "minimum_calls": 10,
+    "selection": "K=max(10,ceil(0.02*number of unordered pairs)). Rank all directed candidates; accept only the best direction per pair, select exactly K per method even if weak. Scores rounded to 12 decimals only for deterministic ranking; ties by lexicographic model pair then +1 before -1. Strongest baseline selected by its observed number of true alerts within this prespecified family. All controls use the same A/B allowance, endpoints, roster and K."
+  },
+  "G0": {
+    "criteria": "Source commitments, official matching IDs, archived split/cohort minima, no residual duplicate/old hits in the final design, no A/B/H overlap, binary-independent exact synthetic positive, negative and tie checks; source score range validated on training and again after release. No H scores before the exact prediction hash is entered in the ledger.",
+    "kill": "Failed data/control eligibility prevents G1. A clear acquisition or code error may be repaired within frozen budget, retaining attempts."
+  },
+  "G1": {
+    "estimand": "Conditional finite held-out archive, exact TP/FP/FN/precision/recall, global label prevalence and coverage. Independent audit required. If evidence inadequate, publish the misses rather than revisiting this archive.",
+    "minimum_true_pairs": 10,
+    "minimum_true_calls": 5,
+    "minimum_models_in_true_calls": 4,
+    "minimum_precision": 0.5,
+    "minimum_recall": 0.2,
+    "minimum_extra_hits": 2,
+    "minimum_extra_precision": 0.05,
+    "minimum_precision_bootstrap_lower": 0.25,
+    "minimum_advantage_bootstrap_lower": 0,
+    "bootstrap": {
+      "n": 512,
+      "seed": 11292026,
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "definition": "Resample whole H rows independently within each task using numpy default_rng, retaining their joint model scores, frozen calls and weights. Per replicate compute precision, recall, and primary precision minus highest control precision; values within 1e-12 of zero count as ties in this float-only sensitivity calculation. Percentile intervals describe new-item resampling stability, with no independent-pair binomial assumptions or family generalization."
+    },
+    "decision": "Need adequate positives/support, all absolute utility point thresholds and bootstrap precision lower >= .25; additionally TP_primary >= max_control_TP + max(2,ceil(.05*K)) and paired bootstrap lower for the precision difference >= 0. Report usefulness and incremental comparison separately. G1 PASS requires both and independent signoff. Otherwise KILL for the primary claim, including insufficient positives. No calibration on H, fallback threshold, additional split, alternative leaderboard or phase-2 method search after unblinding."
+  }
+}

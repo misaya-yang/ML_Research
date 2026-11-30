@@ -1,0 +1,558 @@
+{
+  "run": {
+    "reps": 1024,
+    "seed": 20261127,
+    "methods": [
+      "pair",
+      "marked_cftp",
+      "generic_ers",
+      "adaptive_block"
+    ],
+    "fields": [
+      "label",
+      "p_calls",
+      "q_calls",
+      "attempts",
+      "blocks"
+    ],
+    "laws_sha256": "2152b791f2c646edc3f9536b2f682bb4a0dbcd272210540c5bc6fedae2abde76",
+    "documents_sha256": "9228b1e550b1eb6dd3db2453906947fdd81e348ce5fd8934fd603e4bafb940df",
+    "numpy": "2.2.6",
+    "python": "3.12.12",
+    "source_sha256": {
+      "baselines.py": "9d9d92753d55d6a2c615c06d20d2ee6867ac639e5af264011455b57ac69e3835",
+      "sampler.py": "fd91d53c7015f905e579881d39f355bbefc6d7577fd226d5810ec99193143a9b",
+      "evaluate.py": "6cc08b349909ef477c37816659d146ce480781e5375213975c4d9062ea7e86a3",
+      "oracle.py": "2c6f7477d63b991c6710ac32608cf573cb539a7d107fa24ae9ff21ca919b1a2b"
+    }
+  },
+  "documents": 64,
+  "union_labels": 50257,
+  "metric": "All requested source labels per completed output, including rejected pairs, maps, and both sides of every batch.",
+  "method_seconds_definition": "Single-process sampling loops, including exact random label draws, wrapper accounting and trace storage. Excludes model inference, source table construction, I/O and summary computation.",
+  "cdf_setup_seconds": 2.2155071271117777,
+  "sampling_seconds": 16.539306870196015,
+  "methods": {
+    "pair": {
+      "outputs": 65536,
+      "total_source_labels": 7323998,
+      "mean_calls": 111.75534057617188,
+      "mean_p_calls": 55.87767028808594,
+      "mean_q_calls": 55.87767028808594,
+      "q50": 28,
+      "q90": 290,
+      "q95": 516,
+      "q99": 1224,
+      "max": 6100,
+      "sampler_seconds": 2.6334445846732706,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.5900698619749263,
+          "observed": 0.59014892578125,
+          "null_mc_se": 0.0016003579452115596,
+          "max_document_absolute_error": 0.05147840263430603
+        },
+        "top5": {
+          "expected": 0.878895017894196,
+          "observed": 0.8778839111328125,
+          "null_mc_se": 0.0011263147479493442,
+          "max_document_absolute_error": 0.03254221773593591
+        },
+        "top20": {
+          "expected": 0.9691927555566447,
+          "observed": 0.96856689453125,
+          "null_mc_se": 0.0006442007089592885,
+          "max_document_absolute_error": 0.021570128018381096
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": -4.083800068192681e-06,
+        "null_mc_se": 5.220976658531542e-05,
+        "null_z": -0.07821908304300473
+      }
+    },
+    "marked_cftp": {
+      "outputs": 65536,
+      "total_source_labels": 4892650,
+      "mean_calls": 74.65591430664062,
+      "mean_p_calls": 37.311676025390625,
+      "mean_q_calls": 37.34423828125,
+      "q50": 34,
+      "q90": 178,
+      "q95": 282,
+      "q99": 626,
+      "max": 2848,
+      "sampler_seconds": 5.727167165605351,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.5900698619749263,
+          "observed": 0.5934600830078125,
+          "null_mc_se": 0.0016003579452115596,
+          "max_document_absolute_error": 0.036221930295892046
+        },
+        "top5": {
+          "expected": 0.878895017894196,
+          "observed": 0.880859375,
+          "null_mc_se": 0.0011263147479493442,
+          "max_document_absolute_error": 0.031177334203796203
+        },
+        "top20": {
+          "expected": 0.9691927555566447,
+          "observed": 0.9693603515625,
+          "null_mc_se": 0.0006442007089592885,
+          "max_document_absolute_error": 0.01661428109545482
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 4.184530947531743e-05,
+        "null_mc_se": 5.220976658531542e-05,
+        "null_z": 0.8014843239518885
+      }
+    },
+    "generic_ers": {
+      "outputs": 65536,
+      "total_source_labels": 27147896,
+      "mean_calls": 414.2440185546875,
+      "mean_p_calls": 207.12200927734375,
+      "mean_q_calls": 207.12200927734375,
+      "q50": 62,
+      "q90": 1022,
+      "q95": 2046,
+      "q99": 4094,
+      "max": 32766,
+      "sampler_seconds": 6.245832040673122,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.5900698619749263,
+          "observed": 0.5896453857421875,
+          "null_mc_se": 0.0016003579452115596,
+          "max_document_absolute_error": 0.03780652763430603
+        },
+        "top5": {
+          "expected": 0.878895017894196,
+          "observed": 0.8786468505859375,
+          "null_mc_se": 0.0011263147479493442,
+          "max_document_absolute_error": 0.027651657284370246
+        },
+        "top20": {
+          "expected": 0.9691927555566447,
+          "observed": 0.9693603515625,
+          "null_mc_se": 0.0006442007089592885,
+          "max_document_absolute_error": 0.02221669229003731
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": -5.5958540778476844e-05,
+        "null_mc_se": 5.220976658531542e-05,
+        "null_z": -1.0718021634330732
+      }
+    },
+    "adaptive_block": {
+      "outputs": 65536,
+      "total_source_labels": 3667344,
+      "mean_calls": 55.959228515625,
+      "mean_p_calls": 27.9796142578125,
+      "mean_q_calls": 27.9796142578125,
+      "q50": 30,
+      "q90": 126,
+      "q95": 254,
+      "q99": 510,
+      "max": 4094,
+      "sampler_seconds": 1.932863079244271,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.5900698619749263,
+          "observed": 0.5911407470703125,
+          "null_mc_se": 0.0016003579452115596,
+          "max_document_absolute_error": 0.037576251728234755
+        },
+        "top5": {
+          "expected": 0.878895017894196,
+          "observed": 0.880218505859375,
+          "null_mc_se": 0.0011263147479493442,
+          "max_document_absolute_error": 0.02406051331964426
+        },
+        "top20": {
+          "expected": 0.9691927555566447,
+          "observed": 0.96856689453125,
+          "null_mc_se": 0.0006442007089592885,
+          "max_document_absolute_error": 0.01049794229003731
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 9.86148808243359e-05,
+        "null_mc_se": 5.220976658531542e-05,
+        "null_z": 1.8888205650793397
+      }
+    }
+  },
+  "comparisons": {
+    "all": {
+      "documents": 64,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 0.5007297926624229,
+          "ratio_ci95": [
+            0.4300783732929207,
+            0.6002013235476236
+          ],
+          "adaptive_minus_baseline_mean": -55.796112060546875,
+          "difference_ci95": [
+            -83.97920608520508,
+            -31.412135314941406
+          ],
+          "document_mean_wins": 44,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Dick Rifenburg",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Dvorak technique",
+            "New York State Route 31B",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "Brock Lesnar",
+            "The Snowmen",
+            "Brad Stevens",
+            "Manila",
+            "Typhoon Krosa ( 2013 )",
+            "Hannah Dodd",
+            "Tatwine",
+            "Homarus gammarus",
+            "Frank Headlam",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 10,
+          "document_q95_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Dick Rifenburg",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "2010 Claxton Shield",
+            "Brock Lesnar",
+            "The Snowmen",
+            "Manila",
+            "New York State Route 93",
+            "Typhoon Krosa ( 2013 )",
+            "Frank Headlam"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.7495618938612,
+          "ratio_ci95": [
+            0.7227598063818341,
+            0.7770424967761462
+          ],
+          "adaptive_minus_baseline_mean": -18.696685791015625,
+          "difference_ci95": [
+            -24.25431098937988,
+            -13.88336181640625
+          ],
+          "document_mean_wins": 64,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": [
+            "Light Tank Mk VII Tetrarch",
+            "New York State Route 93",
+            "The Hustler ( film )"
+          ]
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.13508759573854268,
+          "ratio_ci95": [
+            0.11526629644356341,
+            0.16466911388976996
+          ],
+          "adaptive_minus_baseline_mean": -358.2847900390625,
+          "difference_ci95": [
+            -502.6936965942383,
+            -233.59806213378909
+          ],
+          "document_mean_wins": 64,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 3,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "official_test_only": {
+      "documents": 60,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 0.49931995070336527,
+          "ratio_ci95": [
+            0.4281396289164161,
+            0.599346244892151
+          ],
+          "adaptive_minus_baseline_mean": -58.717122395833336,
+          "difference_ci95": [
+            -88.2133349609375,
+            -33.599507649739586
+          ],
+          "document_mean_wins": 43,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Dick Rifenburg",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Dvorak technique",
+            "New York State Route 31B",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "Brock Lesnar",
+            "The Snowmen",
+            "Brad Stevens",
+            "Manila",
+            "Typhoon Krosa ( 2013 )",
+            "Hannah Dodd",
+            "Tatwine"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 9,
+          "document_q95_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Dick Rifenburg",
+            "Little Gidding ( poem )",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "2010 Claxton Shield",
+            "Brock Lesnar",
+            "The Snowmen",
+            "Manila",
+            "New York State Route 93",
+            "Typhoon Krosa ( 2013 )"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.7510215498751177,
+          "ratio_ci95": [
+            0.7235147920159153,
+            0.7787898901822292
+          ],
+          "adaptive_minus_baseline_mean": -19.413004557291668,
+          "difference_ci95": [
+            -25.320400797526045,
+            -14.418380126953126
+          ],
+          "document_mean_wins": 60,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": [
+            "Light Tank Mk VII Tetrarch",
+            "New York State Route 93",
+            "The Hustler ( film )"
+          ]
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.13457390279654038,
+          "ratio_ci95": [
+            0.11491937181081642,
+            0.1638657894536603
+          ],
+          "adaptive_minus_baseline_mean": -376.57591145833334,
+          "difference_ci95": [
+            -526.0166031901041,
+            -247.53117838541672
+          ],
+          "document_mean_wins": 60,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 2,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_agrees": {
+      "documents": 28,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 0.6131438814783572,
+          "ratio_ci95": [
+            0.5258529028996707,
+            0.7541607872736953
+          ],
+          "adaptive_minus_baseline_mean": -16.378348214285715,
+          "difference_ci95": [
+            -29.2283935546875,
+            -6.332564871651789
+          ],
+          "document_mean_wins": 14,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Dick Rifenburg",
+            "Ironclad warship",
+            "Little Gidding ( poem )",
+            "Dvorak technique",
+            "Ben Amos",
+            "2010 Claxton Shield",
+            "The Snowmen",
+            "Brad Stevens",
+            "Typhoon Krosa ( 2013 )",
+            "Hannah Dodd",
+            "Tatwine",
+            "Homarus gammarus",
+            "Frank Headlam",
+            "Shikamaru Nara"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 5,
+          "document_q95_losses": [
+            "Dick Rifenburg",
+            "Little Gidding ( poem )",
+            "2010 Claxton Shield",
+            "The Snowmen",
+            "Typhoon Krosa ( 2013 )",
+            "Frank Headlam"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.7476441747002294,
+          "ratio_ci95": [
+            0.7130842354668588,
+            0.7757451629394586
+          ],
+          "adaptive_minus_baseline_mean": -8.761962890625,
+          "difference_ci95": [
+            -10.709477015904021,
+            -6.905100795200895
+          ],
+          "document_mean_wins": 28,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.1737801802878778,
+          "ratio_ci95": [
+            0.14681796736354524,
+            0.22348740697253358
+          ],
+          "adaptive_minus_baseline_mean": -123.41796875,
+          "difference_ci95": [
+            -192.23349260602677,
+            -65.55284249441965
+          ],
+          "document_mean_wins": 28,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 3,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_differs": {
+      "documents": 36,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 0.4783966246106862,
+          "ratio_ci95": [
+            0.4027890639109921,
+            0.5937430905840446
+          ],
+          "adaptive_minus_baseline_mean": -86.45437282986111,
+          "difference_ci95": [
+            -133.26894938151042,
+            -46.91348876953126
+          ],
+          "document_mean_wins": 30,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Temnospondyli",
+            "New York State Route 31B",
+            "Brock Lesnar",
+            "Manila"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 5,
+          "document_q95_losses": [
+            "Du Fu",
+            "Kiss You ( One Direction song )",
+            "Temnospondyli",
+            "Osbert de Bayeux",
+            "Brock Lesnar",
+            "Manila",
+            "New York State Route 93"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.7500517687462521,
+          "ratio_ci95": [
+            0.7173930262360267,
+            0.7833313462408096
+          ],
+          "adaptive_minus_baseline_mean": -26.423692491319443,
+          "difference_ci95": [
+            -35.59716186523436,
+            -18.66939493815104
+          ],
+          "document_mean_wins": 36,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": [
+            "Light Tank Mk VII Tetrarch",
+            "New York State Route 93",
+            "The Hustler ( film )"
+          ]
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.12783993399859558,
+          "ratio_ci95": [
+            0.10725744704638297,
+            0.16132620819140178
+          ],
+          "adaptive_minus_baseline_mean": -540.958984375,
+          "difference_ci95": [
+            -774.537771267361,
+            -339.1477973090279
+          ],
+          "document_mean_wins": 36,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        }
+      }
+    }
+  },
+  "bootstrap": "10,000 paired resamples of document IDs, percentile 95% intervals, equal weight per document. The within-document estimates remain fixed in this bootstrap. Conditional Monte Carlo errors are separately reported. Seed 832377.",
+  "observed_next_token": {
+    "p": {
+      "argmax_accuracy": 0.296875,
+      "mean_nll_nats": 4.152718713690429,
+      "zero_probability_observations": 0
+    },
+    "q": {
+      "argmax_accuracy": 0.1875,
+      "mean_nll_nats": 5.12141484906959,
+      "zero_probability_observations": 0
+    },
+    "target": {
+      "argmax_accuracy": 0.25,
+      "mean_nll_nats": 6.211354604592613,
+      "zero_probability_observations": 0
+    }
+  },
+  "baseline_identities": {
+    "pair_mean_calls_exhaustive": 112.1334344099634,
+    "paired_mean_calls_measured": 111.75534057617188,
+    "marked_mean_attempts_exhaustive": 3.5061577979681466,
+    "marked_mean_attempts_measured": 3.5159149169921875
+  }
+}

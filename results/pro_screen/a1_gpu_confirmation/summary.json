@@ -1,0 +1,818 @@
+{
+  "panel_lock_sha256": "3ef37ff0a18070fe6c6aee8ca6317cd231447ed51cdc9440de7c3109fc9662c0",
+  "supplementary_policy_sha256": "ea01307001efe11df7a0f104f391e9e5429f87377122162fbaf56f52f539849d",
+  "sampler_sha256": "6a5f5530ffedb51b08dcb52f30cb817fe8c38fabc508a8b1a0a3fe0a08bed013",
+  "evaluation_sha256": "35db3c1f7f20a6ad76f1cc04d540a67d968d8013a83c0dee258ad1929353c5ba",
+  "bootstrap_reps": 4096,
+  "seed_per_panel": 20261127041,
+  "panels": {
+    "native": {
+      "bridge": {
+        "n": 64,
+        "means": {
+          "paired": 3921.516927776869,
+          "routed": 3477.3107259787403,
+          "routed_p": 2012.0629803032728,
+          "routed_q": 1465.2477456754675,
+          "fixed_3p2q": 3438.270600141128,
+          "fixed_2p3q": 4789.966478977259,
+          "random_direction": 4083.0663011061547,
+          "reverse_direction": 4688.821876233569,
+          "balanced_floor": 3808.3566518823386,
+          "calibrated": 3429.438831097996,
+          "calibrated_p": 2051.471923719742,
+          "calibrated_q": 1377.9669073782547
+        },
+        "savings_vs_pair": 0.11327407479787466,
+        "savings_vs_dev_fixed": -0.011354582107647282,
+        "below_balanced_floor": 0.08692618789786244,
+        "median_fraction_saved": 0.007813729922517054,
+        "wins_vs_pair": 42,
+        "wins_vs_dev_fixed": 22,
+        "per_input_best_of_three_paid_trials": 3416.2077510104023,
+        "routed_excess_vs_per_input_best_trial": 0.0178861999684492,
+        "calibrated_savings_vs_dev_fixed": 0.002568666073801573,
+        "calibrated_savings_vs_pairs": 0.1254815689289489,
+        "without_two_largest_pair_costs": {
+          "n": 62,
+          "means": {
+            "paired": 242.26180325081833,
+            "routed": 233.7227836348392,
+            "routed_p": 116.75310467133271,
+            "routed_q": 116.9696789635065,
+            "fixed_3p2q": 242.70272782798395,
+            "fixed_2p3q": 239.6297904386976,
+            "random_direction": 244.97972464827544,
+            "reverse_direction": 256.2366656617116,
+            "balanced_floor": 168.14128061176692,
+            "calibrated": 232.69779868274858,
+            "calibrated_p": 134.4598880307998,
+            "calibrated_q": 98.2379106519488
+          },
+          "savings_vs_pair": 0.03524707362612389,
+          "savings_vs_dev_fixed": 0.03699976623051926,
+          "below_balanced_floor": -0.3900380845468756,
+          "median_fraction_saved": 0.007508018546271866,
+          "wins_vs_pair": 40,
+          "wins_vs_dev_fixed": 22,
+          "per_input_best_of_three_paid_trials": 219.9281738865901,
+          "routed_excess_vs_per_input_best_trial": 0.06272324961586118,
+          "calibrated_savings_vs_dev_fixed": 0.041222977734005406,
+          "calibrated_savings_vs_pairs": 0.03947797151566623
+        },
+        "largest_pair_costs": [
+          {
+            "title": "Nerva",
+            "paired": 193736.74850342865,
+            "routed": 166708.80407350478,
+            "fixed_3p2q": 164483.2986234989,
+            "Z": 1.0323286704507716e-05,
+            "p_mode": "b' 98'",
+            "q_mode": "b' '"
+          },
+          {
+            "title": "Tatwine",
+            "paired": 42220.103072740225,
+            "routed": 41348.26980377456,
+            "fixed_3p2q": 40518.450660198265,
+            "Z": 4.73707986111317e-05,
+            "p_mode": "b' 7'",
+            "q_mode": "b' '"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.9813776232310708,
+        "top_two_share_of_pair_cost": 0.9401529749274146,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            0.01503658908943406,
+            0.13741200448351576
+          ],
+          "savings_vs_dev_fixed": [
+            -0.09693192899609254,
+            0.08555581464211408
+          ],
+          "below_balanced_floor": [
+            -0.8418619073315847,
+            0.12144175516246897
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.010465611099690214,
+            0.15051372863191984
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            -0.0034525032476421524,
+            0.05834059787879477
+          ]
+        }
+      },
+      "unseen_validation": {
+        "n": 56,
+        "means": {
+          "paired": 4489.630052674324,
+          "routed": 4292.95272463259,
+          "routed_p": 1967.1264817579315,
+          "routed_q": 2325.826242874658,
+          "fixed_3p2q": 4870.338214525051,
+          "fixed_2p3q": 4065.1795591775945,
+          "random_direction": 4479.381647477648,
+          "reverse_direction": 4665.810570322705,
+          "balanced_floor": 3713.091205771095,
+          "calibrated": 4663.992261808849,
+          "calibrated_p": 2561.335088103311,
+          "calibrated_q": 2102.6571737055388
+        },
+        "savings_vs_pair": 0.04380702323670982,
+        "savings_vs_dev_fixed": 0.11855141562253224,
+        "below_balanced_floor": -0.1561667857660598,
+        "median_fraction_saved": 0.0066383628877415,
+        "wins_vs_pair": 38,
+        "wins_vs_dev_fixed": 21,
+        "per_input_best_of_three_paid_trials": 4063.249008556192,
+        "routed_excess_vs_per_input_best_trial": 0.056532030302031355,
+        "calibrated_savings_vs_dev_fixed": 0.042367889790652646,
+        "calibrated_savings_vs_pairs": -0.03883665404250025,
+        "without_two_largest_pair_costs": {
+          "n": 54,
+          "means": {
+            "paired": 50.05214056720139,
+            "routed": 49.293908500866564,
+            "routed_p": 24.961771413796644,
+            "routed_q": 24.332137087069924,
+            "fixed_3p2q": 44.30911928031479,
+            "fixed_2p3q": 45.62532427476896,
+            "random_direction": 49.5685169143387,
+            "reverse_direction": 49.84312532781084,
+            "balanced_floor": 14.017578999974349,
+            "calibrated": 44.36833136618881,
+            "calibrated_p": 26.087360087486086,
+            "calibrated_q": 18.28097127870273
+          },
+          "savings_vs_pair": 0.015148843940386625,
+          "savings_vs_dev_fixed": -0.11250030019816637,
+          "below_balanced_floor": -2.5165778984342992,
+          "median_fraction_saved": 0.0066383628877415,
+          "wins_vs_pair": 36,
+          "wins_vs_dev_fixed": 20,
+          "per_input_best_of_three_paid_trials": 43.66678242995617,
+          "routed_excess_vs_per_input_best_trial": 0.12886514090972012,
+          "calibrated_savings_vs_dev_fixed": -0.0013363408444078129,
+          "calibrated_savings_vs_pairs": 0.11355776469502521
+        },
+        "largest_pair_costs": [
+          {
+            "title": "First Mongol invasion of Burma",
+            "paired": 248411.67459468922,
+            "routed": 237440.56317707943,
+            "fixed_3p2q": 270090.0503773124,
+            "Z": 8.051151393199287e-06,
+            "p_mode": "b'\\xe1'",
+            "q_mode": "b'\\xe1\\x80'"
+          },
+          {
+            "title": "Military history of Australia",
+            "paired": 304.7927644440885,
+            "routed": 302.918343298803,
+            "fixed_3p2q": 256.1971949534545,
+            "Z": 0.006561835559475304,
+            "p_mode": "b' early'",
+            "q_mode": "b' modern'"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.9962824777163697,
+        "top_two_share_of_pair_cost": 0.9892497681207334,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            0.009576028501037767,
+            0.044074009236942435
+          ],
+          "savings_vs_dev_fixed": [
+            -0.1334339250315738,
+            0.12027575773378571
+          ],
+          "below_balanced_floor": [
+            -3.525542232668209,
+            -0.14887061123285847
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.04024132089460927,
+            0.12629101760030562
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            -0.005549762148237963,
+            0.04268710128164771
+          ]
+        }
+      },
+      "unseen_train256": {
+        "n": 256,
+        "means": {
+          "paired": 2696.1997445433653,
+          "routed": 2466.7474977412385,
+          "routed_p": 1354.1749460774288,
+          "routed_q": 1112.57255166381,
+          "fixed_3p2q": 2467.8232484124123,
+          "fixed_2p3q": 3058.561194689537,
+          "random_direction": 2750.558513315737,
+          "reverse_direction": 3034.369528890235,
+          "balanced_floor": 2107.383612690033,
+          "calibrated": 2456.4966124227158,
+          "calibrated_p": 1465.6768214073866,
+          "calibrated_q": 990.8197910153291
+        },
+        "savings_vs_pair": 0.08510209500112076,
+        "savings_vs_dev_fixed": 0.00043591074517423944,
+        "below_balanced_floor": -0.17052608878954167,
+        "median_fraction_saved": 0.0028172247074222945,
+        "wins_vs_pair": 138,
+        "wins_vs_dev_fixed": 119,
+        "per_input_best_of_three_paid_trials": 2348.478735061056,
+        "routed_excess_vs_per_input_best_trial": 0.05035973326669607,
+        "calibrated_savings_vs_dev_fixed": 0.004589727403282673,
+        "calibrated_savings_vs_pairs": 0.0889040704813383,
+        "without_two_largest_pair_costs": {
+          "n": 254,
+          "means": {
+            "paired": 1243.0414320501288,
+            "routed": 1156.5786939589573,
+            "routed_p": 617.3807500010315,
+            "routed_q": 539.1979439579259,
+            "fixed_3p2q": 1236.1043535181227,
+            "fixed_2p3q": 1425.644942632138,
+            "random_direction": 1261.414258365701,
+            "reverse_direction": 1366.2498227724448,
+            "balanced_floor": 1053.9362557190661,
+            "calibrated": 1223.435824479031,
+            "calibrated_p": 726.5575348178622,
+            "calibrated_q": 496.8782896611689
+          },
+          "savings_vs_pair": 0.06955740642415265,
+          "savings_vs_dev_fixed": 0.06433571674820537,
+          "below_balanced_floor": -0.09738960746716274,
+          "median_fraction_saved": 0.0025456572446177494,
+          "wins_vs_pair": 136,
+          "wins_vs_dev_fixed": 119,
+          "per_input_best_of_three_paid_trials": 1115.8201195891966,
+          "routed_excess_vs_per_input_best_trial": 0.03652790772832315,
+          "calibrated_savings_vs_dev_fixed": 0.010248753677661093,
+          "calibrated_savings_vs_pairs": 0.01577228808758424
+        },
+        "largest_pair_costs": [
+          {
+            "title": "L\u00e1grimas C\u00e1lidas",
+            "paired": 257353.62191651773,
+            "routed": 222775.44180632575,
+            "fixed_3p2q": 219625.75362230145,
+            "Z": 7.771408014800642e-06,
+            "p_mode": "b' 2014'",
+            "q_mode": "b' '"
+          },
+          {
+            "title": "Geopyxis carbonaria",
+            "paired": 117140.98894585104,
+            "routed": 114940.92934985619,
+            "fixed_3p2q": 98166.49217767289,
+            "Z": 1.7073443019373083e-05,
+            "p_mode": "b'85'",
+            "q_mode": "b'8'"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.6261215606059637,
+        "top_two_share_of_pair_cost": 0.5425672102527712,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            0.015917252799612883,
+            0.1298741492709704
+          ],
+          "savings_vs_dev_fixed": [
+            -0.10572643382071445,
+            0.10775037034026687
+          ],
+          "below_balanced_floor": [
+            -1.5969283148446674,
+            0.08660028189951224
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.07266042864657185,
+            0.1522647436232094
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            -0.0008688642870764152,
+            0.024396406063015894
+          ]
+        }
+      },
+      "pooled_unseen": {
+        "n": 312,
+        "means": {
+          "paired": 3018.0974921566144,
+          "routed": 2794.527923080712,
+          "routed_p": 1464.1918883790572,
+          "routed_q": 1330.3360347016544,
+          "fixed_3p2q": 2899.0438833557064,
+          "fixed_2p3q": 3239.236285751496,
+          "random_direction": 3060.860101498644,
+          "reverse_direction": 3327.192279916576,
+          "balanced_floor": 2395.5875396533006,
+          "calibrated": 2852.713780261253,
+          "calibrated_p": 1662.3334333784499,
+          "calibrated_q": 1190.3803468828025
+        },
+        "savings_vs_pair": 0.07407632445834234,
+        "savings_vs_dev_fixed": 0.03605187243803121,
+        "below_balanced_floor": -0.16653133180227986,
+        "median_fraction_saved": 0.004650438661480072,
+        "wins_vs_pair": 176,
+        "wins_vs_dev_fixed": 140,
+        "per_input_best_of_three_paid_trials": 2656.258014919157,
+        "routed_excess_vs_per_input_best_trial": 0.052054396592856156,
+        "calibrated_savings_vs_dev_fixed": 0.015981166535783964,
+        "calibrated_savings_vs_pairs": 0.054797339159903924,
+        "without_two_largest_pair_costs": {
+          "n": 310,
+          "means": {
+            "paired": 1406.0681323924412,
+            "routed": 1327.9893774767,
+            "routed_p": 698.8655724646687,
+            "routed_q": 629.1238050120312,
+            "fixed_3p2q": 1338.0189922818277,
+            "fixed_2p3q": 1503.224215427085,
+            "random_direction": 1414.3620217153068,
+            "reverse_direction": 1500.7346659539137,
+            "balanced_floor": 917.8530651651373,
+            "calibrated": 1328.5705403789586,
+            "calibrated_p": 790.332186937335,
+            "calibrated_q": 538.2383534416238
+          },
+          "savings_vs_pair": 0.05552985173121683,
+          "savings_vs_dev_fixed": 0.007495868790340143,
+          "below_balanced_floor": -0.4468431036265834,
+          "median_fraction_saved": 0.004558521878454569,
+          "wins_vs_pair": 174,
+          "wins_vs_dev_fixed": 139,
+          "per_input_best_of_three_paid_trials": 1239.3516322564515,
+          "routed_excess_vs_per_input_best_trial": 0.07151944848684177,
+          "calibrated_savings_vs_dev_fixed": 0.0070615230107876625,
+          "calibrated_savings_vs_pairs": 0.055116526879547045
+        },
+        "largest_pair_costs": [
+          {
+            "title": "L\u00e1grimas C\u00e1lidas",
+            "paired": 257353.62191651773,
+            "routed": 222775.44180632575,
+            "fixed_3p2q": 219625.75362230145,
+            "Z": 7.771408014800642e-06,
+            "p_mode": "b' 2014'",
+            "q_mode": "b' '"
+          },
+          {
+            "title": "First Mongol invasion of Burma",
+            "paired": 248411.67459468922,
+            "routed": 237440.56317707943,
+            "fixed_3p2q": 270090.0503773124,
+            "Z": 8.051151393199287e-06,
+            "p_mode": "b'\\xe1'",
+            "q_mode": "b'\\xe1\\x80'"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.6530017461804033,
+        "top_two_share_of_pair_cost": 0.5371074397814649,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            0.023280911289347353,
+            0.12137468212068533
+          ],
+          "savings_vs_dev_fixed": [
+            -0.08218700908721502,
+            0.11292594760649276
+          ],
+          "below_balanced_floor": [
+            -1.0459815080401742,
+            0.06210907573652602
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.05716864352819542,
+            0.15035092579719303
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            -0.000286585067813816,
+            0.03529549218297766
+          ]
+        }
+      }
+    },
+    "first_byte": {
+      "bridge": {
+        "n": 64,
+        "means": {
+          "paired": 23.610933292251726,
+          "routed": 23.664213030387966,
+          "routed_p": 11.808087889552334,
+          "routed_q": 11.856125140835632,
+          "fixed_3p2q": 30.890424745002118,
+          "fixed_2p3q": 30.781357617547485,
+          "random_direction": 23.687054247186712,
+          "reverse_direction": 23.709895463985454,
+          "balanced_floor": 22.349391139770436,
+          "calibrated": 28.45262772236781,
+          "calibrated_p": 16.760767947115255,
+          "calibrated_q": 11.691859775252555
+        },
+        "savings_vs_pair": -0.00225657060975748,
+        "savings_vs_dev_fixed": 0.2339304743869962,
+        "below_balanced_floor": -0.05883032259781884,
+        "median_fraction_saved": -0.0008206054094760384,
+        "wins_vs_pair": 1,
+        "wins_vs_dev_fixed": 63,
+        "per_input_best_of_three_paid_trials": 23.54522652723654,
+        "routed_excess_vs_per_input_best_trial": 0.005053529768073606,
+        "calibrated_savings_vs_dev_fixed": 0.07891756240835524,
+        "calibrated_savings_vs_pairs": -0.20506154374274388,
+        "without_two_largest_pair_costs": {
+          "n": 62,
+          "means": {
+            "paired": 3.6312970371915783,
+            "routed": 3.6813652693784333,
+            "routed_p": 1.8313171376089643,
+            "routed_q": 1.8500481317694693,
+            "fixed_3p2q": 6.279174237998894,
+            "fixed_2p3q": 6.235466338919088,
+            "random_direction": 3.702859320677747,
+            "reverse_direction": 3.724353371977061,
+            "balanced_floor": 2.852352547254422,
+            "calibrated": 3.7895614711206576,
+            "calibrated_p": 2.003740493824463,
+            "calibrated_q": 1.7858209772961946
+          },
+          "savings_vs_pair": -0.01378797484041061,
+          "savings_vs_dev_fixed": 0.4137182486352464,
+          "below_balanced_floor": -0.2906417451524326,
+          "median_fraction_saved": -0.0008206054094760384,
+          "wins_vs_pair": 0,
+          "wins_vs_dev_fixed": 62,
+          "per_input_best_of_three_paid_trials": 3.6312970371915783,
+          "routed_excess_vs_per_input_best_trial": 0.01378797484041061,
+          "calibrated_savings_vs_dev_fixed": 0.3964872883781688,
+          "calibrated_savings_vs_pairs": -0.04358344478794818
+        },
+        "largest_pair_costs": [
+          {
+            "title": "Hannah Dodd",
+            "paired": 1213.2944437134379,
+            "routed": 1214.954258697591,
+            "fixed_3p2q": 1516.606462299431,
+            "Z": 0.001648404482821789,
+            "p_mode": "101",
+            "q_mode": "105"
+          },
+          {
+            "title": "Dick Rifenburg",
+            "paired": 72.66487068479476,
+            "routed": 71.31072854577587,
+            "fixed_3p2q": 71.07191862477318,
+            "Z": 0.0275236160355337,
+            "p_mode": "114",
+            "q_mode": "99"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.08964267416274281,
+        "top_two_share_of_pair_cost": 0.8510088965465095,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            -0.016432229823692024,
+            0.002566923365705173
+          ],
+          "savings_vs_dev_fixed": [
+            0.20778518729237078,
+            0.4485004531370453
+          ],
+          "below_balanced_floor": [
+            -0.48379622909991143,
+            -0.015763467215740568
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.23643628505736783,
+            -0.012499965515500033
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            0.029397640271803624,
+            0.4323568007832735
+          ]
+        }
+      },
+      "unseen_validation": {
+        "n": 56,
+        "means": {
+          "paired": 2.681034542746994,
+          "routed": 2.721251907127695,
+          "routed_p": 1.3660078600542047,
+          "routed_q": 1.3552440470734906,
+          "fixed_3p2q": 5.443360568949018,
+          "fixed_2p3q": 5.474690705736971,
+          "random_direction": 2.722313095994498,
+          "reverse_direction": 2.723374284861301,
+          "balanced_floor": 2.4400211221218844,
+          "calibrated": 2.7975208651686674,
+          "calibrated_p": 1.4457723282853607,
+          "calibrated_q": 1.3517485368833069
+        },
+        "savings_vs_pair": -0.01500068862950732,
+        "savings_vs_dev_fixed": 0.500078697220474,
+        "below_balanced_floor": -0.11525752070590567,
+        "median_fraction_saved": -0.0010267532824338454,
+        "wins_vs_pair": 0,
+        "wins_vs_dev_fixed": 56,
+        "per_input_best_of_three_paid_trials": 2.681034542746994,
+        "routed_excess_vs_per_input_best_trial": 0.01500068862950732,
+        "calibrated_savings_vs_dev_fixed": 0.4860673237178551,
+        "calibrated_savings_vs_pairs": -0.043448273628851286,
+        "without_two_largest_pair_costs": {
+          "n": 54,
+          "means": {
+            "paired": 2.4106092042051332,
+            "routed": 2.4387073781391027,
+            "routed_p": 1.2222685111638663,
+            "routed_q": 1.2164388669752366,
+            "fixed_3p2q": 5.220125329787244,
+            "fixed_2p3q": 5.239655823035349,
+            "random_direction": 2.439368894076309,
+            "reverse_direction": 2.4400304100135153,
+            "balanced_floor": 2.265551692691943,
+            "calibrated": 2.500913533836024,
+            "calibrated_p": 1.2754050881449694,
+            "calibrated_q": 1.225508445691055
+          },
+          "savings_vs_pair": -0.011656046896757033,
+          "savings_vs_dev_fixed": 0.5328258951517364,
+          "below_balanced_floor": -0.07642981001303717,
+          "median_fraction_saved": -0.0009457795709419958,
+          "wins_vs_pair": 0,
+          "wins_vs_dev_fixed": 54,
+          "per_input_best_of_three_paid_trials": 2.4106092042051332,
+          "routed_excess_vs_per_input_best_trial": 0.011656046896757033,
+          "calibrated_savings_vs_dev_fixed": 0.5209092931992969,
+          "calibrated_savings_vs_pairs": -0.037461206683091275
+        },
+        "largest_pair_costs": [
+          {
+            "title": "Randy Blythe manslaughter case",
+            "paired": 10.021302364150975,
+            "routed": 10.192100882977964,
+            "fixed_3p2q": 10.715567629515663,
+            "Z": 0.19957485836916408,
+            "p_mode": "32",
+            "q_mode": "32"
+          },
+          {
+            "title": "New Jersey Route 50",
+            "paired": 9.943735002603505,
+            "routed": 10.507807496661417,
+            "fixed_3p2q": 12.225856423118142,
+            "Z": 0.2011316672735499,
+            "p_mode": "32",
+            "q_mode": "46"
+          }
+        ],
+        "top_two_share_of_net_savings": 0.3262942975188144,
+        "top_two_share_of_pair_cost": 0.13297796754272337,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            -0.022354089099612146,
+            -0.0074622875971038505
+          ],
+          "savings_vs_dev_fixed": [
+            0.4491305106499849,
+            0.5474899159911433
+          ],
+          "below_balanced_floor": [
+            -0.1815645178320378,
+            -0.054485488810874505
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.06140110619921693,
+            -0.02468506017713526
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            0.4297141813827995,
+            0.5389693771235816
+          ]
+        }
+      },
+      "unseen_train256": {
+        "n": 256,
+        "means": {
+          "paired": 4.984265532905349,
+          "routed": 4.974526380388878,
+          "routed_p": 2.4770227085302405,
+          "routed_q": 2.4975036718586368,
+          "fixed_3p2q": 7.528461932474107,
+          "fixed_2p3q": 7.478776322393911,
+          "random_direction": 5.061929589303429,
+          "reverse_direction": 5.14933279821798,
+          "balanced_floor": 3.538892066694468,
+          "calibrated": 5.029414935795395,
+          "calibrated_p": 2.7201107729845084,
+          "calibrated_q": 2.309304162810886
+        },
+        "savings_vs_pair": 0.0019539794684241274,
+        "savings_vs_dev_fixed": 0.33923736016633077,
+        "below_balanced_floor": -0.40567338213153703,
+        "median_fraction_saved": -0.0009199855112760336,
+        "wins_vs_pair": 12,
+        "wins_vs_dev_fixed": 244,
+        "per_input_best_of_three_paid_trials": 4.786978830279263,
+        "routed_excess_vs_per_input_best_trial": 0.03917868801159363,
+        "calibrated_savings_vs_dev_fixed": 0.3319465541691915,
+        "calibrated_savings_vs_pairs": -0.009058386354414028,
+        "without_two_largest_pair_costs": {
+          "n": 254,
+          "means": {
+            "paired": 4.168216761243122,
+            "routed": 4.20190789940798,
+            "routed_p": 2.120150785785588,
+            "routed_q": 2.081757113622393,
+            "fixed_3p2q": 6.676278366145284,
+            "fixed_2p3q": 6.77421418321639,
+            "random_direction": 4.231914941330635,
+            "reverse_direction": 4.26192198325329,
+            "balanced_floor": 3.0166936869044636,
+            "calibrated": 4.237154412222644,
+            "calibrated_p": 2.2831975234394384,
+            "calibrated_q": 1.9539568887832057
+          },
+          "savings_vs_pair": -0.008082866149890622,
+          "savings_vs_dev_fixed": 0.37062122503528006,
+          "below_balanced_floor": -0.39288517016114666,
+          "median_fraction_saved": -0.0009259371193904853,
+          "wins_vs_pair": 10,
+          "wins_vs_dev_fixed": 243,
+          "per_input_best_of_three_paid_trials": 4.067056447090699,
+          "routed_excess_vs_per_input_best_trial": 0.03315701517094638,
+          "calibrated_savings_vs_dev_fixed": 0.3653418596640884,
+          "calibrated_savings_vs_pairs": -0.016538883395056825
+        },
+        "largest_pair_costs": [
+          {
+            "title": "December 1964 South Vietnamese coup",
+            "paired": 117.38226124250463,
+            "routed": 108.46682551504244,
+            "fixed_3p2q": 144.46004322512218,
+            "Z": 0.017038349566874687,
+            "p_mode": "225",
+            "q_mode": "195"
+          },
+          {
+            "title": "Mogadishu",
+            "paired": 99.86265782551166,
+            "routed": 97.72732141488316,
+            "fixed_3p2q": 87.05150648734711,
+            "Z": 0.020027506212528072,
+            "p_mode": "202",
+            "q_mode": "203"
+          }
+        ],
+        "top_two_share_of_net_savings": 4.432323920527121,
+        "top_two_share_of_pair_cost": 0.17025837799110566,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            -0.011464787456270276,
+            0.015903334713747386
+          ],
+          "savings_vs_dev_fixed": [
+            0.27973709829597737,
+            0.40535198564842656
+          ],
+          "below_balanced_floor": [
+            -0.6605590850923331,
+            -0.21011732476981562
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.03529933545190339,
+            0.016423388866905003
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            0.27951176807657896,
+            0.39450990862407054
+          ]
+        }
+      },
+      "pooled_unseen": {
+        "n": 312,
+        "means": {
+          "paired": 4.5708650987743615,
+          "routed": 4.570092500572768,
+          "routed_p": 2.2776097870089007,
+          "routed_q": 2.2924827135638672,
+          "fixed_3p2q": 7.154212969790117,
+          "fixed_2p3q": 7.119068647609333,
+          "random_direction": 4.641998423837723,
+          "reverse_direction": 4.713904347102679,
+          "balanced_floor": 3.3416588202327224,
+          "calibrated": 4.628818564144444,
+          "calibrated_p": 2.4913833598333794,
+          "calibrated_q": 2.137435204311064
+        },
+        "savings_vs_pair": 0.00016902669076812593,
+        "savings_vs_dev_fixed": 0.3612026200686558,
+        "below_balanced_floor": -0.3676119395858892,
+        "median_fraction_saved": -0.0009259371193904853,
+        "wins_vs_pair": 12,
+        "wins_vs_dev_fixed": 300,
+        "per_input_best_of_three_paid_trials": 4.408988829952959,
+        "routed_excess_vs_per_input_best_trial": 0.03653982281046697,
+        "calibrated_savings_vs_dev_fixed": 0.3529940213283531,
+        "calibrated_savings_vs_pairs": -0.01267888334434164,
+        "without_two_largest_pair_costs": {
+          "n": 310,
+          "means": {
+            "paired": 3.8995644895147894,
+            "routed": 3.934434558867026,
+            "routed_p": 1.9839185153308863,
+            "routed_q": 1.9505160435361397,
+            "fixed_3p2q": 6.453557731813055,
+            "fixed_2p3q": 6.53946155502656,
+            "random_direction": 3.95921267249572,
+            "reverse_direction": 3.983990786124415,
+            "balanced_floor": 2.9125205784276105,
+            "calibrated": 3.977091577916119,
+            "calibrated_p": 2.1319207139922507,
+            "calibrated_q": 1.845170863923869
+          },
+          "savings_vs_pair": -0.0089420419757118,
+          "savings_vs_dev_fixed": 0.39034642249001916,
+          "below_balanced_floor": -0.35086927385457956,
+          "median_fraction_saved": -0.0009666620887639477,
+          "wins_vs_pair": 10,
+          "wins_vs_dev_fixed": 299,
+          "per_input_best_of_three_paid_trials": 3.8166782966286092,
+          "routed_excess_vs_per_input_best_trial": 0.030853075131439534,
+          "calibrated_savings_vs_dev_fixed": 0.38373657706494246,
+          "calibrated_savings_vs_pairs": -0.01988096070978851
+        },
+        "largest_pair_costs": [
+          {
+            "title": "December 1964 South Vietnamese coup",
+            "paired": 117.38226124250463,
+            "routed": 108.46682551504244,
+            "fixed_3p2q": 144.46004322512218,
+            "Z": 0.017038349566874687,
+            "p_mode": "225",
+            "q_mode": "195"
+          },
+          {
+            "title": "Mogadishu",
+            "paired": 99.86265782551166,
+            "routed": 97.72732141488316,
+            "fixed_3p2q": 87.05150648734711,
+            "Z": 0.020027506212528072,
+            "p_mode": "202",
+            "q_mode": "203"
+          }
+        ],
+        "top_two_share_of_net_savings": 45.844193521496855,
+        "top_two_share_of_pair_cost": 0.15233392420887668,
+        "article_bootstrap_95": {
+          "savings_vs_pair": [
+            -0.01164779372644828,
+            0.013716834385858856
+          ],
+          "savings_vs_dev_fixed": [
+            0.3044450689728615,
+            0.4195166796553848
+          ],
+          "below_balanced_floor": [
+            -0.5815246104740596,
+            -0.19476187727517544
+          ],
+          "calibrated_savings_vs_pairs": [
+            -0.03598038423112976,
+            0.010485691360077515
+          ],
+          "calibrated_savings_vs_dev_fixed": [
+            0.3019015655072831,
+            0.4088765915272191
+          ]
+        }
+      }
+    }
+  },
+  "cpu_gpu_bridge": {
+    "p_tv": {
+      "mean": 2.9417411099047613e-06,
+      "max": 7.062201839834502e-06
+    },
+    "q_tv": {
+      "mean": 0.011495570804734593,
+      "max": 0.03764763152562466
+    },
+    "target_tv": {
+      "mean": 0.00792259721183611,
+      "max": 0.04408098032078453
+    },
+    "p_same_top": 64,
+    "q_same_top": 64,
+    "cpu_savings": 0.11261806643126415,
+    "gpu_savings": 0.11327407479787466
+  },
+  "wall_seconds": 58.38355887518264,
+  "process_cpu_seconds": 9.175584
+}

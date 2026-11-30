@@ -1,0 +1,768 @@
+{
+  "group": 15,
+  "mask_fraction": 0.2236328125,
+  "thresholds": [
+    0.5725703310035728,
+    0.03529078717989664
+  ],
+  "scores": {
+    "base_rate": {
+      "event": {
+        "brier": 0.21968749999999998,
+        "bias": -0.024218749999999983,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.29999999999999993,
+        "ece5": 0.024218749999999855,
+        "bin_counts": [
+          0,
+          512,
+          0,
+          0,
+          0
+        ],
+        "bin_residual_sums": [
+          0.0,
+          -12.399999999999926,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 0.20796874999999995,
+        "bias": 0.005078125000000036,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.29999999999999993,
+        "ece5": 0.005078124999999947,
+        "bin_counts": [
+          0,
+          512,
+          0,
+          0,
+          0
+        ],
+        "bin_residual_sums": [
+          0.0,
+          2.599999999999973,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "gaussian_r1": {
+      "event": {
+        "brier": 0.021495938301086426,
+        "bias": 0.00506591796875,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32928466796875,
+        "ece5": 0.009185791015625,
+        "bin_counts": [
+          327,
+          13,
+          9,
+          11,
+          152
+        ],
+        "bin_residual_sums": [
+          0.22265625,
+          0.7890625,
+          1.47265625,
+          1.1640625,
+          -1.0546875
+        ]
+      },
+      "endpoint": {
+        "brier": 0.023048232872201518,
+        "bias": 0.0058744255060740325,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.30079630050607403,
+        "ece5": 0.014888072895807944,
+        "bin_counts": [
+          341,
+          11,
+          9,
+          16,
+          135
+        ],
+        "bin_residual_sums": [
+          -0.05899583958450755,
+          1.976071894397307,
+          2.3841227877646096,
+          -2.248497892187374,
+          0.9550049087198691
+        ]
+      },
+      "rank": 196,
+      "relative_unexplained_sensor_sd": 0.09788432007218244
+    },
+    "rounded_gaussian_r1": {
+      "event": {
+        "brier": 0.0213029682636261,
+        "bias": 0.00498199462890625,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32920074462890625,
+        "ece5": 0.00983428955078125,
+        "bin_counts": [
+          326,
+          14,
+          9,
+          10,
+          153
+        ],
+        "bin_residual_sums": [
+          0.01953125,
+          1.015625,
+          1.41015625,
+          1.34765625,
+          -1.2421875
+        ]
+      },
+      "endpoint": {
+        "brier": 0.023296086167863134,
+        "bias": 0.005897042654479153,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.30081891765447916,
+        "ece5": 0.01137399470190683,
+        "bin_counts": [
+          340,
+          13,
+          11,
+          13,
+          135
+        ],
+        "bin_residual_sums": [
+          -0.2738451437530333,
+          2.674649681758329,
+          0.7739526914838357,
+          -1.1282545803884512,
+          0.9727831899926481
+        ]
+      },
+      "relative_unexplained_sensor_sd": 0.09801167599439004
+    },
+    "gaussian_r2": {
+      "event": {
+        "brier": 0.0005645751953125,
+        "bias": 0.0011749267578125,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.3253936767578125,
+        "ece5": 0.00164794921875,
+        "bin_counts": [
+          345,
+          0,
+          1,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.2109375,
+          0.0,
+          0.51171875,
+          0.0,
+          -0.12109375
+        ]
+      },
+      "endpoint": {
+        "brier": 0.001577376124085291,
+        "bias": -0.0030583948669393427,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.2918634801330606,
+        "ece5": 0.0037757361770494554,
+        "bin_counts": [
+          361,
+          1,
+          1,
+          1,
+          148
+        ],
+        "bin_residual_sums": [
+          0.18363937538818884,
+          -0.6419307012993951,
+          -0.53001262008253,
+          -0.2724590552171824,
+          -0.30513517066202467
+        ]
+      },
+      "rank": 392,
+      "relative_unexplained_sensor_sd": 0.01077229046023289
+    },
+    "rounded_gaussian_r2": {
+      "event": {
+        "brier": 0.0010328292846679688,
+        "bias": 0.0009613037109375,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.3251800537109375,
+        "ece5": 0.001251220703125,
+        "bin_counts": [
+          345,
+          0,
+          0,
+          2,
+          165
+        ],
+        "bin_residual_sums": [
+          0.18359375,
+          0.0,
+          0.0,
+          0.3828125,
+          -0.07421875
+        ]
+      },
+      "endpoint": {
+        "brier": 0.001464244449606767,
+        "bias": -0.002643223787784617,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.2922786512122154,
+        "ece5": 0.004053749765846432,
+        "bin_counts": [
+          360,
+          1,
+          2,
+          2,
+          147
+        ],
+        "bin_residual_sums": [
+          0.1458899267411711,
+          0.21520472364265342,
+          -1.0444758070529323,
+          -0.5162756332868619,
+          -0.1536737893897544
+        ]
+      },
+      "relative_unexplained_sensor_sd": 0.011900081103308853
+    },
+    "gaussian_r3": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 6.8672026662534e-05,
+        "bias": -0.0003662337331856269,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.2945556412668144,
+        "ece5": 0.0003662337331857401,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          2.897489812178928e-14,
+          0.0,
+          0.0,
+          0.0,
+          -0.18751167139106995
+        ]
+      },
+      "rank": 500,
+      "relative_unexplained_sensor_sd": 0.0025315463801024642
+    },
+    "rounded_gaussian_r3": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 7.142574351160474e-05,
+        "bias": -0.00037406879745451824,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.2945478062025455,
+        "ece5": 0.0003740687985092686,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          2.700161062872617e-10,
+          0.0,
+          0.0,
+          0.0,
+          -0.19152322456672943
+        ]
+      },
+      "relative_unexplained_sensor_sd": 0.00304007305962824
+    },
+    "known_kicks_r3": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.294921875,
+        "ece5": 0.0,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "rank": 396,
+      "relative_unexplained_sensor_sd": 9.125895138634712e-06,
+      "squared_gap_to_gaussian": [
+        0.0,
+        6.8672026662534e-05
+      ]
+    },
+    "gaussian_r5": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 1.9904096756808157e-07,
+        "bias": -1.971679207633456e-05,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.29490215820792365,
+        "ece5": 1.971679207633456e-05,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          4.334480991395595e-179,
+          0.0,
+          0.0,
+          0.0,
+          -0.010094997543083295
+        ]
+      },
+      "rank": 645,
+      "relative_unexplained_sensor_sd": 0.0004994540599479583
+    },
+    "rounded_gaussian_r5": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 4.057006565413679e-06,
+        "bias": -8.901595895160369e-05,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.2948328590410484,
+        "ece5": 8.901595895160369e-05,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          5.4119527937110226e-92,
+          0.0,
+          0.0,
+          0.0,
+          -0.04557617098322109
+        ]
+      },
+      "relative_unexplained_sensor_sd": 0.0007779359624100902
+    },
+    "gaussian_r9": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.294921875,
+        "ece5": 0.0,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "rank": 779,
+      "relative_unexplained_sensor_sd": 9.12798892307576e-05
+    },
+    "rounded_gaussian_r9": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 3.819899288241914e-15,
+        "bias": -2.7314356659726563e-09,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.29492187226856437,
+        "ece5": 2.7314356659726563e-09,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.398495060978e-06
+        ]
+      },
+      "relative_unexplained_sensor_sd": 0.00015789885421358326
+    },
+    "known_kicks_r9": {
+      "event": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.32421875,
+        "mean_prediction": 0.32421875,
+        "ece5": 0.0,
+        "bin_counts": [
+          346,
+          0,
+          0,
+          0,
+          166
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "endpoint": {
+        "brier": 0.0,
+        "bias": 0.0,
+        "incidence": 0.294921875,
+        "mean_prediction": 0.294921875,
+        "ece5": 0.0,
+        "bin_counts": [
+          361,
+          0,
+          0,
+          0,
+          151
+        ],
+        "bin_residual_sums": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "rank": 473,
+      "relative_unexplained_sensor_sd": 2.3412946016801708e-07,
+      "squared_gap_to_gaussian": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "matches": {
+    "r2": [
+      {
+        "pairs": 128,
+        "rank": 392,
+        "latent": 603,
+        "worst_u": 4.440892098500626e-16,
+        "worst_vhat": 2.1094237467877974e-14,
+        "discordance": [
+          0.0,
+          0.0
+        ],
+        "past_rms": 1.5671011961296012e-07,
+        "future_sensor_rms": 1.1597907234161007e-05,
+        "within_pair_brier_gain_r3": [
+          0.0,
+          -1.4434717763445449e-43
+        ],
+        "risk_spread_r3": [
+          0.0,
+          6.716285655834408e-23
+        ],
+        "within_pair_brier_gain_r5": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r5": [
+          0.0,
+          0.0
+        ],
+        "within_pair_brier_gain_r9": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r9": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pairs": 128,
+        "rank": 392,
+        "latent": 603,
+        "worst_u": 5.134781488891349e-16,
+        "worst_vhat": 1.56472057533108e-14,
+        "discordance": [
+          0.0,
+          0.0
+        ],
+        "past_rms": 1.5952269635754518e-07,
+        "future_sensor_rms": 1.0287484300153457e-05,
+        "within_pair_brier_gain_r3": [
+          0.0,
+          -1.5707483669413803e-11
+        ],
+        "risk_spread_r3": [
+          0.0,
+          8.840382197169289e-07
+        ],
+        "within_pair_brier_gain_r5": [
+          0.0,
+          -3.079664135519447e-23
+        ],
+        "risk_spread_r5": [
+          0.0,
+          9.81017350687452e-13
+        ],
+        "within_pair_brier_gain_r9": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r9": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "r3": [
+      {
+        "pairs": 128,
+        "rank": 477,
+        "latent": 603,
+        "worst_u": 1.1986592274304542e-13,
+        "worst_vhat": 7.234317311866079e-12,
+        "discordance": [
+          0.0,
+          0.0
+        ],
+        "past_rms": 1.4355303624908547e-09,
+        "future_sensor_rms": 9.633196615295087e-08,
+        "within_pair_brier_gain_r3": [
+          0.0,
+          -1.4521138798824312e-16
+        ],
+        "risk_spread_r3": [
+          0.0,
+          2.1302243718990255e-09
+        ],
+        "within_pair_brier_gain_r5": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r5": [
+          0.0,
+          0.0
+        ],
+        "within_pair_brier_gain_r9": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r9": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "pairs": 128,
+        "rank": 477,
+        "latent": 603,
+        "worst_u": 1.399869803409004e-13,
+        "worst_vhat": 7.823047765143087e-12,
+        "discordance": [
+          0.0,
+          0.0
+        ],
+        "past_rms": 1.4754226050199055e-09,
+        "future_sensor_rms": 1.005688282228574e-07,
+        "within_pair_brier_gain_r3": [
+          0.0,
+          -1.7957146182450734e-158
+        ],
+        "risk_spread_r3": [
+          0.0,
+          2.3688833196288614e-80
+        ],
+        "within_pair_brier_gain_r5": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r5": [
+          0.0,
+          0.0
+        ],
+        "within_pair_brier_gain_r9": [
+          0.0,
+          0.0
+        ],
+        "risk_spread_r9": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "protocol_sha256": "cd4e14f40451b66a8f30e014ad067cd34595bc2dc3c6a819bc4f361270517463",
+  "seconds": 2.6726611249614507,
+  "precision_check_sha256": "fc43fa10056b8f0fa050eea57fad3e95596b9148e167d1559ded1a3bf08ef69c",
+  "numpy": "2.2.6",
+  "scipy": "1.17.0"
+}

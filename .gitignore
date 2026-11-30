@@ -5,7 +5,7 @@ __pycache__/
 
 # --- appended for local experiments / agent hygiene ---
 # Frozen artifacts under results/{ewt,finite_state,diagnostics,pro}/
-# (including tracked *.csv and *.log) and paper/manuscripts/*.pdf must
+# (including tracked *.csv and *.log) and archive/paper/manuscripts/*.pdf must
 # stay versioned. Do not add a blanket *.log, *.csv, or results/ rule.
 
 .idea/
@@ -62,8 +62,8 @@ numeric_receipts/
 results/model_cache/
 
 # Frozen benchmark snapshots stay on the device; the code and hashes are versioned.
-experiments/first_answer/panels/*.json
-experiments/first_answer_localized/dev24.json
+archive/first_answer/panels/*.json
+archive/first_answer_localized/dev24.json
 
 # Local inference artifacts. Keep compact JSON/JSONL and evidence logs eligible.
 *.gguf

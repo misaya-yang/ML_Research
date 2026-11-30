@@ -1,0 +1,573 @@
+{
+  "run": {
+    "reps": 1024,
+    "seed": 20261127,
+    "methods": [
+      "pair",
+      "marked_cftp",
+      "generic_ers",
+      "adaptive_block"
+    ],
+    "fields": [
+      "label",
+      "p_calls",
+      "q_calls",
+      "attempts",
+      "blocks"
+    ],
+    "laws_sha256": "0d5b550cec3f442771a6bdeb0f26eb4431fb1abddd6bd729895e0256126c013e",
+    "documents_sha256": "762a4efd90522eaaa64c90d5e2f0f1f3bd22e103738f48499e692e6707420dea",
+    "numpy": "2.4.2",
+    "python": "3.13.11",
+    "source_sha256": {
+      "baselines.py": "9d9d92753d55d6a2c615c06d20d2ee6867ac639e5af264011455b57ac69e3835",
+      "sampler.py": "fd91d53c7015f905e579881d39f355bbefc6d7577fd226d5810ec99193143a9b",
+      "evaluate.py": "6cc08b349909ef477c37816659d146ce480781e5375213975c4d9062ea7e86a3",
+      "oracle.py": "2c6f7477d63b991c6710ac32608cf573cb539a7d107fa24ae9ff21ca919b1a2b"
+    }
+  },
+  "documents": 64,
+  "union_labels": 100,
+  "metric": "All requested source labels per completed output, including rejected pairs, maps, and both sides of every batch.",
+  "method_seconds_definition": "Single-process sampling loops, including exact random label draws, wrapper accounting and trace storage. Excludes model inference, source table construction, I/O and summary computation.",
+  "cdf_setup_seconds": 0.006525629432871938,
+  "sampling_seconds": 7.957975710043684,
+  "methods": {
+    "pair": {
+      "outputs": 65536,
+      "total_source_labels": 2622168,
+      "mean_calls": 40.0111083984375,
+      "mean_p_calls": 20.00555419921875,
+      "mean_q_calls": 20.00555419921875,
+      "q50": 18,
+      "q90": 100,
+      "q95": 150,
+      "q99": 314,
+      "max": 1400,
+      "sampler_seconds": 0.65415008389391,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.6965638657458089,
+          "observed": 0.697296142578125,
+          "null_mc_se": 0.001564559197168573,
+          "max_document_absolute_error": 0.04831388745544818
+        },
+        "top5": {
+          "expected": 0.9502930270230074,
+          "observed": 0.9514923095703125,
+          "null_mc_se": 0.0008251868898494536,
+          "max_document_absolute_error": 0.02929958492283158
+        },
+        "top20": {
+          "expected": 0.9999180040248914,
+          "observed": 0.999969482421875,
+          "null_mc_se": 3.5365074501488526e-05,
+          "max_document_absolute_error": 0.0009450352734143852
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 4.346677080262814e-05,
+        "null_mc_se": 4.943285351078242e-05,
+        "null_z": 0.8793093603861459
+      }
+    },
+    "marked_cftp": {
+      "outputs": 65536,
+      "total_source_labels": 4720227,
+      "mean_calls": 72.02494812011719,
+      "mean_p_calls": 35.97273254394531,
+      "mean_q_calls": 36.052215576171875,
+      "q50": 33,
+      "q90": 175,
+      "q95": 270,
+      "q99": 560,
+      "max": 2503,
+      "sampler_seconds": 4.610016877995804,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.6965638657458089,
+          "observed": 0.6957855224609375,
+          "null_mc_se": 0.001564559197168573,
+          "max_document_absolute_error": 0.029341174370035417
+        },
+        "top5": {
+          "expected": 0.9502930270230074,
+          "observed": 0.9517822265625,
+          "null_mc_se": 0.0008251868898494536,
+          "max_document_absolute_error": 0.028378149696873467
+        },
+        "top20": {
+          "expected": 0.9999180040248914,
+          "observed": 0.9998931884765625,
+          "null_mc_se": 3.5365074501488526e-05,
+          "max_document_absolute_error": 0.0018122747863724697
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": -1.238745207055112e-06,
+        "null_mc_se": 4.943285351078242e-05,
+        "null_z": -0.025059148300733112
+      }
+    },
+    "generic_ers": {
+      "outputs": 65536,
+      "total_source_labels": 8986700,
+      "mean_calls": 137.12615966796875,
+      "mean_p_calls": 68.56307983398438,
+      "mean_q_calls": 68.56307983398438,
+      "q50": 62,
+      "q90": 254,
+      "q95": 510,
+      "q99": 1022,
+      "max": 8190,
+      "sampler_seconds": 1.6501993737183511,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.6965638657458089,
+          "observed": 0.6979827880859375,
+          "null_mc_se": 0.001564559197168573,
+          "max_document_absolute_error": 0.03268888745544818
+        },
+        "top5": {
+          "expected": 0.9502930270230074,
+          "observed": 0.9502105712890625,
+          "null_mc_se": 0.0008251868898494536,
+          "max_document_absolute_error": 0.022159037857655273
+        },
+        "top20": {
+          "expected": 0.9999180040248914,
+          "observed": 0.999908447265625,
+          "null_mc_se": 3.5365074501488526e-05,
+          "max_document_absolute_error": 0.0008174669217632102
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 3.7624784710002697e-06,
+        "null_mc_se": 4.943285351078242e-05,
+        "null_z": 0.0761129128461012
+      }
+    },
+    "adaptive_block": {
+      "outputs": 65536,
+      "total_source_labels": 2978492,
+      "mean_calls": 45.44818115234375,
+      "mean_p_calls": 22.724090576171875,
+      "mean_q_calls": 22.724090576171875,
+      "q50": 30,
+      "q90": 126,
+      "q95": 126,
+      "q99": 510,
+      "max": 4094,
+      "sampler_seconds": 1.0436093744356185,
+      "off_product_support": 0,
+      "posterior_calibration": {
+        "top1": {
+          "expected": 0.6965638657458089,
+          "observed": 0.6981048583984375,
+          "null_mc_se": 0.001564559197168573,
+          "max_document_absolute_error": 0.04838838382831706
+        },
+        "top5": {
+          "expected": 0.9502930270230074,
+          "observed": 0.9506988525390625,
+          "null_mc_se": 0.0008251868898494536,
+          "max_document_absolute_error": 0.017403935188497477
+        },
+        "top20": {
+          "expected": 0.9999180040248914,
+          "observed": 0.9999542236328125,
+          "null_mc_se": 3.5365074501488526e-05,
+          "max_document_absolute_error": 0.0010080897265856148
+        }
+      },
+      "full_l2_unbiased": {
+        "estimate": 7.011360681274817e-05,
+        "null_mc_se": 4.943285351078242e-05,
+        "null_z": 1.4183604998132429
+      }
+    }
+  },
+  "comparisons": {
+    "all": {
+      "documents": 64,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.1358890810962532,
+          "ratio_ci95": [
+            1.0853058317192805,
+            1.1894322939314366
+          ],
+          "adaptive_minus_baseline_mean": 5.43707275390625,
+          "difference_ci95": [
+            3.0716232299804687,
+            8.304695129394522
+          ],
+          "document_mean_wins": 10,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "test/algebra/824.json",
+            "test/number_theory/13.json",
+            "test/algebra/2427.json",
+            "test/prealgebra/1908.json",
+            "test/number_theory/627.json",
+            "test/algebra/733.json",
+            "test/prealgebra/2057.json",
+            "test/algebra/661.json",
+            "test/prealgebra/1233.json",
+            "test/prealgebra/1317.json",
+            "test/intermediate_algebra/1407.json",
+            "test/prealgebra/954.json",
+            "test/number_theory/149.json",
+            "test/precalculus/675.json",
+            "test/prealgebra/1973.json",
+            "test/intermediate_algebra/1779.json",
+            "test/number_theory/239.json",
+            "test/geometry/254.json",
+            "test/geometry/172.json",
+            "test/algebra/251.json",
+            "test/algebra/1199.json",
+            "test/number_theory/483.json",
+            "test/counting_and_probability/389.json",
+            "test/number_theory/911.json",
+            "test/algebra/2058.json",
+            "test/algebra/1082.json",
+            "test/precalculus/1172.json",
+            "test/intermediate_algebra/1014.json",
+            "test/prealgebra/1787.json",
+            "test/algebra/1425.json",
+            "test/intermediate_algebra/232.json",
+            "test/prealgebra/1128.json",
+            "test/intermediate_algebra/337.json",
+            "test/algebra/1960.json",
+            "test/geometry/965.json",
+            "test/intermediate_algebra/1544.json",
+            "test/algebra/2199.json",
+            "test/counting_and_probability/190.json",
+            "test/intermediate_algebra/446.json",
+            "test/geometry/434.json",
+            "test/prealgebra/996.json",
+            "test/number_theory/515.json",
+            "test/geometry/627.json",
+            "test/counting_and_probability/25149.json",
+            "test/precalculus/1252.json",
+            "test/prealgebra/378.json",
+            "test/prealgebra/2086.json",
+            "test/number_theory/686.json",
+            "test/prealgebra/631.json",
+            "test/prealgebra/1840.json",
+            "test/number_theory/342.json",
+            "test/prealgebra/1930.json",
+            "test/algebra/1332.json",
+            "test/number_theory/1065.json"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 19,
+          "document_q95_losses": [
+            "test/algebra/824.json",
+            "test/algebra/2427.json",
+            "test/algebra/733.json",
+            "test/algebra/661.json",
+            "test/prealgebra/1233.json",
+            "test/prealgebra/1317.json",
+            "test/algebra/2064.json",
+            "test/prealgebra/954.json",
+            "test/number_theory/149.json",
+            "test/prealgebra/1973.json",
+            "test/intermediate_algebra/1779.json",
+            "test/number_theory/239.json",
+            "test/geometry/254.json",
+            "test/geometry/172.json",
+            "test/algebra/251.json",
+            "test/algebra/1199.json",
+            "test/number_theory/483.json",
+            "test/counting_and_probability/389.json",
+            "test/algebra/346.json",
+            "test/algebra/1082.json",
+            "test/precalculus/1172.json",
+            "test/intermediate_algebra/337.json",
+            "test/algebra/1960.json",
+            "test/geometry/965.json",
+            "test/algebra/892.json",
+            "test/intermediate_algebra/446.json",
+            "test/geometry/627.json",
+            "test/prealgebra/378.json",
+            "test/prealgebra/2086.json",
+            "test/number_theory/686.json",
+            "test/prealgebra/631.json",
+            "test/prealgebra/1840.json",
+            "test/number_theory/342.json",
+            "test/prealgebra/1930.json",
+            "test/algebra/1332.json",
+            "test/number_theory/1065.json"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.6310060935628732,
+          "ratio_ci95": [
+            0.6154405992187606,
+            0.6479145000298687
+          ],
+          "adaptive_minus_baseline_mean": -26.576766967773438,
+          "difference_ci95": [
+            -32.29621124267578,
+            -21.27017669677735
+          ],
+          "document_mean_wins": 64,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.3314333403807849,
+          "ratio_ci95": [
+            0.3149843357800215,
+            0.3507850214746095
+          ],
+          "adaptive_minus_baseline_mean": -91.677978515625,
+          "difference_ci95": [
+            -114.74337005615234,
+            -70.51679229736328
+          ],
+          "document_mean_wins": 64,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_agrees": {
+      "documents": 12,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.2102081934184017,
+          "ratio_ci95": [
+            1.1628035201304583,
+            1.2636086356962486
+          ],
+          "adaptive_minus_baseline_mean": 1.6302083333333333,
+          "difference_ci95": [
+            1.2490234375000009,
+            2.0283203125
+          ],
+          "document_mean_wins": 0,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "test/prealgebra/1908.json",
+            "test/prealgebra/2057.json",
+            "test/prealgebra/954.json",
+            "test/geometry/172.json",
+            "test/algebra/1199.json",
+            "test/counting_and_probability/389.json",
+            "test/number_theory/911.json",
+            "test/intermediate_algebra/232.json",
+            "test/prealgebra/1128.json",
+            "test/counting_and_probability/25149.json",
+            "test/prealgebra/378.json",
+            "test/prealgebra/2086.json"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": [
+            "test/prealgebra/954.json",
+            "test/geometry/172.json",
+            "test/algebra/1199.json",
+            "test/counting_and_probability/389.json",
+            "test/prealgebra/378.json",
+            "test/prealgebra/2086.json"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.6119462382137417,
+          "ratio_ci95": [
+            0.5954251236936501,
+            0.6247602008124777
+          ],
+          "adaptive_minus_baseline_mean": -5.951578776041667,
+          "difference_ci95": [
+            -7.16085205078125,
+            -4.773093668619792
+          ],
+          "document_mean_wins": 12,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.5033431678916219,
+          "ratio_ci95": [
+            0.45601615524503614,
+            0.5821147374088992
+          ],
+          "adaptive_minus_baseline_mean": -9.2607421875,
+          "difference_ci95": [
+            -13.764095052083333,
+            -5.191072591145833
+          ],
+          "document_mean_wins": 12,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        }
+      }
+    },
+    "top1_differs": {
+      "documents": 52,
+      "vs": {
+        "pair": {
+          "adaptive_over_baseline_mean_ratio": 1.133086282170209,
+          "ratio_ci95": [
+            1.0806099463742944,
+            1.1883688073211098
+          ],
+          "adaptive_minus_baseline_mean": 6.315579927884615,
+          "difference_ci95": [
+            3.4496309720552896,
+            9.780512883112976
+          ],
+          "document_mean_wins": 10,
+          "document_mean_ties": 0,
+          "document_mean_losses": [
+            "test/algebra/824.json",
+            "test/number_theory/13.json",
+            "test/algebra/2427.json",
+            "test/number_theory/627.json",
+            "test/algebra/733.json",
+            "test/algebra/661.json",
+            "test/prealgebra/1233.json",
+            "test/prealgebra/1317.json",
+            "test/intermediate_algebra/1407.json",
+            "test/number_theory/149.json",
+            "test/precalculus/675.json",
+            "test/prealgebra/1973.json",
+            "test/intermediate_algebra/1779.json",
+            "test/number_theory/239.json",
+            "test/geometry/254.json",
+            "test/algebra/251.json",
+            "test/number_theory/483.json",
+            "test/algebra/2058.json",
+            "test/algebra/1082.json",
+            "test/precalculus/1172.json",
+            "test/intermediate_algebra/1014.json",
+            "test/prealgebra/1787.json",
+            "test/algebra/1425.json",
+            "test/intermediate_algebra/337.json",
+            "test/algebra/1960.json",
+            "test/geometry/965.json",
+            "test/intermediate_algebra/1544.json",
+            "test/algebra/2199.json",
+            "test/counting_and_probability/190.json",
+            "test/intermediate_algebra/446.json",
+            "test/geometry/434.json",
+            "test/prealgebra/996.json",
+            "test/number_theory/515.json",
+            "test/geometry/627.json",
+            "test/precalculus/1252.json",
+            "test/number_theory/686.json",
+            "test/prealgebra/631.json",
+            "test/prealgebra/1840.json",
+            "test/number_theory/342.json",
+            "test/prealgebra/1930.json",
+            "test/algebra/1332.json",
+            "test/number_theory/1065.json"
+          ],
+          "document_mean_differences_within_1_96_mc_se": 19,
+          "document_q95_losses": [
+            "test/algebra/824.json",
+            "test/algebra/2427.json",
+            "test/algebra/733.json",
+            "test/algebra/661.json",
+            "test/prealgebra/1233.json",
+            "test/prealgebra/1317.json",
+            "test/algebra/2064.json",
+            "test/number_theory/149.json",
+            "test/prealgebra/1973.json",
+            "test/intermediate_algebra/1779.json",
+            "test/number_theory/239.json",
+            "test/geometry/254.json",
+            "test/algebra/251.json",
+            "test/number_theory/483.json",
+            "test/algebra/346.json",
+            "test/algebra/1082.json",
+            "test/precalculus/1172.json",
+            "test/intermediate_algebra/337.json",
+            "test/algebra/1960.json",
+            "test/geometry/965.json",
+            "test/algebra/892.json",
+            "test/intermediate_algebra/446.json",
+            "test/geometry/627.json",
+            "test/number_theory/686.json",
+            "test/prealgebra/631.json",
+            "test/prealgebra/1840.json",
+            "test/number_theory/342.json",
+            "test/prealgebra/1930.json",
+            "test/algebra/1332.json",
+            "test/number_theory/1065.json"
+          ]
+        },
+        "marked_cftp": {
+          "adaptive_over_baseline_mean_ratio": 0.631798729237123,
+          "ratio_ci95": [
+            0.615842671981175,
+            0.6497260847154332
+          ],
+          "adaptive_minus_baseline_mean": -31.33642578125,
+          "difference_ci95": [
+            -37.71851008488581,
+            -25.575600022536058
+          ],
+          "document_mean_wins": 52,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        },
+        "generic_ers": {
+          "adaptive_over_baseline_mean_ratio": 0.3269356726107773,
+          "ratio_ci95": [
+            0.310369681439729,
+            0.3469477694957207
+          ],
+          "adaptive_minus_baseline_mean": -110.6973407451923,
+          "difference_ci95": [
+            -136.95029484675482,
+            -87.19306077223558
+          ],
+          "document_mean_wins": 52,
+          "document_mean_ties": 0,
+          "document_mean_losses": [],
+          "document_mean_differences_within_1_96_mc_se": 0,
+          "document_q95_losses": []
+        }
+      }
+    }
+  },
+  "bootstrap": "10,000 paired resamples of document IDs, percentile 95% intervals, equal weight per document. The within-document estimates remain fixed in this bootstrap. Conditional Monte Carlo errors are separately reported. Seed 832377.",
+  "observed_next_token": {
+    "p": {
+      "argmax_accuracy": 0.03125,
+      "mean_nll_nats": 8.408180900894175,
+      "zero_probability_observations": 0
+    },
+    "q": {
+      "argmax_accuracy": 0.015625,
+      "mean_nll_nats": 8.486576089608759,
+      "zero_probability_observations": 0
+    },
+    "target": {
+      "argmax_accuracy": 0.046875,
+      "mean_nll_nats": 14.276105153816571,
+      "zero_probability_observations": 0
+    }
+  },
+  "baseline_identities": {
+    "pair_mean_calls_exhaustive": 40.27289264466341,
+    "paired_mean_calls_measured": 40.0111083984375,
+    "marked_mean_attempts_exhaustive": 6.801663239660833,
+    "marked_mean_attempts_measured": 6.880340576171875
+  }
+}

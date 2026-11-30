@@ -1,6 +1,6 @@
 # Exact first passage by certified thinning: one read rule, one lower bound
 
-Drafted by Claude on 2026-11-23, after the user's review of [lazy_power_mh](lazy_power_mh.md). Status: statement and proofs written. The PowerMH case is machine-checked ([check_lazy_mh.py](../../experiments/first_passage/check_lazy_mh.py)). The ranking, last-mark and one-sided cases are checked by their own scripts. Human check pending. This note keeps the main line of [RESEARCH_QUESTION.md](../../RESEARCH_QUESTION.md): it is a theorem about preserving a frozen policy's first verified output, logical index and deadline failure, not a change of topic.
+Drafted by Claude on 2026-11-23, after the user's review of [lazy_power_mh](lazy_power_mh.md). Status: statement and proofs written. The PowerMH case is machine-checked ([check_lazy_mh.py](../../archive/first_passage/check_lazy_mh.py)). The ranking, last-mark and one-sided cases are checked by their own scripts. Human check pending. This note keeps the main line of [RESEARCH_QUESTION.md](../../RESEARCH_QUESTION.md): it is a theorem about preserving a frozen policy's first verified output, logical index and deadline failure, not a change of topic.
 
 ## 1. Setting
 

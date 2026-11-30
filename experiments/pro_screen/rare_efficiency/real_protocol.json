@@ -1,0 +1,16 @@
+{
+  "status": "post-hoc stress test proposed after the earlier GPU panel had been evaluated, frozen before any new-method real outputs",
+  "selection": "all native rows of unseen_validation and unseen_train256 with the earlier Z <= 0.0001; exclude bridge; no peak, title, output, utility, or win rule",
+  "locked_ids": [81,160,194,217,233,236,333],
+  "repetitions_each": 32,
+  "real_master_seed": 2026112703,
+  "rng": "independent integer derived from first 16 SHA256 bytes of master|doc_index|replicate|stream (big-endian), streams p,q,aux; PCG64 per source and random.Random auxiliary",
+  "algorithm": "use the exact same frozen choice of pilots, integer widths, clipping, half-up rule, and equality envelope in adaptive.py",
+  "inputs": "only the selected cached GPU per-source binary64 arrays; project by the original finite token/byte union map; independent label-only IID oracles include pilots",
+  "comparators": ["analytic pair","analytic frozen routed 3x2","analytic fixed 3p2q","analytic balanced-slot lower bound 2*max(a,b)/Z","analytic unrestricted peak lower bound (a+b)/Z","each side lower b/Z or a/Z"],
+  "primary_contrast": "macro-mean new total minus macro-mean balanced lower bound with the same document weights",
+  "decision": "if the fixed-panel 95% Monte Carlo interval on the primary difference is entirely below zero support crossing the balanced lower bound; if above zero oppose; otherwise unresolved",
+  "uncertainty": "each document 32 independent uncensored draws; mean +/- 2.039513*within-document SE; macro conditional fixed-set mean SE sqrt(sum(sd_i^2/32))/7; no across-document generalization",
+  "resource_limits": "run after all synthetic trials, single serial process, 8% one core target, 80MiB monitored peak RSS, CPU only and offline; always save source/sample accounting",
+  "forbidden": "no unused article text, new forward, network, GPU, model download, retuning, or early stopping"
+}

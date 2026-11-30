@@ -1,0 +1,28 @@
+{
+  "questions": 64,
+  "outputs_per_question": 32,
+  "completed_outputs": 2048,
+  "seed": 20261127033,
+  "oracle": "Fresh IID integer-CDF labels from each frozen binary64 complete-answer law",
+  "total_p_calls": 521762,
+  "total_q_calls": 574506,
+  "actual_mean_queries": 535.287109375,
+  "analytical_mean_queries": 533.0721013089935,
+  "stratified_cost_mc_se": 34.196892936972105,
+  "cost_residual_in_mc_se": 0.06477220226085836,
+  "top_label_observed_rate": 0.46630859375,
+  "top_label_target_mass": 0.459350517923725,
+  "top_label_null_mc_se": 0.009801854100049192,
+  "top_label_residual_in_mc_se": 0.7098734336639515,
+  "traces_sha256": "ba87dcd5a0926731364fe0ac6233f19170e234c5b729c5f676e2d6090ce85903",
+  "input_sha256": {
+    "direct_laws_p.jsonl.gz": "ddce0980769536c926481d7b0ae7b854a665e0cc605ed31498b8a787b029bc75",
+    "draft_laws_p.jsonl.gz": "db74a1ddfd82f007024eae9d6e3d478774aafc3771f3b4603dbccf3279d8ced4"
+  },
+  "sampler_sha256": "6a5f5530ffedb51b08dcb52f30cb817fe8c38fabc508a8b1a0a3fe0a08bed013",
+  "oracle_sha256": "2c6f7477d63b991c6710ac32608cf573cb539a7d107fa24ae9ff21ca919b1a2b",
+  "neural_forwards": 0,
+  "wall_seconds": 18.81431470811367,
+  "process_cpu_seconds": 1.51818,
+  "peak_rss_bytes": 43057152
+}

@@ -1,0 +1,83 @@
+{
+  "source": {
+    "cache": "qwen3-1.7b-4bit",
+    "repo": "mlx-community/Qwen3-1.7B-4bit",
+    "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+    "weight_sha256": "0e86d9677e519323849eac1bc272caae88567a481ff188c431f70be543d9995f",
+    "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "eos_ids": [
+    151643,
+    151645
+  ],
+  "cap": 192,
+  "batch_size": 8,
+  "batches": [
+    {
+      "start_doc": 0,
+      "count": 8,
+      "wall_seconds": 2.128528708824888,
+      "charged_tokens": 1393,
+      "prompt_tokens": 862
+    },
+    {
+      "start_doc": 8,
+      "count": 8,
+      "wall_seconds": 1.8170757091138512,
+      "charged_tokens": 1462,
+      "prompt_tokens": 606
+    },
+    {
+      "start_doc": 16,
+      "count": 8,
+      "wall_seconds": 2.347258999943733,
+      "charged_tokens": 1451,
+      "prompt_tokens": 773
+    },
+    {
+      "start_doc": 24,
+      "count": 8,
+      "wall_seconds": 2.081168540986255,
+      "charged_tokens": 1475,
+      "prompt_tokens": 645
+    },
+    {
+      "start_doc": 32,
+      "count": 8,
+      "wall_seconds": 1.8359444998204708,
+      "charged_tokens": 1399,
+      "prompt_tokens": 775
+    },
+    {
+      "start_doc": 40,
+      "count": 8,
+      "wall_seconds": 1.9133485418278724,
+      "charged_tokens": 1514,
+      "prompt_tokens": 770
+    },
+    {
+      "start_doc": 48,
+      "count": 8,
+      "wall_seconds": 1.6753092498984188,
+      "charged_tokens": 1536,
+      "prompt_tokens": 797
+    },
+    {
+      "start_doc": 56,
+      "count": 8,
+      "wall_seconds": 1.818739667069167,
+      "charged_tokens": 1463,
+      "prompt_tokens": 702
+    }
+  ],
+  "generation_wall_seconds": 15.625414583832026,
+  "prompt_tokens": 5930,
+  "returned_tokens": 11678,
+  "charged_generated_tokens": 11693,
+  "termination": {
+    "eos": 15,
+    "length": 49
+  },
+  "drafts_sha256": "d1b253ecee193cbe06ebaaaa1830ccf4dab5cfc0d8643a21972a799060d51674",
+  "peak_mlx_bytes": 2181611084
+}

@@ -57,4 +57,4 @@ A state has $n$ coordinates; the original controller chooses a coordinate unifor
 
 Sequential caching and early rejection can avoid repeated costs or skip verification that is known to fail at the current step. However, an update outside the scope still needs to be computed if it changes the next selected constraint or acceptance probability. The algorithm omits a suffix of updates known not to pass later either. If the baseline already uses the same coupled marks to identify the suffix, or a cheaper state projection can replay the necessary updates, compare against it. The proof gives an exact mechanism and call counts, not a bound on total FLOPs or end-to-end latency.
 
-Run [marked_horizon.py](../../experiments/first_passage/marked_horizon.py) to enumerate rational results for adaptive updates, dynamic resource limits, random-scan masks, and the lower-bound instances.
+Run [marked_horizon.py](../../archive/first_passage/marked_horizon.py) to enumerate rational results for adaptive updates, dynamic resource limits, random-scan masks, and the lower-bound instances.

@@ -1,0 +1,14 @@
+{
+  "runner_sha256": "a000eb3808ff599b69760855d35b78dd9e414e1b15ace265c61ee4712e733798",
+  "client_version": "2.1.332 (Claude Code)",
+  "request_file_sha256": "d259c8becb73878cba0a20857eba081be7af58e289e6112cddaa01e1eef63d92",
+  "model_requested": "claude-opus-5-5",
+  "effort_requested": "max",
+  "output_cap_requested": 4096,
+  "usd_cap_per_call": 2.0,
+  "lock_wait_seconds": 3.541819751262665e-06,
+  "tools": [],
+  "customization_mode": "safe-mode",
+  "new_session_each_call": true,
+  "usage_semantics": "Preserve input, cache-read, cache-creation and output provider fields; include all internal calls and CLI latency. Seed and temperature are not configurable through this client."
+}

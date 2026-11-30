@@ -10,4 +10,4 @@
 | Local Countdown engineering control | 24 held-out synthetic tasks, 384 trajectories per arm. At equal observed mean length (9.104 tokens), IID pass@8 34.53%, lattice 37.50%, +2.97 pp (paired 95% interval +0.05 to +7.55). Retrospective IID-only predictor: +0.89 pp; just 4/24 informative at k=8. | Small local positive control, not an exact QuasiMoTTo replication or validation of per-question prediction. [Scores](e1p/countdown_control_report.json), [diagnostic](e1p/countdown_predictor_diagnostic.json). |
 | Earlier independent router replay | Fixed and learned menus tied on grades and charged tokens on all 48 held-out Qwen3 questions (37/48; mean 1,817.67 tokens). | Archive replay of the prior Pro line, not evidence for Claude's lattice protocol. [Paired receipt](prior_router/primary_48_recovered.json). |
 
-[Theory and counterexample](../../theory/proofs/prefix_sampling.md) · [Reproduction](../../experiments/prefix_sampling/README.md)
+[Theory and counterexample](../../theory/proofs/prefix_sampling.md) · [Reproduction](../../archive/prefix_sampling/README.md)

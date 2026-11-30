@@ -1,0 +1,43 @@
+{
+  "repository": "FudanSELab/ClassEval",
+  "revision": "eaeac44d0d5dcd8a95feec50726d66fedc73a98f",
+  "bank_path": "output/model_output_v1.0.0/deepseek-coder-6.7b-instruct_method_C_t0.2.json",
+  "bank_sha256": "56912c8c86c157fb2036c702615dba100491041d6b5971f80e428596d4afab88",
+  "bank_bytes": 9726580,
+  "pipeline_path": "generation/inference_pipeline.py",
+  "pipeline_sha256": "5323b022f4b384616c3ca19b5649bb033caa82dba221a2cd30357fc7193a9781",
+  "pipeline_bytes": 15434,
+  "classes": 100,
+  "methods": 410,
+  "raw_output_strings": 2050,
+  "replicates_per_task": 5,
+  "width_histogram": {
+    "2": 12,
+    "3": 27,
+    "4": 27,
+    "5": 18,
+    "6": 9,
+    "7": 5,
+    "8": 1,
+    "10": 1
+  },
+  "all_top_level_field_names": [
+    "class_constructor",
+    "class_description",
+    "class_name",
+    "fields",
+    "import_statement",
+    "methods_info",
+    "predict",
+    "raw_output",
+    "skeleton",
+    "solution_code",
+    "task_id",
+    "test",
+    "test_classes"
+  ],
+  "tests_or_reference_solutions_scored": false,
+  "fresh_model_calls": 0,
+  "method_prompt": "Fixed shell and other method signatures, plus requested method description. No previous generated method body.",
+  "archived_deepseek_text": "Full generated tensor decoded with skip_special_tokens, including prompt and continuation. Token IDs and actual billed generation costs were not archived."
+}

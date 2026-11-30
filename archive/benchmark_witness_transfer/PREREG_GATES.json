@@ -1,0 +1,166 @@
+{
+  "version": "1.0",
+  "study": "benchmark_witness_transfer",
+  "language": "固定模型对的有利任务配比，在互斥新题上的可迁移优势与选择乐观偏差",
+  "role": "Prospective analysis of public archival model responses. No model training, decoding or new human annotation.",
+  "portfolio": {
+    "order": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "if_scientific_or_budget_kill": "Seal KILL_REPORT and launch the highest ranked untested candidate in a separate experiment directory with its own freeze."
+  },
+  "source": {
+    "release": "linggm/RouterEval",
+    "revision": "0ee4de2661854b588474c211bebe97dc1e434237",
+    "score_zip_sha256": "21e0429f549898afdf229dac9d7f77c49b5ff8061340d8b86ed6031a38a54077",
+    "prompt_zip_sha256": "7b454ba0ccbe44a51dd9bdbac6653263651bb73a0be90d1e72c4887164e29240",
+    "author_code_revision": "bf94b49cc9f8b37181715a7309e1b70ff5308942",
+    "mmlu_metadata": {
+      "release": "TIGER-Lab/MMLU-Pro",
+      "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+      "test_parquet_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8"
+    },
+    "suites": [
+      "mmlu_pro",
+      "bbh"
+    ],
+    "metric": "RouterEval's recorded binary correctness for the official item. MMLU-Pro original acc and BBH original normalized multiple-choice accuracy must be identified and checked against the source records. No guess-rate rescaling. The equal-subtask macro score is our common reference, distinct from a publisher's item-weighted suite score.",
+    "item_join": "Link the publisher's score and prompt axes within the same subtask and revision according to its public loader. Verify the mapping to keyed raw records at G0. Obtain MMLU-Pro category by unambiguous official question-content join, or by an author raw doc category with independent official question corroboration. BBH tasks use author subtask keys. Preserve row indices, canonical item hash and label provenance. Disputed joins cannot be repaired by looking at outcomes.",
+    "dedup": "Normalize Unicode NFKC, casefold and collapse whitespace on the bare question/stimulus. Use the archive/raw question before option formatting when available. Remove every row of a repeated normalized stimulus, within or across tasks and suites. Exclude ambiguous identifier mappings with counts. Near-duplicates and common generator templates are a limitation, not independent validation domains.",
+    "allowable_content_loss_fraction_per_suite": 0.1,
+    "names": {
+      "match_on": "casefolded repo slug after owner; exactly one of the following substring groups. All model axis values must be unique, aligned by exact published name. This is a naming stratum, not inferred ancestry.",
+      "groups": {
+        "qwen": [
+          "qwen"
+        ],
+        "llama": [
+          "llama"
+        ],
+        "gemma": [
+          "gemma"
+        ],
+        "mistral": [
+          "mistral",
+          "mixtral"
+        ],
+        "phi": [
+          "phi"
+        ],
+        "smollm": [
+          "smollm"
+        ],
+        "olmo": [
+          "olmo"
+        ],
+        "granite": [
+          "granite"
+        ],
+        "falcon": [
+          "falcon"
+        ]
+      },
+      "prefer_if_common": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "tiiuae/Falcon3-7B-Instruct",
+        "allenai/OLMo-2-1124-7B-Instruct",
+        "ibm-granite/granite-3.1-8b-instruct"
+      ],
+      "others_order": "ascending SHA256 UTF-8('witness-roster-20261128-v1|'+exact native model-axis string), tie by the native name",
+      "max_per_group": 3,
+      "distinct_casefolded_owners_within_group": true,
+      "common_coverage": "Models present in both suite inventories before any score access. Nonbinary, missing or nonfinite scores on the selected roster cause G0 failure, never score-based model removal.",
+      "min_models": 15,
+      "min_name_groups": 6
+    },
+    "pairs": "All cross-name-group unordered pairs on the frozen common roster, oriented by ascending native identifier. Equal weight per pair of name groups, then equal weight per pair inside that stratum. Fixed models, fixed tasks. No independent-model-pair or seed-as-data confidence intervals.",
+    "anchors": [
+      "meta-llama/Llama-3.1-8B-Instruct",
+      "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+    ],
+    "identity_detail": "Use the source model detail fields doc.question and doc.input respectively for MMLU-Pro and BBH. Link the compact published prompt to the anchor records by matching actual text (normalized raw question or the rendered query / prefix with its unique matching question). Validate task, question and two anchor sources. Source position is a saved locator inside an explicitly aligned task axis, never an identity by itself. Where duplicate renderings prevent unique matching, exclude the whole ambiguous class before scoring."
+  },
+  "split": {
+    "salt": "benchmark-witness-transfer-20261128-items-v1",
+    "unit": "unique normalized stimulus",
+    "ordering": "First commit content-only manifest. Sort each task by SHA256(salt + '|' + suite + '|' + task + '|' + stimulus_sha256), tie by SHA256 of stimulus. First 8 probe, next 32 discovery A, next 32 discovery B, next 48 confirmation H, remainder reserve R. Remove all duplicate-stimulus clusters before this probability-sampling design. Hash ranking is used as a seeded pseudorandom permutation.",
+    "probe": 8,
+    "A": 32,
+    "B": 32,
+    "H": 48,
+    "minimum_reserve": 16,
+    "minimum_task_items": 136,
+    "minimum_tasks": {
+      "mmlu_pro": 12,
+      "bbh": 20
+    },
+    "subject_selection": "All eligible named tasks. No outcome-based exclusion. Count every ineligible task and discarded duplicate. No using test questions as new discoveries.",
+    "census_target": "For each task, H is a without-replacement sample from the finite pool H union R. Conditional on the already drawn A, B and probe, the primary transfer population is that remaining pool. No claim about unseen tasks, unseen model families, or future model outputs.",
+    "separation": "An input-only preparation stage may parse score archives after preregistration, emit separated role files and hashes, and validate structural integrity. G0 reads only probe scores and synthetic controls. The fit stage cannot read H or R; commit witnesses and development diagnostics to the ledger before H access. Seal H estimates and intervals before opening R for the registered census."
+  },
+  "method": {
+    "utility": "fraction correct, with equal task weights u=1/T",
+    "feasible_weights": "sum(w)=1 and 0.5/T <= w_t <= 1.5/T",
+    "fit": "For each discovery panel and pair, maximize (w-u) dot taskwise mean paired correctness differences. Give the upper bound to the largest floor(T/2), the lower to the smallest floor(T/2), and 1/T to the odd middle. Assign equal average weights to all tied values, including a tied boundary. Same frozen w applies on every confirmation item of that task.",
+    "primary": "Average over the two fitted discovery panels and preweighted model pairs in each suite separately. A0 is apparent own-panel incremental benefit over uniform; H0 is transfer of those same weights over uniform on H; O=A0-H0. Both signs of a pair give the same optimal incremental magnitude under this symmetric weight set. Total effect sizes use probability units.",
+    "uncertainty": "Condition on the selected discovery panels, model pairs, tasks and their frozen weights. For every H item in task t form its single influence z=average_panel sum_pair pi*(w_t-u_t)*(correct_model1-correct_model2). H0=sum_t mean_H(z). v_t=(1-n_t/Nrem_t)*sample_var(z,ddof=1)/n_t. SE=sqrt(sum_t v_t), Welch degrees of freedom=(sum v_t)^2/sum(v_t^2/(n_t-1)). Bonferroni two-sided family alpha=0.05 across two suites; each band uses t.ppf(1-0.05/(2*2)). For zero design variance report the conditional census value if n=Nrem; otherwise report unidentifiable uncertainty and fail. O interval equals A0 minus the reversed H0 interval. These are design-based approximate t intervals; population checks are also mandatory.",
+    "baselines": [
+      "uniform, exactly zero incremental benefit",
+      "one score-independent cyclic derangement of alphabetically sorted task weights (move by floor(T/2)), same models and confirmation cases",
+      "honest two-way A-to-B and B-to-A witness exchange; the two directions do not count as independent replications",
+      "Efron bootstrap optimism correction, 256 within-task item resamples per discovery panel, each re-fits weights and compares them on bootstrap vs original; subtract their mean difference from apparent",
+      "out-of-bag assessment of the re-fitted bootstrap weights on items absent from that same bootstrap draw, within task; resample if a stratum has no OOB item",
+      "pooled 64-item discovery fit, same H cases and corresponding full residual census"
+    ],
+    "secondary": [
+      "Per-pair primary-panel apparent vs transferred benefits; taskwise discovery ranks and weights, transfer error of all baselines relative to the exact remaining pool.",
+      "Actual sign reversal relative to equal weights on the SAME evaluation panel. Positive and negative feasible endpoints are evaluated separately using the frozen weight and its reflection 2u-w. Report denominator of all pair-panel witnesses, discovery reversals, their H transfer and exact-residual corroboration; ties do not count. No claim of a single weight vector reversing all pairs.",
+      "64 prespecified resplits on the same archive after H and R are sealed: fixed original roster/task sets, roles per task as above, seed 'witness-resplit-v1|'+replicate and stimulus hash; report sensitivity, never treat repetitions as independent tasks or evidence of generalization.",
+      "Report both suites individually, leave-one-name-group-out, and original public item-weighted scores separately from equal-task-weight operating scores."
+    ],
+    "seed_bootstrap": 830271,
+    "primary_panel_sizes": [
+      32,
+      32
+    ],
+    "pooled_panel_size": 64
+  },
+  "G0": {
+    "pipeline": [
+      "Both fixed upstream ZIP content hashes and metadata revision match. Publish selected score and stimulus axes, sizes, removed rows, role hashes and systems before evaluating a witness.",
+      "At least 15 named systems in at least 6 name groups and at least the fixed number of eligible tasks in each suite. Duplicates and cross-role or cross-suite shared stimuli after exclusion are zero; every selected correctness value is binary.",
+      "For both the Llama-3.1-8B-Instruct and SmolLM2-1.7B-Instruct anchors, match source-identified original result rows against ALL probe items in each eligible task in each suite. Independent raw grading field/response reconstruction and compact correctness must agree exactly on every checked cell. Publish artifact hashes and actual denominators.",
+      "256 deterministic LP checks including ties and odd task counts: closed-form value vs generic linear programming, feasibility, reflection, and the two-fold exchange identity absolute error <=1e-10. Uniform-weight and identical-model controls are zero.",
+      "Synthetic finite-population experiment: at least 512 paired survey repeats; two-suite simultaneous coverage >=0.91; frozen real specialization yields positive transfer >=0.02 and a known zero-specialization population yields |mean transferred gain| <=0.005. Use published seeds and both positive/negative controls."
+    ],
+    "kill": "Any scientific/control failure or failure to meet data-coverage minima is KILL_G0. Only code or acquisition errors may be corrected before reading G1, using the same frozen metrics, cohorts, source policy and budget. A change to the contract is disclosed as a deviation and cannot silently pass.",
+    "synthetic_seed": 90331
+  },
+  "G1": {
+    "for_each_of_both_suites": {
+      "minimum_transfer_lower": 0.005,
+      "minimum_optimism_lower": 0.01,
+      "minimum_fraction_of_apparent_lost_lower": 0.25
+    },
+    "decision": "Require G0 PASS, sealed fitted witnesses preceding H, and A0>0. Require H0 lower >=0.005, O_lower = A0 minus the UPPER endpoint of the H0 band >=0.010, and O_lower/A0 >=0.25. The independent residual-pool census must fall inside the preregistered band and also satisfy all three point thresholds in both suites. All predeclared baselines, reversal diagnostics and sensitivity outputs must be present. An independent auditor must reproduce the gate from source and sign agree=true before PASS.",
+    "kill": "If any required suite/threshold, census corroboration/coverage, protocol integrity, or required budget condition fails, record KILL_G1 and start the next candidate. No alternative panel size, weight radius, subset of pairs, task or resplit can rescue the primary gate."
+  },
+  "budget": {
+    "device": "single local Apple M4 Max; CPU numerical study",
+    "max_elapsed_hours_from_freeze": 6,
+    "hard_first_signal_hours": 48,
+    "max_cumulative_job_wall_seconds": 7200,
+    "max_per_job_seconds": 1800,
+    "max_rss_gib": 10,
+    "max_new_storage_gib": 6,
+    "max_threads": 4,
+    "gpu_model_compute_hours": 0,
+    "external_compute": false,
+    "max_execution_attempts_per_job": 3
+  },
+  "evidence": "Each launched job receives start and terminal ledger records, command, code hash, timings, lock identity and immutable result receipt. Distinct role manifests and outputs are sealed by SHA-256. Each gate/KILL produces a five-line Chinese status. Quantitative claims resolve to machine-readable values; bibliographic facts point to original publications."
+}

@@ -1,0 +1,46 @@
+{
+  "study": "kb_cache_updates",
+  "phase": "development only; no confirmatory label release",
+  "budget": {
+    "first_falsifiable_signal_hours": 48,
+    "max_cumulative_job_wall_seconds": 43200,
+    "max_per_job_seconds": 3600,
+    "max_rss_gib": 17,
+    "max_new_storage_gib": 32,
+    "max_threads": 4,
+    "max_execution_attempts_per_job": 3,
+    "heavy_gpu_jobs": 1,
+    "external_compute": false,
+    "paid_apis": false
+  },
+  "main_question": "Which already-cached answers become incorrect after a corpus event, and whose repair changes what is served to the user at sufficient accuracy and lower actual total cost?",
+  "split": {
+    "salt": "kb-cache-event-v1-20261129",
+    "source": "CLARK-News original unmodified data",
+    "component_rule": "Group identical query, subject/property lineage including question direction, shared canonical article URL and duplicate full text. Cohort split may inspect identity relations but never feed Wikidata gold, changed flags, selected source links or human supporting spans into routing. Hash each connected component by stable canonical topic IDs, modulo 100: <60 development, 60..79 internal reserved, 80..99 external-temporal reserved. If missing or ambiguous mappings, disclose and exclude. Preserve final official snapshot from development. Profile components without outcome-driven seed selection.",
+    "external": "HoH and ViAdminShift row-level gold closed pending independent final-design freeze. An auditor previously saw one public HoH card example; isolate that example from any zero-exposure confirmation. Software VersionQA has single-answer supervision, not version-paired truth."
+  },
+  "controls": [
+    "no reuse/fresh retrieval + regeneration",
+    "lazy whole-version invalidation",
+    "retain until TTL",
+    "reverse cited-document/version invalidation; fresh evidence fingerprint",
+    "CacheSense event-to-query cosine and flag/evict gates",
+    "continuous exact top-k delta and retrieval-set hash change; no generation when input identical",
+    "GroundedCache query-time overlap/version/support with allowed fresh retrieval",
+    "event-aware fresh retrieval+reader given same new evidence",
+    "full ingest-time compilation/ERASE-type current-fact update when applicable",
+    "same candidate pairs, same action menu and calibrated verifier under the same budget"
+  ],
+  "endpoints": [
+    "contemporaneous answer correctness of full stream, including initially incorrect answers and cache misses",
+    "previously-correct-to-wrong after dated update and cache-induced stale versus current fresh answer",
+    "helpful repairs minus introduced regressions, unknowns and citation support",
+    "total hot-path plus apportioned indexing/update/verification/regeneration cost, query latency p50/p95 and break-even demand",
+    "each event and same-event stable controls, plus pure insertions that leave prior citations byte-identical",
+    "actual observation protocol versus replay / synthetic demand; no simulated query mix represented as deployed frequency"
+  ],
+  "no_gold": "Routing process sees only dated source documents, the question and previous generated cache and available timestamps. Reference answers, selected supporting spans, authority group gold and future labels stay in a separate scoring process. Require separate actual model generations before scoring. Report teacher/gold cache only as explicitly labelled upper bound.",
+  "method_status": "Development and failure analysis; an untouched confirmatory G1 contract must be frozen before independent test. Developer thresholds are not claims of a bank's SLA.",
+  "solid_accept": "Unresolved until original mechanism survives novelty challenge, matched modern baselines including strong simple alternatives, independent out-of-source evidence of meaningful net benefit under risk budget, minimally credible workload, public reproduction, and substantive independent review. Internal votes are not conference decisions."
+}

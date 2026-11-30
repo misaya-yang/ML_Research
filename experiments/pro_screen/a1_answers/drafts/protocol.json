@@ -1,0 +1,17 @@
+{
+  "parent_protocol_sha256": "2af101c8961948ae51587cc6980f64de00b0f3b92bfb18ea0c985b5efbcfc46b",
+  "panel": "Eligible original MATH-500 test rows in the parent rule's increasing id hash order, ranks 65 to 128 inclusive.",
+  "n": 64,
+  "draft_prompt": "Solve this math problem carefully. Write a concise calculation or argument, then give the numerical result.\n\n{problem}",
+  "draft_generation": "Exactly one native full-vocabulary greedy trajectory per problem and model. Own chat template, enable_thinking=false. Stop at either native chat EOS or end-of-text, or at 192 native generated tokens, whichever comes first. Keep the entire returned draft, including interrupted sentences. No search, reruns, parsing, grading or selection of drafts.",
+  "max_draft_tokens": 192,
+  "batch_size": 8,
+  "final_user_template": "Read the problem and your draft below. Using your best answer, respond with exactly two decimal digits. Use a leading zero when needed. Give only the answer.\n\n{problem}",
+  "problem_and_draft": "Problem:\n{problem}\n\nYour draft:\n{draft}",
+  "direct_control": "Evaluate the frozen parent direct prompt on the identical fresh 64 questions for descriptive gold probabilities and paired accuracy comparisons.",
+  "sampler": "Parent exact label-only sampler protocol. Cache each source's own fixed draft as question context. Every fresh complete answer is the two-step T=1 constrained distribution with that fixed context.",
+  "sampler_reps": 1024,
+  "sampler_seed": 20261127,
+  "inference_cost": "Report draft prompt token counts, returned generated tokens, generated tokens charged including EOS, per-batch wall seconds, direct and draft-conditioned exhaustive enumeration seconds, and separate label-call costs.",
+  "adaptation": "No tuning, no further panel and no rejected drafts. This panel was specified after the first direct-only panel and before its own model outputs."
+}

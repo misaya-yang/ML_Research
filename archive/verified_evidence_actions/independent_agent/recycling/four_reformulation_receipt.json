@@ -1,0 +1,49 @@
+{
+  "valid": [
+    6,
+    8,
+    9
+  ],
+  "all_sound_cubes": 43,
+  "mean_optimal_disjoint_partition": [
+    [
+      12,
+      0
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      15,
+      7
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "mean_module_draws_disjoint_partition": "40/3",
+  "success_by_six_disjoint_partition": "21/64",
+  "prime_implicants": 9,
+  "logically_complete_prime_only_covers": 126,
+  "least_mean_GJL_across_prime_only_covers_and_all_event_traversals": "85/6",
+  "attaining_prime_only_cover": [
+    [
+      3,
+      3
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      12,
+      12
+    ]
+  ]
+}

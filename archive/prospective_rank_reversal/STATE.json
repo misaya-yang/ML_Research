@@ -1,0 +1,62 @@
+{
+  "status": "KILL_G1",
+  "phase": "completed on the preregistered KILL branch",
+  "started_utc": "2026-11-30T01:30:04.126589+00:00",
+  "deadline_utc": "2026-11-30T04:30:04.126589+00:00",
+  "budget": {
+    "max_elapsed_hours_from_start": 3,
+    "max_cumulative_job_wall_seconds": 3600,
+    "max_per_job_seconds": 900,
+    "max_rss_gib": 8,
+    "max_new_storage_gib": 4,
+    "max_threads": 4,
+    "gpu_model_compute_hours": 0,
+    "external_compute": false,
+    "max_execution_attempts_per_job": 3
+  },
+  "prereg_sha256": "020613ed28b85fae90b23eaba386b14c0388dd3005397797ea8b97d25569879d",
+  "scope_sha256": "2bb3ae74bac9f191d6db17ca184e245802af94f50e4be225488a0cf1b90e4d9b",
+  "study_frozen": true,
+  "gates": {
+    "G0": {
+      "verdict": "PASS",
+      "path": "results/local_runs/prospective_rank_reversal_20261129/design/G0.json",
+      "sha256": "ece3f005a897082abfc562b895bb491b03c12ebf55677009eb789f3fed9f24cb",
+      "utc": "2026-11-30T01:52:45.207859+00:00",
+      "audit": null,
+      "audit_sha256": null
+    },
+    "G1": {
+      "verdict": "KILL_G1",
+      "path": "results/local_runs/prospective_rank_reversal_20261129/evaluation/results.json",
+      "sha256": "e8de98938457283fdfaeb999f6716af6d20004aeeca515b14a634a9376ccfbdf",
+      "utc": "2026-11-30T01:56:46.525797+00:00",
+      "audit": "results/local_runs/prospective_rank_reversal_20261129/audit/G1.json",
+      "audit_sha256": "3f46cdc9df7f6ae1dc3974268bd32f0d3b33b267551e7052b417560e04809f2a"
+    }
+  },
+  "next_action": "本次独立检验已结束；正文已记录逐对预报边界。",
+  "cumulative_job_wall_seconds": 533.3862827480771,
+  "running": null,
+  "finished_utc": "2026-11-30T02:01:52.961788+00:00",
+  "queue": [],
+  "deliverables": {
+    "experiments/prospective_rank_reversal/RESEARCH_PLAN.md": "1df9f5f94fb1a7f7e7188f7291daeee552bd7ce3ef2c1ed41efffd29fb5b0594",
+    "experiments/prospective_rank_reversal/PREREG_GATES.json": "020613ed28b85fae90b23eaba386b14c0388dd3005397797ea8b97d25569879d",
+    "experiments/prospective_rank_reversal/FINAL_REPORT.md": "02485b85ed5cb0401b819e2f0c3cb19ada5afd8958b0dea8e96fc9d60caf092c",
+    "experiments/prospective_rank_reversal/KILL_REPORT.md": "f7e0369684f1e1e4242db1621f5de671f04282cfb8b1ba765918cb57b2580643",
+    "experiments/prospective_rank_reversal/PAPER_SECTION.md": "5f6f93a6b05fd5dbe9327b3a621615ee886d8fd05b56794cfa73e1ef56ab3418",
+    "experiments/prospective_rank_reversal/claims.json": "a0d83a8dc0fd5266f274ab8b5f2dfbec2db7ad39a83118c779871dc0050a7739",
+    "experiments/prospective_rank_reversal/PROTOCOL_DEVIATIONS.md": "b115110d6443557dd9ce1abc7f598181c10190e6a4a09a0b77f30cb3f0d0d952",
+    "experiments/prospective_rank_reversal/status/G0.md": "12b385dd52c7f4c5dd4db960c24c4dc1c89149aaa7b3329e8f746d13c176d379",
+    "experiments/prospective_rank_reversal/status/G1.md": "291f7a49e0f93dee2c281b0ba9837330329157c593774f623d3726fbe28eba4c",
+    "experiments/prospective_rank_reversal/src/check_done.py": "0671cea156f8fbc85f3c8136ece36b98811bef87c1065ca8896df2ec88ec5b7a",
+    "experiments/prospective_rank_reversal/src/report.py": "6d71c40b84b596e055043ba80e7ba3fe384d223dd184b1b6aeb9702527697aea",
+    "experiments/prospective_rank_reversal/PACKAGE_VERIFICATION.json": "c589b84178b24c06bb99cf5596efc08d999e3ff2bce9e2589bb8c40c16e5959d",
+    "results/local_runs/prospective_rank_reversal_20261129/audit/G1.json": "3f46cdc9df7f6ae1dc3974268bd32f0d3b33b267551e7052b417560e04809f2a",
+    "results/local_runs/prospective_rank_reversal_20261129/design/DELIVERY_claims.json": "a0d83a8dc0fd5266f274ab8b5f2dfbec2db7ad39a83118c779871dc0050a7739",
+    "results/local_runs/prospective_rank_reversal_20261129/discovery/shortlist.csv": "78610a8bdec05f0d35f7aa7ac68b30af162cae1132909ab0da0bb239b696ba88",
+    "results/local_runs/prospective_rank_reversal_20261129/evaluation/pair_outcomes.csv": "a7af055f2d26829a7dcd29368d649509638df8443876178d73fe85329e635993",
+    "results/local_runs/prospective_rank_reversal_20261129/evaluation/diagnosis.json": "ab34ce5b1c09d396461edab2a796913efd1c284787e634d3e267758586eb9205"
+  }
+}

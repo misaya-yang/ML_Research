@@ -1,6 +1,6 @@
 # CPU Reproduction
 
-Run from the project root. Use Python 3; the finite-state checks require NumPy and SciPy. EWT also requires pandas and GCC or Clang (the scripts default to `gcc`). No GPU or API key is needed. The finite-state checks require no data. Before reproducing the EWT results, install both corpus files as described in [the source archive notes](../paper/sources/SOURCE_LINKS.md).
+Run from the project root. Use Python 3; the finite-state checks require NumPy and SciPy. EWT also requires pandas and GCC or Clang (the scripts default to `gcc`). No GPU or API key is needed. The finite-state checks require no data. Before reproducing the EWT results, install both corpus files as described in [the source archive notes](../archive/paper/sources/SOURCE_LINKS.md).
 
 ```sh
 mkdir -p results/local_runs
@@ -18,6 +18,6 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ewt/baseline.py
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 experiments/ewt/sources/pilot.py
 ```
 
-The [per-task high-mark table](../results/ewt/high_mark/pilot.csv) includes an independent risk reference. The [strong baseline with matched information](../results/ewt/stationary_coupling/baseline.csv) covers the same six EWT documents. Each quota is a separate fixed experiment; comparisons selected after seeing results do not imply simultaneous coverage. Floating-point arithmetic and pseudorandomness are not formalized. For the original Pro scripts, corpora, and frozen protocols, unpack [the source archive](../paper/sources/SOURCE_LINKS.md) in a separate directory. The [small-quota diagnostic](../results/diagnostics/RESULTS.md) is not a main-track win.
+The [per-task high-mark table](../results/ewt/high_mark/pilot.csv) includes an independent risk reference. The [strong baseline with matched information](../results/ewt/stationary_coupling/baseline.csv) covers the same six EWT documents. Each quota is a separate fixed experiment; comparisons selected after seeing results do not imply simultaneous coverage. Floating-point arithmetic and pseudorandomness are not formalized. For the original Pro scripts, corpora, and frozen protocols, unpack [the source archive](../archive/paper/sources/SOURCE_LINKS.md) in a separate directory. The [small-quota diagnostic](../results/diagnostics/RESULTS.md) is not a main-track win.
 
 The legacy spectral helper `ewt/curve/risk_profile.py` supplies the strong baseline's `filt` dependency. The six EWT tasks do not require running it separately. If the legacy `p.npz` and `q.npz` files are available, pass their directory explicitly with `--input-dir` to write the curve CSV in a separate run directory.

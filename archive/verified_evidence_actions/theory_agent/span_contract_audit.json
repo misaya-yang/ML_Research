@@ -1,0 +1,64 @@
+{
+  "purpose": "post-hoc resource coverage for the one observed cross-trace support expansion; no held-out outcome re-evaluation",
+  "guardian_id": "126997",
+  "direct_wordnet_licensed": {
+    "wonder -> awe": false,
+    "endorsement -> ok": false,
+    "come_to -> awake": false,
+    "come_to -> wake": false
+  },
+  "abbreviation_licensed": {
+    "wonder -> awe": false,
+    "endorsement -> ok": false,
+    "come_to -> awake": false,
+    "come_to -> wake": false
+  },
+  "wordnet_verb_exceptions": {
+    "awoke": [
+      "awake"
+    ],
+    "came": [
+      "come"
+    ]
+  },
+  "published_about_insertion_indicator": true,
+  "exact_letter_operation": "awoke",
+  "licensed_direct_synset_neighborhoods": {
+    "endorsement": [
+      "blurb",
+      "countenance",
+      "endorsement",
+      "imprimatur",
+      "indorsement",
+      "sanction",
+      "second",
+      "secondment",
+      "warrant"
+    ],
+    "wonder": [
+      "admiration",
+      "curiosity",
+      "enquire",
+      "inquire",
+      "marvel",
+      "question",
+      "wonder",
+      "wonderment"
+    ],
+    "come_to": [
+      "bear_on",
+      "come_to",
+      "concern",
+      "have-to_doe_with",
+      "hit",
+      "pertain",
+      "refer",
+      "relate",
+      "resuscitate",
+      "revive",
+      "strike",
+      "touch",
+      "touch_on"
+    ]
+  }
+}

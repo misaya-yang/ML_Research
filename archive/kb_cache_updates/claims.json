@@ -1,0 +1,2061 @@
+{
+  "version": 1,
+  "claims": {
+    "clark_pilot.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "graded"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "clark_pilot.classes.start_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "classes",
+        "start_correct"
+      ],
+      "value": 64,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "64"
+    },
+    "clark_pilot.classes.previously_correct_now_wrong": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "classes",
+        "previously_correct_now_wrong"
+      ],
+      "value": 61,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "61"
+    },
+    "clark_pilot.policies.retain.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "policies",
+        "retain",
+        "correct"
+      ],
+      "value": 14,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "14"
+    },
+    "clark_pilot.policies.always_fresh.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "policies",
+        "always_fresh",
+        "correct"
+      ],
+      "value": 50,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "50"
+    },
+    "clark_pilot.classes.stale_fixed_by_fresh": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "classes",
+        "stale_fixed_by_fresh"
+      ],
+      "value": 29,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "29"
+    },
+    "clark_pilot.classes.old_correct_new_ordinary_regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "classes",
+        "old_correct_new_ordinary_regressed"
+      ],
+      "value": 4,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "4"
+    },
+    "clark_pilot.sampled_cases": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/score_small/metrics.json",
+      "source_sha256": "ea8b5af40c5b0645e292d7a9b296eb283e0fc06f3852fc053224526541972fa1",
+      "keys": [
+        "sampled_cases"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "clark_all.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "graded"
+      ],
+      "value": 807,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "807"
+    },
+    "clark_all.classes.start_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "start_correct"
+      ],
+      "value": 449,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "449"
+    },
+    "clark_all.classes.previously_correct_now_wrong": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "previously_correct_now_wrong"
+      ],
+      "value": 405,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "405"
+    },
+    "clark_all.policies.retain.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "policies",
+        "retain",
+        "correct"
+      ],
+      "value": 132,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "132"
+    },
+    "clark_all.policies.always_fresh.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "policies",
+        "always_fresh",
+        "correct"
+      ],
+      "value": 324,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "324"
+    },
+    "clark_all.classes.stale_fixed_by_fresh": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "stale_fixed_by_fresh"
+      ],
+      "value": 164,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "164"
+    },
+    "clark_all.classes.old_correct_new_ordinary_regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "old_correct_new_ordinary_regressed"
+      ],
+      "value": 36,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "36"
+    },
+    "clark_all.sampled_cases": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "sampled_cases"
+      ],
+      "value": 871,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "871"
+    },
+    "slot.controls.schema_search_only.n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "n"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "slot.controls.schema_search_only.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "correct"
+      ],
+      "value": 43,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "43"
+    },
+    "slot.controls.schema_search_only.baseline_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "baseline_correct"
+      ],
+      "value": 50,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "50"
+    },
+    "slot.controls.schema_search_only.rescued": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "rescued"
+      ],
+      "value": 10,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "10"
+    },
+    "slot.controls.schema_search_only.broke": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "broke"
+      ],
+      "value": 17,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "17"
+    },
+    "slot.controls.schema_search_only.old_stale_fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "old_stale_fixed"
+      ],
+      "value": 22,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "22"
+    },
+    "slot.controls.schema_search_only.retained_right_broken": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_only",
+        "retained_right_broken"
+      ],
+      "value": 6,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "6"
+    },
+    "slot.controls.schema_reading_only.n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "n"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "slot.controls.schema_reading_only.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "correct"
+      ],
+      "value": 50,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "50"
+    },
+    "slot.controls.schema_reading_only.baseline_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "baseline_correct"
+      ],
+      "value": 50,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "50"
+    },
+    "slot.controls.schema_reading_only.rescued": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "rescued"
+      ],
+      "value": 27,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "27"
+    },
+    "slot.controls.schema_reading_only.broke": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "broke"
+      ],
+      "value": 27,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "27"
+    },
+    "slot.controls.schema_reading_only.old_stale_fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "old_stale_fixed"
+      ],
+      "value": 31,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "31"
+    },
+    "slot.controls.schema_reading_only.retained_right_broken": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "retained_right_broken"
+      ],
+      "value": 8,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "8"
+    },
+    "slot.controls.schema_search_and_read.n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "n"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "slot.controls.schema_search_and_read.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "correct"
+      ],
+      "value": 47,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "47"
+    },
+    "slot.controls.schema_search_and_read.baseline_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "baseline_correct"
+      ],
+      "value": 50,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "50"
+    },
+    "slot.controls.schema_search_and_read.rescued": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "rescued"
+      ],
+      "value": 26,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "26"
+    },
+    "slot.controls.schema_search_and_read.broke": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "broke"
+      ],
+      "value": 29,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "29"
+    },
+    "slot.controls.schema_search_and_read.old_stale_fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "old_stale_fixed"
+      ],
+      "value": 29,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "29"
+    },
+    "slot.controls.schema_search_and_read.retained_right_broken": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_search_and_read",
+        "retained_right_broken"
+      ],
+      "value": 9,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "9"
+    },
+    "calendar.policies.retain.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "correct"
+      ],
+      "value": 150,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "150"
+    },
+    "calendar.policies.retain.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "calendar.policies.retain.model_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "model_calls"
+      ],
+      "value": 119,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "119"
+    },
+    "calendar.policies.retain.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "requests"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "calendar.policies.retain.served_previously_correct_stale": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "served_previously_correct_stale"
+      ],
+      "value": 41,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "41"
+    },
+    "calendar.policies.retain.cache_induced_error": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "retain",
+        "cache_induced_error"
+      ],
+      "value": 66,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "66"
+    },
+    "calendar.policies.whole_version.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "correct"
+      ],
+      "value": 189,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "189"
+    },
+    "calendar.policies.whole_version.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "calendar.policies.whole_version.model_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "model_calls"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "calendar.policies.whole_version.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "requests"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "calendar.policies.whole_version.served_previously_correct_stale": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "served_previously_correct_stale"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "calendar.policies.whole_version.cache_induced_error": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "whole_version",
+        "cache_induced_error"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "calendar.policies.grounded_lexical.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "correct"
+      ],
+      "value": 194,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "194"
+    },
+    "calendar.policies.grounded_lexical.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "calendar.policies.grounded_lexical.model_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "model_calls"
+      ],
+      "value": 313,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "313"
+    },
+    "calendar.policies.grounded_lexical.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "requests"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "calendar.policies.grounded_lexical.served_previously_correct_stale": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "served_previously_correct_stale"
+      ],
+      "value": 2,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "2"
+    },
+    "calendar.policies.grounded_lexical.cache_induced_error": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "grounded_lexical",
+        "cache_induced_error"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "calendar.policies.event_conditional.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "correct"
+      ],
+      "value": 188,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "188"
+    },
+    "calendar.policies.event_conditional.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "calendar.policies.event_conditional.model_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "model_calls"
+      ],
+      "value": 253,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "253"
+    },
+    "calendar.policies.event_conditional.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "requests"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "calendar.policies.event_conditional.served_previously_correct_stale": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "served_previously_correct_stale"
+      ],
+      "value": 7,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "7"
+    },
+    "calendar.policies.event_conditional.cache_induced_error": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/score_small/metrics.json",
+      "source_sha256": "e06f794658fe5b06db2d68c0c884dc36023e6dd00413bbe65fb23ebf75da5f6e",
+      "keys": [
+        "policies",
+        "event_conditional",
+        "cache_induced_error"
+      ],
+      "value": 7,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "7"
+    },
+    "dense.arms.retain.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "correct"
+      ],
+      "value": 11,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "11"
+    },
+    "dense.arms.retain.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "graded"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "dense.arms.retain.gen_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "gen_calls"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.retain.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "dense.arms.retain.stale_kept": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "stale_kept"
+      ],
+      "value": 58,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "58"
+    },
+    "dense.arms.retain.fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "fixed"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.retain.regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "regressed"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.fresh.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "correct"
+      ],
+      "value": 49,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "49"
+    },
+    "dense.arms.fresh.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "graded"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "dense.arms.fresh.gen_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "gen_calls"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "dense.arms.fresh.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "dense.arms.fresh.stale_kept": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "stale_kept"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.fresh.fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "fixed"
+      ],
+      "value": 38,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "38"
+    },
+    "dense.arms.fresh.regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fresh",
+        "regressed"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.grounded_cache.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "correct"
+      ],
+      "value": 48,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "48"
+    },
+    "dense.arms.grounded_cache.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "graded"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "dense.arms.grounded_cache.gen_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "gen_calls"
+      ],
+      "value": 115,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "115"
+    },
+    "dense.arms.grounded_cache.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "dense.arms.grounded_cache.stale_kept": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "stale_kept"
+      ],
+      "value": 2,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "2"
+    },
+    "dense.arms.grounded_cache.fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "fixed"
+      ],
+      "value": 37,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "37"
+    },
+    "dense.arms.grounded_cache.regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "grounded_cache",
+        "regressed"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.fincache_exact.correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "correct"
+      ],
+      "value": 49,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "49"
+    },
+    "dense.arms.fincache_exact.graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "graded"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "dense.arms.fincache_exact.gen_calls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "gen_calls"
+      ],
+      "value": 116,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "116"
+    },
+    "dense.arms.fincache_exact.requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "dense.arms.fincache_exact.stale_kept": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "stale_kept"
+      ],
+      "value": 1,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "1"
+    },
+    "dense.arms.fincache_exact.fixed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "fixed"
+      ],
+      "value": 38,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "38"
+    },
+    "dense.arms.fincache_exact.regressed": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "fincache_exact",
+        "regressed"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "dense.arms.retain.stale_servable_by_fresh": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/dense/score_small/metrics.json",
+      "source_sha256": "c19939c0c0dc0ab72b4cfc971d7bffb1e87ea7208077ef1337e24e317ae9bf57",
+      "keys": [
+        "arms",
+        "retain",
+        "stale_servable_by_fresh"
+      ],
+      "value": 24,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "24"
+    },
+    "clark_graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "graded"
+      ],
+      "value": 807,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "807"
+    },
+    "clark_start_right": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "start_correct"
+      ],
+      "value": 449,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "449"
+    },
+    "clark_stale": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "previously_correct_now_wrong"
+      ],
+      "value": 405,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "405"
+    },
+    "clark_repaired": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/all/score_small/metrics.json",
+      "source_sha256": "b8459d1bbdd5be7459ead3ea6d1a0fed030a03faf203ac72a2006030f35f01ca",
+      "keys": [
+        "classes",
+        "stale_fixed_by_fresh"
+      ],
+      "value": 164,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "164"
+    },
+    "slot_n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "n"
+      ],
+      "value": 111,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "111"
+    },
+    "slot_rescue": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "rescued"
+      ],
+      "value": 27,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "27"
+    },
+    "slot_harm": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/pilot/slot_small/score_small/metrics.json",
+      "source_sha256": "7741523a3ee900f084d0ba7c14e427bdbcb7fe9e4d3e48a9b9ce3906f3bcf3c0",
+      "keys": [
+        "controls",
+        "schema_reading_only",
+        "broke"
+      ],
+      "value": 27,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "27"
+    },
+    "dense_calendar_fresh": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/strong_small/metrics.json",
+      "source_sha256": "6e2feccc026487e946b2c0a26ce08141c271fd2047bb64cd785167766f2c0812",
+      "keys": [
+        "policy_metrics",
+        "fresh",
+        "correct"
+      ],
+      "value": 180,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "180"
+    },
+    "dense_calendar_n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/strong_small/metrics.json",
+      "source_sha256": "6e2feccc026487e946b2c0a26ce08141c271fd2047bb64cd785167766f2c0812",
+      "keys": [
+        "policy_metrics",
+        "fresh",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "dense_calendar_grounded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/strong_small/metrics.json",
+      "source_sha256": "6e2feccc026487e946b2c0a26ce08141c271fd2047bb64cd785167766f2c0812",
+      "keys": [
+        "policy_metrics",
+        "grounded_cache",
+        "correct"
+      ],
+      "value": 179,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "179"
+    },
+    "lex_calendar_fresh": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "always_fresh",
+        "correct"
+      ],
+      "value": 189,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "189"
+    },
+    "lex_calendar_fp": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "fingerprint",
+        "correct"
+      ],
+      "value": 192,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "192"
+    },
+    "lex_calendar_nli": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "direct_0.8_fresh",
+        "correct"
+      ],
+      "value": 216,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "216"
+    },
+    "signed_calendar_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "correct"
+      ],
+      "value": 221,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "221"
+    },
+    "signed_calendar_n": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "graded"
+      ],
+      "value": 435,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "435"
+    },
+    "signed_calendar_rescues": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "rescued_vs_fresh"
+      ],
+      "value": 61,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "61"
+    },
+    "signed_calendar_breaks": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "broke_vs_fresh"
+      ],
+      "value": 29,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "29"
+    },
+    "signed_calendar_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "requests"
+      ],
+      "value": 485,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "485"
+    },
+    "signed_calendar_generations": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/calendar_pilot/support/metrics_small.json",
+      "source_sha256": "85422ca1fde7e29fd6173e824535c4df34689e4f7f5e701bfefbb1bdc7212e04",
+      "keys": [
+        "arms",
+        "signed_0.8_fresh",
+        "generate"
+      ],
+      "value": 228,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "228"
+    },
+    "pandas_controls": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/software_pandas_oracle/SEALED.json",
+      "source_sha256": "a6650260c35380e176ae31e9ea457cbfddc0926b1a8e1ac0e9fc4a3b498564be",
+      "keys": [
+        "rows"
+      ],
+      "value": 16,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "16"
+    },
+    "live_repeats": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_service/live_service_pilot_v1.a1/SEALED.json",
+      "source_sha256": "e252f194152578d56598e4907c8411a9d860af517958110bf9c6f6128c9fbb23",
+      "keys": [
+        "repeats"
+      ],
+      "value": 1,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "1"
+    },
+    "g0_cases": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/G0.json",
+      "source_sha256": "779214273bc47c2a823bde432c13c3783653d5e142e4d896299859e8a14847b4",
+      "keys": [
+        "cases"
+      ],
+      "value": 16,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "16"
+    },
+    "g0_old_new_endpoints": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/G0.json",
+      "source_sha256": "779214273bc47c2a823bde432c13c3783653d5e142e4d896299859e8a14847b4",
+      "keys": [
+        "old_new_endpoints"
+      ],
+      "value": 32,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "32"
+    },
+    "g0_affected_corrected": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/G0.json",
+      "source_sha256": "779214273bc47c2a823bde432c13c3783653d5e142e4d896299859e8a14847b4",
+      "keys": [
+        "affected_corrected"
+      ],
+      "value": 6,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "6"
+    },
+    "g0_regressions": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/G0.json",
+      "source_sha256": "779214273bc47c2a823bde432c13c3783653d5e142e4d896299859e8a14847b4",
+      "keys": [
+        "regressions"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "g0_next_run_estimate_minutes": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/G0.json",
+      "source_sha256": "779214273bc47c2a823bde432c13c3783653d5e142e4d896299859e8a14847b4",
+      "keys": [
+        "next_run_estimate_minutes"
+      ],
+      "value": 23,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "23"
+    },
+    "live_trial_always_fresh_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "always_fresh",
+        "correct"
+      ],
+      "value": 34,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "34"
+    },
+    "live_trial_always_fresh_graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "always_fresh",
+        "graded"
+      ],
+      "value": 109,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "109"
+    },
+    "live_trial_always_fresh_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "always_fresh",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "live_trial_always_fresh_service_process_s": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "always_fresh",
+        "service_process_s"
+      ],
+      "value": "39.971311792",
+      "value_kind": "decimal",
+      "format_spec": ".2f",
+      "multiplier": 1,
+      "display": "39.97"
+    },
+    "live_trial_fingerprint_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "fingerprint",
+        "correct"
+      ],
+      "value": 34,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "34"
+    },
+    "live_trial_fingerprint_graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "fingerprint",
+        "graded"
+      ],
+      "value": 109,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "109"
+    },
+    "live_trial_fingerprint_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "fingerprint",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "live_trial_fingerprint_service_process_s": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "fingerprint",
+        "service_process_s"
+      ],
+      "value": "31.374473666",
+      "value_kind": "decimal",
+      "format_spec": ".2f",
+      "multiplier": 1,
+      "display": "31.37"
+    },
+    "live_trial_direct_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "direct",
+        "correct"
+      ],
+      "value": 52,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "52"
+    },
+    "live_trial_direct_graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "direct",
+        "graded"
+      ],
+      "value": 109,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "109"
+    },
+    "live_trial_direct_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "direct",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "live_trial_direct_service_process_s": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "direct",
+        "service_process_s"
+      ],
+      "value": "27.101045125",
+      "value_kind": "decimal",
+      "format_spec": ".2f",
+      "multiplier": 1,
+      "display": "27.10"
+    },
+    "live_trial_signed_correct": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "signed",
+        "correct"
+      ],
+      "value": 52,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "52"
+    },
+    "live_trial_signed_graded": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "signed",
+        "graded"
+      ],
+      "value": 109,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "109"
+    },
+    "live_trial_signed_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "signed",
+        "requests"
+      ],
+      "value": 120,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "120"
+    },
+    "live_trial_signed_service_process_s": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/live_signed/scored_pilot_v1/metrics.json",
+      "source_sha256": "477a9e8d3758ce39896537a9796fec916c8c5f1c6af87cb9f74c73f4106365fb",
+      "keys": [
+        "arms",
+        "signed",
+        "service_process_s"
+      ],
+      "value": "27.731576625",
+      "value_kind": "decimal",
+      "format_spec": ".2f",
+      "multiplier": 1,
+      "display": "27.73"
+    },
+    "status_v1_partial_completed_prompts": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/progress/live_status_v1/snapshot.json",
+      "source_sha256": "ca0176fd0cebc123e942472f5b95bd31006ea36a927073a48b5c92214507c23f",
+      "keys": [
+        "partial_completed_prompts"
+      ],
+      "value": 1208,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "1208"
+    },
+    "status_v1_total_prompts": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/progress/live_status_v1/snapshot.json",
+      "source_sha256": "ca0176fd0cebc123e942472f5b95bd31006ea36a927073a48b5c92214507c23f",
+      "keys": [
+        "total_prompts"
+      ],
+      "value": 6509,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "6509"
+    },
+    "status_v1_estimated_remaining_minutes": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/progress/live_status_v1/snapshot.json",
+      "source_sha256": "ca0176fd0cebc123e942472f5b95bd31006ea36a927073a48b5c92214507c23f",
+      "keys": [
+        "estimated_remaining_minutes"
+      ],
+      "value": 38,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "38"
+    },
+    "status_v1_calendar_questions_requests": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/progress/live_status_v1/snapshot.json",
+      "source_sha256": "ca0176fd0cebc123e942472f5b95bd31006ea36a927073a48b5c92214507c23f",
+      "keys": [
+        "calendar_questions_requests"
+      ],
+      "value": 3920,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "3920"
+    },
+    "field_natural_full_den": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/natural_pandas/whole_question_results/metrics.json",
+      "source_sha256": "e5a625c63b896d261e93b3b77aa355d6ef284a671520a23fb8e61c958e8c04fe",
+      "keys": [
+        "arms",
+        "new_fresh",
+        "all_questions"
+      ],
+      "value": 8,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "8"
+    },
+    "field_natural_full_plain": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/natural_pandas/whole_question_results/metrics.json",
+      "source_sha256": "e5a625c63b896d261e93b3b77aa355d6ef284a671520a23fb8e61c958e8c04fe",
+      "keys": [
+        "arms",
+        "new_fresh",
+        "both_complete"
+      ],
+      "value": 1,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "1"
+    },
+    "field_natural_full_partial_verifier": {
+      "source": "results/local_runs/kb_cache_updates_20261129/development/natural_pandas/whole_question_results/metrics.json",
+      "source_sha256": "e5a625c63b896d261e93b3b77aa355d6ef284a671520a23fb8e61c958e8c04fe",
+      "keys": [
+        "arms",
+        "new_repair_with_observation",
+        "both_complete"
+      ],
+      "value": 0,
+      "value_kind": "integer",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "0"
+    },
+    "field_developer_stop_decision": {
+      "source": "results/local_runs/kb_cache_updates_20261129/analysis/gates/field_developer_stop.json",
+      "source_sha256": "e2342b5695bc078e08979e8007567cc882a60711ea195e21deaa7d76f2ac33c4",
+      "keys": [
+        "verdict"
+      ],
+      "value": "RETIRE_THIS_METHOD",
+      "value_kind": "text",
+      "format_spec": "raw",
+      "multiplier": 1,
+      "display": "RETIRE_THIS_METHOD"
+    }
+  },
+  "reports": {
+    "results/local_runs/kb_cache_updates_20261129/reviews/summaries/development_claims_v1/development_zh.md": {
+      "sha256": "997ed89a0bd97c4e25cc186f2349fb663382fa08481eee94406641fee43146bc",
+      "ids": [
+        "clark_pilot.graded",
+        "clark_pilot.classes.start_correct",
+        "clark_pilot.classes.previously_correct_now_wrong",
+        "clark_pilot.policies.retain.correct",
+        "clark_pilot.policies.always_fresh.correct",
+        "clark_pilot.classes.stale_fixed_by_fresh",
+        "clark_pilot.classes.old_correct_new_ordinary_regressed",
+        "clark_pilot.sampled_cases",
+        "clark_all.graded",
+        "clark_all.classes.start_correct",
+        "clark_all.classes.previously_correct_now_wrong",
+        "clark_all.policies.retain.correct",
+        "clark_all.policies.always_fresh.correct",
+        "clark_all.classes.stale_fixed_by_fresh",
+        "clark_all.classes.old_correct_new_ordinary_regressed",
+        "clark_all.sampled_cases",
+        "slot.controls.schema_search_only.n",
+        "slot.controls.schema_search_only.correct",
+        "slot.controls.schema_search_only.baseline_correct",
+        "slot.controls.schema_search_only.rescued",
+        "slot.controls.schema_search_only.broke",
+        "slot.controls.schema_search_only.old_stale_fixed",
+        "slot.controls.schema_search_only.retained_right_broken",
+        "slot.controls.schema_reading_only.n",
+        "slot.controls.schema_reading_only.correct",
+        "slot.controls.schema_reading_only.baseline_correct",
+        "slot.controls.schema_reading_only.rescued",
+        "slot.controls.schema_reading_only.broke",
+        "slot.controls.schema_reading_only.old_stale_fixed",
+        "slot.controls.schema_reading_only.retained_right_broken",
+        "slot.controls.schema_search_and_read.n",
+        "slot.controls.schema_search_and_read.correct",
+        "slot.controls.schema_search_and_read.baseline_correct",
+        "slot.controls.schema_search_and_read.rescued",
+        "slot.controls.schema_search_and_read.broke",
+        "slot.controls.schema_search_and_read.old_stale_fixed",
+        "slot.controls.schema_search_and_read.retained_right_broken",
+        "calendar.policies.retain.correct",
+        "calendar.policies.retain.graded",
+        "calendar.policies.retain.model_calls",
+        "calendar.policies.retain.requests",
+        "calendar.policies.retain.served_previously_correct_stale",
+        "calendar.policies.retain.cache_induced_error",
+        "calendar.policies.whole_version.correct",
+        "calendar.policies.whole_version.graded",
+        "calendar.policies.whole_version.model_calls",
+        "calendar.policies.whole_version.requests",
+        "calendar.policies.whole_version.served_previously_correct_stale",
+        "calendar.policies.whole_version.cache_induced_error",
+        "calendar.policies.grounded_lexical.correct",
+        "calendar.policies.grounded_lexical.graded",
+        "calendar.policies.grounded_lexical.model_calls",
+        "calendar.policies.grounded_lexical.requests",
+        "calendar.policies.grounded_lexical.served_previously_correct_stale",
+        "calendar.policies.grounded_lexical.cache_induced_error",
+        "calendar.policies.event_conditional.correct",
+        "calendar.policies.event_conditional.graded",
+        "calendar.policies.event_conditional.model_calls",
+        "calendar.policies.event_conditional.requests",
+        "calendar.policies.event_conditional.served_previously_correct_stale",
+        "calendar.policies.event_conditional.cache_induced_error",
+        "dense.arms.retain.correct",
+        "dense.arms.retain.graded",
+        "dense.arms.retain.gen_calls",
+        "dense.arms.retain.requests",
+        "dense.arms.retain.stale_kept",
+        "dense.arms.retain.fixed",
+        "dense.arms.retain.regressed",
+        "dense.arms.fresh.correct",
+        "dense.arms.fresh.graded",
+        "dense.arms.fresh.gen_calls",
+        "dense.arms.fresh.requests",
+        "dense.arms.fresh.stale_kept",
+        "dense.arms.fresh.fixed",
+        "dense.arms.fresh.regressed",
+        "dense.arms.grounded_cache.correct",
+        "dense.arms.grounded_cache.graded",
+        "dense.arms.grounded_cache.gen_calls",
+        "dense.arms.grounded_cache.requests",
+        "dense.arms.grounded_cache.stale_kept",
+        "dense.arms.grounded_cache.fixed",
+        "dense.arms.grounded_cache.regressed",
+        "dense.arms.fincache_exact.correct",
+        "dense.arms.fincache_exact.graded",
+        "dense.arms.fincache_exact.gen_calls",
+        "dense.arms.fincache_exact.requests",
+        "dense.arms.fincache_exact.stale_kept",
+        "dense.arms.fincache_exact.fixed",
+        "dense.arms.fincache_exact.regressed",
+        "dense.arms.retain.stale_servable_by_fresh"
+      ]
+    },
+    "results/local_runs/kb_cache_updates_20261129/analysis/progress/developer_v2/DEVELOPMENT_REPORT.md": {
+      "sha256": "eb75c10bc696fe150d9647651ae29616750fa0b919e68b175febcbec1ec50f9e",
+      "ids": [
+        "clark_graded",
+        "clark_start_right",
+        "clark_stale",
+        "clark_repaired",
+        "slot_n",
+        "slot_rescue",
+        "slot_harm",
+        "dense_calendar_fresh",
+        "dense_calendar_n",
+        "dense_calendar_grounded",
+        "lex_calendar_fresh",
+        "lex_calendar_fp",
+        "lex_calendar_nli",
+        "signed_calendar_correct",
+        "signed_calendar_n",
+        "signed_calendar_rescues",
+        "signed_calendar_breaks",
+        "signed_calendar_requests",
+        "signed_calendar_generations",
+        "pandas_controls",
+        "live_repeats"
+      ]
+    },
+    "experiments/kb_cache_updates/G0_REPORT.md": {
+      "sha256": "221edc7d83981e87677f93972a5680fa3ac3301a870be065ac9c2f61746811e6",
+      "ids": [
+        "g0_cases",
+        "g0_old_new_endpoints",
+        "g0_affected_corrected",
+        "g0_regressions",
+        "g0_next_run_estimate_minutes"
+      ]
+    },
+    "experiments/kb_cache_updates/METHOD_DECISION.md": {
+      "sha256": "07096d1ea30b2ffbc406f53d55efad3d2161f57f9fedb554a00d7d3e6b312828",
+      "ids": [
+        "field_natural_full_den",
+        "field_natural_full_plain",
+        "field_natural_full_partial_verifier"
+      ]
+    }
+  }
+}

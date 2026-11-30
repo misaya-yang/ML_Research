@@ -1,0 +1,178 @@
+{
+  "v0_request_sha256": "168073f84b653fd2aab70cba9a1d14400fd00d8a1cf2b157251d80490cfc403d",
+  "revision": "V1 provides the same original public class_description and all method_description fields to both arms; no other prompt change.",
+  "eligible_rule": "dev tasks only; for every universally failing visible test taken from base-pool enumeration require at least two called API methods, at least one other case passes, and no infrastructure/liveness failure. Rank by number of universally failing cases then the prespecified task hash; first four. At the lexicographically earliest max-visible-score assignment, trace_target is the most frequent last-called API method on universally failing visible tests; tie goes to original API order. free_repair receives identical actual failure text, last-call/method evidence, and source and selects any one slot. Shared seed for paired arms. Both emit one method, 288 fresh-token cap; scope = prospective development pilot. No held case/reference in construction.",
+  "requests_sha256": "5b49cfe517550db5273cd476efe556dda4d10c950ec1380add81332aef5b33ad",
+  "rows": [
+    {
+      "task_id": "ClassEval_92",
+      "indices": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace_candidate": "search_user_by_username",
+      "cases": [
+        {
+          "case": "UserLoginDBTestInsertUser.test_insert_user_2",
+          "test_source": "def test_insert_user_2(self):\n    self.db.insert_user('user2', 'pass2')\n    user = self.db.search_user_by_username('user2')\n    self.assertIsNotNone(user)\n    self.assertEqual(user[0], 'user2')\n    self.assertEqual(user[1], 'pass2')",
+          "outcome": "fail",
+          "error": "AssertionError: ('user2', 'pass2') != 'user2'",
+          "called": [
+            "insert_user",
+            "search_user_by_username"
+          ],
+          "last_call": "search_user_by_username"
+        },
+        {
+          "case": "UserLoginDBTestSearchUserByUsername.test_search_user_by_username_4",
+          "test_source": "def test_search_user_by_username_4(self):\n    self.db.insert_user('user4', 'pass4')\n    user = self.db.search_user_by_username('user4')\n    self.assertIsNotNone(user)\n    self.assertEqual(user[0], 'user4')\n    self.assertEqual(user[1], 'pass4')",
+          "outcome": "fail",
+          "error": "AssertionError: ('user4', 'pass4') != 'user4'",
+          "called": [
+            "insert_user",
+            "search_user_by_username"
+          ],
+          "last_call": "search_user_by_username"
+        },
+        {
+          "case": "UserLoginDBTestDeleteUserByUsername.test_delete_user_by_username_5",
+          "test_source": "def test_delete_user_by_username_5(self):\n    self.db.insert_user('user5', 'pass5')\n    self.db.delete_user_by_username('user5')\n    user = self.db.search_user_by_username('user5')\n    self.assertIsNone(user)",
+          "outcome": "fail",
+          "error": "AssertionError: [] is not None",
+          "called": [
+            "insert_user",
+            "search_user_by_username",
+            "delete_user_by_username"
+          ],
+          "last_call": "search_user_by_username"
+        }
+      ]
+    },
+    {
+      "task_id": "ClassEval_21",
+      "indices": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace_candidate": "check_course_conflict",
+      "cases": [
+        {
+          "case": "ClassroomTestAddCourse.test_add_course_1",
+          "test_source": "def test_add_course_1(self):\n    classroom = Classroom(1)\n    course = {'name': 'math', 'start_time': '09:00', 'end_time': '10:00'}\n    classroom.add_course(course)\n    self.assertIn(course, classroom.courses)",
+          "outcome": "fail",
+          "error": "AssertionError: {'name': 'math', 'start_time': '09:00', 'end_time': '10:00'} not found in []",
+          "called": [
+            "add_course",
+            "check_course_conflict"
+          ],
+          "last_call": "check_course_conflict"
+        },
+        {
+          "case": "ClassroomTestAddCourse.test_add_course_2",
+          "test_source": "def test_add_course_2(self):\n    classroom = Classroom(1)\n    course = {'name': 'Chinese', 'start_time': '10:00', 'end_time': '11:00'}\n    classroom.add_course(course)\n    self.assertIn(course, classroom.courses)",
+          "outcome": "fail",
+          "error": "AssertionError: {'name': 'Chinese', 'start_time': '10:00', 'end_time': '11:00'} not found in []",
+          "called": [
+            "add_course",
+            "check_course_conflict"
+          ],
+          "last_call": "check_course_conflict"
+        },
+        {
+          "case": "ClassroomTestCheckCourseConflict.test_check_course_conflict_3",
+          "test_source": "def test_check_course_conflict_3(self):\n    classroom = Classroom(1)\n    existing_course = {'name': 'math', 'start_time': '09:00', 'end_time': '10:00'}\n    classroom.add_course(existing_course)\n    new_course = {'name': 'SE', 'start_time': '10:00', 'end_time': '11:30'}\n    result = classroom.check_course_conflict(new_course)\n    self.assertFalse(result)",
+          "outcome": "fail",
+          "error": "AssertionError: True is not false",
+          "called": [
+            "add_course",
+            "check_course_conflict"
+          ],
+          "last_call": "check_course_conflict"
+        }
+      ]
+    },
+    {
+      "task_id": "ClassEval_66",
+      "indices": [
+        0,
+        0
+      ],
+      "trace_candidate": "is_hex_char",
+      "cases": [
+        {
+          "case": "NumericEntityUnescaperTestReplace.test_replace_4",
+          "test_source": "def test_replace_4(self):\n    unescaper = NumericEntityUnescaper()\n    res = unescaper.replace('&#67;&#67;&#67;')\n    self.assertEqual(res, 'CCC')",
+          "outcome": "fail",
+          "error": "AssertionError: 'ggg' != 'CCC'\n- ggg\n+ CCC\n",
+          "called": [
+            "replace",
+            "is_hex_char"
+          ],
+          "last_call": "is_hex_char"
+        },
+        {
+          "case": "NumericEntityUnescaperTestReplace.test_replace_8",
+          "test_source": "def test_replace_8(self):\n    unescaper = NumericEntityUnescaper()\n    res = unescaper.replace('&#???;&#66;&#67;')\n    self.assertEqual(res, '&#???;BC')",
+          "outcome": "fail",
+          "error": "AssertionError: '&#;???;fg' != '&#???;BC'\n- &#;???;fg\n+ &#???;BC\n",
+          "called": [
+            "replace",
+            "is_hex_char"
+          ],
+          "last_call": "is_hex_char"
+        },
+        {
+          "case": "NumericEntityUnescaperTestReplace.test_replace_2",
+          "test_source": "def test_replace_2(self):\n    unescaper = NumericEntityUnescaper()\n    res = unescaper.replace('&#65;&#65;&#65;')\n    self.assertEqual(res, 'AAA')",
+          "outcome": "fail",
+          "error": "AssertionError: 'eee' != 'AAA'\n- eee\n+ AAA\n",
+          "called": [
+            "replace",
+            "is_hex_char"
+          ],
+          "last_call": "is_hex_char"
+        }
+      ]
+    },
+    {
+      "task_id": "ClassEval_36",
+      "indices": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace_candidate": "get_occupied_size",
+      "cases": [
+        {
+          "case": "EmailClientTestSendTo.test_send_to_3",
+          "test_source": "def test_send_to_3(self):\n    sender = EmailClient('sender@example.com', 100)\n    receiver = EmailClient('receiver@example.com', 50)\n    receiver.inbox = [{'sender': 'sender@example.com', 'receiver': 'receiver@example.com', 'content': 'Hello', 'size': 50, 'time': '2021-01-01 00:00:00', 'state': 'unread'}]\n    timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n    self.assertFalse(sender.send_to(receiver, 'Hello', 10))\n    self.assertEqual(receiver.inbox, [{'sender': 'sender@example.com', 'receiver': 'receiver@example.com', 'content': 'Hello', 'size': 50, 'time': '2021-01-01 00:00:00', 'state': 'unread'}])",
+          "outcome": "fail",
+          "error": "AssertionError: True is not false",
+          "called": [
+            "send_to",
+            "is_full_with_one_more_email",
+            "get_occupied_size"
+          ],
+          "last_call": "get_occupied_size"
+        },
+        {
+          "case": "EmailClientTestClearInbox.test_clear_inbox_2",
+          "test_source": "def test_clear_inbox_2(self):\n    sender = EmailClient('sender@example.com', 100)\n    receiver = EmailClient('', 50)\n    receiver.inbox = [{'size': 10}, {'size': 20}, {'size': 15}]\n    self.assertEqual(receiver.clear_inbox(30), None)\n    self.assertEqual(receiver.inbox, [{'size': 10}, {'size': 20}, {'size': 15}])",
+          "outcome": "fail",
+          "error": "AssertionError: Lists differ: [{'size': 15}] != [{'size': 10}, {'size': 20}, {'size': 15}]\n\nFirst differing element 0:\n{'size': 15}\n{'size': 10}\n\n",
+          "called": [
+            "get_occupied_size",
+            "clear_inbox"
+          ],
+          "last_call": "get_occupied_size"
+        }
+      ]
+    }
+  ]
+}

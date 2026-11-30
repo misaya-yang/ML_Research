@@ -1,0 +1,95 @@
+{
+  "answer_count": 100,
+  "questions": 64,
+  "source_gold_and_product_gold": {
+    "p": {
+      "correct_argmax": 2,
+      "denominator": 64,
+      "accuracy": 0.03125,
+      "mean_gold_probability": 0.027143892649309324,
+      "mean_nll": 8.408180900894175
+    },
+    "q": {
+      "correct_argmax": 1,
+      "denominator": 64,
+      "accuracy": 0.015625,
+      "mean_gold_probability": 0.02674268504005068,
+      "mean_nll": 8.48657608960876
+    },
+    "target": {
+      "correct_argmax": 3,
+      "denominator": 64,
+      "accuracy": 0.046875,
+      "mean_gold_probability": 0.0465816928952516,
+      "mean_nll": 14.276105153816571
+    }
+  },
+  "sampler_gold_diagnostics": {
+    "pair": {
+      "empirical_gold_frequency": 0.04583740234375,
+      "exhaustive_gold_frequency": 0.0465816928952516,
+      "conditional_exact_mc_se": 0.00033473108203197367,
+      "z": -2.2235477714929024,
+      "sampled_gold_count": 3004
+    },
+    "marked_cftp": {
+      "empirical_gold_frequency": 0.0467376708984375,
+      "exhaustive_gold_frequency": 0.0465816928952516,
+      "conditional_exact_mc_se": 0.00033473108203197367,
+      "z": 0.4659800405717864,
+      "sampled_gold_count": 3063
+    },
+    "generic_ers": {
+      "empirical_gold_frequency": 0.046783447265625,
+      "exhaustive_gold_frequency": 0.0465816928952516,
+      "conditional_exact_mc_se": 0.00033473108203197367,
+      "z": 0.6027356920327028,
+      "sampled_gold_count": 3066
+    },
+    "adaptive_block": {
+      "empirical_gold_frequency": 0.0469207763671875,
+      "exhaustive_gold_frequency": 0.0465816928952516,
+      "conditional_exact_mc_se": 0.00033473108203197367,
+      "z": 1.013002646415452,
+      "sampled_gold_count": 3075
+    }
+  },
+  "overlap_range": [
+    0.011279191054183383,
+    0.7661884870191557
+  ],
+  "sampler_performance_leave_one_out": {
+    "pair": {
+      "leave_one_question_out_ratio_range": [
+        1.1162925051781218,
+        1.14365688898086
+      ]
+    },
+    "marked_cftp": {
+      "leave_one_question_out_ratio_range": [
+        0.6237975569346322,
+        0.6327538490474783
+      ]
+    },
+    "generic_ers": {
+      "leave_one_question_out_ratio_range": [
+        0.32555363903981777,
+        0.3345521233361063
+      ]
+    }
+  },
+  "trace_archive": {
+    "path": "sampler_traces.tar.gz",
+    "sha256": "0e89720be92d0c086c9fe64522dc3045cede77bfef155dede596c7f4bb3d0127",
+    "outputs_per_method": 65536,
+    "fields": [
+      "label",
+      "p_calls",
+      "q_calls",
+      "attempts",
+      "blocks"
+    ]
+  },
+  "summarizer_sha256": "e4ec8e727d10250c3bb6282b85e34a6b42efaa1465ec22527d9537897a62f763",
+  "law_targets_sha256": "cfc08b8c6bf953e6beb1f8d8ee123846a1a23a30f47ecce3af01cd5b74d9796d"
+}

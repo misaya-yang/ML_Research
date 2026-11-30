@@ -1,0 +1,131 @@
+{
+  "panels": {
+    "bridge": {
+      "documents": 64,
+      "mean_routed_upper": 3478.21070303125,
+      "comparisons": {
+        "balanced": {
+          "mean_lower": 3807.6953225,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.0865312456912708,
+          "individual_certificates": 3
+        },
+        "marked": {
+          "mean_lower": 5547.63574259375,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.37302828368377294,
+          "individual_certificates": 29
+        },
+        "growing_joint": {
+          "mean_lower": 4611.505239421875,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.2457537132783788,
+          "individual_certificates": 18
+        },
+        "growing_generic": {
+          "mean_lower": 8242.4936555,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.5780147551936141,
+          "individual_certificates": 64
+        }
+      }
+    },
+    "unseen_validation": {
+      "documents": 56,
+      "mean_routed_upper": 4293.820150910714,
+      "comparisons": {
+        "balanced": {
+          "mean_lower": 3712.5038824464286,
+          "positive_aggregate_certificate": false,
+          "savings_at_least": -0.156583342905817,
+          "individual_certificates": 0
+        },
+        "marked": {
+          "mean_lower": 5851.761139535714,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.2662345491341448,
+          "individual_certificates": 24
+        },
+        "growing_joint": {
+          "mean_lower": 3994.5539735178572,
+          "positive_aggregate_certificate": false,
+          "savings_at_least": -0.07491854644520024,
+          "individual_certificates": 17
+        },
+        "growing_generic": {
+          "mean_lower": 9105.802181125,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.5284522916815415,
+          "individual_certificates": 56
+        }
+      }
+    },
+    "unseen_train256": {
+      "documents": 256,
+      "mean_routed_upper": 2467.3116949257815,
+      "comparisons": {
+        "balanced": {
+          "mean_lower": 2106.930983125,
+          "positive_aggregate_certificate": false,
+          "savings_at_least": -0.1710453330874011,
+          "individual_certificates": 6
+        },
+        "marked": {
+          "mean_lower": 3186.041613203125,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.2255871095025529,
+          "individual_certificates": 141
+        },
+        "growing_joint": {
+          "mean_lower": 2810.5316357304687,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.12211922343848058,
+          "individual_certificates": 100
+        },
+        "growing_generic": {
+          "mean_lower": 5577.373848882812,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.5576212458090826,
+          "individual_certificates": 256
+        }
+      }
+    },
+    "pooled_unseen": {
+      "documents": 312,
+      "mean_routed_upper": 2795.146546,
+      "comparisons": {
+        "balanced": {
+          "mean_lower": 2395.1107342852565,
+          "positive_aggregate_certificate": false,
+          "savings_at_least": -0.16702184412117438,
+          "individual_certificates": 6
+        },
+        "marked": {
+          "mean_lower": 3664.5040922884614,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.23723743360470717,
+          "individual_certificates": 165
+        },
+        "growing_joint": {
+          "mean_lower": 3023.0484655897435,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.07538811308646487,
+          "individual_certificates": 117
+        },
+        "growing_generic": {
+          "mean_lower": 6210.681498259615,
+          "positive_aggregate_certificate": true,
+          "savings_at_least": 0.5499452762497532,
+          "individual_certificates": 312
+        }
+      }
+    }
+  },
+  "scale": 1073741824,
+  "survival_grid": 72057594037927936,
+  "microqueries_per_query": 1000000,
+  "scope": "Post-result comparison to the recorded implementations. A nonpositive savings lower bound is inconclusive.",
+  "source_sha256": "5e4c3d76e5c1b1f0cf207d0fe1c54d076070d92259784ac9d16b0d60d5bad89f",
+  "wall_seconds": 19.50112475012429,
+  "cpu_seconds": 2.344307
+}

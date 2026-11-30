@@ -1,0 +1,23 @@
+{
+  "protocol_sha256": "bfff2fd98a323a3480ad29b35e77b741e600b87173f5e93b51c8f5f8877df3e2",
+  "documents_sha256": "6042264cf2354ffa243c3167f4b617b08fc44b93f68b9f5acfbaa865c98b4c10",
+  "source_manifest_sha256": "b528cda75a0b3cbec7b4ef62827e36f59a46255a20c512d3f3f33fb6f5335a76",
+  "selection_script_sha256": "67c547ebedae7685aa17684c0e822163e2a736ac557c9a9e7b073b785229a7a5",
+  "eligible_article_counts_before_any_exclusions": {
+    "test": 60,
+    "validation": 60,
+    "train": 600
+  },
+  "eligible_train_after_disjointness": 600,
+  "panel_counts": {
+    "bridge": 64,
+    "unseen_validation": 56,
+    "unseen_train256": 256
+  },
+  "utf8_retreat_counts": {
+    "bridge": 1,
+    "unseen_validation": 1,
+    "unseen_train256": 2
+  },
+  "locked_utc": "2026-11-27T09:26:42.035474+00:00"
+}

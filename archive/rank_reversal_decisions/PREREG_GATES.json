@@ -1,0 +1,89 @@
+{
+  "study": "rank_reversal_decisions",
+  "scope": "A decision tool and a new, genuinely later LiveBench wave. Prior G1 KILL stands. No prior target scores, no re-split of previous items, no selection by actual new grades. Fixed alert budget K=17 for every rule.",
+  "budget": {
+    "max_elapsed_hours": 3,
+    "max_cumulative_job_wall_seconds": 3600,
+    "max_per_job_seconds": 900,
+    "max_rss_gib": 8,
+    "max_new_storage_gib": 4,
+    "max_threads": 4,
+    "max_execution_attempts_per_job": 3,
+    "gpu_hours": 0,
+    "paid_services": false
+  },
+  "capacity": {
+    "source": "Only numeraire A.npz/B.npz, previously frozen names, exact weights, original 17 nominations, original H sizes (metadata). No file in the old evaluation or audit directories. Fix the witnesses for every condition.",
+    "worlds": [
+      "validation_only",
+      "pooled_discovery"
+    ],
+    "definitions": "In each task, assume the population is exactly uniform on its stored B rows (primary) or the union of A and B (sensitivity). Resample whole rows independently inside each task with replacement for a future bank. Different systems on the same question are never resampled independently. These are two specified model worlds; neither implies a universal limit or a bound for unobserved real-world distributions.",
+    "target_scales": [
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "size_rounding": "ceil(original target size * scale) by task",
+    "ranking_draws": 4096,
+    "confirmation_draws": 8192,
+    "batch": 128,
+    "seed": 783211,
+    "alpha_family": 0.05,
+    "confidence": "On independent confirmation draws, for each direction in every world and sample size take two-sided exact binomial Clopper-Pearson with a family Bonferroni correction over all directions and conditions. Optimize each endpoint of these bands over model pairs (at most one direction per pair) and report a simultaneous interval on the model-world optimal expected precision at K. Also evaluate the pre-ranked probability list and each old baseline on independent confirmation replications. The top-K functional is optimal in expected hits by linearity, regardless of dependence among pairs. No tuning a method or gate on this result.",
+    "planning_action": "Compare the original fixed 17 and highest feasible model-world expected hit rate. Report each predeclared size including nonmonotonic behavior. Changes to future-bank size do not buy discovery data."
+  },
+  "wave": {
+    "publisher": "LiveBench authors, objective archived scoring in [0,1], complete matched native model IDs",
+    "historical_revision": "5896e3b11081702c7f93f4733605fa4f5a072a11",
+    "historical_lfs": "8f490d557d86b5dab0da9db1169142f69ebe69907fbaba361b4f00e4fe4f171d",
+    "future_revision": "9704e5da7bfbefe75ac1482a13de827127295993",
+    "future_lfs": "35ad896970151776145c96b31c5ddb3a2749ea9a1d91e6b7f1a4c4c04735182a",
+    "first_release": "2024-11-25",
+    "tasks": [
+      "instruction_following/paraphrase",
+      "language/connections"
+    ],
+    "max_historical_timestamp": "2024-10-22T03:09:21Z",
+    "selection": "Use every available original question from this single subsequent wave in both named tasks. Only these two have complete first-party source text on the same release date. Exclude all old native IDs, duplicated original content, matching older source IDs/puzzles or Guardian articles, and old MMLU-Pro/BBH exact or embedded source stems. Ignore generic boilerplate; compare substantive article body and puzzle word sets; record all exclusions. All historically identical model IDs with full available training and target metadata. For repeated rows prefer the unique maximum timestamp. No score-based model filtering. Invalid or out-of-range rows cause common question removal; >5% within task-role, or real target <40 per task, blocks the wave. Original history A and B for the two tasks are fixed, unchanged. Verify all training judgments strictly predate all target judgments.",
+    "minimal_geometry": {
+      "tasks": 2,
+      "minimum_models": 12,
+      "minimum_history_per_task_per_panel": 8,
+      "minimum_target_per_task": 40
+    },
+    "K": 17,
+    "primary": "paired_predictive",
+    "estimator": "Compute task-by-model interactions separately on A and B by double-centering the task/model means (each task and each model equal). Let S=max(0,mean(interaction_A*interaction_B)), E=mean((interaction_A-interaction_B)^2 * nA_t*nB_t/(nA_t+nB_t)^2). Use one reliability rho=S/(S+E), or zero if denominator zero. For each simulation draw, sample independent Dirichlet(1,...,1) weights for pooled rows within each source task using normalized exponential draws. For target task t, draw its metadata-sized future question rows from rho times its own Bayesian-bootstrap empirical law plus (1-rho) times the equal-source-task mixture of these same laws. Resample complete system rows; assess uniform and frozen-weight gaps jointly. Favor direction if sU<-1e-12 and sW>1e-12 for simulated rows. Freeze candidate probabilities and rank top 17 using at most one direction per unordered pair, lexical order then +1 on exact ties. No parametric independence of the two signs.",
+    "endpoints": "Reuse the exact original A-only optimum under 0.5/T <= w_t <= 1.5/T, uniform reference and reflected endpoint; exact rational tie treatment. All named model pairs and both directions count. H truth uses Fraction.from_float on original IEEE scores, not the replica tolerance.",
+    "baselines": [
+      "heldout_increment",
+      "pooled_margin",
+      "pooled_standardized",
+      "validation_margin",
+      "validation_standardized",
+      "discovery_margin",
+      "consensus_margin",
+      "joint_empirical",
+      "joint_bayes_unshrunk"
+    ],
+    "new_controls": "joint_empirical resamples from the unshrunk point-estimate pooled empirical law; joint_bayes_unshrunk uses the same Dirichlet resampling as primary and rho=1. All controls receive the same A/B records, frozen endpoints and K. At most one direction per model pair per list.",
+    "primary_draws": 16384,
+    "seed": 261129,
+    "batch": 128,
+    "bootstrap_n": 512,
+    "bootstrap_seed": 780223,
+    "precision_min": 0.5,
+    "recall_min": 0.2,
+    "min_true_pairs": 10,
+    "min_true_hits": 5,
+    "min_models_in_hits": 4,
+    "extra_hits_min": 2,
+    "lower_precision_min": 0.25,
+    "lower_advantage_min": 0,
+    "gate": "Absolute utility and at least 2 more true calls than every fixed control needed for the guarded efficacy claim. Resample common target items 512 times within tasks; 2.5% precision lower >=.25 and 2.5% lower of precision minus the replicate best control >=0. Census measures apply to this two-task wave only; report all misses and support ceilings. Original 15-task result stays closed.",
+    "certification": "Adjudication mode, distinct from zero-look prediction. After forecast and order are frozen, inspect target rows by round-robin tasks, each task sorted SHA256('rank-cert-v1|'+task+'|'+native_id). For each of the 17 fixed calls, at every prefix determine exact all-completion status of the signed inequalities over remaining bounded per-item differences. Record first decisive prefix, per-pair direction, proof/witness, full-target agreement, shared-row cost until all 17 resolved, counts at 0/25/50/75/90/100 percent. The paired comparison oracle reads target labels and is never counted as predictive success. Report real savings or lack thereof versus reading the full bank."
+  },
+  "integrity": "All new cases must be sealed and named before target scores reach analysis. One independently audited, label-blind method, one natural public release with authenticated full prompts. The uncovered April questions and LiveBench2 cannot be used to rescue a result."
+}

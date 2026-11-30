@@ -1,0 +1,51 @@
+{
+  "name": "attention_control",
+  "checkpoint": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/ancestry-budget-20261125/models/qwen3-1.7b-4bit",
+  "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "weight_sha256": {
+    "model.safetensors": "0e86d9677e519323849eac1bc272caae88567a481ff188c431f70be543d9995f"
+  },
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "hardware": {
+    "resource_limit": 499000,
+    "max_buffer_length": 22613000192,
+    "architecture": "applegpu_g16s",
+    "memory_size": 38654705664,
+    "max_recommended_working_set_size": 30150672384,
+    "device_name": "Apple M4 Max"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.2"
+  },
+  "created_utc": "2026-11-27T08:00:44.981461+00:00",
+  "batch": "equal-length, unpadded, max 4 items; no reused prefix or KV cache",
+  "candidate_labels": [
+    "red",
+    "blue",
+    "green",
+    "black",
+    "white",
+    "pink",
+    "gold",
+    "brown"
+  ],
+  "code_sha256": {
+    "run.py": "d1ef7b09c259cb63a7d233a9410af17925031ad201dee4b105f939aed2e2a4ae",
+    "gates.py": "183903458efa23877cadd0e88e425d6baee328f80a8646cbbd1913a8312fbde0",
+    "pairs.py": "58fbe9a43dd5d89c8c6aacaebe120b1c89dfb40eb7f5b646fe0f8e67d9c38b12"
+  },
+  "test_seed": 960227,
+  "records": 64,
+  "filler": 64,
+  "n": 64,
+  "lambda": null,
+  "readout": "Unmodified next-token logits, main accuracy among eight colors; unrestricted accuracy and gold margin secondary.",
+  "primary": "Accuracy(pre split) - accuracy(post split), paired by generated document.",
+  "target_gates": "Advance only with initial gap >= .05 and aligned recovery >= 50%, including a gain on the damaged arm. Gap < .02 stops. An effect reproduced by uniform matching does not identify word alignment.",
+  "control_role": "Attention control tests competing tokenization and positional mechanisms, independent of the hybrid checkpoint.",
+  "development_wall_seconds": 19.173754000104964
+}

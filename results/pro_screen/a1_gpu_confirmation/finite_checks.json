@@ -1,0 +1,12 @@
+{
+  "finite_input_pairs": 4,
+  "policies": [
+    "routed",
+    "calibrated"
+  ],
+  "integer_budgets_checked": [
+    0,
+    31
+  ],
+  "verified": "Exact per-side expected queries and the joint law P(T<=B,label=i)=P(T<=B)*target_i; floating deadline formula matched within 1e-12."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "boxoban-hard-000-899",
+    "solved": true,
+    "ms": 3.041,
+    "work": 64,
+    "witness": "LUUUDRRRUULDDLLURDRUDLLDDRULUURRDL"
+  },
+  {
+    "id": "boxoban-hard-000-67",
+    "solved": true,
+    "ms": 3.758,
+    "work": 40,
+    "witness": "DDLLLDLLULLDDDDRRRRUURUULLDLLRRURRDLURRRDL"
+  },
+  {
+    "id": "boxoban-hard-000-56",
+    "solved": true,
+    "ms": 16.196,
+    "work": 185,
+    "witness": "ULLLLULUUURRRDRRULLLLDLDDDRRRRUUULULLULDRRRDRRULLDRDDDRRULUUDLDRDLLDLLUULUURUULDDDDRDDRRURUUUULLRDRDDDLDLLUULUURUDLDDRDDLUU"
+  },
+  {
+    "id": "boxoban-hard-000-157",
+    "solved": true,
+    "ms": 6.534,
+    "work": 93,
+    "witness": "UULLLLLDDDDUUUURRRRRDDDDLLRRUUUULLLLDLDDDRDDLDRUUULUUUURRRRRDDDDLLLRRRUUUULLLLDLDDDDUUUUURRRRRDDDDLLLLDLDURURRRRUUUULLLLDLDDDDURRRDDL"
+  },
+  {
+    "id": "boxoban-hard-000-893",
+    "solved": true,
+    "ms": 2.822,
+    "work": 65,
+    "witness": "DRRRULURDDLLLUURLDDRRURRRURRDLLLLURDLDLLLUURRRDDLUDLLUURR"
+  },
+  {
+    "id": "boxoban-hard-000-917",
+    "solved": true,
+    "ms": 2.901,
+    "work": 39,
+    "witness": "LDLULLLUUURRDLULDURRRRDLLULLDDUURRDRDUULLLDDDUUURRDLULDRRRDDLLLDURRRUULLLDURRRDDLLDLDURURRUULLLDDRDDLDURUULDD"
+  },
+  {
+    "id": "boxoban-hard-000-488",
+    "solved": true,
+    "ms": 1.5,
+    "work": 15,
+    "witness": "LULLDLLLUUURURRRRDLLULLDLDDDRRRURRURULULLDLURRRDLLRRDDLLDLLLLUDRRRRURRDLLL"
+  },
+  {
+    "id": "boxoban-hard-000-164",
+    "solved": true,
+    "ms": 22.37,
+    "work": 334,
+    "witness": "DDDRDDLLLLUURRRLLLDDLLUURRRLDDRRRRUUUUDDDDLLLLUULDRDRRRUUUDDDLLLUURRLLDDRRRURUULDDULLLDLLDRUURRRRDRDLUUURUULUURDLDD"
+  }
+]

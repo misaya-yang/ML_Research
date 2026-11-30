@@ -1,0 +1,22 @@
+{
+  "PROTOCOL.md": "ace471a760045b51b7db611b0dbfce0766903109f266d582dc8db4565a55c926",
+  "RESULTS.md": "816862b39ac7461817a31a3fa8d1f9248efd7f10c01fdf7d7372ef4ef8e30ab5",
+  "audit_regression.py": "fbd6929c06bfe93423ddfeabf21a961c0016828e5483b298536b95cda59e073c",
+  "boxoban_interface8.json": "bc6783bea72698c7e7ec650e68addda1b3e2a20d120652d80423e3a9bce6bd6e",
+  "colour_control.py": "035f3e67e10edfdbc3d236300385954d376f603ce602a51644232cafc6dda5c8",
+  "ordering_controls.py": "ade5fb5a773a2feb2e74dabefd525af0908da5cb7f74d56343d2ed827aa8f2dd",
+  "receipts/boxoban_classical8.json": "d7b2414b306de39f72fa3526dcc86052e005fc6c5aae9d70aef733442aa2a571",
+  "receipts/colour50.json": "eefef9402802a826b959b7215f10493d887e173d51b2d0b152c16de1f0c7e0a8",
+  "receipts/colour50_repeats.json": "9d1cbffa7056c6caf9e7559e03ac3ad41534f8be9cb4fe801a9ee6f40d5f34ef",
+  "receipts/conclave_single.json": "a72c76a4431148e94c6dba184624de55ce74231dd905846e0198cf3b48d9e0bc",
+  "receipts/exact50.json": "05d844ebfb20990e5737d349201038d509cd9a9adcbf8b17d4cbcb0a4575978e",
+  "receipts/from_scratch_2s.json": "17d3764e422535be378c56ff6a450368d57c53dcaa12f59fb1ffc393fe7fad10",
+  "receipts/matched250.json": "94a85b2b855a5e652c4d9a490db1733608d7dbbbfbe4c0f6ba935ec3849d2d5f",
+  "receipts/matched50.json": "8011e08bc50cf1df0193eb6c3577b19b44faa3f984d936610fd9447ba0faf671",
+  "receipts/ordering_controls.json": "e4aebfb6812e1f0fb812731e7b29c5d2f35cba8b8de5a511d6d3fdd36448f612",
+  "receipts/regression_census.json": "620ec38d8c1479f4f2d5f72fe9296bb9cdec8c15c1ce8c23125f4d91a2083f77",
+  "receipts/start_compatible_census.json": "75199d110679d5e95d30763dba3522cfb36112072006bd7b551f836747404d88",
+  "receipts/strict_colour50.json": "557b6b6733a15a29e2bdc72c006ba5c345ff14892f9561e51c75034af113b17b",
+  "receipts/targeted50.json": "c850b47527351db86702a89649c76c8d3a2c7498e5f43c0d37dbda8e45251b3f",
+  "repair_replay.py": "8622970b24061f08b55a60b6a49d5f4d0dda26241140e7916ab6c64109870ca6"
+}

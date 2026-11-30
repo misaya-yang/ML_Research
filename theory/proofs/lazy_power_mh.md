@@ -1,6 +1,6 @@
 # Exact early rejection for power-sampling MH and its read-probability lower bound
 
-Drafted by Claude on 2026-11-23. Status: proof written here; exact rational check passes ([check_lazy_mh.py](../../experiments/first_passage/check_lazy_mh.py)); the user re-derived the core theorem independently; human line-by-line check of the full note pending. This is the score-cap instance of the general read rule in [certified_thinning](certified_thinning.md).
+Drafted by Claude on 2026-11-23. Status: proof written here; exact rational check passes ([check_lazy_mh.py](../../archive/first_passage/check_lazy_mh.py)); the user re-derived the core theorem independently; human line-by-line check of the full note pending. This is the score-cap instance of the general read rule in [certified_thinning](certified_thinning.md).
 
 **Scope in one paragraph.**
 - *Exactness.* Under the same proposal and random numbers, early rejection preserves every accept/reject decision and every chain state.
@@ -39,7 +39,7 @@ After $j$ paid decode forwards the proposal already has $n'\ge c+j+1$ tokens, so
 $$
 B_j=\exp(S_j-\Phi)\,\frac{n}{c+j+1}
 $$
-is non-increasing in $j$ and equals the exact ratio when the proposal stops. Proposition 1 and the cost formula carry over with $B_j$ in place of $\exp(S_j-\Phi)$. Theorem 2 carries over when the fresh token $\star$ also terminates the response, so that the altered world attains $n'=c+j+1$. This variant is the one used in the MBPP Instruct pilot ([powermh_mbpp_pilot.py](../../experiments/first_passage/powermh_mbpp_pilot.py)). Omitting the $n/n'$ factor changes the policy, as the truncation-bias analysis of Parallel Power Tempering shows.
+is non-increasing in $j$ and equals the exact ratio when the proposal stops. Proposition 1 and the cost formula carry over with $B_j$ in place of $\exp(S_j-\Phi)$. Theorem 2 carries over when the fresh token $\star$ also terminates the response, so that the altered world attains $n'=c+j+1$. This variant is the one used in the MBPP Instruct pilot ([powermh_mbpp_pilot.py](../../archive/first_passage/powermh_mbpp_pilot.py)). Omitting the $n/n'$ factor changes the policy, as the truncation-bias analysis of Parallel Power Tempering shows.
 
 The expected number of paid forward passes for one proposal with tape $x'$ is
 $$

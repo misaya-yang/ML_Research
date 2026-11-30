@@ -1,6 +1,6 @@
 # Tail-profile frontier for the target-center channel
 
-Status: derivation by Claude, 2026-11-22. It extends [Pro's moment frontier](pro_moment_frontier_original.md) from the power-moment class to general tail profiles and from the half-variance gate to a general ESS gate. Only the steps that differ from Pro's proof are written out; every other step is used verbatim. Needs an independent line-by-line audit before entering the manuscript. Numerical checks: X1 and X3 in [the experiment plan](../../experiments/EXPERIMENT_PLAN_zh.md).
+Status: derivation by Claude, 2026-11-22. It extends [Pro's moment frontier](pro_moment_frontier_original.md) from the power-moment class to general tail profiles and from the half-variance gate to a general ESS gate. Only the steps that differ from Pro's proof are written out; every other step is used verbatim. Needs an independent line-by-line audit before entering the manuscript. Numerical checks: X1 and X3 in [the experiment plan](../../archive/plans/EXPERIMENT_PLAN_zh.md).
 
 ## Setting
 

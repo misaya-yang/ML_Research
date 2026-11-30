@@ -1,0 +1,68 @@
+[
+  {
+    "p0": "1",
+    "q0": "1",
+    "exact_routed": "2",
+    "exact_marked": "4",
+    "routed_upper_micro": 2000001,
+    "balanced_lower_micro": 1999999,
+    "marked_lower_micro": 3999999,
+    "growing_joint_lower_micro": 2000000,
+    "growing_generic_lower_micro": 2000000
+  },
+  {
+    "p0": "3/4",
+    "q0": "1/4",
+    "exact_routed": "16/3",
+    "exact_marked": "40/3",
+    "routed_upper_micro": 6141026,
+    "balanced_lower_micro": 3999999,
+    "marked_lower_micro": 9999999,
+    "growing_joint_lower_micro": 6453124,
+    "growing_generic_lower_micro": 7714285
+  },
+  {
+    "p0": "1",
+    "q0": "1/4",
+    "exact_routed": "8",
+    "exact_marked": "79/4",
+    "routed_upper_micro": 8000001,
+    "balanced_lower_micro": 7999999,
+    "marked_lower_micro": 15410400,
+    "growing_joint_lower_micro": 10879882,
+    "growing_generic_lower_micro": 13071428
+  },
+  {
+    "p0": "1/8",
+    "q0": "7/8",
+    "exact_routed": "64/7",
+    "exact_marked": "160/7",
+    "routed_upper_micro": 9495928,
+    "balanced_lower_micro": 7999999,
+    "marked_lower_micro": 17142856,
+    "growing_joint_lower_micro": 10250999,
+    "growing_generic_lower_micro": 14569444
+  },
+  {
+    "p0": "3/8",
+    "q0": "5/8",
+    "exact_routed": "64/15",
+    "exact_marked": "32/3",
+    "routed_upper_micro": 5452892,
+    "balanced_lower_micro": 2666666,
+    "marked_lower_micro": 7999999,
+    "growing_joint_lower_micro": 5324462,
+    "growing_generic_lower_micro": 5718749
+  },
+  {
+    "p0": "255/256",
+    "q0": "127/128",
+    "exact_routed": "32768/16193",
+    "exact_marked": "263671/64772",
+    "routed_upper_micro": 2024312,
+    "balanced_lower_micro": 2015685,
+    "marked_lower_micro": 4070203,
+    "growing_joint_lower_micro": 2046643,
+    "growing_generic_lower_micro": 2046643
+  }
+]

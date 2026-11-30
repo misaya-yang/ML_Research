@@ -1,0 +1,15 @@
+{
+  "source": "https://raw.githubusercontent.com/aviaefrat/cryptonite/5b1fa5ef584ad621aab15494842913752c7cb70e/data/cryptonite-official-split.zip",
+  "source_sha256": "2b45f4c551b37e0de6e2266df1aa0cb64278db2f27584d893feb6e7ea02671a4",
+  "split": "validation",
+  "sampling_seed": "icml2027-cryptic-interface-20261126-v1",
+  "sampling": "four explicit supported cue strings and four without, ranked by SHA256(seed+id); nonquick, singleword enumeration 3..12",
+  "exposes": [
+    "id",
+    "clue",
+    "enumeration",
+    "orientation"
+  ],
+  "records": 8,
+  "output_sha256": "e8d37de54f355f0384ab4c51af45cc998d5693e03718dca63a1a91b2f8c72b20"
+}

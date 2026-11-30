@@ -1,0 +1,26 @@
+{
+  "dataset": "HuggingFaceH4/MATH-500",
+  "dataset_revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "dataset_file": "test.jsonl",
+  "dataset_sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "row_filter": "Full match on the original answer string, ASCII regex (?:0|[1-9][0-9]?).",
+  "selection": "First 64 eligible rows in ascending SHA-256(UTF-8 unique_id) order. No difficulty, performance or subject filtering.",
+  "n": 64,
+  "prompt": "Solve the following problem. Respond with exactly two decimal digits. Use a leading zero when needed. Give only the answer.\n\n{problem}",
+  "template": "Each checkpoint's own stored chat template, one user message, add_generation_prompt=true, enable_thinking=false.",
+  "canonical_answers": "ASCII 00 through 99. The answer terminates after exactly two native digit-token draws.",
+  "temperature": 1,
+  "softmax": "Separately normalize the ten legal digit logits at each position at T=1 using float64; multiply first digit probability by next digit probability conditional on that prefix.",
+  "models": {
+    "p": {"cache": "qmath-4bit", "repo": "mlx-community/Qwen2.5-Math-1.5B-Instruct-4bit", "revision": "ab004e134e47042c3db99d1721371626b520ac73", "weight_sha256": "f1bb1f8de261af170ae9ca875bc4e3df74dc25a639fade0aa61a28bee7525c97", "tokenizer_sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf"},
+    "q": {"cache": "qwen3-1.7b-4bit", "repo": "mlx-community/Qwen3-1.7B-4bit", "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e", "weight_sha256": "0e86d9677e519323849eac1bc272caae88567a481ff188c431f70be543d9995f", "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"}
+  },
+  "samplers": ["pair", "marked_cftp", "generic_ers", "adaptive_block"],
+  "sampler_interface": "Only fresh IID complete-answer labels from either source. Exhaustive laws are reserved for the categorical oracle and evaluator.",
+  "draws_per_method_per_problem": 1024,
+  "sampler_seed": 20261127,
+  "primary_metric": "Mean number of total source-answer draws per completed product-law sample; equally weighted questions.",
+  "primary_comparisons": "adaptive_block versus each other method, with paired question bootstrap 95% intervals.",
+  "secondary": ["Output-law diagnostics against exhaustive target", "exact gold probability", "argmax gold accuracy"],
+  "fit": "None"
+}

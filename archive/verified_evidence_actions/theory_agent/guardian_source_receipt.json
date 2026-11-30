@@ -1,0 +1,21 @@
+{
+  "revision": "b46914556a6aae859752b2c66818e131dd4956f0",
+  "base_url": "https://raw.githubusercontent.com/espressoVi/LMCrossword/b46914556a6aae859752b2c66818e131dd4956f0/",
+  "source_paths": {
+    "init_cot.json": "Data/Raw Outputs/Section 5.1/gpt_4t_(Init_CoT_1_shot_3_SC).json",
+    "init_cot_prompts.json": "Data/Prompts/Section 5.1/SOTA_CoT_1_SC_3_results_disjoint_init.json",
+    "init_processed.json": "Data/Raw Outputs/Section 5.1/gpt_4t_(Init_CoT_1_shot_3_SC)PROCESSED.json",
+    "init_query.json": "Data/Datasets/Init-Clues/init_query.json"
+  },
+  "input_sha256": {
+    "init_cot.json": "7e629f0cfc4de307175b1178732fee351a296b50cde4b91d39aceac13dae6ccb",
+    "init_cot_prompts.json": "61209fcef49a19b635aa13e8a6ffc16dc5c66c3f6e7fe087a37a98fbd8d8681e",
+    "init_processed.json": "560c51fd369272862d23af28e81ae17a1694ee7dcc2d6038d8d8bd65f8940363",
+    "init_query.json": "c8da2067a10cb746a5ebf4af67a957ee7a623b9e66053f045805e673d9b7aab0"
+  },
+  "questions": 2000,
+  "traces": 6000,
+  "test_family": "Guardian word-initially disjoint test subset, NAACL 2025 section 5.1",
+  "replay_split": "SHA256(guardian-init-2000-20261126-v1:+ string id), first 1000 development, second 1000 evaluation. The benchmark itself calls all rows test.",
+  "blind_sha256": "cb3917b926d9bd2bb46007b5061b973bc465514862fb7966440a37b4c8bfb874"
+}

@@ -1,0 +1,7504 @@
+{
+  "timeout_ms": 250.0,
+  "arms": [
+    "repair",
+    "edit1",
+    "root_astar",
+    "prefix_astar",
+    "suffix_shuffled"
+  ],
+  "archive_rows": 160,
+  "data": [
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 484,
+      "outputTokens": 1497,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 23189,
+      "tape_length": 9,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.187,
+          "work": 45,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.641,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.228,
+          "work": 183,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.417,
+          "work": 237,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.394,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 6,
+      "inputTokens": 498,
+      "outputTokens": 2198,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 34712,
+      "tape_length": 15,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.158,
+          "work": 2,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 2
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.601,
+          "work": 483,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.401,
+          "work": 69,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.185,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.584,
+          "work": 459,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 488,
+      "outputTokens": 1142,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 20982,
+      "tape_length": 24,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.072,
+          "work": 34,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.427,
+          "work": 381,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.263,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.348,
+          "work": 357,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.232,
+          "work": 29,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 11
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": true,
+      "stepsExecuted": 57,
+      "inputTokens": 490,
+      "outputTokens": 26803,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 330608,
+      "tape_length": 57,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 8,
+      "inputTokens": 512,
+      "outputTokens": 1421,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 19130,
+      "tape_length": 12,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.437,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.211,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.578,
+          "work": 1203,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.143,
+          "work": 1199,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.299,
+          "work": 253,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 501,
+      "outputTokens": 1273,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 22467,
+      "tape_length": 45,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.031,
+          "work": 23,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.257,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.03,
+          "work": 1241,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.012,
+          "work": 1271,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.244,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 11,
+      "inputTokens": 539,
+      "outputTokens": 837,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 12363,
+      "tape_length": 47,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 7.239,
+          "work": 6448,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.259,
+          "work": 181,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.038,
+          "work": 4,
+          "witness": "LLUUUURRDDLUDRRRULDLLLDDRUDRRU",
+          "detail": {
+            "new_pushes": 4
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 6.139,
+          "work": 5960,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.744,
+          "work": 6,
+          "witness": "LLUUUUURRDLLDDRUDLDDRRRRUULUDLDDLLURDRRU",
+          "detail": {
+            "new_pushes": 6
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 525,
+      "outputTokens": 1664,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 31078,
+      "tape_length": 12,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.145,
+          "work": 107,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.81,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.054,
+          "work": 27,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.124,
+          "work": 107,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.802,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 488,
+      "outputTokens": 922,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 19344,
+      "tape_length": 14,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.023,
+          "work": 13,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.248,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.07,
+          "work": 79,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.251,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.099,
+          "work": 90,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 2,
+      "inputTokens": 520,
+      "outputTokens": 1238,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 22610,
+      "tape_length": 65,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 20.989,
+          "work": 5545,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.826,
+          "work": 5603,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.678,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.05,
+          "work": 14,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 5.468,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 17,
+      "inputTokens": 454,
+      "outputTokens": 36645,
+      "reasoningTokens": 35656,
+      "inferenceTimeMs": 303721,
+      "tape_length": 17,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.368,
+          "work": 10,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 5
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.72,
+          "work": 600,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.347,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.241,
+          "work": 167,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.706,
+          "work": 600,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": true,
+      "stepsExecuted": 18,
+      "inputTokens": 460,
+      "outputTokens": 12245,
+      "reasoningTokens": 11546,
+      "inferenceTimeMs": 103149,
+      "tape_length": 18,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 17,
+      "inputTokens": 450,
+      "outputTokens": 32800,
+      "reasoningTokens": 31637,
+      "inferenceTimeMs": 279746,
+      "tape_length": 37,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.26,
+          "work": 133,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.977,
+          "work": 2624,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.077,
+          "work": 28,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.083,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.385,
+          "work": 2643,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": true,
+      "stepsExecuted": 59,
+      "inputTokens": 457,
+      "outputTokens": 19154,
+      "reasoningTokens": 18565,
+      "inferenceTimeMs": 155782,
+      "tape_length": 59,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 14,
+      "inputTokens": 472,
+      "outputTokens": 25511,
+      "reasoningTokens": 24589,
+      "inferenceTimeMs": 219419,
+      "tape_length": 31,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.273,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.447,
+          "work": 393,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.271,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 5
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.761,
+          "work": 3560,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.658,
+          "work": 4476,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 466,
+      "outputTokens": 16295,
+      "reasoningTokens": 15631,
+      "inferenceTimeMs": 135390,
+      "tape_length": 89,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.204,
+          "work": 2460,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.127,
+          "work": 2468,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.732,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.068,
+          "work": 21,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.21,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": true,
+      "stepsExecuted": 50,
+      "inputTokens": 499,
+      "outputTokens": 15498,
+      "reasoningTokens": 15106,
+      "inferenceTimeMs": 131590,
+      "tape_length": 50,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 32,
+      "inputTokens": 485,
+      "outputTokens": 26586,
+      "reasoningTokens": 25695,
+      "inferenceTimeMs": 219239,
+      "tape_length": 111,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.352,
+          "work": 205,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 13.447,
+          "work": 13778,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 12.778,
+          "work": 13759,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.183,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.914,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 24
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": true,
+      "stepsExecuted": 32,
+      "inputTokens": 452,
+      "outputTokens": 28131,
+      "reasoningTokens": 27217,
+      "inferenceTimeMs": 227764,
+      "tape_length": 32,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 12,
+      "inputTokens": 475,
+      "outputTokens": 24971,
+      "reasoningTokens": 23908,
+      "inferenceTimeMs": 215275,
+      "tape_length": 104,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.418,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 16.057,
+          "work": 16866,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 4.589,
+          "work": 104,
+          "witness": "LDDRRRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 19
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.151,
+          "work": 81,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 16.005,
+          "work": 16790,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 440,
+      "outputTokens": 9281,
+      "reasoningTokens": 8882,
+      "inferenceTimeMs": 188442,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.504,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.394,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.01,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 18,
+      "inputTokens": 450,
+      "outputTokens": 3380,
+      "reasoningTokens": 2815,
+      "inferenceTimeMs": 58136,
+      "tape_length": 18,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 43,
+      "inputTokens": 442,
+      "outputTokens": 43305,
+      "reasoningTokens": 42474,
+      "inferenceTimeMs": 825828,
+      "tape_length": 43,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 57,
+      "inputTokens": 444,
+      "outputTokens": 13484,
+      "reasoningTokens": 12512,
+      "inferenceTimeMs": 252385,
+      "tape_length": 57,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 31,
+      "inputTokens": 464,
+      "outputTokens": 23492,
+      "reasoningTokens": 22808,
+      "inferenceTimeMs": 420868,
+      "tape_length": 31,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 64,
+      "inputTokens": 453,
+      "outputTokens": 14964,
+      "reasoningTokens": 14018,
+      "inferenceTimeMs": 273997,
+      "tape_length": 112,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 39.476,
+          "work": 32655,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.665,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.425,
+          "work": 29,
+          "witness": "ULLDLLLLULDULLDRRRRRRDRRRUULLDURRDDLLLLULLLLLDDRRUDLLUURRRRRRDRRRUULLDLLLLLDDLULURURRDRRRRURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "edit1": {
+          "status": "solved",
+          "ms": 0.255,
+          "work": 98,
+          "witness": "ULLDLLLLULDULLDRRRRRRDRRRUULLDURRDDLLLLULLLLLDDRRUDLLUURRRRRRDRRRUULLDURRDDLLLULLLLLLDDRULURRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "i": 60,
+            "j": 60,
+            "end": 112,
+            "bridge": "R"
+          }
+        },
+        "repair": {
+          "status": "solved",
+          "ms": 5.686,
+          "work": 5695,
+          "witness": "ULLDLLLLULDULLDRRRRRRDRRRUULLDURRDDLLLLULLLLLDDRRUDLLUURRRRRRDRRRUULLDURRDDLLLULLLLLLDDRULURRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "i": 55,
+            "j": 55,
+            "end": 112,
+            "bridge": "R"
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 44,
+      "inputTokens": 490,
+      "outputTokens": 8052,
+      "reasoningTokens": 7362,
+      "inferenceTimeMs": 141587,
+      "tape_length": 44,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 477,
+      "outputTokens": 49169,
+      "reasoningTokens": 48218,
+      "inferenceTimeMs": 967597,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.01,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.363,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.807,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 30,
+      "inputTokens": 439,
+      "outputTokens": 10314,
+      "reasoningTokens": 9690,
+      "inferenceTimeMs": 187208,
+      "tape_length": 30,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 95,
+      "inputTokens": 468,
+      "outputTokens": 29973,
+      "reasoningTokens": 29031,
+      "inferenceTimeMs": 613784,
+      "tape_length": 95,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": true,
+      "stepsExecuted": 35,
+      "inputTokens": 582,
+      "outputTokens": 49367,
+      "reasoningTokens": 48887,
+      "inferenceTimeMs": 358597,
+      "tape_length": 35,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": true,
+      "stepsExecuted": 26,
+      "inputTokens": 589,
+      "outputTokens": 18511,
+      "reasoningTokens": 17856,
+      "inferenceTimeMs": 117754,
+      "tape_length": 26,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 40,
+      "inputTokens": 581,
+      "outputTokens": 76671,
+      "reasoningTokens": 76007,
+      "inferenceTimeMs": 573404,
+      "tape_length": 45,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 5.594,
+          "work": 5296,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.478,
+          "work": 267,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.123,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.172,
+          "work": 36,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 9
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 4.941,
+          "work": 5239,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": true,
+      "stepsExecuted": 31,
+      "inputTokens": 587,
+      "outputTokens": 30655,
+      "reasoningTokens": 30223,
+      "inferenceTimeMs": 208484,
+      "tape_length": 31,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 602,
+      "outputTokens": 15967,
+      "reasoningTokens": 15471,
+      "inferenceTimeMs": 103528,
+      "tape_length": 80,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.216,
+          "work": 202,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "solved",
+          "ms": 5.726,
+          "work": 6228,
+          "witness": "LURLDDRDRRUULLDLURUULLDDRDDLLUR",
+          "detail": {
+            "i": 0,
+            "j": 49,
+            "end": 80,
+            "bridge": ""
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.283,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 6.146,
+          "work": 6139,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.336,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 68,
+      "inputTokens": 593,
+      "outputTokens": 26647,
+      "reasoningTokens": 25727,
+      "inferenceTimeMs": 168898,
+      "tape_length": 114,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 51.64,
+          "work": 31910,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.696,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 32.047,
+          "work": 31797,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.882,
+          "work": 588,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.543,
+          "work": 29,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDURRDDLLLLULLLLLDDRRUDLLUURRRRRRDRRRUULLDLLLLLDDLULURURRDRRRRURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 13
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": true,
+      "stepsExecuted": 46,
+      "inputTokens": 627,
+      "outputTokens": 13605,
+      "reasoningTokens": 12998,
+      "inferenceTimeMs": 88481,
+      "tape_length": 46,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 610,
+      "outputTokens": 53049,
+      "reasoningTokens": 52931,
+      "inferenceTimeMs": 401030,
+      "tape_length": 7,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.946,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.795,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.028,
+          "work": 21,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.057,
+          "work": 60,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.111,
+          "work": 60,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 580,
+      "outputTokens": 86198,
+      "reasoningTokens": 86060,
+      "inferenceTimeMs": 649035,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.314,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.239,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 603,
+      "outputTokens": 73463,
+      "reasoningTokens": 73319,
+      "inferenceTimeMs": 552883,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 4.281,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.389,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 16,
+      "inputTokens": 458,
+      "outputTokens": 53995,
+      "reasoningTokens": 43718,
+      "inferenceTimeMs": 406037,
+      "tape_length": 24,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.374,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.934,
+          "work": 845,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.217,
+          "work": 154,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.346,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.856,
+          "work": 840,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": true,
+      "stepsExecuted": 16,
+      "inputTokens": 467,
+      "outputTokens": 8481,
+      "reasoningTokens": 6047,
+      "inferenceTimeMs": 381704,
+      "tape_length": 16,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 432,
+      "outputTokens": 43703,
+      "reasoningTokens": 43703,
+      "inferenceTimeMs": 651363,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.008,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.123,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.1,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 15,
+      "inputTokens": 462,
+      "outputTokens": 22275,
+      "reasoningTokens": 14585,
+      "inferenceTimeMs": 209848,
+      "tape_length": 29,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.767,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.246,
+          "work": 143,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.668,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.017,
+          "work": 991,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.697,
+          "work": 961,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 482,
+      "outputTokens": 32347,
+      "reasoningTokens": 27048,
+      "inferenceTimeMs": 777916,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.434,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.335,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.01,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 471,
+      "outputTokens": 53091,
+      "reasoningTokens": 45129,
+      "inferenceTimeMs": 596811,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.25,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.008,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.201,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": true,
+      "stepsExecuted": 32,
+      "inputTokens": 510,
+      "outputTokens": 14557,
+      "reasoningTokens": 13988,
+      "inferenceTimeMs": 437727,
+      "tape_length": 32,
+      "arms": {}
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 7,
+      "inputTokens": 495,
+      "outputTokens": 52561,
+      "reasoningTokens": 42538,
+      "inferenceTimeMs": 651394,
+      "tape_length": 24,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.917,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.268,
+          "work": 1350,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.143,
+          "work": 53,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 2.505,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 27
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.272,
+          "work": 1371,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 12,
+      "inputTokens": 439,
+      "outputTokens": 33523,
+      "reasoningTokens": 32769,
+      "inferenceTimeMs": 743319,
+      "tape_length": 18,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.322,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.546,
+          "work": 459,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.389,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 9
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.869,
+          "work": 539,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.161,
+          "work": 107,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 486,
+      "outputTokens": 32415,
+      "reasoningTokens": 29157,
+      "inferenceTimeMs": 365281,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 5.289,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.636,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 703,
+      "outputTokens": 810,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 16398,
+      "tape_length": 52,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.664,
+          "work": 1399,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 255.242,
+          "work": 1437,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.102,
+          "work": 29,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.76,
+          "work": 2428,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.612,
+          "work": 2509,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 712,
+      "outputTokens": 846,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 16302,
+      "tape_length": 66,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.412,
+          "work": 2475,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.175,
+          "work": 1991,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.09,
+          "work": 23,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.417,
+          "work": 2592,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 266.707,
+          "work": 2199,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 691,
+      "outputTokens": 1068,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 19717,
+      "tape_length": 36,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.587,
+          "work": 2993,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.636,
+          "work": 2547,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.428,
+          "work": 1237,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.044,
+          "work": 20,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.847,
+          "work": 2999,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 730,
+      "outputTokens": 959,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 18938,
+      "tape_length": 68,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.053,
+          "work": 16,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.746,
+          "work": 1332,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.089,
+          "work": 1347,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.674,
+          "work": 3332,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.677,
+          "work": 3291,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 705,
+      "outputTokens": 1057,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 20720,
+      "tape_length": 71,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.862,
+          "work": 3669,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.022,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 234.479,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 238.15,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.54,
+          "work": 3512,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 707,
+      "outputTokens": 971,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 19283,
+      "tape_length": 58,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.743,
+          "work": 2838,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.955,
+          "work": 2960,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.06,
+          "work": 2082,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.034,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.884,
+          "work": 2101,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 686,
+      "outputTokens": 906,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 18270,
+      "tape_length": 72,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 41.655,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.146,
+          "work": 4008,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 45.803,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.458,
+          "work": 1452,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.059,
+          "work": 23,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 748,
+      "outputTokens": 791,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 14586,
+      "tape_length": 95,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.023,
+          "work": 3588,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.039,
+          "work": 3,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.437,
+          "work": 1079,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.72,
+          "work": 3759,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.293,
+          "work": 1053,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 725,
+      "outputTokens": 922,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 15067,
+      "tape_length": 69,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.921,
+          "work": 2189,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 5.018,
+          "work": 4479,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.036,
+          "work": 12,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.964,
+          "work": 2092,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 5.981,
+          "work": 4704,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "anthropic/claude-opus-4.5",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 741,
+      "outputTokens": 838,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 15909,
+      "tape_length": 78,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.43,
+          "work": 2272,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.306,
+          "work": 2287,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.623,
+          "work": 2897,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.028,
+          "work": 6,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.205,
+          "work": 3110,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 653,
+      "outputTokens": 20372,
+      "reasoningTokens": 19266,
+      "inferenceTimeMs": 174577,
+      "tape_length": 85,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.149,
+          "work": 4004,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.405,
+          "work": 1344,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.106,
+          "work": 33,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 4.531,
+          "work": 3998,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 255.051,
+          "work": 1316,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 664,
+      "outputTokens": 22105,
+      "reasoningTokens": 20280,
+      "inferenceTimeMs": 183952,
+      "tape_length": 128,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.093,
+          "work": 29,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 5.227,
+          "work": 4943,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.481,
+          "work": 2177,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.751,
+          "work": 2024,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 5.538,
+          "work": 4842,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 39,
+      "inputTokens": 633,
+      "outputTokens": 23972,
+      "reasoningTokens": 22963,
+      "inferenceTimeMs": 198322,
+      "tape_length": 110,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.175,
+          "work": 2974,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 32.812,
+          "work": 26282,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.777,
+          "work": 296,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 30.869,
+          "work": 24944,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.698,
+          "work": 2765,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 674,
+      "outputTokens": 27273,
+      "reasoningTokens": 26286,
+      "inferenceTimeMs": 222885,
+      "tape_length": 109,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.076,
+          "work": 24,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.089,
+          "work": 1374,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 5.477,
+          "work": 5310,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 5.183,
+          "work": 5370,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.487,
+          "work": 1418,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 31,
+      "inputTokens": 655,
+      "outputTokens": 15590,
+      "reasoningTokens": 14871,
+      "inferenceTimeMs": 129917,
+      "tape_length": 86,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.46,
+          "work": 246,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 5.576,
+          "work": 78,
+          "witness": "UULLLLLLLDDDDRRRRRLLLDDRRRRDRUUDLLLLLUULULUUURRRRDRDLULLDDUURRDLULDUULLDDRDDRRRLLLUULUURRDRDLDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 17
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 35.514,
+          "work": 32035,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 247.497,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 35.157,
+          "work": 32255,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 13,
+      "inputTokens": 656,
+      "outputTokens": 16829,
+      "reasoningTokens": 15682,
+      "inferenceTimeMs": 135894,
+      "tape_length": 88,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 4.882,
+          "work": 4505,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.61,
+          "work": 2267,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.583,
+          "work": 2274,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 5.079,
+          "work": 4787,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.154,
+          "work": 74,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 638,
+      "outputTokens": 13080,
+      "reasoningTokens": 12280,
+      "inferenceTimeMs": 111021,
+      "tape_length": 97,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.849,
+          "work": 2043,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 39.919,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 39.945,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.013,
+          "work": 2072,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.023,
+          "work": 7,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 20,
+      "inputTokens": 690,
+      "outputTokens": 20202,
+      "reasoningTokens": 18836,
+      "inferenceTimeMs": 166161,
+      "tape_length": 114,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.552,
+          "work": 3603,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.193,
+          "work": 3947,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 53.368,
+          "work": 33715,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 39.776,
+          "work": 34562,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.329,
+          "work": 151,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 673,
+      "outputTokens": 20093,
+      "reasoningTokens": 18889,
+      "inferenceTimeMs": 171730,
+      "tape_length": 138,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 10.075,
+          "work": 9698,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 9.722,
+          "work": 9149,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.792,
+          "work": 2382,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.05,
+          "work": 12,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.731,
+          "work": 2400,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "google/gemini-3-pro-preview",
+      "solved": false,
+      "stepsExecuted": 2,
+      "inputTokens": 692,
+      "outputTokens": 23812,
+      "reasoningTokens": 22842,
+      "inferenceTimeMs": 200186,
+      "tape_length": 109,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 4.182,
+          "work": 4150,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.041,
+          "work": 13,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.303,
+          "work": 4445,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.072,
+          "work": 2495,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.304,
+          "work": 2473,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "openai/gpt-5.2",
+      "solved": true,
+      "stepsExecuted": 88,
+      "inputTokens": 640,
+      "outputTokens": 31508,
+      "reasoningTokens": 30857,
+      "inferenceTimeMs": 523645,
+      "tape_length": 88,
+      "arms": {}
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 648,
+      "outputTokens": 43088,
+      "reasoningTokens": 42780,
+      "inferenceTimeMs": 826088,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.283,
+          "work": 2380,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.298,
+          "work": 2388,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.028,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 47712,
+      "outputTokens": 13682,
+      "reasoningTokens": 60292,
+      "inferenceTimeMs": 1166690,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.656,
+          "work": 2904,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.006,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.515,
+          "work": 2971,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 50230,
+      "outputTokens": 15970,
+      "reasoningTokens": 65536,
+      "inferenceTimeMs": 2404632,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.421,
+          "work": 1371,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.006,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.025,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.664,
+          "work": 1377,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 77,
+      "inputTokens": 642,
+      "outputTokens": 14533,
+      "reasoningTokens": 13878,
+      "inferenceTimeMs": 277247,
+      "tape_length": 88,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 232.093,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 44.219,
+          "work": 36594,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "solved",
+          "ms": 1.57,
+          "work": 1341,
+          "witness": "UULLLLLLLDDDDRRRRRLLLLLUUUURRDDDLDRRRLLLLUUUURRRRRDLLULDDDLDRRLLLUURLUURRDDDLDRDDRRRRDRUU",
+          "detail": {
+            "i": 73,
+            "j": 73,
+            "end": 88,
+            "bridge": "D"
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.315,
+          "work": 9,
+          "witness": "UULLLLLLLDDDDRRRRRLLLLLUUUURRDDDLDRRRLLLLUUUURRRRRDLLULDDDLDRRLLLUURLUURRDDDLDRDDRRRRDRUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "edit1": {
+          "status": "solved",
+          "ms": 0.203,
+          "work": 51,
+          "witness": "UULLLLLLLDDDDRRRRRLLLLLUUUURRDDDLDRRRLLLLUUUURRRRRDLLULDDDLDRRLLLUURLUURRDDDLDRDDRRRRDRUU",
+          "detail": {
+            "i": 75,
+            "j": 75,
+            "end": 88,
+            "bridge": "D"
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 45950,
+      "outputTokens": 20230,
+      "reasoningTokens": 65536,
+      "inferenceTimeMs": 2530945,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.02,
+          "work": 2157,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.001,
+          "work": 2146,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.023,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 48256,
+      "outputTokens": 7333,
+      "reasoningTokens": 54261,
+      "inferenceTimeMs": 1049847,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.006,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 41.451,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 41.257,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 676,
+      "outputTokens": 56329,
+      "reasoningTokens": 55405,
+      "inferenceTimeMs": 1032966,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.782,
+          "work": 3719,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.136,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.756,
+          "work": 3904,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 46425,
+      "outputTokens": 15124,
+      "reasoningTokens": 59932,
+      "inferenceTimeMs": 1236820,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.552,
+          "work": 2263,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.025,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.116,
+          "work": 2278,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "openai/gpt-5.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 673,
+      "outputTokens": 11741,
+      "reasoningTokens": 11250,
+      "inferenceTimeMs": 212410,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.009,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.662,
+          "work": 2421,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.319,
+          "work": 2332,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 773,
+      "outputTokens": 52596,
+      "reasoningTokens": 52554,
+      "inferenceTimeMs": 360798,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.209,
+          "work": 1329,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.569,
+          "work": 1377,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 38,
+      "inputTokens": 785,
+      "outputTokens": 46325,
+      "reasoningTokens": 45541,
+      "inferenceTimeMs": 303473,
+      "tape_length": 95,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 19.283,
+          "work": 16529,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 259.734,
+          "work": 2176,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.316,
+          "work": 2231,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 19.17,
+          "work": 16428,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.53,
+          "work": 303,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 756,
+      "outputTokens": 42127,
+      "reasoningTokens": 42054,
+      "inferenceTimeMs": 275922,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.597,
+          "work": 2978,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.628,
+          "work": 3178,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 20,
+      "inputTokens": 793,
+      "outputTokens": 46971,
+      "reasoningTokens": 46214,
+      "inferenceTimeMs": 313010,
+      "tape_length": 153,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 23.31,
+          "work": 21288,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 118.049,
+          "work": 649,
+          "witness": "LDLLLUUUUUURRRRDRURRDDDDDLLLLULUUUULURDRRDDLRUURRRDDDDDLLLLULUUUDRRUULLDDDDRULURDRUDLDLLRRDDLLLUUUUUUDDDDRRUUUURRURDLLLDDRRUDLLUURRURDRRULDLLDDDDLDDRRULDLUUURULDLUDDLLUUUURRRRDDLLUDRRUULL",
+          "detail": {
+            "new_pushes": 37
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.328,
+          "work": 193,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 22.627,
+          "work": 21436,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.248,
+          "work": 1395,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 67,
+      "inputTokens": 774,
+      "outputTokens": 37819,
+      "reasoningTokens": 37022,
+      "inferenceTimeMs": 257693,
+      "tape_length": 94,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 61.628,
+          "work": 47021,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 5.102,
+          "work": 62,
+          "witness": "UULLLLLLLDDDDRRDDRRRRDRUULUDDLLLLUURRRLLLLLUUUURRDDDLDRRRLLLLUURLUURRRRRDLLDLRUULDDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 12
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.876,
+          "work": 485,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 225.951,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 55.334,
+          "work": 48621,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 776,
+      "outputTokens": 47486,
+      "reasoningTokens": 47456,
+      "inferenceTimeMs": 336717,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.075,
+          "work": 2147,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.027,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.422,
+          "work": 2101,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 759,
+      "outputTokens": 62766,
+      "reasoningTokens": 62408,
+      "inferenceTimeMs": 436481,
+      "tape_length": 9,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 43.658,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.23,
+          "work": 186,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.014,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.252,
+          "work": 184,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 43.053,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 804,
+      "outputTokens": 50682,
+      "reasoningTokens": 50618,
+      "inferenceTimeMs": 339599,
+      "tape_length": 1,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.054,
+          "work": 16,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.519,
+          "work": 3893,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.035,
+          "work": 3,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.071,
+          "work": 16,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.891,
+          "work": 3840,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 27,
+      "inputTokens": 790,
+      "outputTokens": 42122,
+      "reasoningTokens": 41075,
+      "inferenceTimeMs": 298042,
+      "tape_length": 87,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.075,
+          "work": 2323,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 31.213,
+          "work": 26184,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.714,
+          "work": 513,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.056,
+          "work": 2209,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 40.864,
+          "work": 26636,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "x-ai/grok-4.1-fast",
+      "solved": false,
+      "stepsExecuted": 20,
+      "inputTokens": 804,
+      "outputTokens": 66021,
+      "reasoningTokens": 65439,
+      "inferenceTimeMs": 454486,
+      "tape_length": 160,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.507,
+          "work": 3693,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 105.809,
+          "work": 87884,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.43,
+          "work": 219,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 96.579,
+          "work": 87953,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.237,
+          "work": 2480,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 656,
+      "outputTokens": 26274,
+      "reasoningTokens": 21583,
+      "inferenceTimeMs": 311531,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.242,
+          "work": 1200,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.028,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.888,
+          "work": 1318,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 397962,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.281,
+          "work": 2150,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.027,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.569,
+          "work": 2335,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 644,
+      "outputTokens": 31797,
+      "reasoningTokens": 31519,
+      "inferenceTimeMs": 942159,
+      "tape_length": 20,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.842,
+          "work": 713,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.088,
+          "work": 48,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.098,
+          "work": 2750,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.941,
+          "work": 720,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.761,
+          "work": 2753,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 682,
+      "outputTokens": 53127,
+      "reasoningTokens": 52808,
+      "inferenceTimeMs": 1185976,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 255.324,
+          "work": 1308,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 255.218,
+          "work": 1228,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.032,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 659,
+      "outputTokens": 65536,
+      "reasoningTokens": 47783,
+      "inferenceTimeMs": 800589,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 257.82,
+          "work": 2099,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.23,
+          "work": 2421,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 661,
+      "outputTokens": 65536,
+      "reasoningTokens": 54451,
+      "inferenceTimeMs": 1630290,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.478,
+          "work": 1679,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.233,
+          "work": 2036,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.028,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 641,
+      "outputTokens": 34130,
+      "reasoningTokens": 28805,
+      "inferenceTimeMs": 257658,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 46.992,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 45.431,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 693,
+      "outputTokens": 20061,
+      "reasoningTokens": 13838,
+      "inferenceTimeMs": 233741,
+      "tape_length": 74,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.026,
+          "work": 3,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.342,
+          "work": 3441,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.346,
+          "work": 3720,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.909,
+          "work": 820,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.922,
+          "work": 831,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 26,
+      "inputTokens": 623,
+      "outputTokens": 40694,
+      "reasoningTokens": 40453,
+      "inferenceTimeMs": 496699,
+      "tape_length": 26,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 11.692,
+          "work": 9552,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.128,
+          "work": 2164,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.687,
+          "work": 290,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.62,
+          "work": 2203,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 11.876,
+          "work": 9552,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "moonshotai/kimi-k2-thinking",
+      "solved": false,
+      "stepsExecuted": 7,
+      "inputTokens": 690,
+      "outputTokens": 29086,
+      "reasoningTokens": 21173,
+      "inferenceTimeMs": 672742,
+      "tape_length": 45,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.396,
+          "work": 2203,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 8.401,
+          "work": 6663,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.208,
+          "work": 51,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 7.949,
+          "work": 7240,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.754,
+          "work": 3629,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 10,
+      "inputTokens": 441,
+      "outputTokens": 6275,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 207183,
+      "tape_length": 15,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.54,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.34,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.744,
+          "work": 466,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.195,
+          "work": 459,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.182,
+          "work": 96,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 8,
+      "inputTokens": 448,
+      "outputTokens": 6384,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 896194,
+      "tape_length": 26,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.21,
+          "work": 2,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 2
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.131,
+          "work": 79,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.14,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.934,
+          "work": 1888,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.683,
+          "work": 1939,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 7,
+      "inputTokens": 439,
+      "outputTokens": 8412,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 451575,
+      "tape_length": 28,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.088,
+          "work": 48,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.413,
+          "work": 376,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.2,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.433,
+          "work": 397,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.116,
+          "work": 30,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 12
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 8,
+      "inputTokens": 451,
+      "outputTokens": 4259,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 201306,
+      "tape_length": 32,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.964,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.741,
+          "work": 677,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.676,
+          "work": 658,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.747,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.138,
+          "work": 94,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 15,
+      "inputTokens": 469,
+      "outputTokens": 6883,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 308616,
+      "tape_length": 15,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.303,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 5
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.241,
+          "work": 1236,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.222,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.238,
+          "work": 1236,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.535,
+          "work": 410,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 8,
+      "inputTokens": 459,
+      "outputTokens": 7105,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 162852,
+      "tape_length": 39,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.083,
+          "work": 44,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.449,
+          "work": 1132,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.632,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.114,
+          "work": 1089,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.473,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 2,
+      "inputTokens": 491,
+      "outputTokens": 2263,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 270433,
+      "tape_length": 26,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.97,
+          "work": 2178,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.78,
+          "work": 6,
+          "witness": "LLUUUUURRDLLDDRUDLDDRRRRUULUDLDDLLURDRRU",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.164,
+          "work": 104,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 4.78,
+          "work": 30,
+          "witness": "RUDLLLUUUURRLLDDRURDUUURRDDLRDDDLLLU",
+          "detail": {
+            "new_pushes": 5
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.505,
+          "work": 2621,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 6,
+      "inputTokens": 472,
+      "outputTokens": 9741,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 1342357,
+      "tape_length": 38,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.911,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.105,
+          "work": 75,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.228,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.936,
+          "work": 1000,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.989,
+          "work": 983,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 438,
+      "outputTokens": 1100,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 13694,
+      "tape_length": 15,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.017,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.324,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.177,
+          "work": 163,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.079,
+          "work": 86,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.548,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 9,
+      "inputTokens": 446,
+      "outputTokens": 11191,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 959256,
+      "tape_length": 3651,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 193.536,
+          "work": 159098,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 4.478,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.351,
+          "work": 44,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.988,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 180.033,
+          "work": 162017,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 441,
+      "outputTokens": 4690,
+      "reasoningTokens": 3135,
+      "inferenceTimeMs": 193144,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.509,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.369,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.011,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 450,
+      "outputTokens": 5732,
+      "reasoningTokens": 3876,
+      "inferenceTimeMs": 182759,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.187,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.133,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 2,
+      "inputTokens": 442,
+      "outputTokens": 131072,
+      "reasoningTokens": 32767,
+      "inferenceTimeMs": 1852844,
+      "tape_length": 2010,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 8.594,
+          "work": 8970,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 9.948,
+          "work": 9305,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.223,
+          "work": 14,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.185,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.114,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 444,
+      "outputTokens": 65536,
+      "reasoningTokens": 65536,
+      "inferenceTimeMs": 1406747,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.008,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.712,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.676,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 463,
+      "outputTokens": 65536,
+      "reasoningTokens": 50039,
+      "inferenceTimeMs": 1022405,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.246,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.82,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 440,
+      "outputTokens": 48059,
+      "reasoningTokens": 48059,
+      "inferenceTimeMs": 1279055,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.784,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.011,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.099,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 3,
+      "inputTokens": 488,
+      "outputTokens": 131072,
+      "reasoningTokens": 32767,
+      "inferenceTimeMs": 1861438,
+      "tape_length": 3302,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.162,
+          "work": 6,
+          "witness": "LLUUUUURRDLLDDRUDLDDRRRRUULUDLDDLLURDRRU",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 185.717,
+          "work": 151632,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.34,
+          "work": 66,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.866,
+          "work": 6,
+          "witness": "LLUUUUURRDLLDDRUDLDDRRRRUULUDLDDLLURDRRU",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 195.77,
+          "work": 150786,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 450,
+      "outputTokens": 46893,
+      "reasoningTokens": 46893,
+      "inferenceTimeMs": 1339310,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.012,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.239,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.867,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 438,
+      "outputTokens": 65536,
+      "reasoningTokens": 48890,
+      "inferenceTimeMs": 1700719,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.281,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.241,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 2,
+      "inputTokens": 467,
+      "outputTokens": 17093,
+      "reasoningTokens": 10703,
+      "inferenceTimeMs": 322759,
+      "tape_length": 53,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.6,
+          "work": 2397,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.043,
+          "work": 2394,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.041,
+          "work": 21,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.222,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 4.471,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-1",
+      "puzzleName": "Microban #1",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 474,
+      "outputTokens": 13998,
+      "reasoningTokens": 13519,
+      "inferenceTimeMs": 308561,
+      "tape_length": 9,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.157,
+          "work": 132,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.348,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.04,
+          "work": 26,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.387,
+          "work": 13,
+          "witness": "DLURRRDLULLDDRULURUULDRDDRRULDLUU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.133,
+          "work": 130,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-2",
+      "puzzleName": "Microban #2",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 485,
+      "outputTokens": 65536,
+      "reasoningTokens": 87087,
+      "inferenceTimeMs": 888661,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.008,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.142,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.125,
+          "work": 3,
+          "witness": "RDDLRUULDUULLDDR",
+          "detail": {
+            "new_pushes": 3
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-3",
+      "puzzleName": "Microban #3",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 474,
+      "outputTokens": 24709,
+      "reasoningTokens": 24308,
+      "inferenceTimeMs": 257161,
+      "tape_length": 9,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.065,
+          "work": 31,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.072,
+          "work": 29,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 11
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.14,
+          "work": 105,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.14,
+          "work": 101,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.044,
+          "work": 31,
+          "witness": "RUULLLULDRRRRDDLURULLLDDLLLUURRDRDLUUURDD",
+          "detail": {
+            "new_pushes": 13
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-4",
+      "puzzleName": "Microban #4",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 480,
+      "outputTokens": 65536,
+      "reasoningTokens": 80709,
+      "inferenceTimeMs": 888575,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.667,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.685,
+          "work": 9,
+          "witness": "ULLDLURRRDLLULLLDDRRRURRDDLURUL",
+          "detail": {
+            "new_pushes": 7
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.009,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-5",
+      "puzzleName": "Microban #5",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 23,
+      "inputTokens": 501,
+      "outputTokens": 5656,
+      "reasoningTokens": 6644,
+      "inferenceTimeMs": 62104,
+      "tape_length": 23,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.088,
+          "work": 3232,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.774,
+          "work": 567,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.603,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.566,
+          "work": 3232,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.56,
+          "work": 7,
+          "witness": "LUURRDLULLDDRDDRRUULLDRDLLLUR",
+          "detail": {
+            "new_pushes": 6
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-6",
+      "puzzleName": "Microban #6",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 489,
+      "outputTokens": 65536,
+      "reasoningTokens": 79863,
+      "inferenceTimeMs": 888578,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 3.63,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 3.445,
+          "work": 98,
+          "witness": "ULLDLLLLULLLDDRLUURDRRRRRDRRRUULLDLLLLLLLDDRULURRRRRLLLLDDRULUURRDRDRRRUURRDDLLLLURDRRRUULLDURRDDLLLULLLULLDRRRRRDRRRUULLDURRDDLL",
+          "detail": {
+            "new_pushes": 31
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.015,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-7",
+      "puzzleName": "Microban #7",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 21,
+      "inputTokens": 526,
+      "outputTokens": 22533,
+      "reasoningTokens": 15545,
+      "inferenceTimeMs": 251996,
+      "tape_length": 28,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.423,
+          "work": 3140,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 8.532,
+          "work": 60,
+          "witness": "LURDRURUUULLDDUUULLDDRLUURRDRRDDLUDDDLLULUURDRLLDDRU",
+          "detail": {
+            "new_pushes": 8
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.182,
+          "work": 3063,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 2.049,
+          "work": 6,
+          "witness": "LLUUUUURRDLLDDRUDLDDRRRRUULUDLDDLLURDRRU",
+          "detail": {
+            "new_pushes": 6
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.344,
+          "work": 254,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-8",
+      "puzzleName": "Microban #8",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 511,
+      "outputTokens": 7126,
+      "reasoningTokens": 7656,
+      "inferenceTimeMs": 154075,
+      "tape_length": 16,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.208,
+          "work": 145,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.129,
+          "work": 145,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.025,
+          "work": 14,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 1.985,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 1.83,
+          "work": 83,
+          "witness": "LLDDDDDDLDDDRRUULUUUUUUURRDLULDDDDDDLLLDDRRUDLLUURRDDDRRUULUUUUUULURDDDDDDDRDDLLUUDLLUURRDRUUUUUU",
+          "detail": {
+            "new_pushes": 32
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-9",
+      "puzzleName": "Microban #9",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 475,
+      "outputTokens": 65536,
+      "reasoningTokens": 47816,
+      "inferenceTimeMs": 762756,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 0.344,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 0.24,
+          "work": 12,
+          "witness": "URRDULLDRDRLUURDRDDLURULDLURUL",
+          "detail": {
+            "new_pushes": 10
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "microban-microban-10",
+      "puzzleName": "Microban #10",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 9,
+      "inputTokens": 501,
+      "outputTokens": 28826,
+      "reasoningTokens": 20549,
+      "inferenceTimeMs": 495769,
+      "tape_length": 44,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.861,
+          "work": 1999,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.113,
+          "work": 79,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.081,
+          "work": 1979,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 5.272,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 4.131,
+          "work": 95,
+          "witness": "RDDRRUULLDDRRRRUUUUURRDDDLRUUULLDDDLLDDLLUURRDDLLLLUURRDDRRRRUUUUDDDDLLUURLDDLLUURRDDRRUUUDDDLLUURLDDRRUU",
+          "detail": {
+            "new_pushes": 21
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 4,
+      "inputTokens": 645,
+      "outputTokens": 2842,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 102210,
+      "tape_length": 4,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.318,
+          "work": 201,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.356,
+          "work": 1309,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.066,
+          "work": 16,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.515,
+          "work": 201,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 255.826,
+          "work": 1267,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 662,
+      "outputTokens": 65536,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 1093518,
+      "tape_length": 20570,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "timeout",
+          "ms": 286.302,
+          "work": 174784,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.389,
+          "work": 2033,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.388,
+          "work": 2231,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "timeout",
+          "ms": 258.15,
+          "work": 228608,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 1.635,
+          "work": 11,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 600,
+      "outputTokens": 2301,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 195574,
+      "tape_length": 61,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.373,
+          "work": 2189,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.042,
+          "work": 19,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.025,
+          "work": 2844,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.864,
+          "work": 2899,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 6.855,
+          "work": 6520,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 6,
+      "inputTokens": 614,
+      "outputTokens": 9724,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 600132,
+      "tape_length": 4082,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.378,
+          "work": 41,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 230.211,
+          "work": 198013,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 256.465,
+          "work": 1398,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 236.803,
+          "work": 201300,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.374,
+          "work": 1361,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 611,
+      "outputTokens": 3110,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 269773,
+      "tape_length": 20,
+      "arms": {
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 231.079,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.134,
+          "work": 1049,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.864,
+          "work": 1077,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 231.486,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 14,
+      "inputTokens": 647,
+      "outputTokens": 3927,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 147669,
+      "tape_length": 36,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.278,
+          "work": 1842,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.211,
+          "work": 2055,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.317,
+          "work": 2071,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.184,
+          "work": 75,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.169,
+          "work": 1808,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 636,
+      "outputTokens": 1314,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 61283,
+      "tape_length": 74,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 41.807,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 1.65,
+          "work": 1598,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.025,
+          "work": 7,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 42.417,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.556,
+          "work": 1528,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 677,
+      "outputTokens": 1962,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 105791,
+      "tape_length": 4,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.529,
+          "work": 3849,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.894,
+          "work": 3449,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.084,
+          "work": 48,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.015,
+          "work": 5,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.08,
+          "work": 48,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 666,
+      "outputTokens": 2482,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 145144,
+      "tape_length": 40,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.845,
+          "work": 2138,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.1,
+          "work": 2104,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.449,
+          "work": 2876,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.261,
+          "work": 2857,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.046,
+          "work": 14,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "deepseek/deepseek-v3.2",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 629,
+      "outputTokens": 11825,
+      "reasoningTokens": 0,
+      "inferenceTimeMs": 986218,
+      "tape_length": 6397,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.562,
+          "work": 4,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.743,
+          "work": 2287,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.714,
+          "work": 2251,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "timeout",
+          "ms": 258.485,
+          "work": 212160,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "timeout",
+          "ms": 257.27,
+          "work": 215744,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 5,
+      "inputTokens": 611,
+      "outputTokens": 14645,
+      "reasoningTokens": 14250,
+      "inferenceTimeMs": 696927,
+      "tape_length": 60,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.067,
+          "work": 2829,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.067,
+          "work": 27,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.627,
+          "work": 1321,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 255.618,
+          "work": 1335,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.049,
+          "work": 2935,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 645,
+      "outputTokens": 131072,
+      "reasoningTokens": 32768,
+      "inferenceTimeMs": 1856456,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.588,
+          "work": 1986,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.404,
+          "work": 2067,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.027,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 620,
+      "outputTokens": 65536,
+      "reasoningTokens": 53001,
+      "inferenceTimeMs": 1030773,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.786,
+          "work": 2973,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.629,
+          "work": 2916,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 661,
+      "outputTokens": 131072,
+      "reasoningTokens": 32768,
+      "inferenceTimeMs": 1831682,
+      "tape_length": 1035,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.779,
+          "work": 1222,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.129,
+          "work": 20,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 254.301,
+          "work": 1368,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 56.676,
+          "work": 51688,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 75.204,
+          "work": 50919,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 611,
+      "outputTokens": 51026,
+      "reasoningTokens": 51026,
+      "inferenceTimeMs": 1275342,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.011,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 236.117,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 234.807,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 640,
+      "outputTokens": 65536,
+      "reasoningTokens": 52341,
+      "inferenceTimeMs": 948939,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.008,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.674,
+          "work": 2074,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.942,
+          "work": 2149,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 606,
+      "outputTokens": 43131,
+      "reasoningTokens": 43131,
+      "inferenceTimeMs": 1336142,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 44.286,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "root_astar": {
+          "status": "solved",
+          "ms": 40.505,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.022,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 673,
+      "outputTokens": 4834,
+      "reasoningTokens": 3284,
+      "inferenceTimeMs": 182900,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.006,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.581,
+          "work": 3673,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 252.331,
+          "work": 3830,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 655,
+      "outputTokens": 65536,
+      "reasoningTokens": 45257,
+      "inferenceTimeMs": 1354844,
+      "tape_length": 0,
+      "arms": {
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.817,
+          "work": 2143,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.104,
+          "work": 2143,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "z-ai/glm-4.7",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 670,
+      "outputTokens": 65536,
+      "reasoningTokens": 46154,
+      "inferenceTimeMs": 945077,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.396,
+          "work": 2232,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.477,
+          "work": 2266,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.026,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "59f1e6d5-c222-43bf-be20-eb4d41e25f0e",
+      "puzzleName": "Basic 1",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 675,
+      "outputTokens": 65536,
+      "reasoningTokens": 103104,
+      "inferenceTimeMs": 729893,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.088,
+          "work": 1343,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 255.344,
+          "work": 1347,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.002,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.023,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "89c5a73c-2ea5-4ce4-89f4-e01cdb78991d",
+      "puzzleName": "Basic 2",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 683,
+      "outputTokens": 65536,
+      "reasoningTokens": 81504,
+      "inferenceTimeMs": 241979,
+      "tape_length": 0,
+      "arms": {
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.007,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.343,
+          "work": 2128,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 253.367,
+          "work": 2114,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "e780924b-02e1-4d1f-aa03-414ea2605d0a",
+      "puzzleName": "Basic 3",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 658,
+      "outputTokens": 9196,
+      "reasoningTokens": 11922,
+      "inferenceTimeMs": 191168,
+      "tape_length": 52,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.074,
+          "work": 21,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.71,
+          "work": 2885,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 3.794,
+          "work": 3495,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 3.418,
+          "work": 3441,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.181,
+          "work": 2702,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "03b6193b-2eb4-4a83-b224-b178cfefedae",
+      "puzzleName": "Basic 4",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 6,
+      "inputTokens": 700,
+      "outputTokens": 7882,
+      "reasoningTokens": 9780,
+      "inferenceTimeMs": 80601,
+      "tape_length": 27,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 253.849,
+          "work": 1153,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 4.592,
+          "work": 4125,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 254.817,
+          "work": 1365,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.183,
+          "work": 51,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 1.698,
+          "work": 1319,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "a7e98799-2e7c-4ddf-93be-9248f8c244c2",
+      "puzzleName": "Row Order 1",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 678,
+      "outputTokens": 65536,
+      "reasoningTokens": 100526,
+      "inferenceTimeMs": 882772,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 230.788,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.025,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 225.335,
+          "work": 2805,
+          "witness": "UULLLDRDLUULLLLDDDDRRRRRLLLLULUUURRDDDLLURDDRULULUURRDDLDDRRRLLDDRRRRDRUUDLLLLLUULUURRLLDDRULULUURRDRDLURRRDLLULDDLLURLUURRDDLDDRRLLUURDLDR",
+          "detail": {
+            "new_pushes": 30
+          }
+        }
+      }
+    },
+    {
+      "puzzleId": "0e382618-c6e5-4823-ad89-99d238d6422a",
+      "puzzleName": "Row Order 2",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 678,
+      "outputTokens": 65536,
+      "reasoningTokens": 108983,
+      "inferenceTimeMs": 1044461,
+      "tape_length": 0,
+      "arms": {
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.757,
+          "work": 2100,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.005,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.024,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.656,
+          "work": 2165,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "83613f5b-66cb-4a79-a93a-474b05952c1a",
+      "puzzleName": "Golden Rectangle",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 659,
+      "outputTokens": 65536,
+      "reasoningTokens": 113326,
+      "inferenceTimeMs": 254697,
+      "tape_length": 0,
+      "arms": {
+        "root_astar": {
+          "status": "solved",
+          "ms": 40.262,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "prefix_astar": {
+          "status": "solved",
+          "ms": 40.225,
+          "work": 655,
+          "witness": "LUUURUULLLLLDDLLLLRRRRUURRRRRDDLLLRRRUULLLLLDDDDRDLLLLLUUURRRRUURRRRRDDLLLLLUURDURRRRDDLLLLULDDDLDLLULUURRRLLLDDDRRRURRDLLLLRRURUURUULDDDDRDLLL",
+          "detail": {
+            "new_pushes": 33
+          }
+        },
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.003,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.021,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "373a8bb5-3100-45f4-a2c0-5166b1e57d27",
+      "puzzleName": "Triangle Logic",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 0,
+      "inputTokens": 712,
+      "outputTokens": 65536,
+      "reasoningTokens": 110111,
+      "inferenceTimeMs": 762658,
+      "tape_length": 0,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.001,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.821,
+          "work": 3868,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 252.181,
+          "work": 3765,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.004,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.023,
+          "work": 0,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "8390df60-4aa9-45bf-a994-319f9dd10720",
+      "puzzleName": "Conclave",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 1,
+      "inputTokens": 692,
+      "outputTokens": 19401,
+      "reasoningTokens": 18859,
+      "inferenceTimeMs": 211017,
+      "tape_length": 10,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.049,
+          "work": 22,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 250.799,
+          "work": 2309,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 0.769,
+          "work": 688,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 250.825,
+          "work": 2307,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 0.804,
+          "work": 692,
+          "witness": null,
+          "detail": null
+        }
+      }
+    },
+    {
+      "puzzleId": "cde1edfa-1a3d-47df-b367-a53e6c4b3d73",
+      "puzzleName": "Tall Stack",
+      "modelId": "minimax/minimax-m2.1",
+      "solved": false,
+      "stepsExecuted": 9,
+      "inputTokens": 707,
+      "outputTokens": 20605,
+      "reasoningTokens": 20281,
+      "inferenceTimeMs": 246895,
+      "tape_length": 17,
+      "arms": {
+        "edit1": {
+          "status": "exhausted",
+          "ms": 0.121,
+          "work": 58,
+          "witness": null,
+          "detail": null
+        },
+        "root_astar": {
+          "status": "timeout",
+          "ms": 251.24,
+          "work": 2403,
+          "witness": null,
+          "detail": null
+        },
+        "repair": {
+          "status": "exhausted",
+          "ms": 2.441,
+          "work": 2138,
+          "witness": null,
+          "detail": null
+        },
+        "prefix_astar": {
+          "status": "timeout",
+          "ms": 251.553,
+          "work": 3887,
+          "witness": null,
+          "detail": null
+        },
+        "suffix_shuffled": {
+          "status": "exhausted",
+          "ms": 2.448,
+          "work": 2007,
+          "witness": null,
+          "detail": null
+        }
+      }
+    }
+  ]
+}
