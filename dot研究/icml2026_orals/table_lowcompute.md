@@ -1,0 +1,27 @@
+| # | Oral (session) | Tier | arXiv | OpenReview | Verified repo |
+|---|---|---|---|---|---|
+| 1 | How Many Different Outputs Can a Transformer Generate? (2G) | L1 | [2605.22223](https://arxiv.org/abs/2605.22223) | [forum](https://openreview.net/forum?id=x4xOtzoYa6) | https://github.com/mario-michelessa/transformers_accessibility |
+| 2 | Rare Event Analysis of Large Language Models (5D) | L1 | [2602.06791](https://arxiv.org/abs/2602.06791) | [forum](https://openreview.net/forum?id=2RJN5vDHG0) | https://github.com/MLiS-Research/rea_of_llms_supplementary_code |
+| 3 | To Grok Grokking: Provable Grokking in Ridge Regression (4F) | L0 | [2601.19791](https://arxiv.org/abs/2601.19791) | [forum](https://openreview.net/forum?id=5nNNVY8NW4) | https://github.com/raymondmyxu/to-grok-grokking |
+| 4 | High-accuracy and dimension-free sampling with diffusions (3A) | L0 | [2601.10708](https://arxiv.org/abs/2601.10708) | [forum](https://openreview.net/forum?id=YA9jB86LDw) | — |
+| 5 | High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions (4F) | L0 | [2602.01338](https://arxiv.org/abs/2602.01338) | [forum](https://openreview.net/forum?id=GW3umRqsZZ) | — |
+| 6 | Non-Euclidean Gradient Descent Operates at the Edge of Stability (5E) | L1 | [2603.05002](https://arxiv.org/abs/2603.05002) | [forum](https://openreview.net/forum?id=piWlEHb4Db) | — |
+| 7 | DiScoFormer: Plug-In Density and Score Estimation with Transformers (1D) | L1 | [2511.05924](https://arxiv.org/abs/2511.05924) | [forum](https://openreview.net/forum?id=gyOWJpP8cQ) | — |
+| 8 | Maximum Likelihood Reinforcement Learning (2E) | L1 | [2602.02710](https://arxiv.org/abs/2602.02710) | [forum](https://openreview.net/forum?id=EeuLO2BjFN) | https://github.com/tajwarfahim/maxrl |
+| 9 | Compositional Generalization Requires Linear, Orthogonal Representations in Vision Embedding Models (5E) | L1 | [2602.24264](https://arxiv.org/abs/2602.24264) | [forum](https://openreview.net/forum?id=AQZZWVp6XA) | https://github.com/oshapio/necessary-compositionality |
+| 10 | Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models (6A) | L1 | [2603.08859](https://arxiv.org/abs/2603.08859) | [forum](https://openreview.net/forum?id=82EJxJzG6r) | — |
+| 11 | Equivalence of Context and Parameter Updates in Modern Transformer Blocks (6G) | L0 | [2511.17864](https://arxiv.org/abs/2511.17864) | [forum](https://openreview.net/forum?id=aZ5Di8Ii4X) | — |
+| 12 | Which Algorithms Can Graph Neural Networks Learn? (6G) | L0 | [2602.13106](https://arxiv.org/abs/2602.13106) | [forum](https://openreview.net/forum?id=GnmuZIlvxw) | — |
+| 13 | Focus and Dilution: The Multi-stage Learning Process of Attention (6G) | L0 | [2605.01199](https://arxiv.org/abs/2605.01199) | [forum](https://openreview.net/forum?id=LF4YsCYfrf) | — |
+| 14 | On Minimum Depth and Width of Floating-Point Neural Networks for Representing Floating-Point Functions (2G) | L0 | — | [forum](https://openreview.net/forum?id=8IxY2DUiBi) | — |
+| 15 | Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks (2E) | L0 | [2605.22305](https://arxiv.org/abs/2605.22305) | [forum](https://openreview.net/forum?id=aNWIVNjocB) | — |
+| 16 | SVRG and Beyond via Posterior Correction (3G) | L1 | [2512.01930](https://arxiv.org/abs/2512.01930) | [forum](https://openreview.net/forum?id=3NQSeJOfkz) | — |
+| 17 | DPO Unchained: Your Training Algorithm is Secretly Disentangled in Human Choice Theory (and Its Loss' Convexity is Dispensable) (4F) | L0 | [2507.07855](https://arxiv.org/abs/2507.07855) | [forum](https://openreview.net/forum?id=j4c3i3a5kH) | — |
+| 18 | Markov Chain Monte Carlo without Evaluating the Target: an Auxiliary Variable Approach (4G) | L0 | [2406.05242](https://arxiv.org/abs/2406.05242) | [forum](https://openreview.net/forum?id=dDkl5ZcyTl) | https://github.com/ywwes26/Auxiliary-MCMC |
+| 19 | Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination (1F) | L1 | [2605.15864](https://arxiv.org/abs/2605.15864) | [forum](https://openreview.net/forum?id=DdU1o2ZvWi) | — |
+| 20 | Monitoring Monitorability (2C) | L1 | [2512.18311](https://arxiv.org/abs/2512.18311) | [forum](https://openreview.net/forum?id=b82fgbMVpz) | — |
+| 21 | On the Role of Computation in Reinforcement Learning (5C) | L1 | [2602.05999](https://arxiv.org/abs/2602.05999) | [forum](https://openreview.net/forum?id=HKzMnBX5B2) | — |
+| 22 | On the Difficulty of Learning a Meta-network for Training Data Selection (5B) | L1 | [2606.00571](https://arxiv.org/abs/2606.00571) | [forum](https://openreview.net/forum?id=RzgNmKi5Hw) | https://github.com/ZILIN003/MTS |
+| 23 | On the Convergence Rate of LoRA Gradient Descent (1G) | L0 | [2512.18248](https://arxiv.org/abs/2512.18248) | [forum](https://openreview.net/forum?id=9GRlBVAXq8) | https://github.com/siqiaomu/lora |
+| 24 | Joint Learning in the Gaussian Single Index Model (3G) | L0 | [2505.21336](https://arxiv.org/abs/2505.21336) | [forum](https://openreview.net/forum?id=xf1OYJfvqj) | — |
+| 25 | Prescriptive Scaling Reveals the Evolution of Language Model Capabilities (6A) | L0 | [2602.15327](https://arxiv.org/abs/2602.15327) | [forum](https://openreview.net/forum?id=IkjsHRpuYY) | — |
