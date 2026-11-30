@@ -123,6 +123,7 @@
   - 312 篇新文章上，非对称规则比配对省 7.41%（95% 区间 2.33%–12.14%）。[GPU 复验](results/pro_screen/a1_gpu_confirmation/README.md)
   - 64 篇上，任何双侧等额查询的精确方法相对配对最多只能省 2.75%。理论同时预测了赢和输。
 - **审查（11-30，Claude）：** 主定理、平坦支撑、非对称下界和 3×2 表都逐步核过，没有发现错误；独立精确枚举 231 个情形，TV 全部为 0。没有撞车：最接近的 ICLR'27 投稿《Exact Probability Powering from Samples Alone at the Collision Scale》全文已读，它只做单源 $p^k$。它反而提供了对照：单源下精确性只贵常数倍，两源下不是。新增的缺口是一般输入上的逐实例最优，已有证明草稿：[two_source_instance_optimality](theory/proofs/two_source_instance_optimality.md)，未经他人核验，数值一致性已通过。该论文的审稿意见说明：A1 第一版就必须带真实模型实验。[审查报告](experiments/pro_screen/REVIEW_20261130.md)
+- **扩展（11-30，等用户批准）：** 把问题从 $pq$ 推广到任意单项式目标 $\prod_jp_j^{\alpha_j}$，同时覆盖单模型锐化 $p^k$、多模型乘积和 A1。同一个留出批次采样器对所有单项式精确，60 个有理情形的 TV 全为 0。在 $p^k$ 上，它对 $k$ 的依赖是多项式：公平硬币上约 $2.1k^2$，而 ICLR'27 方法为 $2^{k-1}\mu_k$。在大而分散的支撑、小 $k$ 上，它比 CFTP 贵 2–4 倍，所以两者合用。[简报草稿](experiments/pro_screen/STUDY.md) · [探索报告](experiments/pro_screen/explore/REPORT.md) · [GPT 理论任务书](experiments/pro_screen/GPT_THEORY_BRIEF.md)
 - **位置：** 代码在 `experiments/pro_screen/`，结果在 `results/pro_screen/`，6 篇证明是 `theory/proofs/two_source_*.md`，本机运行目录是 `pro-a1-*`。同一轮筛掉的 C1 和 A4 也在 `experiments/pro_screen/`。
 
 ## 10 Resolution law（周末计划 Track C）
