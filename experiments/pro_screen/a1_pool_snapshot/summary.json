@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "model": "Qwen2.5-1.5B-Instruct",
+  "top_boxed_mass_definition": "Most frequent exact extracted boxed string count / all draws; null is not an answer. No normalization or correctness merging.",
+  "datasets": {
+    "math500": {
+      "rows": 32000,
+      "problems_touched": 500,
+      "mean_acc": 43.61,
+      "no_boxed": 449,
+      "truncated_at_max_tokens": 33,
+      "truncated_pct": 0.1,
+      "mean_tokens": 563.0,
+      "samples_per_problem": 64,
+      "correct_samples": 13956,
+      "problems_with_any_correct": 455,
+      "problems_with_no_correct": 45,
+      "top_boxed_mass_mean": 0.46790625,
+      "top_boxed_mass_median": 0.40625,
+      "problems_with_top_boxed_mass_gt_0p7": 139,
+      "local_artifacts": {
+        "raw": {
+          "name": "math500.jsonl",
+          "size_bytes": 55894855,
+          "sha256": "3df9ebda7a2afd66cc78b47097fe6a03c605c29649ef732586d8577959b60310"
+        },
+        "scored": {
+          "name": "math500.scored.jsonl",
+          "size_bytes": 4592975,
+          "sha256": "75fc25df98fbc60cb9572dfc482f7034f18baf679f09a9c7814e91102ecbd4e0"
+        },
+        "original_summary": {
+          "name": "math500.summary.json",
+          "size_bytes": 43573,
+          "sha256": "13fc811ecfe366382957ef098887cc4ad56860ede7e289c473503cdcd3b76e3b"
+        }
+      }
+    },
+    "aime60": {
+      "rows": 15360,
+      "problems_touched": 60,
+      "mean_acc": 0.89,
+      "no_boxed": 254,
+      "truncated_at_max_tokens": 63,
+      "truncated_pct": 0.41,
+      "mean_tokens": 774.7,
+      "samples_per_problem": 256,
+      "correct_samples": 136,
+      "problems_with_any_correct": 24,
+      "problems_with_no_correct": 36,
+      "top_boxed_mass_mean": 0.108984375,
+      "top_boxed_mass_median": 0.08203125,
+      "problems_with_top_boxed_mass_gt_0p7": 0,
+      "local_artifacts": {
+        "raw": {
+          "name": "aime60.jsonl",
+          "size_bytes": 37779636,
+          "sha256": "754c96bfec036d63b24c6e4d577de0aef5ebb479ae30ddb2b239fedd4afd221d"
+        },
+        "scored": {
+          "name": "aime60.scored.jsonl",
+          "size_bytes": 1932179,
+          "sha256": "582332c47f36ead72e94a15e7212f1dc353bede035e2e99203a713162fa61704"
+        },
+        "original_summary": {
+          "name": "aime60.summary.json",
+          "size_bytes": 4558,
+          "sha256": "c49c64000df8e285a4762fc3f615dceae79f99630b9e515b0b0f061c95d1e05f"
+        }
+      }
+    }
+  }
+}
