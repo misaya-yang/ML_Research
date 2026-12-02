@@ -1,0 +1,11 @@
+restart 0: b=1 lexi/opt=1.00000 T=['a', 'b', 'aa', 'ab', np.str_('ba'), np.str_('aaa'), np.str_('aab'), np.str_('aba')]
+restart 1: b=1 lexi/opt=1.00000 T=['a', 'b', np.str_('aa'), 'ab', 'bb', 'aba', 'abb', 'bba', np.str_('abab'), np.str_('abba'), np.str_('bbaa')]
+restart 2: b=1 lexi/opt=0.99934 T=['a', 'b', 'ab', np.str_('ba'), 'aba', np.str_('abab')]
+restart 3: b=1 lexi/opt=1.00000 T=['a', 'b', 'aa', 'ab', 'ba', np.str_('aaa'), 'aba', np.str_('abb'), 'bab', np.str_('abab'), np.str_('babb')]
+restart 4: b=1 lexi/opt=1.00000 T=['a', 'b', 'aa', 'ab', 'aaa', 'aba', np.str_('abb'), np.str_('aaab'), np.str_('abab')]
+restart 5: b=1 lexi/opt=1.00000 T=['a', 'b', 'ab', 'ba', 'abb', 'baa', np.str_('abbb'), np.str_('baab')]
+restart 6: b=1 lexi/opt=1.00000 T=['a', 'b', np.str_('aa'), 'ab', 'abb', np.str_('abbb')]
+restart 7: b=1 lexi/opt=1.00000 T=['a', 'b', 'aa', 'bb', np.str_('aaa'), 'bba', np.str_('bbab')]
+restart 8: b=1 lexi/opt=1.00000 T=['a', 'b', 'ab', 'ba', 'bb', 'aba', 'baa', 'bba', np.str_('abab'), np.str_('baab'), np.str_('bbaa')]
+restart 9: b=1 lexi/opt=1.00000 T=['a', 'b', np.str_('bb'), np.str_('bba')]
+worst by b: {1: (0.99934, ['a', 'b', 'ab', np.str_('ba'), 'aba', np.str_('abab')])}
