@@ -54,3 +54,13 @@ python3 measure_gap.py --pair C          # gpt2 → SmolLM2-1.7B
 
 - 上下文在目标 token 边界处切开，草稿方对同一段文本用自己的分词重新编码；边界处的分词偏差两种方法都会碰到，不影响比较。
 - 这里只比单步接受率。单步接受率不等于吞吐（THEORY.md 例 E3），多 token 块验证的差距要另测。
+
+## 顺便测真实分词器的 b（12-02 增补）
+
+`conj_c/NOTE.md` 证明了逐层最大化离最优有多远由词表量 b 控制（长 token 的真前缀最多被切成几个 token）。这个量只看分词器，不用下载模型权重，一两分钟：
+
+```bash
+python3 branch_length.py      # 默认测 Qwen2.5、SmolLM2、pythia、gpt2 四个分词器
+```
+
+会写出 `branch_length.json`，和 gap JSON 一起发回来就行。`greedy` 是理论里用的最长匹配，`bpe` 是分词器自己的 BPE；`frac_tokens_with_b_ge_2` 是有前缀会被切成两个以上 token 的词表比例。
