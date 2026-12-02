@@ -1,0 +1,91 @@
+{
+  "cases": {
+    "13236": {
+      "passing_letters": [
+        "A"
+      ],
+      "same_table_sha256": "d4949bfd47065ed90f4267b52f6ffa7579efab5ba51dea39d36238a488a346b5",
+      "survivors": [
+        "A"
+      ],
+      "choices": {
+        "seven_reads_then_decide_free": "C",
+        "seven_reads_then_decide_active": "C",
+        "seven_reads_then_decide_directed": "C",
+        "all_materials_one_call_free": "C",
+        "all_materials_one_call_directed": "C",
+        "unrestricted_with_witness_table": "C",
+        "public_constraint_filter": "A",
+        "two_calls_free": "C",
+        "two_calls_source_first": "C"
+      },
+      "correct": {
+        "seven_reads_then_decide_free": false,
+        "seven_reads_then_decide_active": false,
+        "seven_reads_then_decide_directed": false,
+        "all_materials_one_call_free": false,
+        "all_materials_one_call_directed": false,
+        "unrestricted_with_witness_table": false,
+        "public_constraint_filter": true,
+        "two_calls_free": false,
+        "two_calls_source_first": false
+      }
+    },
+    "13453": {
+      "passing_letters": [
+        "C",
+        "E"
+      ],
+      "same_table_sha256": "7affcf909641c5afc89fef82c4abc09075e9d54a29a263bb722a626ad825f3c1",
+      "survivors": [
+        "C",
+        "E"
+      ],
+      "choices": {
+        "seven_reads_then_decide_free": "B",
+        "seven_reads_then_decide_active": "B",
+        "seven_reads_then_decide_directed": "B",
+        "unrestricted_with_witness_table": "C",
+        "public_constraint_filter": "C",
+        "two_calls_free": "B",
+        "two_calls_source_first": "B"
+      },
+      "correct": {
+        "seven_reads_then_decide_free": false,
+        "seven_reads_then_decide_active": false,
+        "seven_reads_then_decide_directed": false,
+        "unrestricted_with_witness_table": true,
+        "public_constraint_filter": true,
+        "two_calls_free": false,
+        "two_calls_source_first": false
+      }
+    }
+  },
+  "paired_total_out_of_two": {
+    "public_constraint_filter": 2,
+    "seven_reads_then_decide_active": 0,
+    "seven_reads_then_decide_directed": 0,
+    "seven_reads_then_decide_free": 0,
+    "two_calls_free": 0,
+    "two_calls_source_first": 0,
+    "unrestricted_with_witness_table": 1
+  },
+  "next_in_archive_order": {
+    "instance": "astropy__astropy-14182",
+    "pool": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false
+    },
+    "choices": {
+      "free": "B",
+      "source_first": "B"
+    },
+    "correct": {
+      "free": false,
+      "source_first": false
+    },
+    "official_scores_sha256": "5a786b6d2d88966194c6aa05d4e74ba31c9a8a7e9a0bbddb7884abf4e6ba678f"
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "k": 8,
+  "documents": 24,
+  "median_ratio": 11.370148844638194,
+  "paired_problem_reweight95": [
+    8.016887654313877,
+    14.416031468202052
+  ],
+  "above_1p5": 24,
+  "precision_passes": 5,
+  "input_sha256": "ad2d9cb35b64e285c63b5a5a1ba75b5ef0aeabddafa98506e56aa41ddc5828c6",
+  "cftp_source_sha256": "9af57b65256ce0d8d86644000ca5f33d1c7b2513570406f7af0e2a4fde025bd8",
+  "per_problem": [
+    {
+      "pid": "test/intermediate_algebra/2146.json",
+      "valid": 58,
+      "cftp": 6013.20955900837,
+      "early": 39089779469.17595,
+      "progressive": 825.2524019219599,
+      "ratio": 7.286509612094422,
+      "raw_calls_ratio": 7.286509612094422,
+      "ratio_numerical95_with_tail": [
+        7.10572073747439,
+        7.496193959974889
+      ],
+      "relative_halfwidth": 0.0267942570097195,
+      "passes_3pct_precision": true,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.04469548054783918,
+      "sampled_calls_mean": 6018.415364583333
+    },
+    {
+      "pid": "test/prealgebra/1747.json",
+      "valid": 62,
+      "cftp": 46.15424458341639,
+      "early": 403.6590938281943,
+      "progressive": 27.941845767866564,
+      "ratio": 1.6517965551328857,
+      "raw_calls_ratio": 1.6517965551328857,
+      "ratio_numerical95_with_tail": [
+        1.6076212523064395,
+        1.7029875889004642
+      ],
+      "relative_halfwidth": 0.028867458373635052,
+      "passes_3pct_precision": true,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 1.3776220827574023e-06,
+      "sampled_calls_mean": 46.21918402777778
+    },
+    {
+      "pid": "test/intermediate_algebra/128.json",
+      "valid": 63,
+      "cftp": 183.1759885032779,
+      "early": 247.1622835249741,
+      "progressive": 34.96403662826152,
+      "ratio": 5.238982856894054,
+      "raw_calls_ratio": 5.238982856894054,
+      "ratio_numerical95_with_tail": [
+        4.985246584312726,
+        5.519102905213353
+      ],
+      "relative_halfwidth": 0.05095037867876564,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.00019303295370120906,
+      "sampled_calls_mean": 183.23307291666666
+    },
+    {
+      "pid": "test/number_theory/417.json",
+      "valid": 62,
+      "cftp": 12885.992362816489,
+      "early": 5579120112.387136,
+      "progressive": 893.8654435681259,
+      "ratio": 14.416031468202052,
+      "raw_calls_ratio": 14.416031468202052,
+      "ratio_numerical95_with_tail": [
+        13.838813825258226,
+        15.052924410494434
+      ],
+      "relative_halfwidth": 0.04210973692427816,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.3917312810459795,
+      "sampled_calls_mean": 12887.120225694445
+    },
+    {
+      "pid": "test/algebra/694.json",
+      "valid": 56,
+      "cftp": 10950.878243933614,
+      "early": 368283858.1206257,
+      "progressive": 687.956916717381,
+      "ratio": 15.917970991826419,
+      "raw_calls_ratio": 15.91797099182642,
+      "ratio_numerical95_with_tail": [
+        15.321087914491386,
+        16.580482377383973
+      ],
+      "relative_halfwidth": 0.039558887987019904,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.17606289233289768,
+      "sampled_calls_mean": 10951.556857638889
+    },
+    {
+      "pid": "test/geometry/795.json",
+      "valid": 60,
+      "cftp": 25807.592691252274,
+      "early": 596771722325.9156,
+      "progressive": 1934.8748758275458,
+      "ratio": 13.338119696352132,
+      "raw_calls_ratio": 13.33811969635213,
+      "ratio_numerical95_with_tail": [
+        12.823070301321906,
+        13.86371603442637
+      ],
+      "relative_halfwidth": 0.03901021121399413,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 7.108964666021399,
+      "sampled_calls_mean": 25791.421440972223
+    },
+    {
+      "pid": "test/counting_and_probability/377.json",
+      "valid": 64,
+      "cftp": 49117.527396670885,
+      "early": 8865903284288.0,
+      "progressive": 3030.8674110218262,
+      "ratio": 16.2057657877259,
+      "raw_calls_ratio": 16.2057657877259,
+      "ratio_numerical95_with_tail": [
+        15.699910119554717,
+        16.808929395954305
+      ],
+      "relative_halfwidth": 0.034216811810261656,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 8,
+      "cap_tail_bound": 0.009731425412710153,
+      "dyadic_cost_tail_bound": 13.745891412230282,
+      "sampled_calls_mean": 49109.684461805555
+    },
+    {
+      "pid": "test/intermediate_algebra/199.json",
+      "valid": 62,
+      "cftp": 1791.5048705613108,
+      "early": 26423739.12881005,
+      "progressive": 249.27087972657034,
+      "ratio": 7.186980174043772,
+      "raw_calls_ratio": 7.1869801740437715,
+      "ratio_numerical95_with_tail": [
+        6.8578240521864355,
+        7.549837482936914
+      ],
+      "relative_halfwidth": 0.04814354666301487,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.0005919427089324273,
+      "sampled_calls_mean": 1792.244357638889
+    },
+    {
+      "pid": "test/intermediate_algebra/1232.json",
+      "valid": 63,
+      "cftp": 20901.31340328291,
+      "early": 1578691807698.7188,
+      "progressive": 2023.1808157962878,
+      "ratio": 10.330917157820384,
+      "raw_calls_ratio": 10.330917157820384,
+      "ratio_numerical95_with_tail": [
+        10.022448773998088,
+        10.645912215095805
+      ],
+      "relative_halfwidth": 0.030174641397920948,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 7.148828361841166,
+      "sampled_calls_mean": 20898.739149305555
+    },
+    {
+      "pid": "test/precalculus/117.json",
+      "valid": 57,
+      "cftp": 27505.62901182563,
+      "early": 274804872267.077,
+      "progressive": 1850.7487350939293,
+      "ratio": 14.861892643914011,
+      "raw_calls_ratio": 14.86189264391401,
+      "ratio_numerical95_with_tail": [
+        14.308886196753114,
+        15.431228735579946
+      ],
+      "relative_halfwidth": 0.03775907166461852,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 5.977687132597313,
+      "sampled_calls_mean": 27508.32638888889
+    },
+    {
+      "pid": "test/algebra/2570.json",
+      "valid": 64,
+      "cftp": 21340.700488109243,
+      "early": 1784785957881.1572,
+      "progressive": 2059.170401173593,
+      "ratio": 10.363737005906085,
+      "raw_calls_ratio": 10.363737005906085,
+      "ratio_numerical95_with_tail": [
+        10.054345837327917,
+        10.67719953600003
+      ],
+      "relative_halfwidth": 0.030049667331251334,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 7.659281931790991,
+      "sampled_calls_mean": 21350.49392361111
+    },
+    {
+      "pid": "test/counting_and_probability/10.json",
+      "valid": 60,
+      "cftp": 1394.8035766866385,
+      "early": 813262.680657329,
+      "progressive": 173.98317611898884,
+      "ratio": 8.016887654313877,
+      "raw_calls_ratio": 8.016887654313878,
+      "ratio_numerical95_with_tail": [
+        7.701361445461624,
+        8.368654520132859
+      ],
+      "relative_halfwidth": 0.041617963444464945,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.0012220696636955906,
+      "sampled_calls_mean": 1393.3463541666667
+    },
+    {
+      "pid": "test/algebra/2592.json",
+      "valid": 64,
+      "cftp": 26720.567307045156,
+      "early": 992493110171.3007,
+      "progressive": 2055.843213047136,
+      "ratio": 12.997376034060682,
+      "raw_calls_ratio": 12.997376034060682,
+      "ratio_numerical95_with_tail": [
+        12.502957676135932,
+        13.490856241233042
+      ],
+      "relative_halfwidth": 0.038003769472709004,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 9.108115095592552,
+      "sampled_calls_mean": 26715.773871527777
+    },
+    {
+      "pid": "test/precalculus/927.json",
+      "valid": 59,
+      "cftp": 19613.081779590546,
+      "early": 946585498780.76,
+      "progressive": 1879.7200021753931,
+      "ratio": 10.434044302817652,
+      "raw_calls_ratio": 10.434044302817654,
+      "ratio_numerical95_with_tail": [
+        10.134221137119745,
+        10.746610489766981
+      ],
+      "relative_halfwidth": 0.02934573281818748,
+      "passes_3pct_precision": true,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 5.326570671713905,
+      "sampled_calls_mean": 19603.883246527777
+    },
+    {
+      "pid": "test/counting_and_probability/199.json",
+      "valid": 64,
+      "cftp": 7919.261363865332,
+      "early": 23576515.562089663,
+      "progressive": 486.3871013213193,
+      "ratio": 16.28180793107355,
+      "raw_calls_ratio": 16.28180793107355,
+      "ratio_numerical95_with_tail": [
+        15.610922225484057,
+        17.02525644017153
+      ],
+      "relative_halfwidth": 0.04343295967729231,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.04937935187710574,
+      "sampled_calls_mean": 7924.086371527777
+    },
+    {
+      "pid": "test/precalculus/1289.json",
+      "valid": 64,
+      "cftp": 24.85035218106304,
+      "early": 23.781532047332494,
+      "progressive": 13.907090933513219,
+      "ratio": 1.7100292333620908,
+      "raw_calls_ratio": 1.7100292333620908,
+      "ratio_numerical95_with_tail": [
+        1.695344267589976,
+        1.724969876944961
+      ],
+      "relative_halfwidth": 0.008662310788903357,
+      "passes_3pct_precision": true,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 7.557207911421858e-06,
+      "sampled_calls_mean": 24.838975694444443
+    },
+    {
+      "pid": "test/intermediate_algebra/1992.json",
+      "valid": 62,
+      "cftp": 13568.948193366918,
+      "early": 61849352063.57525,
+      "progressive": 1102.6059489639306,
+      "ratio": 12.306253386458735,
+      "raw_calls_ratio": 12.306253386458733,
+      "ratio_numerical95_with_tail": [
+        11.835203164225652,
+        12.828166091417064
+      ],
+      "relative_halfwidth": 0.04034383560978946,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.4507321006882608,
+      "sampled_calls_mean": 13572.868055555555
+    },
+    {
+      "pid": "test/prealgebra/1733.json",
+      "valid": 64,
+      "cftp": 3862.9255102073107,
+      "early": 97978871.24967755,
+      "progressive": 391.23895257574,
+      "ratio": 9.873570831267081,
+      "raw_calls_ratio": 9.873570831267081,
+      "ratio_numerical95_with_tail": [
+        9.521140410539305,
+        10.269441518283386
+      ],
+      "relative_halfwidth": 0.03789414794971658,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.03127678200177587,
+      "sampled_calls_mean": 3866.5633680555557
+    },
+    {
+      "pid": "test/prealgebra/1784.json",
+      "valid": 64,
+      "cftp": 63.07248045275302,
+      "early": 1340.532957631796,
+      "progressive": 35.729983379199425,
+      "ratio": 1.7652535626274966,
+      "raw_calls_ratio": 1.7652535626274966,
+      "ratio_numerical95_with_tail": [
+        1.717495405886586,
+        1.8203960257009304
+      ],
+      "relative_halfwidth": 0.029146130049776474,
+      "passes_3pct_precision": true,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 4.069258440275445e-07,
+      "sampled_calls_mean": 62.646267361111114
+    },
+    {
+      "pid": "test/counting_and_probability/508.json",
+      "valid": 64,
+      "cftp": 35852.926355778865,
+      "early": 425890878750.6087,
+      "progressive": 2076.327713585496,
+      "ratio": 17.267469928370037,
+      "raw_calls_ratio": 17.267469928370037,
+      "ratio_numerical95_with_tail": [
+        16.63728404284951,
+        17.966924067553443
+      ],
+      "relative_halfwidth": 0.03850129840154996,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 4,
+      "cap_tail_bound": 0.00690404011446531,
+      "dyadic_cost_tail_bound": 8.135247607948424,
+      "sampled_calls_mean": 35847.66796875
+    },
+    {
+      "pid": "test/prealgebra/1742.json",
+      "valid": 63,
+      "cftp": 967.5958394002466,
+      "early": 11779422.212947309,
+      "progressive": 202.92106300829573,
+      "ratio": 4.768336145374371,
+      "raw_calls_ratio": 4.768336145374371,
+      "ratio_numerical95_with_tail": [
+        4.602194297379473,
+        4.955543979233175
+      ],
+      "relative_halfwidth": 0.03705167495337726,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.00016634843591803707,
+      "sampled_calls_mean": 966.6506076388889
+    },
+    {
+      "pid": "test/precalculus/477.json",
+      "valid": 62,
+      "cftp": 20178.864174173155,
+      "early": 31660365446.381657,
+      "progressive": 1252.493269982294,
+      "ratio": 16.110956168617513,
+      "raw_calls_ratio": 16.110956168617513,
+      "ratio_numerical95_with_tail": [
+        15.456716718046625,
+        16.818018483096743
+      ],
+      "relative_halfwidth": 0.04224770245796443,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 1.5230381128297206,
+      "sampled_calls_mean": 20185.046875
+    },
+    {
+      "pid": "test/algebra/1343.json",
+      "valid": 63,
+      "cftp": 4369.976983641363,
+      "early": 807279.2306242799,
+      "progressive": 262.01597843122437,
+      "ratio": 16.67828431611633,
+      "raw_calls_ratio": 16.678284316116326,
+      "ratio_numerical95_with_tail": [
+        15.803051161978303,
+        17.63740077354538
+      ],
+      "relative_halfwidth": 0.054992155571857416,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.006183988965568695,
+      "sampled_calls_mean": 4366.706597222223
+    },
+    {
+      "pid": "test/number_theory/1000.json",
+      "valid": 64,
+      "cftp": 5141.5365073948215,
+      "early": 93118392.22391129,
+      "progressive": 396.1497082891963,
+      "ratio": 12.978771408412621,
+      "raw_calls_ratio": 12.978771408412621,
+      "ratio_numerical95_with_tail": [
+        12.334835557109953,
+        13.68675908545259
+      ],
+      "relative_halfwidth": 0.05208210722728125,
+      "passes_3pct_precision": false,
+      "n_cftp": 2304,
+      "integrals_per_level": 3072,
+      "cftp_censored": 0,
+      "cap_tail_bound": 0.003372435943964212,
+      "dyadic_cost_tail_bound": 0.011428299460395345,
+      "sampled_calls_mean": 5145.573350694444
+    }
+  ]
+}

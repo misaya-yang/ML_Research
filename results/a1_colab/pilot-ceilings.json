@@ -1,0 +1,226 @@
+{
+  "k": 8,
+  "laws_sha256": "ad2d9cb35b64e285c63b5a5a1ba75b5ef0aeabddafa98506e56aa41ddc5828c6",
+  "documents": 24,
+  "defined": 24,
+  "ceiling_below_1p5": 0,
+  "median_ceiling": 30081533.002195727,
+  "rows": [
+    {
+      "pid": "test/intermediate_algebra/2146.json",
+      "valid": 58,
+      "ceiling": 285517979.1631482,
+      "mean_first_kfold": 136.90829412476194,
+      "early_rejection": 39089779469.17595,
+      "powered_peak": 0.9916868198307134,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/prealgebra/1747.json",
+      "valid": 62,
+      "ceiling": 26.856354642281957,
+      "mean_first_kfold": 15.030300992253197,
+      "early_rejection": 403.6590938281943,
+      "powered_peak": 0.9999999997987783,
+      "regime": "concentrated_linear"
+    },
+    {
+      "pid": "test/intermediate_algebra/128.json",
+      "valid": 63,
+      "ceiling": 17.78531952334607,
+      "mean_first_kfold": 13.896983025833983,
+      "early_rejection": 247.1622835249741,
+      "powered_peak": 0.9997049852985935,
+      "regime": "concentrated_linear"
+    },
+    {
+      "pid": "test/number_theory/417.json",
+      "valid": 62,
+      "ceiling": 54904748.45333952,
+      "mean_first_kfold": 101.6145282430083,
+      "early_rejection": 5579120112.387135,
+      "powered_peak": 0.827286727763892,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/algebra/694.json",
+      "valid": 56,
+      "ceiling": 5258317.551051936,
+      "mean_first_kfold": 70.03834487838222,
+      "early_rejection": 368283858.1206257,
+      "powered_peak": 0.7289520631792666,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/geometry/795.json",
+      "valid": 60,
+      "ceiling": 3770397098.3951735,
+      "mean_first_kfold": 158.27821493389243,
+      "early_rejection": 596771722325.9156,
+      "powered_peak": 0.4507042253521127,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/counting_and_probability/377.json",
+      "valid": 64,
+      "ceiling": 47268978251.54938,
+      "mean_first_kfold": 187.56282898916677,
+      "early_rejection": 8865903284288.0,
+      "powered_peak": 0.015625,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/intermediate_algebra/199.json",
+      "valid": 62,
+      "ceiling": 439039.8598431375,
+      "mean_first_kfold": 60.185285086075936,
+      "early_rejection": 26423739.12881005,
+      "powered_peak": 0.9960609286728154,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/intermediate_algebra/1232.json",
+      "valid": 63,
+      "ceiling": 9071295126.773766,
+      "mean_first_kfold": 174.03157825162563,
+      "early_rejection": 1578691807698.7188,
+      "powered_peak": 0.807570977917981,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/precalculus/117.json",
+      "valid": 57,
+      "ceiling": 1902413135.853559,
+      "mean_first_kfold": 144.45068060559825,
+      "early_rejection": 274804872267.07706,
+      "powered_peak": 0.3125763125763126,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/algebra/2570.json",
+      "valid": 64,
+      "ceiling": 10117954746.76149,
+      "mean_first_kfold": 176.39789883942936,
+      "early_rejection": 1784785957881.1572,
+      "powered_peak": 0.8050314465408805,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/counting_and_probability/10.json",
+      "valid": 60,
+      "ceiling": 21387.94764619065,
+      "mean_first_kfold": 38.024344089049464,
+      "early_rejection": 813262.6806573288,
+      "powered_peak": 0.994126754300343,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/algebra/2592.json",
+      "valid": 64,
+      "ceiling": 5921263224.895911,
+      "mean_first_kfold": 167.61509706212183,
+      "early_rejection": 992493110171.3007,
+      "powered_peak": 0.44755244755244755,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/precalculus/927.json",
+      "valid": 59,
+      "ceiling": 5754080898.118319,
+      "mean_first_kfold": 164.50681099918316,
+      "early_rejection": 946585498780.7603,
+      "powered_peak": 0.8178913738019169,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/counting_and_probability/199.json",
+      "valid": 64,
+      "ceiling": 468253.9861698939,
+      "mean_first_kfold": 50.34984486717329,
+      "early_rejection": 23576515.562089663,
+      "powered_peak": 0.6810944072301847,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/precalculus/1289.json",
+      "valid": 64,
+      "ceiling": 2.4153191545887243,
+      "mean_first_kfold": 9.846124062797807,
+      "early_rejection": 23.781532047332494,
+      "powered_peak": 0.9999999926882158,
+      "regime": "concentrated_linear"
+    },
+    {
+      "pid": "test/intermediate_algebra/1992.json",
+      "valid": 62,
+      "ceiling": 451455057.5830042,
+      "mean_first_kfold": 137.00002032251828,
+      "early_rejection": 61849352063.57523,
+      "powered_peak": 0.9204545454545454,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/prealgebra/1733.json",
+      "valid": 64,
+      "ceiling": 1492386.122589118,
+      "mean_first_kfold": 65.65249419479692,
+      "early_rejection": 97978871.24967755,
+      "powered_peak": 0.9806448221697001,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/prealgebra/1784.json",
+      "valid": 64,
+      "ceiling": 75.92900554442888,
+      "mean_first_kfold": 17.65508382494751,
+      "early_rejection": 1340.532957631796,
+      "powered_peak": 0.9999999868204954,
+      "regime": "concentrated_linear"
+    },
+    {
+      "pid": "test/counting_and_probability/508.json",
+      "valid": 64,
+      "ceiling": 2844464621.983779,
+      "mean_first_kfold": 149.72619995308116,
+      "early_rejection": 425890878750.6087,
+      "powered_peak": 0.191904047976012,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/prealgebra/1742.json",
+      "valid": 63,
+      "ceiling": 212927.13673971218,
+      "mean_first_kfold": 55.321376097527626,
+      "early_rejection": 11779422.212947309,
+      "powered_peak": 0.9996587664385854,
+      "regime": "concentrated_linear"
+    },
+    {
+      "pid": "test/precalculus/477.json",
+      "valid": 62,
+      "ceiling": 262658146.03142828,
+      "mean_first_kfold": 120.53829635496379,
+      "early_rejection": 31660365446.381657,
+      "powered_peak": 0.4706599713055954,
+      "regime": "flat_powered"
+    },
+    {
+      "pid": "test/algebra/1343.json",
+      "valid": 63,
+      "ceiling": 22995.01676176619,
+      "mean_first_kfold": 35.10670329088618,
+      "early_rejection": 807279.2306242799,
+      "powered_peak": 0.66725210133886,
+      "regime": "concentrated_transition"
+    },
+    {
+      "pid": "test/number_theory/1000.json",
+      "valid": 64,
+      "ceiling": 1404679.782920501,
+      "mean_first_kfold": 66.29154441897552,
+      "early_rejection": 93118392.22391129,
+      "powered_peak": 0.9362227588749349,
+      "regime": "concentrated_transition"
+    }
+  ]
+}

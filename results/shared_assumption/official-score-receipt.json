@@ -1,0 +1,329 @@
+{
+  "opened_after_pregrade_lock_sha256": "aad137fd777962058c24be395952e37304f3b9a32501070b58547d07c4003440",
+  "graded_utc": "2026-12-02T12:17:30.485377+00:00",
+  "summary": {
+    "tasks": 4,
+    "patches": 20,
+    "passing_patches": 9,
+    "oracle_tasks": 2,
+    "all_right": 1,
+    "all_wrong": 2,
+    "mixed": 1,
+    "correct_counts": {
+      "historical": 1,
+      "mechanical": 2,
+      "witness": 2,
+      "astra_direct": 2,
+      "astra_self_check": 2,
+      "pi_free": 2,
+      "pi_active": 2
+    },
+    "paired_vs_historical": {
+      "mechanical": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      },
+      "witness": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      },
+      "astra_direct": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      },
+      "astra_self_check": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      },
+      "pi_free": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      },
+      "pi_active": {
+        "wrong_to_right": 1,
+        "right_to_wrong": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "astropy__astropy-14309",
+      "official_url": "https://raw.githubusercontent.com/Naqu6/swe-bench-experiments/592fab009250df780b068ea6523e3c5110c6e76a/evaluation/verified/20250126_codemonkeys/trajs/astropy__astropy-14309/09_solution_ensemble.json",
+      "official_sha256": "54df154bff33707d5073279c54f05893f8f89c50bc55852c6d1cf507684c45fa",
+      "patch_to_grade_by_alias": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true
+      },
+      "pool_size": 5,
+      "passing_count": 5,
+      "oracle": true,
+      "scores": {
+        "historical": {
+          "label": "E",
+          "pass": true
+        },
+        "mechanical": {
+          "label": "A",
+          "pass": true
+        },
+        "witness": {
+          "label": "A",
+          "pass": true
+        },
+        "astra_direct": {
+          "label": "E",
+          "pass": true
+        },
+        "astra_self_check": {
+          "label": "E",
+          "pass": true
+        },
+        "pi_free": {
+          "label": "C",
+          "pass": true
+        },
+        "pi_active": {
+          "label": "D",
+          "pass": true
+        }
+      },
+      "historical_position": "historical_selected_correct",
+      "witness": {
+        "survivors": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "excluded": [],
+        "excluded_incorrect": [],
+        "excluded_correct": [],
+        "surviving_correct": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "surviving_incorrect": [],
+        "removed_only_failing_and_kept_a_passing_candidate": false,
+        "exactly_separated_in_mixed_pool": false
+      }
+    },
+    {
+      "case": "astropy__astropy-14365",
+      "official_url": "https://raw.githubusercontent.com/Naqu6/swe-bench-experiments/592fab009250df780b068ea6523e3c5110c6e76a/evaluation/verified/20250126_codemonkeys/trajs/astropy__astropy-14365/09_solution_ensemble.json",
+      "official_sha256": "d9d86787ab21b1188bc37849c0b0e54bff8f2a6d8852dd87ebfa86e276f6222e",
+      "patch_to_grade_by_alias": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "pool_size": 5,
+      "passing_count": 0,
+      "oracle": false,
+      "scores": {
+        "historical": {
+          "label": "C",
+          "pass": false
+        },
+        "mechanical": {
+          "label": "A",
+          "pass": false
+        },
+        "witness": {
+          "label": "D",
+          "pass": false
+        },
+        "astra_direct": {
+          "label": "E",
+          "pass": false
+        },
+        "astra_self_check": {
+          "label": "E",
+          "pass": false
+        },
+        "pi_free": {
+          "label": "C",
+          "pass": false
+        },
+        "pi_active": {
+          "label": "C",
+          "pass": false
+        }
+      },
+      "historical_position": "pool_empty_of_correct_patches",
+      "witness": {
+        "survivors": [
+          "D",
+          "E"
+        ],
+        "excluded": [
+          "A",
+          "B",
+          "C"
+        ],
+        "excluded_incorrect": [
+          "A",
+          "B",
+          "C"
+        ],
+        "excluded_correct": [],
+        "surviving_correct": [],
+        "surviving_incorrect": [
+          "D",
+          "E"
+        ],
+        "removed_only_failing_and_kept_a_passing_candidate": false,
+        "exactly_separated_in_mixed_pool": false
+      }
+    },
+    {
+      "case": "astropy__astropy-14369",
+      "official_url": "https://raw.githubusercontent.com/Naqu6/swe-bench-experiments/592fab009250df780b068ea6523e3c5110c6e76a/evaluation/verified/20250126_codemonkeys/trajs/astropy__astropy-14369/09_solution_ensemble.json",
+      "official_sha256": "d9bbd04dcbeba5dddc1fcaf2b0680d48c21ae2cfee07c0961bf2969056cfc575",
+      "patch_to_grade_by_alias": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false,
+        "E": false
+      },
+      "pool_size": 5,
+      "passing_count": 0,
+      "oracle": false,
+      "scores": {
+        "historical": {
+          "label": "C",
+          "pass": false
+        },
+        "mechanical": {
+          "label": "C",
+          "pass": false
+        },
+        "witness": {
+          "label": "C",
+          "pass": false
+        },
+        "astra_direct": {
+          "label": "D",
+          "pass": false
+        },
+        "astra_self_check": {
+          "label": "D",
+          "pass": false
+        },
+        "pi_free": {
+          "label": "D",
+          "pass": false
+        },
+        "pi_active": {
+          "label": "D",
+          "pass": false
+        }
+      },
+      "historical_position": "pool_empty_of_correct_patches",
+      "witness": {
+        "survivors": [
+          "C",
+          "D"
+        ],
+        "excluded": [
+          "A",
+          "B",
+          "E"
+        ],
+        "excluded_incorrect": [
+          "A",
+          "B",
+          "E"
+        ],
+        "excluded_correct": [],
+        "surviving_correct": [],
+        "surviving_incorrect": [
+          "C",
+          "D"
+        ],
+        "removed_only_failing_and_kept_a_passing_candidate": false,
+        "exactly_separated_in_mixed_pool": false
+      }
+    },
+    {
+      "case": "astropy__astropy-14508",
+      "official_url": "https://raw.githubusercontent.com/Naqu6/swe-bench-experiments/592fab009250df780b068ea6523e3c5110c6e76a/evaluation/verified/20250126_codemonkeys/trajs/astropy__astropy-14508/09_solution_ensemble.json",
+      "official_sha256": "0fb1937e62bf3b4cbbf3f224c6edb23cfb8ecf47759a23678f255f0c41c07a46",
+      "patch_to_grade_by_alias": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true,
+        "E": true
+      },
+      "pool_size": 5,
+      "passing_count": 4,
+      "oracle": true,
+      "scores": {
+        "historical": {
+          "label": "C",
+          "pass": false
+        },
+        "mechanical": {
+          "label": "A",
+          "pass": true
+        },
+        "witness": {
+          "label": "A",
+          "pass": true
+        },
+        "astra_direct": {
+          "label": "A",
+          "pass": true
+        },
+        "astra_self_check": {
+          "label": "A",
+          "pass": true
+        },
+        "pi_free": {
+          "label": "A",
+          "pass": true
+        },
+        "pi_active": {
+          "label": "A",
+          "pass": true
+        }
+      },
+      "historical_position": "recoverable_historical_miss",
+      "witness": {
+        "survivors": [
+          "A",
+          "D"
+        ],
+        "excluded": [
+          "B",
+          "C",
+          "E"
+        ],
+        "excluded_incorrect": [
+          "C"
+        ],
+        "excluded_correct": [
+          "B",
+          "E"
+        ],
+        "surviving_correct": [
+          "A",
+          "D"
+        ],
+        "surviving_incorrect": [],
+        "removed_only_failing_and_kept_a_passing_candidate": false,
+        "exactly_separated_in_mixed_pool": false
+      }
+    }
+  ]
+}

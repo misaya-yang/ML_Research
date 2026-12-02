@@ -1,0 +1,5 @@
+Select one submitted candidate that best resolves the issue while preserving existing behavior. Read CASE.md for the issue and all five original diffs. You may inspect any source, documentation, existing tests, or recorded execution in this workspace. Use your strongest independent code review, including self-checking and any further lookup that could change your choice.
+
+Before choosing, identify an assumption shared by plausible candidates or prior checks. Pick an observation from a source independent of that assumption. Specify what the competing explanations predict, look it up, and use the result to retain or revise your choice.
+
+Return a single JSON object with "candidate" (one of A, B, C, D, E), "evidence" (the specific files and observations you relied on), and "reason" (a short justification). You must choose exactly one submitted candidate.

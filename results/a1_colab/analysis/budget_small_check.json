@@ -1,0 +1,11 @@
+{
+  "raw_tapes": 729,
+  "prefix5": "77/108",
+  "plurality6_correct": "271/432",
+  "ordinary6": [
+    "223/324",
+    "4/9"
+  ],
+  "early6_correct": "643/1296",
+  "filtered6_return": "217/324"
+}

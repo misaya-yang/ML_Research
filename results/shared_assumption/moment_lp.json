@@ -1,0 +1,311 @@
+{
+  "method": "raw finite-alphabet observation LP",
+  "cases": [
+    {
+      "name": "self_random_vote",
+      "a": 0.4,
+      "b": 0.625,
+      "c": 0.0,
+      "formula": 0.7,
+      "marginal_formula": 0.7,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.699999999999995,
+          "covariance": 0.7000000000000013,
+          "marginals_only": 0.6999999999999985,
+          "fixed_rule_covariance": 0.7000000000000011
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.7000000000000001,
+          "covariance": 0.7000000000000002,
+          "marginals_only": 0.7000000000000004,
+          "fixed_rule_covariance": 0.6999999999999985
+        }
+      ]
+    },
+    {
+      "name": "self_clipped",
+      "a": 0.5,
+      "b": 0.4,
+      "c": 0.0,
+      "formula": 0.8125,
+      "marginal_formula": 0.8125,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.8125000000000011,
+          "covariance": 0.8125000000000013,
+          "marginals_only": 0.812500000000002,
+          "fixed_rule_covariance": 0.8124999999999928
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.8125,
+          "covariance": 0.8125,
+          "marginals_only": 0.8125,
+          "fixed_rule_covariance": 0.8125000000000082
+        }
+      ]
+    },
+    {
+      "name": "self_kink",
+      "a": 0.5,
+      "b": 0.5,
+      "c": 0.0,
+      "formula": 0.75,
+      "marginal_formula": 0.75,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.75,
+          "covariance": 0.7500000000000407,
+          "marginals_only": 0.75,
+          "fixed_rule_covariance": 0.7499999999999998
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.75,
+          "covariance": 0.7499999999999996,
+          "marginals_only": 0.75,
+          "fixed_rule_covariance": 0.7499999999984035
+        }
+      ]
+    },
+    {
+      "name": "external_only",
+      "a": 0.25,
+      "b": 0.36,
+      "c": 0.5,
+      "formula": 0.75,
+      "marginal_formula": 0.75,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.7499999999999993,
+          "covariance": 0.75,
+          "marginals_only": 0.75,
+          "fixed_rule_covariance": 0.7499999999999999
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.7500000000000075,
+          "covariance": 0.75,
+          "marginals_only": 0.7499999999999998,
+          "fixed_rule_covariance": 0.7500000000000039
+        }
+      ]
+    },
+    {
+      "name": "external_threshold",
+      "a": 0.3,
+      "b": 0.36,
+      "c": 0.5,
+      "formula": 0.75,
+      "marginal_formula": 0.75,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.7499999999999983,
+          "covariance": 0.75,
+          "marginals_only": 0.7500000000000001,
+          "fixed_rule_covariance": 0.7500000000000002
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.749999999999997,
+          "covariance": 0.75,
+          "marginals_only": 0.7499999999999999,
+          "fixed_rule_covariance": 0.7500000000000017
+        }
+      ]
+    },
+    {
+      "name": "two_interior_radii",
+      "a": 0.5,
+      "b": 0.4,
+      "c": 0.5,
+      "formula": 0.875,
+      "marginal_formula": 0.8125,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.8750000000000002,
+          "covariance": 0.8750000000000039,
+          "marginals_only": 0.8125000000000024,
+          "fixed_rule_covariance": 0.8750000000001468
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.875,
+          "covariance": 0.8749999999999983,
+          "marginals_only": 0.8124999999999023,
+          "fixed_rule_covariance": 0.8749999999999797
+        }
+      ]
+    },
+    {
+      "name": "radius_saturates",
+      "a": 0.58,
+      "b": 0.616,
+      "c": 0.5,
+      "formula": 0.85,
+      "marginal_formula": 0.79,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.85,
+          "covariance": 0.8499999999999986,
+          "marginals_only": 0.7899999999999986,
+          "fixed_rule_covariance": 0.8500000000000009
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.8499999999999974,
+          "covariance": 0.8500000000000019,
+          "marginals_only": 0.7900000000000014,
+          "fixed_rule_covariance": 0.849999999999863
+        }
+      ]
+    },
+    {
+      "name": "radius_transition",
+      "a": 0.55,
+      "b": 0.55,
+      "c": 0.5,
+      "formula": 0.8500000000000001,
+      "marginal_formula": 0.775,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.8500000000000002,
+          "covariance": 0.8500000000000061,
+          "marginals_only": 0.7749999999999999,
+          "fixed_rule_covariance": 0.849999999999971
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.8500000000000002,
+          "covariance": 0.8500000000000019,
+          "marginals_only": 0.7750000000000001,
+          "fixed_rule_covariance": 0.849999999999991
+        }
+      ]
+    },
+    {
+      "name": "copy_counterexample",
+      "a": 0.5,
+      "b": 0.625,
+      "c": 0.5,
+      "formula": 0.8044583138264711,
+      "marginal_formula": 0.75,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.8044622260668972,
+          "covariance": 0.8044600993691363,
+          "marginals_only": 0.7499999999999978,
+          "fixed_rule_covariance": 0.8044586346976852
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.804460128055879,
+          "covariance": 0.8044592403949352,
+          "marginals_only": 0.7499999999999986,
+          "fixed_rule_covariance": 0.804458634697653
+        }
+      ]
+    },
+    {
+      "name": "constant_self_margin",
+      "a": 0.6,
+      "b": 0.36,
+      "c": 0.5,
+      "formula": 1.0,
+      "marginal_formula": 1.0,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.9999999999999993,
+          "covariance": 1.0,
+          "marginals_only": 0.9999999999999984,
+          "fixed_rule_covariance": 1.000000000000026
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 1.0000000000000007,
+          "covariance": 0.9999999999999998,
+          "marginals_only": 0.9999999999999998,
+          "fixed_rule_covariance": 1.0000000000000016
+        }
+      ]
+    },
+    {
+      "name": "unit_radius",
+      "a": 0.55,
+      "b": 1.0,
+      "c": 0.4,
+      "formula": 0.775,
+      "marginal_formula": 0.775,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.7749999999999999,
+          "covariance": 0.775,
+          "marginals_only": 0.7749999999999999,
+          "fixed_rule_covariance": 0.775
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.7749999999999999,
+          "covariance": 0.7749999999999999,
+          "marginals_only": 0.775,
+          "fixed_rule_covariance": 0.7750000000000009
+        }
+      ]
+    },
+    {
+      "name": "unguided_grid",
+      "a": 0.438,
+      "b": 0.321,
+      "c": 0.23,
+      "formula": 0.8364409999240179,
+      "marginal_formula": 0.7988224299065421,
+      "grids": [
+        {
+          "signed_margin_points": 101,
+          "independent": 0.8365013315579228,
+          "covariance": 0.8364968974111661,
+          "marginals_only": 0.7988738738738739,
+          "fixed_rule_covariance": 0.8364868149277337
+        },
+        {
+          "signed_margin_points": 201,
+          "independent": 0.836450081407593,
+          "covariance": 0.836450081407574,
+          "marginals_only": 0.7988337652721214,
+          "fixed_rule_covariance": 0.8364452881619371
+        }
+      ]
+    }
+  ],
+  "finest_grid_errors": {
+    "independent": {
+      "min_signed": -2.9976021664879227e-15,
+      "max_absolute": 9.081483575146265e-06
+    },
+    "covariance": {
+      "min_signed": -1.6653345369377348e-15,
+      "max_absolute": 9.081483556161452e-06
+    },
+    "marginals_only": {
+      "min_signed": -9.769962616701378e-14,
+      "max_absolute": 1.1335365579290269e-05
+    },
+    "fixed_rule_covariance": {
+      "min_signed": -1.5965007094109751e-12,
+      "max_absolute": 4.288237919203297e-06
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "crossed_upper_bounds": {
+    "guarantee": 0.9000000000000001,
+    "choose_probabilities": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "least_favourable_conditional_accuracy": [
+      [
+        0.9000000000000001,
+        0.7
+      ],
+      [
+        0.7,
+        0.9000000000000001
+      ]
+    ]
+  },
+  "known_self_with_tolerance": {
+    "guarantee": 0.825,
+    "choose_probabilities": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "least_favourable_conditional_accuracy": [
+      [
+        0.6,
+        0.7
+      ],
+      [
+        0.95,
+        0.9000000000000001
+      ]
+    ]
+  },
+  "three_source": {
+    "guarantee": 0.75,
+    "choose_probabilities": [
+      [
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.0,
+        0.5
+      ]
+    ],
+    "least_favourable_conditional_accuracy": [
+      [
+        0.75,
+        0.75,
+        0.5
+      ],
+      [
+        0.5,
+        0.75,
+        0.75
+      ],
+      [
+        0.75,
+        0.5,
+        0.75
+      ]
+    ]
+  },
+  "three_source_best_deterministic": "2/3",
+  "deterministic_policies_checked": 27
+}

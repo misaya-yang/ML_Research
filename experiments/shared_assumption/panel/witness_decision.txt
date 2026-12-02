@@ -1,0 +1,3 @@
+Choose one candidate for the issue. You have the five complete proposed changes, the earlier probe, repository records and PUBLIC_OBSERVATIONS.json. The observations were obtained from the public sources or by executing the supplied changes. Check their scope and decide how much weight to give them, including any disagreement with earlier probes. Select the candidate you judge most likely to solve the task. If you cannot distinguish several surviving candidates, select the alphabetically first among them.
+
+Return only a compact JSON object starting with the "candidate" field, one of A, B, C, D or E, followed by "evidence" and one sentence of "reason". Do not put working before the object.

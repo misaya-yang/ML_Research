@@ -1,0 +1,74 @@
+{
+  "testgrad_four_patch_pool": {
+    "N": 500,
+    "in_pool_correct": 435,
+    "selected_correct": 421,
+    "no_correct_candidate": 65,
+    "wrong_despite_correct_candidate": 14
+  },
+  "cpython": {
+    "labels": {
+      "S": "B",
+      "T": "A"
+    },
+    "choices": {
+      "failure_first": {
+        "S": "B",
+        "T": "A"
+      },
+      "failure_final": {
+        "S": "B",
+        "T": "A"
+      },
+      "prior_first": {
+        "S": "B",
+        "T": "A"
+      },
+      "prior_final": {
+        "S": "B",
+        "T": "A"
+      },
+      "theory_first": {
+        "S": "B",
+        "T": "A"
+      },
+      "theory_final": {
+        "S": "B",
+        "T": "A"
+      },
+      "majority": {
+        "S": "B",
+        "T": "A"
+      },
+      "paired": {
+        "S": "B",
+        "T": "A"
+      },
+      "generic_two_step": {
+        "S": "B",
+        "T": "A"
+      },
+      "generic_full_version_space": {
+        "S": "B",
+        "T": "A"
+      },
+      "blue_only": {
+        "S": "B",
+        "T": "B"
+      }
+    },
+    "correct_out_of_two": {
+      "failure_first": 2,
+      "failure_final": 2,
+      "prior_first": 2,
+      "prior_final": 2,
+      "theory_first": 2,
+      "theory_final": 2,
+      "majority": 2,
+      "paired": 2,
+      "generic_two_step": 2,
+      "generic_full_version_space": 2,
+      "blue_only": 1
+    }
+  }
+}

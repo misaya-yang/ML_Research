@@ -1,0 +1,26 @@
+{
+  "setting": "Compatibility ports. Choose one fixed behavioural implementation per task. Both candidate descriptions are available to every reader. Runtimes are fallible compatibility witnesses for a nearby target version. Handle aliases are opaque, local to one trace. All observations in a trace refer to the same live objects. An alias has no portable numerical or alphabetical meaning.",
+  "sources": {"blue": "CPython 3.9.6", "green": "CPython 3.14.2"},
+  "tasks": [
+    {
+      "id": "S",
+      "target": "CPython 3.10.0",
+      "request": "Match standard-library unittest.mock.sentinel behavior when a caller retrieves a named marker and shallow-copies it. Printed names match in both implementations.",
+      "events": ["original_marker", "second_lookup", "shallow_copy", "different_name"],
+      "candidates": {
+        "A": {"description": "Cache attribute lookup by name. A shallow copy creates another marker bearing the same name.", "partition": [0,0,1,2]},
+        "B": {"description": "Cache attribute lookup by name. A shallow copy returns the existing marker.", "partition": [0,0,0,1]}
+      }
+    },
+    {
+      "id": "T",
+      "target": "CPython 3.14.0",
+      "request": "Match nested itertools.tee. Split a three-element stream into parent and sibling, then split parent into child and a second child. The events are the objects yielded by next(child), next(parent), next(sibling), in that order. The three elements of the original stream are distinct objects.",
+      "events": ["first_from_child", "next_from_parent", "first_from_sibling"],
+      "candidates": {
+        "A": {"description": "Allocate a separate cursor for each nested child.", "partition": [0,0,0]},
+        "B": {"description": "Return parent itself as the first nested child and allocate a separate cursor for the second.", "partition": [0,1,0]}
+      }
+    }
+  ]
+}

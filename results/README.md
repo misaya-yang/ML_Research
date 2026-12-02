@@ -11,11 +11,14 @@
 | `evidence/` | 2、4 | P-GCD 与续写的只读快照，单次生成证据 |
 | `prefix_sampling/` | 4 前缀分叉 | [证据表](prefix_sampling/README.md) |
 | `diffusion_audit/` | 6 扩散 | `SHA256SUMS` 可从仓库根目录用 `shasum -a 256 -c` 复核 |
-| `pro_screen/` | 9 A1 | [结论](pro_screen/README.md)（目前未提交进 git） |
+| `pro_screen/` | 9 A1 | [结论](pro_screen/README.md) |
+
+| [a1_colab/](a1_colab/README.md) | 9 A1 | A100 开发面板、哈希、成本证书与截止理论 |
+| [shared_assumption/](shared_assumption/README.md) | 15 Agent | 选对率、上游评分与条件定理回执 |
 
 ## 本机运行 `local_runs/`
 
-约 47 GB，不进 git，只在这台 Mac 上。规则：不改、不删别人创建的目录，新运行另建目录。下表按题归类；标“未核实”的只按名称和日期归类，没有读报告。
+不进 git，只在这台 Mac 上。规则：不改、不删别人创建的目录，新运行另建目录。下表按题归类；标“未核实”的只按名称和日期归类，没有读报告。
 
 | 题 | 目录 |
 |---|---|

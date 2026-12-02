@@ -1,11 +1,11 @@
 # ICML 2027 研究仓库
 
-这页是入口：当前状态、每个文件夹装什么、去哪里找东西。2026-11-30 整理过一次，已停的题都移进了 `archive/`。
+这页是入口：当前状态、每个文件夹装什么、去哪里找东西。最后更新：2026-12-02，已停的题都移进了 `archive/`。
 
 ## 当前状态
 
-- **主线未定。** 11-22 至 11-30 共开过 14 个题，逐题结论见 [RESEARCH_INDEX.md](RESEARCH_INDEX.md)。唯一没被门槛杀掉的是 A1 双源精确乘积采样（第 9 节），尚未决定是否作为主投。
-- **仍挂着的进程：** 11-23 启动的 Goedel 进程，在 `results/local_runs/first-proof-study-20261123/` 下，其中一个处于暂停状态。Codex 已于 11-30 停止。
+- **A1 继续，主投未定。** [A100 开发快照](results/a1_colab/README.md)区分了三件事：跨家族乘积没赢准确率；保留精确目标的前缀法改善了调用成本；实际墙钟计时还没有结论。此前的 [M4 1.5B 基准](experiments/pro_screen/a1_pool_snapshot/REPORT.md)仍单列。
+- **Agent 备选。** [固定候选的共享错误解释](results/shared_assumption/README.md)保留条件定理和可复核的失败案例；目前没有比同材料强基线更准。
 - **截止：** 摘要 2027-01-14，全文 2027-01-22（AoE）。
 
 ## 目录
@@ -28,7 +28,8 @@ ICML_2027/
 |---|---|
 | 某个题做了什么、结果如何 | [RESEARCH_INDEX.md](RESEARCH_INDEX.md) |
 | A1 的证明 | `theory/proofs/two_source_*.md`，[一般定理](theory/proofs/two_source_product_complexity.md) |
-| A1 的实验 | [results/pro_screen/README.md](results/pro_screen/README.md)，代码在 `experiments/pro_screen/` |
+| A1 的实验 | [A100 快照](results/a1_colab/README.md) · [早期对照](results/pro_screen/README.md) |
+| Agent 备选 | [证据快照](results/shared_assumption/README.md) · [复现](experiments/shared_assumption/REPRODUCE.md) |
 | 某个旧题的代码或报告 | [archive/README.md](archive/README.md)，有原路径到新路径的对照表 |
 | 某个本机运行目录属于哪个题 | [results/README.md](results/README.md) |
 | 旧论文（冷启动 IMH）的复现 | [experiments/REPRODUCE_zh.md](experiments/REPRODUCE_zh.md) |

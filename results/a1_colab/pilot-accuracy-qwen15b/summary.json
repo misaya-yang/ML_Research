@@ -1,0 +1,56 @@
+{
+  "stage": "pilot",
+  "complete_stage": true,
+  "shard": 0,
+  "count": 6,
+  "documents": 24,
+  "samples_per_source_per_id": 64,
+  "all_task_means": {
+    "p_valid": 0.9798177083333334,
+    "q_valid": 0.96875,
+    "p_single": 0.4635416666666667,
+    "q_single": 0.12890625,
+    "pq": 0.3541952964896036,
+    "arithmetic_squared": 0.569517687198418,
+    "geometric": 0.3092833296804982,
+    "Z_raw": 0.084686279296875,
+    "covered": 0.9166666666666666,
+    "shared_correct": 0.5416666666666666,
+    "p_vote64": 0.625,
+    "q_vote64": 0.25,
+    "pair4_return": 0.13001262893279394,
+    "p_len_cap": 0.08333333333333333,
+    "q_len_cap": 0.0,
+    "pair4_correct": 0.109250674645106,
+    "p4_vote": 0.5456402500470479,
+    "q4_vote": 0.15416130175193152,
+    "mixed4_vote": 0.4170720875263214,
+    "p_power2": 0.6080861755914458,
+    "q_power2": 0.2022971550611813,
+    "p_power4": 0.6367093766295017,
+    "q_power4": 0.24265349556523397,
+    "p_power6": 0.6342438027625042,
+    "q_power6": 0.2537471540829392,
+    "p_power8": 0.6310721924148508,
+    "q_power8": 0.2618252511186249,
+    "p_mean_output_tokens": 602.2552083333334,
+    "q_mean_output_tokens": 531.0709635416666
+  },
+  "strongest_fixed_single": "p_power4",
+  "pq_minus_best_fixed_single": -0.2825140801398981,
+  "paired_article_reweight95": [
+    -0.4650920411059691,
+    -0.12980591383210136
+  ],
+  "pq_minus_best_degree_two": -0.25389087910184227,
+  "paired_same_degree95": [
+    -0.42828185176576833,
+    -0.10157693503563753
+  ],
+  "coverage": 22,
+  "power_scope": "empirical pools; exact string identity, mathematical grading",
+  "inputs": [
+    "~/a1_pools/pools/qwen2.5-1.5b-instruct/math500.scored.jsonl",
+    "~/paper_project/ICML_2027/results/local_runs/a1-colab-premium-20261202/pilot.raw.scored.jsonl"
+  ]
+}

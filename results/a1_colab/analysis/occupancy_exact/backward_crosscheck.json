@@ -1,0 +1,89 @@
+{
+  "backward_reference_comparisons": [
+    {
+      "counts": [
+        1,
+        1
+      ],
+      "k": 8,
+      "full_map_states": 3,
+      "maps_with_lengths": 16,
+      "exact_E_block_length": "26333/2048",
+      "exact_E_calls": "26333/16",
+      "exact_E_calls_decimal": 1645.8125,
+      "certified": true
+    },
+    {
+      "counts": [
+        1,
+        1,
+        1
+      ],
+      "k": 3,
+      "full_map_states": 40,
+      "maps_with_lengths": 24,
+      "exact_E_block_length": "409/81",
+      "exact_E_calls": "20041/741",
+      "exact_E_calls_decimal": 27.045883940620783,
+      "certified": true
+    },
+    {
+      "counts": [
+        1,
+        1,
+        3
+      ],
+      "k": 3,
+      "full_map_states": 40,
+      "maps_with_lengths": 24,
+      "exact_E_block_length": "14037/3125",
+      "exact_E_calls": "2452867491/178429693",
+      "exact_E_calls_decimal": 13.746969182982342,
+      "certified": true
+    },
+    {
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "k": 2,
+      "full_map_states": 40,
+      "maps_with_lengths": 12,
+      "exact_E_block_length": "25/9",
+      "exact_E_calls": "32870/5343",
+      "exact_E_calls_decimal": 6.15197454613513,
+      "certified": true
+    },
+    {
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "k": 3,
+      "full_map_states": 40,
+      "maps_with_lengths": 24,
+      "exact_E_block_length": "1019/216",
+      "exact_E_calls": "378500417/19464816",
+      "exact_E_calls_decimal": 19.445363213297263,
+      "certified": true
+    },
+    {
+      "counts": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "k": 2,
+      "full_map_states": 605,
+      "maps_with_lengths": 32,
+      "exact_E_block_length": "43950/14641",
+      "exact_E_calls": "98441066634984555466780348807891471379478390/13913632850089537095571060930186008931809203",
+      "exact_E_calls_decimal": 7.075151953168799,
+      "certified": true
+    }
+  ],
+  "both_censored_pool_laws_crosschecked_with_two_solvers": true
+}

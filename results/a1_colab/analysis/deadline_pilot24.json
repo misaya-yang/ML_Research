@@ -1,0 +1,408 @@
+{
+  "k": 8,
+  "raw_deadline": 18,
+  "summary": {
+    "p": {
+      "defined": 24,
+      "nonzero_tv": 22,
+      "median_tv_pp": 3.492665656212156e-07,
+      "max_tv_pp": 0.03756583598739828,
+      "median_completion": 0.0006849011501592854,
+      "max_abs_correct_delta_pp": 0.033139787765617504
+    },
+    "q": {
+      "defined": 24,
+      "nonzero_tv": 15,
+      "median_tv_pp": 3.7913062314416195e-07,
+      "max_tv_pp": 0.025192975768596554,
+      "median_completion": 0.23134332141425815,
+      "max_abs_correct_delta_pp": 0.025192975768003365
+    }
+  },
+  "by_problem": {
+    "test/intermediate_algebra/2146.json": {
+      "p": {
+        "defined": true,
+        "completion": 1.6253170093173934e-09,
+        "tv_pp": 4.651984332823765e-08,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.5274408571640197e-05,
+        "tv_pp": 4.708598452896952e-07,
+        "correct_delta_pp": 4.708598452896952e-07,
+        "exact_deviation": true
+      }
+    },
+    "test/prealgebra/1747.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.970886445664237,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/intermediate_algebra/128.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.0008558745689972034,
+        "tv_pp": 0.03369178719074304,
+        "correct_delta_pp": -0.033139787765617504,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.18311185413359646,
+        "tv_pp": 7.59035490261531e-05,
+        "correct_delta_pp": 7.59035252032175e-05,
+        "exact_deviation": true
+      }
+    },
+    "test/number_theory/417.json": {
+      "p": {
+        "defined": true,
+        "completion": 2.872792246727764e-11,
+        "tv_pp": 2.375126253752545e-10,
+        "correct_delta_pp": -1.1357716453660698e-10,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.004162603734621569,
+        "tv_pp": 1.2473071439457273e-05,
+        "correct_delta_pp": 1.2473071439457273e-05,
+        "exact_deviation": true
+      }
+    },
+    "test/algebra/694.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.1933765887065464,
+        "tv_pp": 2.761571307993209e-11,
+        "correct_delta_pp": 2.761571307993209e-11,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/geometry/795.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.00027285245492198265,
+        "tv_pp": 0.005413917751897437,
+        "correct_delta_pp": 0.005413917750582655,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.08527320990372522,
+        "tv_pp": 0.0008009511443274703,
+        "correct_delta_pp": 0.0008009511443274703,
+        "exact_deviation": true
+      }
+    },
+    "test/counting_and_probability/377.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.00015064864881897462,
+        "tv_pp": 0.007020538187328064,
+        "correct_delta_pp": 1.046176258754574e-09,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.3973395781147835,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/intermediate_algebra/199.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.015006278853579361,
+        "tv_pp": 2.3107655523391538e-08,
+        "correct_delta_pp": 2.3107655523391538e-08,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.9207179823347443,
+        "tv_pp": 2.1106470543903685e-12,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": true
+      }
+    },
+    "test/intermediate_algebra/1232.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.021929497843495956,
+        "tv_pp": 1.5278331667932347e-07,
+        "correct_delta_pp": 4.754594097642799e-11,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.25475929506556305,
+        "tv_pp": 1.828022795286132e-05,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": true
+      }
+    },
+    "test/precalculus/117.json": {
+      "p": {
+        "defined": true,
+        "completion": 5.0633936773566576e-05,
+        "tv_pp": 2.1288089203852923e-05,
+        "correct_delta_pp": -1.785456552371062e-13,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.20792734776295324,
+        "tv_pp": 2.874014009986287e-07,
+        "correct_delta_pp": -2.0980240153825775e-11,
+        "exact_deviation": true
+      }
+    },
+    "test/algebra/2570.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.0005139277313213675,
+        "tv_pp": 0.0010966977757250421,
+        "correct_delta_pp": 0.0010966977757250421,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.06108777629398627,
+        "tv_pp": 4.152379445876541e-05,
+        "correct_delta_pp": -4.150560561426375e-05,
+        "exact_deviation": true
+      }
+    },
+    "test/counting_and_probability/10.json": {
+      "p": {
+        "defined": true,
+        "completion": 3.653664432041118e-05,
+        "tv_pp": 2.260748295136414e-05,
+        "correct_delta_pp": -1.8032788680241035e-05,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.05374901351185128,
+        "tv_pp": 2.559999625140575e-06,
+        "correct_delta_pp": 2.559999625140575e-06,
+        "exact_deviation": true
+      }
+    },
+    "test/algebra/2592.json": {
+      "p": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/precalculus/927.json": {
+      "p": {
+        "defined": true,
+        "completion": 3.4096953869205185e-08,
+        "tv_pp": 8.416185975354545e-07,
+        "correct_delta_pp": -1.665886945026848e-11,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.00040029826803361033,
+        "tv_pp": 0.0015202445738592926,
+        "correct_delta_pp": 0.0015202408478921703,
+        "exact_deviation": true
+      }
+    },
+    "test/counting_and_probability/199.json": {
+      "p": {
+        "defined": true,
+        "completion": 9.262180406183589e-08,
+        "tv_pp": 2.4342463983485417e-06,
+        "correct_delta_pp": -1.5480444023552468e-09,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.0024930330256130936,
+        "tv_pp": 2.4063961861256364e-05,
+        "correct_delta_pp": -1.8109272715703446e-05,
+        "exact_deviation": true
+      }
+    },
+    "test/precalculus/1289.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.9660847804377596,
+        "tv_pp": 8.914330130511693e-15,
+        "correct_delta_pp": 8.914330130511693e-15,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.9856160135643927,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/intermediate_algebra/1992.json": {
+      "p": {
+        "defined": true,
+        "completion": 3.2719010298120113e-09,
+        "tv_pp": 3.0376447153182514e-08,
+        "correct_delta_pp": -1.5113892191921616e-08,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.0008237377140714646,
+        "tv_pp": 0.025192975768596554,
+        "correct_delta_pp": 0.025192975768003365,
+        "exact_deviation": true
+      }
+    },
+    "test/prealgebra/1733.json": {
+      "p": {
+        "defined": true,
+        "completion": 1.0462623848205168e-06,
+        "tv_pp": 4.344332622113205e-05,
+        "correct_delta_pp": -1.2501564866688829e-06,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.0004948417961547995,
+        "tv_pp": 0.014393965185972987,
+        "correct_delta_pp": 0.01439396518464417,
+        "exact_deviation": true
+      }
+    },
+    "test/prealgebra/1784.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.002045156762915965,
+        "tv_pp": 0.03756583598739828,
+        "correct_delta_pp": -1.6364625761856854e-12,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/counting_and_probability/508.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.05803128540390529,
+        "tv_pp": 6.982371116817136e-05,
+        "correct_delta_pp": 6.982371116817136e-05,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/prealgebra/1742.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.8129354635003488,
+        "tv_pp": 3.7281172899385137e-14,
+        "correct_delta_pp": 3.7281172899385137e-14,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/precalculus/477.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.12681293701229998,
+        "tv_pp": 7.393153468551894e-08,
+        "correct_delta_pp": 7.393148480175467e-08,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.9660847804377596,
+        "tv_pp": 8.914330130511693e-15,
+        "correct_delta_pp": 8.914330130511693e-15,
+        "exact_deviation": true
+      }
+    },
+    "test/algebra/1343.json": {
+      "p": {
+        "defined": true,
+        "completion": 0.3460526190911805,
+        "tv_pp": 1.8423600648580863e-07,
+        "correct_delta_pp": 1.8423600648580863e-07,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 1.0,
+        "tv_pp": 0.0,
+        "correct_delta_pp": 0.0,
+        "exact_deviation": false
+      }
+    },
+    "test/number_theory/1000.json": {
+      "p": {
+        "defined": true,
+        "completion": 2.900096451189351e-06,
+        "tv_pp": 5.142971247566225e-07,
+        "correct_delta_pp": -4.97495680496513e-07,
+        "exact_deviation": true
+      },
+      "q": {
+        "defined": true,
+        "completion": 0.02474289927987835,
+        "tv_pp": 0.0002860442393745676,
+        "correct_delta_pp": 0.0002860442393745676,
+        "exact_deviation": true
+      }
+    }
+  }
+}

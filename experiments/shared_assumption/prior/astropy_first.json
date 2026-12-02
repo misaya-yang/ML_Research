@@ -1,0 +1,4 @@
+{
+  "choice": 0,
+  "reason": "On the issue statement alone I read 5.1 as the current patch target, so I would warn at the conversion while preserving its behavior. Candidate 0 confines the change to table.py. Its advice about preserving current behavior is imprecise. Candidate 1 would become my choice if the checkout is already developing 5.2."
+}

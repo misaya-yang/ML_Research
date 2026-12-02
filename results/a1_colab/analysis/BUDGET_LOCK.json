@@ -1,0 +1,10 @@
+{
+  "question": "For an exact sample from p^8, what is the probability of delivering a mathematically correct answer by a fixed number of raw generations?",
+  "observable_before_readout": "The fixed 24 Mistral pilot IDs, partial operational counts and lengths, and the full pre-existing Qwen development results were known. No Mistral pilot grades or label counts were viewed by the investigator before locking these readouts.",
+  "targets": [12,18],
+  "primary_budget": 18,
+  "methods": ["one uninterrupted exact prefix to the specified cap","production dyadic restart prefix","early rejection","collision CFTP, with its actual returned label law","charged one-sample-seed FMMR","charged two-pass FMMR","optimal CFTP thinning at its first defective deadline"],
+  "population": "Each complete 24-question frozen Qwen 1.5B, Qwen 7B and Mistral pool, as a with-replacement empirical oracle. Invalid answers consume a raw call. The primary statistic is the unweighted mean over all questions of P(return and correct by budget); also give P(return). Zero valid support yields zero delivery.",
+  "scope": "The converse bound applies only to sample-only algorithms required to return exactly normalized p^8 conditional on every count deadline. Report four-call ordinary and strong fixed-source vote comparisons separately when discussing general task accuracy. The original A100 live jobs and its registered endpoints remain with their operator.",
+  "prediction": "For each task and every raw count bound below 24, one uninterrupted prefix is at least as likely to complete correctly as every exact-at-each-call-cutoff comparator. If deployment instead minimizes full unbounded mean cost, this fixed-deadline optimum need not be the best schedule."
+}

@@ -1,0 +1,3 @@
+Select one submitted candidate that best resolves the issue while preserving existing behavior. Read CASE.md for the issue and all five original diffs. You may inspect any source, documentation, existing tests, or recorded execution in this workspace. Use general active verification: predict outcomes for the competing candidates, select material that best divides the remaining alternatives, and use available public expectations to determine which side is compatible. Reconsider the decision before submitting.
+
+Return a single JSON object with "candidate" (one of A, B, C, D, E), "evidence" (the specific files and observations you relied on), and "reason" (a short justification). You must choose exactly one submitted candidate.
