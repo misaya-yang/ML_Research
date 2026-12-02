@@ -8,7 +8,7 @@
 |---|---|---|
 | 定理 1 | 前缀耦合定理：$\max P(W\preceq S)=1-\max_{\text{反链 }M}\sum_{m\in M}(\bar P(m)-\bar Q(m))_+$ | 已证 |
 | 定理 2 | 单 token 情形：token 前缀树上的自底向上贪心达到 $\alpha^*$，并同时最大化任何“沿根路径不减”的加权目标（如接受字符数） | 已证 |
-| 命题 3 | SLRS 的接受率 $=\sum_t\min(p(t),\tilde Q(t))$，与 $\alpha^*$ 的差恰为贪心里“向上流”的总量；TLI、union 的首 token 接受率 $\le\alpha^*$ | 已证（依赖 Timor 的 $\psi$ 定义） |
+| 命题 3 | SLRS 的接受率 $=\sum_t\min(p(t),\tilde Q(t))$，与 $\alpha^*$ 的差恰为贪心里“向上流”的总量；union 的首 token 接受率 $\le\alpha^*$；TLI 换了草稿方（只从共享词表采样），其接受率 $\le$ 它自己草稿串分布下的 $\alpha^*(Q')$，不一定 $\le\alpha^*(Q)$（v0.2 更正） | 已证（依赖 Timor 的 $\psi$ 定义） |
 | 例 E1–E3 | TLI $=0$ 而 $\alpha^*=1$；目标为规范分词时 SLRS $=1/2$ 而 $\alpha^*=1$；单步接受率不等于吞吐 | 已证 |
 | 命题 4 | SLRS 的懒惰残差：每次验证期望 $\le 2$ 次 $\psi$ 求值 | 已证 |
 | 命题 5 | 只看“草稿路径上的量”的两阶段验证器：存在两个 $\alpha^*=1$ 的实例，必有一个设计接受率 $\le 3/4$ | 已证 |
@@ -78,9 +78,9 @@ $$\alpha^*=1-\max_{M\subseteq T\text{ 反链}}\sum_{m\in M}(\bar P(m)-\bar Q(m))
 
 我读到的 Timor 等的定义（PDF v3 全文，附录 E 的证明为转述）：SLRS 用 $\psi(t)=\sum_{d_1..d_i:\ T(d_1\oplus\cdots\oplus d_i)_1=t}\prod_j q(d_j)$，以 $\min\{1,p(t_1)/\psi(t_1)\}$ 接受 $t_1$，拒绝时从 $(p-\min\{p,\psi\})$ 归一化后采样；Table 2 给出接受率 $\sum_t\min\{p(t),\psi(t)\}$。$T(\cdot)$ 是贪心最长前缀分词。论文没有任何“在所有无损方案中最优”的定理；第 2 节只说 union 在 $p\le q$ 时最优，无证明。
 
-**命题 3.** (a) 在 §1 的模型下 $\psi=\tilde Q$，故 $\alpha_{\mathrm{SLRS}}=\sum_t\min(p(t),\tilde Q(t))$。(b) $\alpha^*-\alpha_{\mathrm{SLRS}}=\sum_y\big[a(y)-\min(p(y),\tilde Q(y))\big]\ge0$，等号当且仅当没有任何 $p(y)>\tilde Q(y)$ 的节点从子树收到正的上传质量。(c) TLI 与 union 在首个 token 上的接受事件都蕴含 $Y\preceq S$，故它们的首 token 接受率 $\le\alpha^*$。
+**命题 3.** (a) 在 §1 的模型下 $\psi=\tilde Q$，故 $\alpha_{\mathrm{SLRS}}=\sum_t\min(p(t),\tilde Q(t))$。(b) $\alpha^*-\alpha_{\mathrm{SLRS}}=\sum_y\big[a(y)-\min(p(y),\tilde Q(y))\big]\ge0$，等号当且仅当没有任何 $p(y)>\tilde Q(y)$ 的节点从子树收到正的上传质量。(c) union 在首个 token 上的接受事件蕴含 $Y\preceq S$，故其首 token 接受率 $\le\alpha^*$。TLI 的草稿方只从 $T\cap D$ 上的 $q'$ 采样，草稿串的分布变成 $Q'$，所以它的接受率 $\le\alpha^*(Q')$；与 $\alpha^*(Q)$ 没有一般的大小关系（v0.2 更正：v0 写成了 $\le\alpha^*$，m4_gap/selftest.py 的玩具实例里 TLI 可以超过 $\alpha^*(Q)$）。公平的比较是同一个草稿方：SLRS 对 $\alpha^*(Q)$，TLI 对 $\alpha^*(Q')$。
 
-**证明.** (a) 贪心最长前缀分词的第一个 token 是 $v(S)$，所以 $\psi(t)=Q(v(S)=t)$。(b) $a(y)=\min(p(y),\mathrm{pool}(y))\ge\min(p(y),\tilde Q(y))$，再用定理 2(i) 求和；等号条件即每项相等。(c) TLI/union 接受的是草稿方的某个 token $x\in T\cap D$，输出 $Y=x$，而 $S$ 以 $x$ 开头；它们是无损的（Timor 定理 4.1），所以其接受率被任何耦合的上界 $\alpha^*$ 控制。$\square$
+**证明.** (a) 贪心最长前缀分词的第一个 token 是 $v(S)$，所以 $\psi(t)=Q(v(S)=t)$。(b) $a(y)=\min(p(y),\mathrm{pool}(y))\ge\min(p(y),\tilde Q(y))$，再用定理 2(i) 求和；等号条件即每项相等。(c) union/TLI 接受的是草稿方的某个 token $x\in T\cap D$，输出 $Y=x$，而 $S$ 以 $x$ 开头；它们是无损的（Timor 定理 4.1），所以各自的接受率被各自草稿串分布下的 $\alpha^*$ 控制：union 的草稿方不变，是 $\alpha^*(Q)$；TLI 是 $\alpha^*(Q')$。$\square$
 
 一句话：SLRS 只允许“自配”，最优方案还允许把草稿的剩余质量上传给更短的目标 token。
 
