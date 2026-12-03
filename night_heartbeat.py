@@ -15,6 +15,8 @@ import time
 import night_pipeline as q
 
 
+HEARTBEAT_SECONDS = 10 * 60
+
 PROBE = """import subprocess
 line=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total',
                               '--format=csv,noheader,nounits'],text=True).strip()
@@ -143,32 +145,23 @@ def recover_if_idle(base, card, owner, state, telemetry):
 def watch(base, owner, deploy):
     cards = list(q.SESSIONS) if owner == "air" else [owner]
     with q.locked(base / "heartbeat.lock"), ThreadPoolExecutor(max_workers=len(cards)) as executor:
-        previous = None
-        checkpoint = None
-        next_time = 0.0
         while True:
+            next_time = time.monotonic() + HEARTBEAT_SECONDS
             states = {card: q.card_status(base, card, None) for card in cards}
-            running = {card: (state.get("current"), state.get("phase") == "running") for card, state in states.items()}
-            started = previous is not None and any(v[1] and previous.get(card) != v for card, v in running.items())
-            data_tip = q.read(base / "published.json", {}).get("commit")
-            if started or data_tip != checkpoint or time.monotonic() >= next_time:
-                next_time = time.monotonic() + 120
-                samples = dict(zip(cards, executor.map(lambda card: measure(base, card, owner != "air"), cards)))
-                result = {card: rolling(base, card, samples[card], states[card]) for card in cards}
-                for card in cards:
-                    recover_if_idle(base, card, owner, states[card], result[card])
-                for _ in range(4):
-                    try:
-                        publish(base, result, deploy)
-                        deploy = ()
-                        break
-                    except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
-                        detail = getattr(error, "stderr", None) or str(error)
-                        q.write(base / "heartbeat-error.json", {"utc": q.utc(), "error": detail[-800:]})
-                        time.sleep(5)
-            previous = running
-            checkpoint = data_tip
-            time.sleep(5)
+            samples = dict(zip(cards, executor.map(lambda card: measure(base, card, owner != "air"), cards)))
+            result = {card: rolling(base, card, samples[card], states[card]) for card in cards}
+            for card in cards:
+                recover_if_idle(base, card, owner, states[card], result[card])
+            for _ in range(4):
+                try:
+                    publish(base, result, deploy)
+                    deploy = ()
+                    break
+                except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
+                    detail = getattr(error, "stderr", None) or str(error)
+                    q.write(base / "heartbeat-error.json", {"utc": q.utc(), "error": detail[-800:]})
+                    time.sleep(5)
+            time.sleep(max(0, next_time - time.monotonic()))
 
 
 if __name__ == "__main__":

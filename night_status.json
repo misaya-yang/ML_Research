@@ -39,7 +39,7 @@
       "verified_new_blocks": 9,
       "checkpoint_utc": "2026-12-03T16:17:26+00:00",
       "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c",
-      "last_heartbeat": "2026-12-03T16:26:35+00:00",
+      "last_heartbeat": "2026-12-03T16:26:54+00:00",
       "gpu_utilization_pct": 86,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
@@ -52,16 +52,16 @@
         "samples": [
           {
             "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-03T16:22:19+00:00",
-            "gpu_utilization_pct": 85,
+            "observed_utc": "2026-12-03T16:24:19+00:00",
+            "gpu_utilization_pct": 84,
             "memory_used_mib": 38710,
             "memory_total_mib": 40960,
             "cuda_process": true
           },
           {
             "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-03T16:24:19+00:00",
-            "gpu_utilization_pct": 84,
+            "observed_utc": "2026-12-03T16:26:19+00:00",
+            "gpu_utilization_pct": 86,
             "memory_used_mib": 38710,
             "memory_total_mib": 40960,
             "cuda_process": true
@@ -111,7 +111,7 @@
       "verified_new_blocks": 65,
       "checkpoint_utc": "2026-12-03T16:17:26+00:00",
       "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c",
-      "last_heartbeat": "2026-12-03T16:26:35+00:00",
+      "last_heartbeat": "2026-12-03T16:26:54+00:00",
       "gpu_utilization_pct": 82,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
@@ -124,16 +124,16 @@
         "samples": [
           {
             "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-03T16:22:15+00:00",
-            "gpu_utilization_pct": 87,
+            "observed_utc": "2026-12-03T16:24:15+00:00",
+            "gpu_utilization_pct": 91,
             "memory_used_mib": 91725,
             "memory_total_mib": 97887,
             "cuda_process": true
           },
           {
             "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-03T16:24:15+00:00",
-            "gpu_utilization_pct": 91,
+            "observed_utc": "2026-12-03T16:26:15+00:00",
+            "gpu_utilization_pct": 82,
             "memory_used_mib": 91725,
             "memory_total_mib": 97887,
             "cuda_process": true
@@ -164,5 +164,5 @@
       "task": "qwen7b-math500-existing-100x128"
     }
   },
-  "last_heartbeat": "2026-12-03T16:26:35+00:00"
+  "last_heartbeat": "2026-12-03T16:26:54+00:00"
 }
