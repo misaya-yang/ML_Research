@@ -1,0 +1,13 @@
+{
+  "model": "granite8b",
+  "dataset": "aime2025-I",
+  "questions": 15,
+  "blocks": [
+    0
+  ],
+  "task": "granite8b-hard-b0",
+  "rows": 1920,
+  "rows_per_question": 128,
+  "dataset_size": 15,
+  "sha256": "84f5d2e115d475a12de751ef2b4144fa2bab43077eaba547e2563f9bccb1bffe"
+}

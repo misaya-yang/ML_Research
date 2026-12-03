@@ -1,0 +1,13 @@
+{
+  "model": "granite8b",
+  "dataset": "amc23",
+  "questions": 40,
+  "blocks": [
+    0
+  ],
+  "task": "granite8b-hard-b0",
+  "rows": 5120,
+  "rows_per_question": 128,
+  "dataset_size": 40,
+  "sha256": "f8123a9229ed37c69307de6b5c26f8ff1f853f843c9d7bb6d0d3cc1bb0735f07"
+}
