@@ -1,0 +1,13 @@
+{
+  "model": "qwen7b-t0.7",
+  "dataset": "amc23",
+  "questions": 40,
+  "blocks": [
+    0
+  ],
+  "task": "qwen7b-t0.7-hard-b0",
+  "rows": 5120,
+  "rows_per_question": 128,
+  "dataset_size": 40,
+  "sha256": "e42a4eec42bcde16575b535212463f1e992c1dcfc7d24883dbfb45a58c85c0eb"
+}
