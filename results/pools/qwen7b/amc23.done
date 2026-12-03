@@ -1,0 +1,20 @@
+{
+  "model": "qwen7b",
+  "dataset": "amc23",
+  "questions": 40,
+  "blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "task": "qwen7b-1024",
+  "rows": 40960,
+  "rows_per_question": 1024,
+  "dataset_size": 40,
+  "sha256": "59a74a2ca86848a7e88b05ed731b04e645fcdd7cb6bb2e6fc1fa529d6a5feff3"
+}
