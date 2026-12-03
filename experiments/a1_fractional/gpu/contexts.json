@@ -1,0 +1,35 @@
+{
+ "canary": ["The decimal numeral immediately following the number nine is", "From the ridge they could see a narrow trail winding toward the"],
+ "dev": [
+ "A standard chessboard contains eight files and eight",
+ "When an electrical circuit is interrupted by opening a switch, the current",
+ "The teacher set an empty glass on the windowsill and waited for",
+ "During the morning briefing a ranger showed us a photograph of"
+ ],
+ "holdout": [
+ "When counting backward by ones from twenty, the next number is",
+ "To make ice cubes, fill the tray with water and place it in the",
+ "The largest ocean separating California from the coast of Japan is the",
+ "In a leap year, the month of February has",
+ "The first line of the familiar nursery rhyme begins: Twinkle, twinkle, little",
+ "A traffic signal turns from red to green to indicate that drivers may",
+ "In chess, a pawn that reaches the opposite end of the board can be promoted to",
+ "Compared with sea level, the boiling point of water at high altitude is",
+ "On a cloudless evening the astronomer adjusted the telescope and noticed",
+ "The cook unfolded her grandmother's handwritten note and began by",
+ "A loose floorboard near the back of the theater concealed",
+ "As the old ferry pulled away from the pier, a child on the deck",
+ "A practical advantage of using a balanced binary search tree is",
+ "During evaporation, molecules near the surface of a liquid",
+ "A difference between learning by imitation and learning by trial and error is",
+ "The new wastewater sampling program was designed to detect",
+ "The mechanic turned the ignition key and listened for",
+ "Returning to the laboratory after the power cut, the team first checked",
+ "After three rainless summers, several local farmers decided to",
+ "The records from the early observatory contain an unexpectedly detailed account of",
+ "To reverse a list without modifying the original, a Python programmer can",
+ "To compare two independent estimates fairly, a clinician needs to know",
+ "In the public hearing, residents disagreed about whether the new bridge would",
+ "While the sculptor was cleaning the marble surface, the afternoon light revealed"
+ ]
+}

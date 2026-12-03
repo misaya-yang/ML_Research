@@ -1,0 +1,15 @@
+# Theory handoff: what is actually optimal
+
+Let \(Z_s=\sum_x p_x^s\), \(q_s(x)=p_x^s/Z_s\), and \(\alpha=k+\beta\), \(0<\beta<1\). The oracle gives only IID labels of an arbitrary unknown discrete source; every result below is universal over that domain. The primary cost is source draws, not elapsed time.
+
+| Claim | Status |
+| --- | --- |
+| Every universal exact sampler costs at least \((1-\beta)Z_{\alpha-1}/Z_\alpha\) in expectation. | Proved. The finite-transcript witness needs at least \(\lceil\alpha\rceil\) occurrences of its output. Exponential change of measure and Jensen turn that fact into a per-instance bound. |
+| An independent gate seeing only "fresh label equals candidate" must accept with probability \(c p_x^\beta\). | Proved, for the stationary restart model. The rate constant \(c\) is shared across labels and across source laws; connecting coexistent masses makes it universal. The best class cost is exactly \(Z_{\alpha-1}/Z_\alpha + (Z_k/Z_\alpha)\inf E[T_k]\). |
+| All integer-first factorizations are inherently suboptimal. | **False.** Our own full-label independent gate is an explicit counterexample. It uses independent occupancy calibration to obtain acceptance \(C(p)p_x^\beta\), retaining neither the proposal transcript nor known probabilities. |
+| Optimal calibrated cost | Proved \(\Theta_\alpha(Z_{\alpha-1}/Z_\alpha)\), even inside the broader independent two-stage class. For two heads \(2/m,1/m\) and a sufficiently long tail, this is \(\Theta(m)\) versus \(\Theta(m^{1+\beta})\) for match-only. Powered head odds approach \(2^\alpha:1\). |
+| Works at a hard deadline while staying conditionally exact. | False in general under fixed query caps for noninteger powers. Finite-capped output masses are polynomials on a binary law; their ratio cannot have noninteger order. |
+
+The new mechanism is not a new Bernoulli factory. The integer core can be CFTP and both complementary fractional gates are Mendo. The contribution is the **information threshold** (matching against one candidate vs repeated identities among fresh labels), the optimal exact full-label construction, and the global moment-ratio lower bound. The ICLR authors already discuss fractional thinning; CALM already has an exact fractional rejection formula. Do not claim the first exact sampler or an exhaustive novelty check. Check [OpenReview](https://openreview.net/forum?id=KegWkHURAG), [authors' revisions](https://acceptodds.com/papers/iclr2027-31517), [CALM §5](https://arxiv.org/html/2510.27688v1#S5), [Mendo](https://arxiv.org/abs/1612.08923) and [Dice Enterprise](https://arxiv.org/abs/1912.09229).
+
+Full proof: [THEOREM.md](../experiments/a1_fractional/THEOREM.md). Draft claim: [ABSTRACT.md](../experiments/a1_fractional/ABSTRACT.md). Implementations: [calibrated gate](../experiments/a1_fractional/calibrated_power.py) and [joint-block sampler](../experiments/a1_fractional/fractional_power.py). Recommended independent scrutiny: universality and restart assumptions, leave-one-out independence at each fixed position, tail/infinite expectations, distinction between query and hardware cost.

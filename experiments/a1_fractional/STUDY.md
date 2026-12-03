@@ -1,0 +1,11 @@
+# Fractional powering: frozen design, 2026-12-03
+
+Machine M4 Max CPU; branch a1-fractional-20261203 from remote main dc96b42; no new LLM rollouts in stages A/B.
+Proof target: tight universal and match-only costs, challenge the wider full-label independent class, deliver an exact combined sampler if possible.
+
+1. Existing independently generated Qwen2.5-7B-Instruct 4bit AIME60 and MATH500, 64 attempts per question. Verify boundaries, indices and source hashes; use exact original answer strings, primary condition on successful extraction, sensitivity treats failed extraction as a common label. Existing source stays in place, derived counts only, no text to Git.
+2. Structural screen, fixed before seeing these metrics: raw top-1 ≤.30 and raw top-two ≤.40, powered top-two at alpha=2.75 ≥.80. Show threshold grid .20/.30/.40 top-one and .70/.80/.90 powered top-two, raw top-two cap .40 throughout. Report Gamma=sqrt(Z2)/Z1.75 and 1+mu2*Z2/Z1.75 (provable lower bound on old cost relative to R, NOT actual speedup). Integer collision mean mu2 comes from exact birthday noncollision coefficients. Mark instability with split halves and show finite-support sensitivity. If structural positives exist, replay all positives plus stable controls using strong old exact baselines. A100 starts only with credible natural-regime evidence and recorded matched design; criteria are not a claim of population significance or measured speed.
+3. Synthetic m=128,256,512,1024,2048,4096, k=2 beta=.25,.5,.75, shared r=6; independent seeded blocks, budget 128 completed replicates per arm per point (no hard draw cutoff). Old cost Rao-Blackwellized using simulated square CFTP (128) and algebraically integrated gate/retries; report both const=1 old and every match-only baseline lower bound. Compare joint and calibrated. Fit log ratio on all six points plus largest four and fixed resampling 95% Monte Carlo intervals. These intervals target finite-range slope, not asymptotic exponent.
+
+## Separate development follow-through
+An explicitly labeled supplemental run extends m to 65,536 with 192 replicates per size of the integer proposal, pilot, and residual envelope; exact conditional cost formulas integrate Mendo and retries. Independent seeds. The 1/16 calibrated-attempt mixture was a separate head-cost fix, not tuned on CALM. It does not replace the locked arms.

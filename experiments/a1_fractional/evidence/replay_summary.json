@@ -1,0 +1,1524 @@
+{
+  "summary": [
+    {
+      "group": "AIME60:pass",
+      "questions": 15,
+      "median_gamma": 2.1151826281499133,
+      "arms": {
+        "joint": {
+          "median": 0.47315753306991926,
+          "CI_question_bootstrap": [
+            0.3166767427800772,
+            0.5264144819876673
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.4926656648785007
+        },
+        "calibrated": {
+          "median": 0.6146590486493796,
+          "CI_question_bootstrap": [
+            0.5617257942192635,
+            0.6260131223465843
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.6473221973480282
+        },
+        "pilot": {
+          "median": 0.7450813181458245,
+          "CI_question_bootstrap": [
+            0.6899121244507778,
+            0.7686414785006335
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.751963794093763
+        },
+        "mix": {
+          "median": 0.611902579910578,
+          "CI_question_bootstrap": [
+            0.5637000305515734,
+            0.6425348341349729
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.6148762017050607
+        }
+      }
+    },
+    {
+      "group": "AIME60:control",
+      "questions": 4,
+      "median_gamma": 1.1593978392635746,
+      "arms": {
+        "joint": {
+          "median": 0.06896665305544827,
+          "CI_question_bootstrap": [
+            0.06266897372120687,
+            0.10908501874392558
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.07874572674761288
+        },
+        "calibrated": {
+          "median": 0.23344081383227291,
+          "CI_question_bootstrap": [
+            0.2302325581395349,
+            0.2771310993533216
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.24807097173509388
+        },
+        "pilot": {
+          "median": 0.5455706675381129,
+          "CI_question_bootstrap": [
+            0.5336597307221542,
+            0.6273622571200426
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.5720266412940057
+        },
+        "mix": {
+          "median": 0.8560291339488513,
+          "CI_question_bootstrap": [
+            0.8243243243243243,
+            0.9406175771971497
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.8652849740932642
+        }
+      }
+    },
+    {
+      "group": "MATH500:control",
+      "questions": 5,
+      "median_gamma": 1.0,
+      "arms": {
+        "joint": {
+          "median": 0.05489876341894279,
+          "CI_question_bootstrap": [
+            0.05171717171717172,
+            0.05555555555555555
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.054354154537137156
+        },
+        "calibrated": {
+          "median": 0.22216112180368436,
+          "CI_question_bootstrap": [
+            0.20490928495197439,
+            0.2277580071174377
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.22026852424021123
+        },
+        "pilot": {
+          "median": 0.5,
+          "CI_question_bootstrap": [
+            0.4935936546674802,
+            0.5053158223889931
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.49974509304104003
+        },
+        "mix": {
+          "median": 0.8687782805429864,
+          "CI_question_bootstrap": [
+            0.8305954825462012,
+            0.8967813540510544
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.8678618857901726
+        }
+      }
+    },
+    {
+      "group": "MATH500:pass",
+      "questions": 14,
+      "median_gamma": 2.1078777056420352,
+      "arms": {
+        "joint": {
+          "median": 0.3985579869774659,
+          "CI_question_bootstrap": [
+            0.3402191395255328,
+            0.43606623225921626
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.39245517647839323
+        },
+        "calibrated": {
+          "median": 0.5852414049849994,
+          "CI_question_bootstrap": [
+            0.5542801909019514,
+            0.6084033613445378
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.57990306490001
+        },
+        "pilot": {
+          "median": 0.7284536682774274,
+          "CI_question_bootstrap": [
+            0.6915309537873034,
+            0.752576585936415
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.7165763801442894
+        },
+        "mix": {
+          "median": 0.6192058372700432,
+          "CI_question_bootstrap": [
+            0.5880352682736,
+            0.6470128621228513
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.6201070196609012
+        }
+      }
+    },
+    {
+      "group": "combined:pass",
+      "questions": 29,
+      "median_gamma": 2.1151826281499133,
+      "arms": {
+        "joint": {
+          "median": 0.42069059922658364,
+          "CI_question_bootstrap": [
+            0.37940415663187943,
+            0.46112886048988283
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.4468855174358161
+        },
+        "calibrated": {
+          "median": 0.5909649242527637,
+          "CI_question_bootstrap": [
+            0.5586135754074686,
+            0.6168445081488559
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.618474741769749
+        },
+        "pilot": {
+          "median": 0.7286618201400108,
+          "CI_question_bootstrap": [
+            0.692271696483208,
+            0.764527385829161
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.7373547892649014
+        },
+        "mix": {
+          "median": 0.6128315305971255,
+          "CI_question_bootstrap": [
+            0.5934060629465148,
+            0.6425348341349729
+          ],
+          "wins": 0,
+          "ge1_5": 0,
+          "ratio_agg": 0.6169641545217732
+        }
+      }
+    }
+  ],
+  "per_problem": {
+    "AIME60:pass": [
+      {
+        "pid": "aime2024/66",
+        "arms": {
+          "old": 114.046875,
+          "reject": 222.94921875,
+          "joint": 216.6484375,
+          "calibrated": 182.1796875,
+          "pilot": 157.0078125,
+          "mix": 190.0078125
+        },
+        "both_halves": false,
+        "gamma": 2.247553610558079,
+        "competitive": {
+          "joint": 0.5264144819876673,
+          "calibrated": 0.6260131223465843,
+          "pilot": 0.7263770712046574,
+          "mix": 0.600222030344147
+        }
+      },
+      {
+        "pid": "aime2024/71",
+        "arms": {
+          "old": 45.69921875,
+          "reject": 59.51953125,
+          "joint": 157.52734375,
+          "calibrated": 90.45703125,
+          "pilot": 54.1640625,
+          "mix": 69.57421875
+        },
+        "both_halves": false,
+        "gamma": 1.9429449685404572,
+        "competitive": {
+          "joint": 0.29010340466684853,
+          "calibrated": 0.5052036101394827,
+          "pilot": 0.8437184480023078,
+          "mix": 0.6568412778619954
+        }
+      },
+      {
+        "pid": "aime2024/72",
+        "arms": {
+          "old": 52.078125,
+          "reject": 74.328125,
+          "joint": 176.625,
+          "calibrated": 92.7109375,
+          "pilot": 74.90234375,
+          "mix": 86.1875
+        },
+        "both_halves": true,
+        "gamma": 2.1151826281499133,
+        "competitive": {
+          "joint": 0.29485138004246286,
+          "calibrated": 0.5617257942192635,
+          "pilot": 0.6952803129074315,
+          "mix": 0.6042422044960116
+        }
+      },
+      {
+        "pid": "aime2024/73",
+        "arms": {
+          "old": 202.46875,
+          "reject": 426.17578125,
+          "joint": 271.125,
+          "calibrated": 248.73828125,
+          "pilot": 245.03125,
+          "mix": 315.109375
+        },
+        "both_halves": false,
+        "gamma": 2.4691901798662896,
+        "competitive": {
+          "joint": 0.7467727063162748,
+          "calibrated": 0.8139830708104967,
+          "pilot": 0.8262976661140161,
+          "mix": 0.6425348341349729
+        }
+      },
+      {
+        "pid": "aime2024/75",
+        "arms": {
+          "old": 201.453125,
+          "reject": 437.8515625,
+          "joint": 290.0078125,
+          "calibrated": 278.16796875,
+          "pilot": 262.08984375,
+          "mix": 327.00390625
+        },
+        "both_halves": false,
+        "gamma": 2.4778859231306716,
+        "competitive": {
+          "joint": 0.6946472347188922,
+          "calibrated": 0.7242139557090899,
+          "pilot": 0.7686414785006335,
+          "mix": 0.6160572431999809
+        }
+      },
+      {
+        "pid": "aime2024/79",
+        "arms": {
+          "old": 86.0703125,
+          "reject": 154.55078125,
+          "joint": 181.90625,
+          "calibrated": 149.5078125,
+          "pilot": 124.078125,
+          "mix": 140.66015625
+        },
+        "both_halves": true,
+        "gamma": 2.0706555697451074,
+        "competitive": {
+          "joint": 0.47315753306991926,
+          "calibrated": 0.5756910696556409,
+          "pilot": 0.6936783780380305,
+          "mix": 0.611902579910578
+        }
+      },
+      {
+        "pid": "aime2024/86",
+        "arms": {
+          "old": 95.5625,
+          "reject": 156.48828125,
+          "joint": 198.81640625,
+          "calibrated": 140.31640625,
+          "pilot": 128.2578125,
+          "mix": 150.328125
+        },
+        "both_halves": false,
+        "gamma": 2.0695439820142845,
+        "competitive": {
+          "joint": 0.48065701318348825,
+          "calibrated": 0.6810500821246624,
+          "pilot": 0.7450813181458245,
+          "mix": 0.6356927554308284
+        }
+      },
+      {
+        "pid": "aime2025-I/10",
+        "arms": {
+          "old": 164.53515625,
+          "reject": 279.36328125,
+          "joint": 255.30859375,
+          "calibrated": 190.09375,
+          "pilot": 189.8046875,
+          "mix": 244.56640625
+        },
+        "both_halves": false,
+        "gamma": 2.4048876265132937,
+        "competitive": {
+          "joint": 0.6444560045288331,
+          "calibrated": 0.865547427256288,
+          "pilot": 0.8668656102078617,
+          "mix": 0.6727627018479772
+        }
+      },
+      {
+        "pid": "aime2025-I/13",
+        "arms": {
+          "old": 90.77734375,
+          "reject": 172.9453125,
+          "joint": 220.11328125,
+          "calibrated": 147.1640625,
+          "pilot": 131.578125,
+          "mix": 160.56640625
+        },
+        "both_halves": false,
+        "gamma": 2.2387038343498062,
+        "competitive": {
+          "joint": 0.41241193277609184,
+          "calibrated": 0.6168445081488559,
+          "pilot": 0.6899121244507778,
+          "mix": 0.5653570125288895
+        }
+      },
+      {
+        "pid": "aime2025-I/2",
+        "arms": {
+          "old": 53.19921875,
+          "reject": 71.01953125,
+          "joint": 167.9921875,
+          "calibrated": 99.35546875,
+          "pilot": 70.484375,
+          "mix": 76.49609375
+        },
+        "both_halves": false,
+        "gamma": 2.015394922703084,
+        "competitive": {
+          "joint": 0.3166767427800772,
+          "calibrated": 0.5354432868095145,
+          "pilot": 0.7547661272445134,
+          "mix": 0.6954501353214523
+        }
+      },
+      {
+        "pid": "aime2025-I/6",
+        "arms": {
+          "old": 42.64453125,
+          "reject": 64.09765625,
+          "joint": 158.97265625,
+          "calibrated": 98.71875,
+          "pilot": 64.10546875,
+          "mix": 75.77734375
+        },
+        "both_halves": false,
+        "gamma": 1.9282694366774524,
+        "competitive": {
+          "joint": 0.26825073101211394,
+          "calibrated": 0.431980056980057,
+          "pilot": 0.6652245445128268,
+          "mix": 0.5627609670601578
+        }
+      },
+      {
+        "pid": "aime2025-I/7",
+        "arms": {
+          "old": 71.01953125,
+          "reject": 98.7109375,
+          "joint": 166.65625,
+          "calibrated": 115.54296875,
+          "pilot": 88.04296875,
+          "mix": 97.15234375
+        },
+        "both_halves": false,
+        "gamma": 2.0058960846955305,
+        "competitive": {
+          "joint": 0.42614382148884306,
+          "calibrated": 0.6146590486493796,
+          "pilot": 0.8066462575979414,
+          "mix": 0.7310120220336939
+        }
+      },
+      {
+        "pid": "aime2025-I/9",
+        "arms": {
+          "old": 93.6953125,
+          "reject": 164.0859375,
+          "joint": 184.88671875,
+          "calibrated": 149.94921875,
+          "pilot": 122.328125,
+          "mix": 166.21484375
+        },
+        "both_halves": false,
+        "gamma": 2.118591737678322,
+        "competitive": {
+          "joint": 0.5067714605649575,
+          "calibrated": 0.6248469533956809,
+          "pilot": 0.7659343466598544,
+          "mix": 0.5637000305515734
+        }
+      },
+      {
+        "pid": "aime2025-II/10",
+        "arms": {
+          "old": 62.08203125,
+          "reject": 84.1484375,
+          "joint": 154.875,
+          "calibrated": 121.89453125,
+          "pilot": 91.5703125,
+          "mix": 112.2109375
+        },
+        "both_halves": false,
+        "gamma": 1.877011507502738,
+        "competitive": {
+          "joint": 0.40085250201775624,
+          "calibrated": 0.5093094055439833,
+          "pilot": 0.6779711628700623,
+          "mix": 0.5532618533732507
+        }
+      },
+      {
+        "pid": "aime2025-II/8",
+        "arms": {
+          "old": 107.7109375,
+          "reject": 230.96484375,
+          "joint": 208.78125,
+          "calibrated": 186.24609375,
+          "pilot": 168.78125,
+          "mix": 200.08203125
+        },
+        "both_halves": false,
+        "gamma": 2.2795909940324077,
+        "competitive": {
+          "joint": 0.5159033078880407,
+          "calibrated": 0.5783258877073764,
+          "pilot": 0.6381688576189595,
+          "mix": 0.5383338864918685
+        }
+      }
+    ],
+    "AIME60:control": [
+      {
+        "pid": "aime2024/67",
+        "arms": {
+          "old": 5.8984375,
+          "reject": 5.109375,
+          "joint": 75.72265625,
+          "calibrated": 21.953125,
+          "pilot": 9.57421875,
+          "mix": 5.98046875
+        },
+        "both_halves": false,
+        "gamma": 1.1766747556924733,
+        "competitive": {
+          "joint": 0.06747485168945061,
+          "calibrated": 0.23274021352313168,
+          "pilot": 0.5336597307221542,
+          "mix": 0.8543435662965382
+        }
+      },
+      {
+        "pid": "aime2024/69",
+        "arms": {
+          "old": 4.7734375,
+          "reject": 4.640625,
+          "joint": 65.86328125,
+          "calibrated": 20.15625,
+          "pilot": 8.390625,
+          "mix": 4.93359375
+        },
+        "both_halves": false,
+        "gamma": 1.1225010875903958,
+        "competitive": {
+          "joint": 0.07045845442144594,
+          "calibrated": 0.2302325581395349,
+          "pilot": 0.553072625698324,
+          "mix": 0.9406175771971497
+        }
+      },
+      {
+        "pid": "aime2025-II/13",
+        "arms": {
+          "old": 10.765625,
+          "reject": 9.20703125,
+          "joint": 84.40234375,
+          "calibrated": 33.22265625,
+          "pilot": 14.67578125,
+          "mix": 10.734375
+        },
+        "both_halves": false,
+        "gamma": 1.313694628672628,
+        "competitive": {
+          "joint": 0.10908501874392558,
+          "calibrated": 0.2771310993533216,
+          "pilot": 0.6273622571200426,
+          "mix": 0.8577147016011645
+        }
+      },
+      {
+        "pid": "aime2025-II/15",
+        "arms": {
+          "old": 4.93359375,
+          "reject": 4.52734375,
+          "joint": 72.2421875,
+          "calibrated": 19.3359375,
+          "pilot": 8.4140625,
+          "mix": 5.4921875
+        },
+        "both_halves": false,
+        "gamma": 1.142120922834676,
+        "competitive": {
+          "joint": 0.06266897372120687,
+          "calibrated": 0.23414141414141415,
+          "pilot": 0.5380687093779016,
+          "mix": 0.8243243243243243
+        }
+      }
+    ],
+    "MATH500:control": [
+      {
+        "pid": "test/algebra/1004.json",
+        "arms": {
+          "old": 3,
+          "reject": 3,
+          "joint": 58.0078125,
+          "calibrated": 13.28125,
+          "pilot": 6,
+          "mix": 3.3828125
+        },
+        "both_halves": false,
+        "gamma": 1.0,
+        "competitive": {
+          "joint": 0.05171717171717172,
+          "calibrated": 0.22588235294117648,
+          "pilot": 0.5,
+          "mix": 0.8868360277136259
+        }
+      },
+      {
+        "pid": "test/algebra/101.json",
+        "arms": {
+          "old": 3,
+          "reject": 3,
+          "joint": 55.203125,
+          "calibrated": 14.640625,
+          "pilot": 6,
+          "mix": 3.48828125
+        },
+        "both_halves": false,
+        "gamma": 1.0,
+        "competitive": {
+          "joint": 0.054344749504670255,
+          "calibrated": 0.20490928495197439,
+          "pilot": 0.5,
+          "mix": 0.8600223964165733
+        }
+      },
+      {
+        "pid": "test/algebra/1035.json",
+        "arms": {
+          "old": 3,
+          "reject": 3,
+          "joint": 54.203125,
+          "calibrated": 13.171875,
+          "pilot": 6,
+          "mix": 3.453125
+        },
+        "both_halves": false,
+        "gamma": 1.0,
+        "competitive": {
+          "joint": 0.0553473623522629,
+          "calibrated": 0.2277580071174377,
+          "pilot": 0.5,
+          "mix": 0.8687782805429864
+        }
+      },
+      {
+        "pid": "test/algebra/1078.json",
+        "arms": {
+          "old": 3.24609375,
+          "reject": 3.16015625,
+          "joint": 56.8828125,
+          "calibrated": 14.234375,
+          "pilot": 6.40234375,
+          "mix": 3.8046875
+        },
+        "both_halves": false,
+        "gamma": 1.0228702994721393,
+        "competitive": {
+          "joint": 0.05555555555555555,
+          "calibrated": 0.22200878155872666,
+          "pilot": 0.4935936546674802,
+          "mix": 0.8305954825462012
+        }
+      },
+      {
+        "pid": "test/algebra/1082.json",
+        "arms": {
+          "old": 3.1796875,
+          "reject": 3.15625,
+          "joint": 57.4921875,
+          "calibrated": 14.20703125,
+          "pilot": 6.24609375,
+          "mix": 3.51953125
+        },
+        "both_halves": false,
+        "gamma": 1.0112909171192492,
+        "competitive": {
+          "joint": 0.05489876341894279,
+          "calibrated": 0.22216112180368436,
+          "pilot": 0.5053158223889931,
+          "mix": 0.8967813540510544
+        }
+      }
+    ],
+    "MATH500:pass": [
+      {
+        "pid": "test/counting_and_probability/282.json",
+        "arms": {
+          "old": 52.8828125,
+          "reject": 57.03515625,
+          "joint": 155.4375,
+          "calibrated": 94.66796875,
+          "pilot": 66.08203125,
+          "mix": 73.515625
+        },
+        "both_halves": true,
+        "gamma": 1.8574285868658609,
+        "competitive": {
+          "joint": 0.3402191395255328,
+          "calibrated": 0.5586135754074686,
+          "pilot": 0.8002600933971744,
+          "mix": 0.7193411264612115
+        }
+      },
+      {
+        "pid": "test/geometry/561.json",
+        "arms": {
+          "old": 45.02734375,
+          "reject": 63.22265625,
+          "joint": 159.44140625,
+          "calibrated": 95.63671875,
+          "pilot": 65.0859375,
+          "mix": 70.03515625
+        },
+        "both_halves": false,
+        "gamma": 1.9158642728864108,
+        "competitive": {
+          "joint": 0.28240684028713525,
+          "calibrated": 0.4708164849078953,
+          "pilot": 0.6918137078381947,
+          "mix": 0.642924870321825
+        }
+      },
+      {
+        "pid": "test/geometry/817.json",
+        "arms": {
+          "old": 71.6796875,
+          "reject": 104.5859375,
+          "joint": 159.4140625,
+          "calibrated": 129.3203125,
+          "pilot": 93.56640625,
+          "mix": 102.66796875
+        },
+        "both_halves": false,
+        "gamma": 1.9084563850349467,
+        "competitive": {
+          "joint": 0.4496446949277138,
+          "calibrated": 0.5542801909019514,
+          "pilot": 0.766083580344842,
+          "mix": 0.6981699197199711
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/1210.json",
+        "arms": {
+          "old": 75.125,
+          "reject": 118.05078125,
+          "joint": 182.9453125,
+          "calibrated": 117.1328125,
+          "pilot": 108.51953125,
+          "mix": 130.8671875
+        },
+        "both_halves": false,
+        "gamma": 2.1628902323380053,
+        "competitive": {
+          "joint": 0.4106418413972755,
+          "calibrated": 0.6413659707863669,
+          "pilot": 0.692271696483208,
+          "mix": 0.5740552802817742
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/1467.json",
+        "arms": {
+          "old": 76.33203125,
+          "reject": 112.69921875,
+          "joint": 175.046875,
+          "calibrated": 136.98046875,
+          "pilot": 103.28125,
+          "mix": 129.80859375
+        },
+        "both_halves": true,
+        "gamma": 1.972271512292842,
+        "competitive": {
+          "joint": 0.43606623225921626,
+          "calibrated": 0.5572475546810391,
+          "pilot": 0.7390695915279879,
+          "mix": 0.5880352682736
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/158.json",
+        "arms": {
+          "old": 57.37109375,
+          "reject": 95.40234375,
+          "joint": 187.59765625,
+          "calibrated": 96.82421875,
+          "pilot": 89.9375,
+          "mix": 89.29296875
+        },
+        "both_halves": false,
+        "gamma": 2.1606945618959346,
+        "competitive": {
+          "joint": 0.30581988547631445,
+          "calibrated": 0.5925283414693185,
+          "pilot": 0.6378995830437804,
+          "mix": 0.6425040465462181
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/2146.json",
+        "arms": {
+          "old": 59.05078125,
+          "reject": 93.7890625,
+          "joint": 177.05859375,
+          "calibrated": 110.765625,
+          "pilot": 77.23828125,
+          "mix": 98.3828125
+        },
+        "both_halves": false,
+        "gamma": 2.1199698378802974,
+        "competitive": {
+          "joint": 0.33350982857899264,
+          "calibrated": 0.53311468472281,
+          "pilot": 0.764527385829161,
+          "mix": 0.6002144048280791
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/362.json",
+        "arms": {
+          "old": 72.66015625,
+          "reject": 97.99609375,
+          "joint": 188.0078125,
+          "calibrated": 122.05859375,
+          "pilot": 94.59765625,
+          "mix": 116.1484375
+        },
+        "both_halves": false,
+        "gamma": 2.0006775815917255,
+        "competitive": {
+          "joint": 0.38647413255765634,
+          "calibrated": 0.5952891477581848,
+          "pilot": 0.7680967915100962,
+          "mix": 0.6255801439429609
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/90.json",
+        "arms": {
+          "old": 84.5703125,
+          "reject": 124.50390625,
+          "joint": 183.3984375,
+          "calibrated": 143.10546875,
+          "pilot": 116.0625,
+          "mix": 146.875
+        },
+        "both_halves": false,
+        "gamma": 2.1301878520165882,
+        "competitive": {
+          "joint": 0.46112886048988283,
+          "calibrated": 0.5909649242527637,
+          "pilot": 0.7286618201400108,
+          "mix": 0.5757978723404256
+        }
+      },
+      {
+        "pid": "test/number_theory/516.json",
+        "arms": {
+          "old": 66.4609375,
+          "reject": 90.83203125,
+          "joint": 175.171875,
+          "calibrated": 109.23828125,
+          "pilot": 91.26171875,
+          "mix": 97.08984375
+        },
+        "both_halves": false,
+        "gamma": 1.8907649891259266,
+        "competitive": {
+          "joint": 0.37940415663187943,
+          "calibrated": 0.6084033613445378,
+          "pilot": 0.728245516414844,
+          "mix": 0.6845302755984711
+        }
+      },
+      {
+        "pid": "test/precalculus/1056.json",
+        "arms": {
+          "old": 64.625,
+          "reject": 96.99609375,
+          "joint": 183.27734375,
+          "calibrated": 123.6015625,
+          "pilot": 101.2421875,
+          "mix": 105.453125
+        },
+        "both_halves": true,
+        "gamma": 2.1342202095561227,
+        "competitive": {
+          "joint": 0.3526076855857968,
+          "calibrated": 0.5228493774097718,
+          "pilot": 0.6383208580909021,
+          "mix": 0.6128315305971255
+        }
+      },
+      {
+        "pid": "test/precalculus/1281.json",
+        "arms": {
+          "old": 84.1015625,
+          "reject": 124.375,
+          "joint": 194.71875,
+          "calibrated": 129.7734375,
+          "pilot": 121.796875,
+          "mix": 129.984375
+        },
+        "both_halves": false,
+        "gamma": 2.1235000066249263,
+        "competitive": {
+          "joint": 0.43191301556732464,
+          "calibrated": 0.6480645355487328,
+          "pilot": 0.690506735086594,
+          "mix": 0.6470128621228513
+        }
+      },
+      {
+        "pid": "test/precalculus/703.json",
+        "arms": {
+          "old": 87.7109375,
+          "reject": 142.6484375,
+          "joint": 182.04296875,
+          "calibrated": 151.3515625,
+          "pilot": 119.09375,
+          "mix": 150.3984375
+        },
+        "both_halves": false,
+        "gamma": 2.095785573403773,
+        "competitive": {
+          "joint": 0.48181447546295303,
+          "calibrated": 0.5795178857172353,
+          "pilot": 0.7364864864864865,
+          "mix": 0.5831904836112409
+        }
+      },
+      {
+        "pid": "test/precalculus/990.json",
+        "arms": {
+          "old": 96.0390625,
+          "reject": 181.9453125,
+          "joint": 228.2890625,
+          "calibrated": 152.99609375,
+          "pilot": 138.87890625,
+          "mix": 161.84375
+        },
+        "both_halves": false,
+        "gamma": 2.332240528553877,
+        "competitive": {
+          "joint": 0.42069059922658364,
+          "calibrated": 0.6277223172568744,
+          "pilot": 0.6915309537873034,
+          "mix": 0.5934060629465148
+        }
+      }
+    ],
+    "combined:pass": [
+      {
+        "pid": "aime2024/66",
+        "arms": {
+          "old": 114.046875,
+          "reject": 222.94921875,
+          "joint": 216.6484375,
+          "calibrated": 182.1796875,
+          "pilot": 157.0078125,
+          "mix": 190.0078125
+        },
+        "both_halves": false,
+        "gamma": 2.247553610558079,
+        "competitive": {
+          "joint": 0.5264144819876673,
+          "calibrated": 0.6260131223465843,
+          "pilot": 0.7263770712046574,
+          "mix": 0.600222030344147
+        }
+      },
+      {
+        "pid": "aime2024/71",
+        "arms": {
+          "old": 45.69921875,
+          "reject": 59.51953125,
+          "joint": 157.52734375,
+          "calibrated": 90.45703125,
+          "pilot": 54.1640625,
+          "mix": 69.57421875
+        },
+        "both_halves": false,
+        "gamma": 1.9429449685404572,
+        "competitive": {
+          "joint": 0.29010340466684853,
+          "calibrated": 0.5052036101394827,
+          "pilot": 0.8437184480023078,
+          "mix": 0.6568412778619954
+        }
+      },
+      {
+        "pid": "aime2024/72",
+        "arms": {
+          "old": 52.078125,
+          "reject": 74.328125,
+          "joint": 176.625,
+          "calibrated": 92.7109375,
+          "pilot": 74.90234375,
+          "mix": 86.1875
+        },
+        "both_halves": true,
+        "gamma": 2.1151826281499133,
+        "competitive": {
+          "joint": 0.29485138004246286,
+          "calibrated": 0.5617257942192635,
+          "pilot": 0.6952803129074315,
+          "mix": 0.6042422044960116
+        }
+      },
+      {
+        "pid": "aime2024/73",
+        "arms": {
+          "old": 202.46875,
+          "reject": 426.17578125,
+          "joint": 271.125,
+          "calibrated": 248.73828125,
+          "pilot": 245.03125,
+          "mix": 315.109375
+        },
+        "both_halves": false,
+        "gamma": 2.4691901798662896,
+        "competitive": {
+          "joint": 0.7467727063162748,
+          "calibrated": 0.8139830708104967,
+          "pilot": 0.8262976661140161,
+          "mix": 0.6425348341349729
+        }
+      },
+      {
+        "pid": "aime2024/75",
+        "arms": {
+          "old": 201.453125,
+          "reject": 437.8515625,
+          "joint": 290.0078125,
+          "calibrated": 278.16796875,
+          "pilot": 262.08984375,
+          "mix": 327.00390625
+        },
+        "both_halves": false,
+        "gamma": 2.4778859231306716,
+        "competitive": {
+          "joint": 0.6946472347188922,
+          "calibrated": 0.7242139557090899,
+          "pilot": 0.7686414785006335,
+          "mix": 0.6160572431999809
+        }
+      },
+      {
+        "pid": "aime2024/79",
+        "arms": {
+          "old": 86.0703125,
+          "reject": 154.55078125,
+          "joint": 181.90625,
+          "calibrated": 149.5078125,
+          "pilot": 124.078125,
+          "mix": 140.66015625
+        },
+        "both_halves": true,
+        "gamma": 2.0706555697451074,
+        "competitive": {
+          "joint": 0.47315753306991926,
+          "calibrated": 0.5756910696556409,
+          "pilot": 0.6936783780380305,
+          "mix": 0.611902579910578
+        }
+      },
+      {
+        "pid": "aime2024/86",
+        "arms": {
+          "old": 95.5625,
+          "reject": 156.48828125,
+          "joint": 198.81640625,
+          "calibrated": 140.31640625,
+          "pilot": 128.2578125,
+          "mix": 150.328125
+        },
+        "both_halves": false,
+        "gamma": 2.0695439820142845,
+        "competitive": {
+          "joint": 0.48065701318348825,
+          "calibrated": 0.6810500821246624,
+          "pilot": 0.7450813181458245,
+          "mix": 0.6356927554308284
+        }
+      },
+      {
+        "pid": "aime2025-I/10",
+        "arms": {
+          "old": 164.53515625,
+          "reject": 279.36328125,
+          "joint": 255.30859375,
+          "calibrated": 190.09375,
+          "pilot": 189.8046875,
+          "mix": 244.56640625
+        },
+        "both_halves": false,
+        "gamma": 2.4048876265132937,
+        "competitive": {
+          "joint": 0.6444560045288331,
+          "calibrated": 0.865547427256288,
+          "pilot": 0.8668656102078617,
+          "mix": 0.6727627018479772
+        }
+      },
+      {
+        "pid": "aime2025-I/13",
+        "arms": {
+          "old": 90.77734375,
+          "reject": 172.9453125,
+          "joint": 220.11328125,
+          "calibrated": 147.1640625,
+          "pilot": 131.578125,
+          "mix": 160.56640625
+        },
+        "both_halves": false,
+        "gamma": 2.2387038343498062,
+        "competitive": {
+          "joint": 0.41241193277609184,
+          "calibrated": 0.6168445081488559,
+          "pilot": 0.6899121244507778,
+          "mix": 0.5653570125288895
+        }
+      },
+      {
+        "pid": "aime2025-I/2",
+        "arms": {
+          "old": 53.19921875,
+          "reject": 71.01953125,
+          "joint": 167.9921875,
+          "calibrated": 99.35546875,
+          "pilot": 70.484375,
+          "mix": 76.49609375
+        },
+        "both_halves": false,
+        "gamma": 2.015394922703084,
+        "competitive": {
+          "joint": 0.3166767427800772,
+          "calibrated": 0.5354432868095145,
+          "pilot": 0.7547661272445134,
+          "mix": 0.6954501353214523
+        }
+      },
+      {
+        "pid": "aime2025-I/6",
+        "arms": {
+          "old": 42.64453125,
+          "reject": 64.09765625,
+          "joint": 158.97265625,
+          "calibrated": 98.71875,
+          "pilot": 64.10546875,
+          "mix": 75.77734375
+        },
+        "both_halves": false,
+        "gamma": 1.9282694366774524,
+        "competitive": {
+          "joint": 0.26825073101211394,
+          "calibrated": 0.431980056980057,
+          "pilot": 0.6652245445128268,
+          "mix": 0.5627609670601578
+        }
+      },
+      {
+        "pid": "aime2025-I/7",
+        "arms": {
+          "old": 71.01953125,
+          "reject": 98.7109375,
+          "joint": 166.65625,
+          "calibrated": 115.54296875,
+          "pilot": 88.04296875,
+          "mix": 97.15234375
+        },
+        "both_halves": false,
+        "gamma": 2.0058960846955305,
+        "competitive": {
+          "joint": 0.42614382148884306,
+          "calibrated": 0.6146590486493796,
+          "pilot": 0.8066462575979414,
+          "mix": 0.7310120220336939
+        }
+      },
+      {
+        "pid": "aime2025-I/9",
+        "arms": {
+          "old": 93.6953125,
+          "reject": 164.0859375,
+          "joint": 184.88671875,
+          "calibrated": 149.94921875,
+          "pilot": 122.328125,
+          "mix": 166.21484375
+        },
+        "both_halves": false,
+        "gamma": 2.118591737678322,
+        "competitive": {
+          "joint": 0.5067714605649575,
+          "calibrated": 0.6248469533956809,
+          "pilot": 0.7659343466598544,
+          "mix": 0.5637000305515734
+        }
+      },
+      {
+        "pid": "aime2025-II/10",
+        "arms": {
+          "old": 62.08203125,
+          "reject": 84.1484375,
+          "joint": 154.875,
+          "calibrated": 121.89453125,
+          "pilot": 91.5703125,
+          "mix": 112.2109375
+        },
+        "both_halves": false,
+        "gamma": 1.877011507502738,
+        "competitive": {
+          "joint": 0.40085250201775624,
+          "calibrated": 0.5093094055439833,
+          "pilot": 0.6779711628700623,
+          "mix": 0.5532618533732507
+        }
+      },
+      {
+        "pid": "aime2025-II/8",
+        "arms": {
+          "old": 107.7109375,
+          "reject": 230.96484375,
+          "joint": 208.78125,
+          "calibrated": 186.24609375,
+          "pilot": 168.78125,
+          "mix": 200.08203125
+        },
+        "both_halves": false,
+        "gamma": 2.2795909940324077,
+        "competitive": {
+          "joint": 0.5159033078880407,
+          "calibrated": 0.5783258877073764,
+          "pilot": 0.6381688576189595,
+          "mix": 0.5383338864918685
+        }
+      },
+      {
+        "pid": "test/counting_and_probability/282.json",
+        "arms": {
+          "old": 52.8828125,
+          "reject": 57.03515625,
+          "joint": 155.4375,
+          "calibrated": 94.66796875,
+          "pilot": 66.08203125,
+          "mix": 73.515625
+        },
+        "both_halves": true,
+        "gamma": 1.8574285868658609,
+        "competitive": {
+          "joint": 0.3402191395255328,
+          "calibrated": 0.5586135754074686,
+          "pilot": 0.8002600933971744,
+          "mix": 0.7193411264612115
+        }
+      },
+      {
+        "pid": "test/geometry/561.json",
+        "arms": {
+          "old": 45.02734375,
+          "reject": 63.22265625,
+          "joint": 159.44140625,
+          "calibrated": 95.63671875,
+          "pilot": 65.0859375,
+          "mix": 70.03515625
+        },
+        "both_halves": false,
+        "gamma": 1.9158642728864108,
+        "competitive": {
+          "joint": 0.28240684028713525,
+          "calibrated": 0.4708164849078953,
+          "pilot": 0.6918137078381947,
+          "mix": 0.642924870321825
+        }
+      },
+      {
+        "pid": "test/geometry/817.json",
+        "arms": {
+          "old": 71.6796875,
+          "reject": 104.5859375,
+          "joint": 159.4140625,
+          "calibrated": 129.3203125,
+          "pilot": 93.56640625,
+          "mix": 102.66796875
+        },
+        "both_halves": false,
+        "gamma": 1.9084563850349467,
+        "competitive": {
+          "joint": 0.4496446949277138,
+          "calibrated": 0.5542801909019514,
+          "pilot": 0.766083580344842,
+          "mix": 0.6981699197199711
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/1210.json",
+        "arms": {
+          "old": 75.125,
+          "reject": 118.05078125,
+          "joint": 182.9453125,
+          "calibrated": 117.1328125,
+          "pilot": 108.51953125,
+          "mix": 130.8671875
+        },
+        "both_halves": false,
+        "gamma": 2.1628902323380053,
+        "competitive": {
+          "joint": 0.4106418413972755,
+          "calibrated": 0.6413659707863669,
+          "pilot": 0.692271696483208,
+          "mix": 0.5740552802817742
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/1467.json",
+        "arms": {
+          "old": 76.33203125,
+          "reject": 112.69921875,
+          "joint": 175.046875,
+          "calibrated": 136.98046875,
+          "pilot": 103.28125,
+          "mix": 129.80859375
+        },
+        "both_halves": true,
+        "gamma": 1.972271512292842,
+        "competitive": {
+          "joint": 0.43606623225921626,
+          "calibrated": 0.5572475546810391,
+          "pilot": 0.7390695915279879,
+          "mix": 0.5880352682736
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/158.json",
+        "arms": {
+          "old": 57.37109375,
+          "reject": 95.40234375,
+          "joint": 187.59765625,
+          "calibrated": 96.82421875,
+          "pilot": 89.9375,
+          "mix": 89.29296875
+        },
+        "both_halves": false,
+        "gamma": 2.1606945618959346,
+        "competitive": {
+          "joint": 0.30581988547631445,
+          "calibrated": 0.5925283414693185,
+          "pilot": 0.6378995830437804,
+          "mix": 0.6425040465462181
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/2146.json",
+        "arms": {
+          "old": 59.05078125,
+          "reject": 93.7890625,
+          "joint": 177.05859375,
+          "calibrated": 110.765625,
+          "pilot": 77.23828125,
+          "mix": 98.3828125
+        },
+        "both_halves": false,
+        "gamma": 2.1199698378802974,
+        "competitive": {
+          "joint": 0.33350982857899264,
+          "calibrated": 0.53311468472281,
+          "pilot": 0.764527385829161,
+          "mix": 0.6002144048280791
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/362.json",
+        "arms": {
+          "old": 72.66015625,
+          "reject": 97.99609375,
+          "joint": 188.0078125,
+          "calibrated": 122.05859375,
+          "pilot": 94.59765625,
+          "mix": 116.1484375
+        },
+        "both_halves": false,
+        "gamma": 2.0006775815917255,
+        "competitive": {
+          "joint": 0.38647413255765634,
+          "calibrated": 0.5952891477581848,
+          "pilot": 0.7680967915100962,
+          "mix": 0.6255801439429609
+        }
+      },
+      {
+        "pid": "test/intermediate_algebra/90.json",
+        "arms": {
+          "old": 84.5703125,
+          "reject": 124.50390625,
+          "joint": 183.3984375,
+          "calibrated": 143.10546875,
+          "pilot": 116.0625,
+          "mix": 146.875
+        },
+        "both_halves": false,
+        "gamma": 2.1301878520165882,
+        "competitive": {
+          "joint": 0.46112886048988283,
+          "calibrated": 0.5909649242527637,
+          "pilot": 0.7286618201400108,
+          "mix": 0.5757978723404256
+        }
+      },
+      {
+        "pid": "test/number_theory/516.json",
+        "arms": {
+          "old": 66.4609375,
+          "reject": 90.83203125,
+          "joint": 175.171875,
+          "calibrated": 109.23828125,
+          "pilot": 91.26171875,
+          "mix": 97.08984375
+        },
+        "both_halves": false,
+        "gamma": 1.8907649891259266,
+        "competitive": {
+          "joint": 0.37940415663187943,
+          "calibrated": 0.6084033613445378,
+          "pilot": 0.728245516414844,
+          "mix": 0.6845302755984711
+        }
+      },
+      {
+        "pid": "test/precalculus/1056.json",
+        "arms": {
+          "old": 64.625,
+          "reject": 96.99609375,
+          "joint": 183.27734375,
+          "calibrated": 123.6015625,
+          "pilot": 101.2421875,
+          "mix": 105.453125
+        },
+        "both_halves": true,
+        "gamma": 2.1342202095561227,
+        "competitive": {
+          "joint": 0.3526076855857968,
+          "calibrated": 0.5228493774097718,
+          "pilot": 0.6383208580909021,
+          "mix": 0.6128315305971255
+        }
+      },
+      {
+        "pid": "test/precalculus/1281.json",
+        "arms": {
+          "old": 84.1015625,
+          "reject": 124.375,
+          "joint": 194.71875,
+          "calibrated": 129.7734375,
+          "pilot": 121.796875,
+          "mix": 129.984375
+        },
+        "both_halves": false,
+        "gamma": 2.1235000066249263,
+        "competitive": {
+          "joint": 0.43191301556732464,
+          "calibrated": 0.6480645355487328,
+          "pilot": 0.690506735086594,
+          "mix": 0.6470128621228513
+        }
+      },
+      {
+        "pid": "test/precalculus/703.json",
+        "arms": {
+          "old": 87.7109375,
+          "reject": 142.6484375,
+          "joint": 182.04296875,
+          "calibrated": 151.3515625,
+          "pilot": 119.09375,
+          "mix": 150.3984375
+        },
+        "both_halves": false,
+        "gamma": 2.095785573403773,
+        "competitive": {
+          "joint": 0.48181447546295303,
+          "calibrated": 0.5795178857172353,
+          "pilot": 0.7364864864864865,
+          "mix": 0.5831904836112409
+        }
+      },
+      {
+        "pid": "test/precalculus/990.json",
+        "arms": {
+          "old": 96.0390625,
+          "reject": 181.9453125,
+          "joint": 228.2890625,
+          "calibrated": 152.99609375,
+          "pilot": 138.87890625,
+          "mix": 161.84375
+        },
+        "both_halves": false,
+        "gamma": 2.332240528553877,
+        "competitive": {
+          "joint": 0.42069059922658364,
+          "calibrated": 0.6277223172568744,
+          "pilot": 0.6915309537873034,
+          "mix": 0.5934060629465148
+        }
+      }
+    ]
+  }
+}

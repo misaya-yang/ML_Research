@@ -1,0 +1,581 @@
+{
+  "as_of_utc": "2026-12-03T05:48:38.571284+00:00",
+  "single_48": {
+    "2": {
+      "calm_naive_exact": {
+        "censored": 137,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 851.3865,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "calm_official_approx": {
+        "censored": 0,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 5.1845,
+        "median_context_mean_physical_draws": 200.0,
+        "median_context_mean_logical_draws": 200.0
+      },
+      "cftp": {
+        "censored": 39,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 453.42949999999996,
+        "median_context_mean_physical_draws": 4320.0,
+        "median_context_mean_logical_draws": 4310.83
+      },
+      "recursive": {
+        "censored": 140,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 860.4165,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "leaveout_dyadic": {
+        "censored": 43,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 159.4235,
+        "median_context_mean_physical_draws": 6483.335,
+        "median_context_mean_logical_draws": 6483.335
+      },
+      "leaveout_prefix": {
+        "censored": 38,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 147.1815,
+        "median_context_mean_physical_draws": 6485.335,
+        "median_context_mean_logical_draws": 6483.335
+      }
+    },
+    "3": {
+      "calm_naive_exact": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 852.3125,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "calm_official_approx": {
+        "censored": 0,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 5.163,
+        "median_context_mean_physical_draws": 200.0,
+        "median_context_mean_logical_draws": 200.0
+      },
+      "cftp": {
+        "censored": 108,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 857.0155,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "recursive": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 864.7485,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "leaveout_dyadic": {
+        "censored": 104,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 154.317,
+        "median_context_mean_physical_draws": 6141.0,
+        "median_context_mean_logical_draws": 6141.0
+      },
+      "leaveout_prefix": {
+        "censored": 109,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 143.03050000000002,
+        "median_context_mean_physical_draws": 6160.0,
+        "median_context_mean_logical_draws": 6140.0
+      }
+    },
+    "4": {
+      "calm_naive_exact": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 851.02,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "calm_official_approx": {
+        "censored": 0,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 5.16,
+        "median_context_mean_physical_draws": 200.0,
+        "median_context_mean_logical_draws": 200.0
+      },
+      "cftp": {
+        "censored": 120,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 858.637,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "recursive": {
+        "censored": 143,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 862.909,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "leaveout_dyadic": {
+        "censored": 115,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 196.32,
+        "median_context_mean_physical_draws": 8188.0,
+        "median_context_mean_logical_draws": 8188.0
+      },
+      "leaveout_prefix": {
+        "censored": 115,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 181.652,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8186.0
+      }
+    },
+    "6": {
+      "calm_naive_exact": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 850.347,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "calm_official_approx": {
+        "censored": 0,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 5.168,
+        "median_context_mean_physical_draws": 200.0,
+        "median_context_mean_logical_draws": 200.0
+      },
+      "cftp": {
+        "censored": 136,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 862.0305,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "recursive": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 865.1245,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "leaveout_dyadic": {
+        "censored": 132,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 152.19099999999997,
+        "median_context_mean_physical_draws": 6138.0,
+        "median_context_mean_logical_draws": 6138.0
+      },
+      "leaveout_prefix": {
+        "censored": 130,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 143.3245,
+        "median_context_mean_physical_draws": 6160.0,
+        "median_context_mean_logical_draws": 6134.0
+      }
+    },
+    "8": {
+      "calm_naive_exact": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 849.9895,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "calm_official_approx": {
+        "censored": 0,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 5.1825,
+        "median_context_mean_physical_draws": 200.0,
+        "median_context_mean_logical_draws": 200.0
+      },
+      "cftp": {
+        "censored": 143,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 861.8520000000001,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "recursive": {
+        "censored": 144,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 865.0039999999999,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8192.0
+      },
+      "leaveout_dyadic": {
+        "censored": 133,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 193.3505,
+        "median_context_mean_physical_draws": 8184.0,
+        "median_context_mean_logical_draws": 8184.0
+      },
+      "leaveout_prefix": {
+        "censored": 134,
+        "trials": 144,
+        "median_context_mean_ms_including_call_caps": 182.014,
+        "median_context_mean_physical_draws": 8192.0,
+        "median_context_mean_logical_draws": 8178.0
+      }
+    }
+  },
+  "prefix_minus_cftp_delivery": {
+    "2": {
+      "delta_delivered": 0.006944444444444444,
+      "context_bootstrap95": [
+        -0.05555555555555555,
+        0.06944444444444445
+      ]
+    },
+    "3": {
+      "delta_delivered": -0.006944444444444444,
+      "context_bootstrap95": [
+        -0.0625,
+        0.041666666666666664
+      ]
+    },
+    "4": {
+      "delta_delivered": 0.034722222222222224,
+      "context_bootstrap95": [
+        -0.020833333333333332,
+        0.09027777777777778
+      ]
+    },
+    "6": {
+      "delta_delivered": 0.041666666666666664,
+      "context_bootstrap95": [
+        0.0,
+        0.09027777777777778
+      ]
+    },
+    "8": {
+      "delta_delivered": 0.0625,
+      "context_bootstrap95": [
+        0.0,
+        0.14583333333333334
+      ]
+    }
+  },
+  "poe_36": {
+    "1x1": {
+      "naive_paired": {
+        "censored": 105,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 3469.1325,
+        "median_context_mean_physical_draws": 32768.0,
+        "median_context_mean_logical_draws": 32768.0
+      },
+      "recursive_poe": {
+        "censored": 105,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 3466.9255000000003,
+        "median_context_mean_physical_draws": 32768.0,
+        "median_context_mean_logical_draws": 32768.0
+      },
+      "leaveout_monomial": {
+        "censored": 41,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 602.9885,
+        "median_context_mean_physical_draws": 23891.335,
+        "median_context_mean_logical_draws": 23891.335
+      }
+    },
+    "2x1": {
+      "naive_paired": {
+        "censored": 108,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 1720.9515000000001,
+        "median_context_mean_physical_draws": 16384.0,
+        "median_context_mean_logical_draws": 16384.0
+      },
+      "recursive_poe": {
+        "censored": 108,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 3477.886,
+        "median_context_mean_physical_draws": 32768.0,
+        "median_context_mean_logical_draws": 32767.0
+      },
+      "leaveout_monomial": {
+        "censored": 72,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 612.594,
+        "median_context_mean_physical_draws": 24573.0,
+        "median_context_mean_logical_draws": 24573.0
+      }
+    },
+    "2x2": {
+      "naive_paired": {
+        "censored": 108,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 1718.8615,
+        "median_context_mean_physical_draws": 16384.0,
+        "median_context_mean_logical_draws": 16384.0
+      },
+      "recursive_poe": {
+        "censored": 108,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 1731.0529999999999,
+        "median_context_mean_physical_draws": 16384.0,
+        "median_context_mean_logical_draws": 16384.0
+      },
+      "leaveout_monomial": {
+        "censored": 88,
+        "trials": 108,
+        "median_context_mean_ms_including_call_caps": 785.5340000000001,
+        "median_context_mean_physical_draws": 32764.0,
+        "median_context_mean_logical_draws": 32764.0
+      }
+    }
+  },
+  "monomial_minus_recursive_delivery": {
+    "1x1": {
+      "delta_delivered": 0.5925925925925926,
+      "context_bootstrap95": [
+        0.46296296296296297,
+        0.7222222222222222
+      ]
+    },
+    "2x1": {
+      "delta_delivered": 0.3333333333333333,
+      "context_bootstrap95": [
+        0.21296296296296297,
+        0.4722222222222222
+      ]
+    },
+    "2x2": {
+      "delta_delivered": 0.18518518518518517,
+      "context_bootstrap95": [
+        0.08333333333333333,
+        0.3055555555555555
+      ]
+    }
+  },
+  "bias_16_contexts": 16,
+  "ar_12": {
+    "2": {
+      "calm_official_approx": {
+        "fallbacks": 0,
+        "planned_steps": 192,
+        "median_ms_per_step": 22.740000000000002
+      },
+      "calm_naive_exact": {
+        "fallbacks": 178,
+        "planned_steps": 192,
+        "median_ms_per_step": 434.225
+      },
+      "leaveout_dyadic": {
+        "fallbacks": 44,
+        "planned_steps": 192,
+        "median_ms_per_step": 74.89
+      },
+      "leaveout_prefix": {
+        "fallbacks": 47,
+        "planned_steps": 192,
+        "median_ms_per_step": 60.355000000000004
+      }
+    },
+    "3": {
+      "calm_official_approx": {
+        "fallbacks": 0,
+        "planned_steps": 192,
+        "median_ms_per_step": 22.585
+      },
+      "calm_naive_exact": {
+        "fallbacks": 192,
+        "planned_steps": 192,
+        "median_ms_per_step": 450.905
+      },
+      "leaveout_dyadic": {
+        "fallbacks": 130,
+        "planned_steps": 192,
+        "median_ms_per_step": 96.86
+      },
+      "leaveout_prefix": {
+        "fallbacks": 128,
+        "planned_steps": 192,
+        "median_ms_per_step": 90.725
+      }
+    },
+    "4": {
+      "calm_official_approx": {
+        "fallbacks": 0,
+        "planned_steps": 192,
+        "median_ms_per_step": 22.68
+      },
+      "calm_naive_exact": {
+        "fallbacks": 192,
+        "planned_steps": 192,
+        "median_ms_per_step": 451.175
+      },
+      "leaveout_dyadic": {
+        "fallbacks": 158,
+        "planned_steps": 192,
+        "median_ms_per_step": 120.71000000000001
+      },
+      "leaveout_prefix": {
+        "fallbacks": 151,
+        "planned_steps": 192,
+        "median_ms_per_step": 105.62
+      }
+    }
+  },
+  "qwen_dev": {
+    "problems": 35,
+    "by_job": {
+      "06_qwen_dualview_dev_00": 25,
+      "06_qwen_dualview_dev_01": 10
+    },
+    "symbolic_p1": 0.4534314285714286,
+    "symbolic_p4": 0.5013885714285714,
+    "pot_p4": 0.4416542857142857,
+    "disjoint_support": 4,
+    "fallback_product": {
+      "1x1": {
+        "delta_vs_symbolic_p4": -0.026988571428571428,
+        "question_bootstrap95": [
+          -0.15126857142857142,
+          0.08286285714285714
+        ]
+      },
+      "2x1": {
+        "delta_vs_symbolic_p4": -0.035211428571428574,
+        "question_bootstrap95": [
+          -0.1572714285714286,
+          0.07361999999999999
+        ]
+      },
+      "2x2": {
+        "delta_vs_symbolic_p4": -0.032465714285714285,
+        "question_bootstrap95": [
+          -0.15511142857142857,
+          0.07747428571428572
+        ]
+      }
+    },
+    "sequence_p4_subset_n": 35
+  },
+  "source_artifact_sha256": {
+    "02_calm_l_single48/single_00.json": "777e0ae535dfa7981d386a908eb4a4ec814f53c8c082a788137f9323907cd64a",
+    "02_calm_l_single48/single_01.json": "593f11803b4567a21340627b51a48b77498d2a5329ad287081a650ffca577965",
+    "02_calm_l_single48/single_02.json": "e611ba8cfda82ff09c268bbe988fa5f9185474efe5752727276538e6eef64616",
+    "02_calm_l_single48/single_03.json": "f4db1d2c4c6ad9df3601f121ae9c3a71db32a1bfaf3778fea8c9146ed84a2b1f",
+    "02_calm_l_single48/single_04.json": "62d56dd04b813322273048ddaed6313732df1828fccdbe2dabc49ebd0378862f",
+    "02_calm_l_single48/single_05.json": "47a22abed425662aeb6ea996fbbe084754881e1327bc727c84beb549b558c6b6",
+    "02_calm_l_single48/single_06.json": "65d204454adf8bfb02c77306e33ff4f675b1fae52f41dc7d88abf7b87ef6033c",
+    "02_calm_l_single48/single_07.json": "3d346413d532b864321c517169f7ac9335edd39575c2f1a705e37986cd28bcdf",
+    "02_calm_l_single48/single_08.json": "c9f3a852dde58a49593f90fb31d23443ebc69d69b287317d6f4109ee33d97760",
+    "02_calm_l_single48/single_09.json": "f6f99124fe1720c12a54f6ebeb2a8fbf2a2a5c5f244bdb5f862d5ab6ed2e475a",
+    "02_calm_l_single48/single_10.json": "6632027b4b735ee6090779acf05626cc30b9499d2f7407551cd37ba9b4b95249",
+    "02_calm_l_single48/single_11.json": "d10da830a37ed9e7db032e078e97d46ace049a7635e41bd32d7ccd36c5e8eb1d",
+    "02_calm_l_single48/single_12.json": "a9961bb8476b5f1de9ec80c8f00683f844a32b613c87f482f8698c27c872f31a",
+    "02_calm_l_single48/single_13.json": "b5e9ccccb6f6a7f0b337c1dd0b848ba2453658dfee753e411fa46442701c7789",
+    "02_calm_l_single48/single_14.json": "da60cdadb5ee264409b6023da970fc21f381900cc24ca0978de57f2afc87618f",
+    "02_calm_l_single48/single_15.json": "9bf166196fc71a5e88a2571ad1563acf11dff8422ee275dd7ca82c5b6341b242",
+    "02_calm_l_single48/single_16.json": "21f2605cadeb75359587fcbfbf1d0fb1ba8ceb8a3fd2c269669dd60629370d70",
+    "02_calm_l_single48/single_17.json": "18853837e8cb991e2739925f1e9c96f7ecf8a1b3c9e973813ca04f198c8721c9",
+    "02_calm_l_single48/single_18.json": "86b8443bba41294a2e83a2cc686bf3125d39865c412ebcb6602dfc1188633990",
+    "02_calm_l_single48/single_19.json": "fc9f63c76a5eb49ef5c45faa96527e7bfe0bb529683922a6ee88f6a4cb019cd5",
+    "02_calm_l_single48/single_20.json": "878b565f647ee125179939adc907ea91587b9858b1fede3490e6aedcb720bfe2",
+    "02_calm_l_single48/single_21.json": "c1627570ed12b81ef73e943bc68c772dd6104e53a7136e568ee1853a4914d5d1",
+    "02_calm_l_single48/single_22.json": "6cabf89bbc2f235a4f89019280b2178c8c98d25a34d8f3fd059807503d96adb9",
+    "02_calm_l_single48/single_23.json": "53bf93a9a1ee446f612bd7786d1a255a4d8deb58bb868c0735d9709ae1e63d54",
+    "02_calm_l_single48/single_24.json": "bcd2a3e7fd625a3f2142af0c3153ad0df0bbdd1adb3c0dcf07a9fa05d7da8a68",
+    "02_calm_l_single48/single_25.json": "8fe41597b78c8505b55324c2ca5bfb93b0ec45964349f640fc73a00ea3c7ade2",
+    "02_calm_l_single48/single_26.json": "83893e4dcfab1180fa2c8a283f809632e3a72224c28a8e59591d2a81e94eda25",
+    "02_calm_l_single48/single_27.json": "56d97a693aae7969e90b18b60b03c7f0fcf7e2e839c7b62e1b56f80049b7eb3b",
+    "02_calm_l_single48/single_28.json": "3136f7ac9c0a7f4a410796f5d854d57756d8822deb82e63771d59775534c0cb1",
+    "02_calm_l_single48/single_29.json": "7765f665b4592dd06a1abed8d2ea3d18dc9f4b494d9bded4ba75f9aea2da27cb",
+    "02_calm_l_single48/single_30.json": "465535d711190c5561792732f7cfc255908dacfa9fe6b7802c51bcb049fbf0d5",
+    "02_calm_l_single48/single_31.json": "24ce711337861b97e72d774eaf84cbec947531d65008c3572a0172bb83656cd3",
+    "02_calm_l_single48/single_32.json": "9f57caa8eeacbcce6844e1b52cceb1beb072087dfe8f80c19cd7cbd2b009a4c6",
+    "02_calm_l_single48/single_33.json": "eb895ddfb233287e291d46e31d8c28fe3be6d8cef98160c3376ee44c5b32ee80",
+    "02_calm_l_single48/single_34.json": "4ddc8eaedcbba8af624d131318b22f326ee2ee3700f1354342026d77f4dc3efe",
+    "02_calm_l_single48/single_35.json": "b232e286f4d1b9c257ec9bc6ef881d383c1d65a477f112e7711b088d7ce381c7",
+    "02_calm_l_single48/single_36.json": "211c6cc4d397b8a70cde873c5c32d4e332721cc0c2b5a1cc352ff6387b072b6e",
+    "02_calm_l_single48/single_37.json": "2044c275d05d4d84c162fa7707e764307bb7b66699d78ff6fcdbc087bd1693a5",
+    "02_calm_l_single48/single_38.json": "7774be006720d1ec5cc6935ce306b5a45ad414c3f9e2106eb94f8f1806b5ae8b",
+    "02_calm_l_single48/single_39.json": "9e81a17b201616f2c4b33e72fd6ec9f7a7329e3f8d4df5ab16d21619223fe6c3",
+    "02_calm_l_single48/single_40.json": "51dbc815d67d2371794dd74275b02544f642820cfd217df8834bcb38fcfcbaa2",
+    "02_calm_l_single48/single_41.json": "3d4c00052e5003ca2b0ec0daabb08303617e3b86df65740b41a39fd037894491",
+    "02_calm_l_single48/single_42.json": "acfbf77b12dfd4434546666bc9cf9ad8f90a438f997e2d9f2941f43419772ed1",
+    "02_calm_l_single48/single_43.json": "0f9cbb597808a22253417d3700fcccc870ac208d2a5e82046b8c9f5f7bf392d3",
+    "02_calm_l_single48/single_44.json": "f810e7843270255798f91b4ab3a2ade6d9f688301caa71e976c3a16232c3d1fa",
+    "02_calm_l_single48/single_45.json": "53aeccec0ff58d8b1fc8402ddcf46fd15a7429ea883ddd361c17f43ced5fa81f",
+    "02_calm_l_single48/single_46.json": "005d80dd3591793e9cd0ebd8a2c9faece51ee952a8f1375d0ee8ce673bc7948b",
+    "02_calm_l_single48/single_47.json": "f09a673b1aefe67c10b47f2bd53a367be75acbd06fb7a6823d5f1907297db53a",
+    "04_calm_l_poe36/poe_00.json": "8d57e547db5857fc40093a5549cfb1105563ec4a4c7f5c8644e42f98e9a532cc",
+    "04_calm_l_poe36/poe_01.json": "c7612eb05ec1e3ce347a0b59a9981d72a234d88e37a7394d04eb32e1a0456267",
+    "04_calm_l_poe36/poe_02.json": "42a26184ebb2a6cc659b008ee6d0010e49f3069c54a8bb22bff5c0ded08c8afc",
+    "04_calm_l_poe36/poe_03.json": "e66efbdc60e53c19460fbc988598b69a89a237d8c8908a9014ef1f8028520cef",
+    "04_calm_l_poe36/poe_04.json": "8fd1ac77b771903dee46eeb961e8db074cfef1a0e386fa3f758098249414f93e",
+    "04_calm_l_poe36/poe_05.json": "b5619289a479055f3d821a6dd1b11a5f482f5acb7c087cea99c39a46893942df",
+    "04_calm_l_poe36/poe_06.json": "e29dddd8064e63fe81dd4d73ef3bc0a4f44e62a1f59a563d2bd8919203145372",
+    "04_calm_l_poe36/poe_07.json": "0fb83365a04809643b376cd99884e3e15a6434d222c82203ac7a35afbc5e27fd",
+    "04_calm_l_poe36/poe_08.json": "e6260e2aeb3276db715c25ffa7a88a0cb8c413e30b4b46a5ef9ed82dbe7b729f",
+    "04_calm_l_poe36/poe_09.json": "519b64c30a3e019f6bec9515c2a42756d6229118e2eabcb1aff4b9d1ba228cf2",
+    "04_calm_l_poe36/poe_10.json": "97666da58d044da27800ea004d48b4472ec8e10a0ff3ff2302dd45966093a6a1",
+    "04_calm_l_poe36/poe_11.json": "afb7cf40f66beca71b4cbfcfed224c89b9aba840b90635b3eb9cd5ceb9d078ce",
+    "04_calm_l_poe36/poe_12.json": "e943b0d8870b611873f5eedbc92c5523578554a6bd10df5b2f13b277c78c1561",
+    "04_calm_l_poe36/poe_13.json": "f1a4aafed40bde41e13b3344567065afc238b3ff1a6a4433784341a1dde4cc3e",
+    "04_calm_l_poe36/poe_14.json": "133be313dbc07fe500842589c2a0d924f1e2948c36018affbd4ceb6e1b81a97d",
+    "04_calm_l_poe36/poe_15.json": "e992bfcc56c34097f3db03c6f014d8f738e86c7ae4ed51634ca63a5596e90ad6",
+    "04_calm_l_poe36/poe_16.json": "bfa66166dc41e7fa1196a7f4802e0e7668a4878506f02a37d6896f15b82555e7",
+    "04_calm_l_poe36/poe_17.json": "204544c1c589044322f7e4a25f4fb8bf24ac6d7ae59672c75c6d43d03e76ef21",
+    "04_calm_l_poe36/poe_18.json": "1d4e28200b7d922a226368bac88a8f681a39dce562d079dd4bd8ef5e51ec9434",
+    "04_calm_l_poe36/poe_19.json": "e4809b76f8cfab122c9628d079b435e808d0d50cfc86e5d5588c201a44b9a46e",
+    "04_calm_l_poe36/poe_20.json": "476e0ae876b7021952922ed71519faf4701bc7078e6415c9ffbe137c7b6c1938",
+    "04_calm_l_poe36/poe_21.json": "d5226100e4466e63f917a61321e16e55966c2d9b073c95c3e514006c53be43f2",
+    "04_calm_l_poe36/poe_22.json": "caa055f5d736917b61d5e262a3d906030cd05fa8a996b7e232f31d975cf77cd2",
+    "04_calm_l_poe36/poe_23.json": "4b11e02aa3016bea3aeaad16046ba9337759755c7c493a8b04c58b7bd6e70bcd",
+    "04_calm_l_poe36/poe_24.json": "cbf21f2f135aecdfba4caa14f479ea79486555155f2d3ca4c25081928ffcd214",
+    "04_calm_l_poe36/poe_25.json": "dbd656158b7eaaa83cc2da4d3d41de5c2212ad87cb36dee5d5909b8d2b12be5c",
+    "04_calm_l_poe36/poe_26.json": "20f1f305a65034d84e32fd6756a0bdceba68c94b72e9f86f8a767bc50b514a8e",
+    "04_calm_l_poe36/poe_27.json": "5a6f25b6ffa16f33734bbcaffafc4bc856e8ee7268fc466e7b5c276c479a31f8",
+    "04_calm_l_poe36/poe_28.json": "628567d4ef44f60f584ef2c57836505d7fd972d2038b44185d2a031a6474d850",
+    "04_calm_l_poe36/poe_29.json": "acbb636970a9d2167725400fee9b465893361e5eee884c424db0c4c4e4a39a93",
+    "04_calm_l_poe36/poe_30.json": "a591079a0d98e2fe9fbd5d4161e30def12700e98e265deea262c0b79c9110e66",
+    "04_calm_l_poe36/poe_31.json": "e580f489a4f80b60461d39397feebf0206bb38ddbc8c4e3dbc35f9d8df2b9f34",
+    "04_calm_l_poe36/poe_32.json": "b1822362a1cc8d2609b7ff58154b25a5243489b34b1d61e58ac953627e8dcd09",
+    "04_calm_l_poe36/poe_33.json": "1ee73ac683c0c438da2865f9a01bc533a2eb2d5a0028f51745cca68afbb3b7cf",
+    "04_calm_l_poe36/poe_34.json": "b6ec35bba705ff772d86fa9b4e50767539c7360bab1a8a7e68ce5a4ff5c50e5a",
+    "04_calm_l_poe36/poe_35.json": "a8d3c5d15ea9a1d85519bdd0c253a065a70fc938ee84d2bf617c791c0f7f9da3",
+    "05_calm_l_ar12/ar_00.json": "1a00457972bddebf528edd6f3efd57d1d01a818478c1b511292de59b9c7de775",
+    "05_calm_l_ar12/ar_01.json": "dfd4d7261341585d99893f8a67bd04170cf9d2eabcc7db9fd905622fe03084eb",
+    "05_calm_l_ar12/ar_02.json": "751ef95aa99ac4fb24886da7e9a41f9dc5137cf8c5c9663f722191b6716c817d",
+    "05_calm_l_ar12/ar_03.json": "cdf7b1201a9e52f0a2aab5e807b5b9e5877db2cbc88257fd173eb4b51e2dc881",
+    "05_calm_l_ar12/ar_04.json": "5b01c8f70531c4888a2f95233a55fb8ccddd581e954fca32b18d1f26dd0703eb",
+    "05_calm_l_ar12/ar_05.json": "a661aafd9821b614151b7ed526120c160a19f248228ce23a5ac2f986842c7387",
+    "05_calm_l_ar12/ar_06.json": "e7be40e709b8199fea969b9474fa625fb0e3cb6ee7ffa22b02fab8db765de244",
+    "05_calm_l_ar12/ar_07.json": "082761e7b8c1e71d8e017b16f39a2ed08b8288cdb1a5dfb17cc8af5cc032dcdf",
+    "05_calm_l_ar12/ar_08.json": "21e7fdbc4cee99a8268cdb01b1e60961abaa999532e45a4111710ae1d11984b4",
+    "05_calm_l_ar12/ar_09.json": "8cab1b6256606da15691636d6181967b50377f353ca7372b8a5a3ff5fe56f1e3",
+    "05_calm_l_ar12/ar_10.json": "e199be4b841e10ccd1d5f4690a92a9168e0b37379c8cc6e6eae2388fb2284bb0",
+    "05_calm_l_ar12/ar_11.json": "8d70f89877a60af87a8a6298dc05fa41e12a7cdd338161557397f2954c3e3a2a",
+    "03_calm_l_bias16/bias_00.json": "5e88157ccf77dc627d2d7728928ea03d994a7ac33f0bc9031cb5a883e55abe30",
+    "03_calm_l_bias16/bias_03.json": "601d95df3eb7ca28036c9220a1deeecfa3943595240f69b81fb3d900660da09c",
+    "03_calm_l_bias16/bias_06.json": "1978dbdab62455665596bc6d229d79a00141e4eab012f11f14f33ef77b97b902",
+    "03_calm_l_bias16/bias_09.json": "93ff686e5c9592398ebfab7d89cae7bb5c4de081874ddc7eb39bd4b41441aa01",
+    "03_calm_l_bias16/bias_12.json": "d0703f6fb960c2a272b13eba195b43d0a1488efe3e98d612bed28c98fb3e8672",
+    "03_calm_l_bias16/bias_15.json": "a414f2ac89acd7a6dfdcdbacf9c8b647f9807314fb9b5aa80598b645ff113bf9",
+    "03_calm_l_bias16/bias_18.json": "9a0656b7919da2b2f93da91773604c59a94b34125dbaf704cef4fad599509923",
+    "03_calm_l_bias16/bias_21.json": "2d9e4e61e96751880cfd866793b4ab62d3c37d8d7f6e3765742ddee653225418",
+    "03_calm_l_bias16/bias_24.json": "a3b5f6e84db140197a7d292c6aa8247659cc3aa4141cda76bfae403382438568",
+    "03_calm_l_bias16/bias_27.json": "8d247ed10ce75a2b7efe832f256ffca22c1935d6c50cfa295ee0ee3609cfa439",
+    "03_calm_l_bias16/bias_30.json": "862672597a5678b2ce2d8fba960855f1c12a6dd3cfcf90cd2b58b05614af6ed2",
+    "03_calm_l_bias16/bias_33.json": "87712c1f55668cd4a152499d2757dde7b1a60f02dfe018fafb50d019b6384930",
+    "03_calm_l_bias16/bias_36.json": "f0cca93ab2dd9fed88426c82f8896ce62229e743259fd60b0198ae2ed7748273",
+    "03_calm_l_bias16/bias_39.json": "cc178a4f661868cb2b556bde669860c008593cb18661bdfc31f3332fb78d4a34",
+    "03_calm_l_bias16/bias_42.json": "649ff9c3fa9be03062cbfa6d3553832863626306b291c4015add86fb0d24d6b1",
+    "03_calm_l_bias16/bias_45.json": "606580a225aa30775f206de9712f3555dfc2b3811772d457a94632ac7aa5fbe7",
+    "06_qwen_dualview_dev_00/shard_000.json": "95fbcbf057648650f40e82a4f8b4e0e03f086743fd4bbccbf5089d757372c771",
+    "06_qwen_dualview_dev_00/shard_005.json": "9c4a099e86801c3a84bd7a7b54da83ceef8ab9c15a364dc137bc98546a4b1c44",
+    "06_qwen_dualview_dev_00/shard_010.json": "7aa2595cf0a37e1c05b8186ecacb74cbffdc13169f6dc315966d6fa04b945f14",
+    "06_qwen_dualview_dev_00/shard_015.json": "209964828eef468e187a0d42a681340abb06ed82c5dcfbeac3a5e1740b2e0c95",
+    "06_qwen_dualview_dev_00/shard_020.json": "3c534219f3bb179a8168f6b8f2131d8974d30997fcf9f6451493ec804c430fc5",
+    "06_qwen_dualview_dev_01/shard_000.json": "bb9941bd88679fd9c5f62432a3d548f90136b87ab9dd99af00703a56f5c168ee",
+    "06_qwen_dualview_dev_01/shard_005.json": "a90a103911e8b7c89451a54100b6d40bd26a496cae78abb79a4b99e1b18970c4"
+  }
+}
