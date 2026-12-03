@@ -3,11 +3,18 @@
   "dataset": "aime2024",
   "questions": 30,
   "blocks": [
-    0
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
   ],
-  "task": "qwen1.5b-hard-b0",
-  "rows": 3840,
-  "rows_per_question": 128,
+  "task": "qwen1.5b-hard-1024",
+  "rows": 30720,
+  "rows_per_question": 1024,
   "dataset_size": 30,
-  "sha256": "71aeca618059ada01c9ef43451ad375a255b1d7ba5bca7ae8e676da8a4aa5471"
+  "sha256": "dd4bec4f2e43b7b372fe1545ab3a0085b3b50bf483b250d9e3ae3c5783017cf5"
 }
