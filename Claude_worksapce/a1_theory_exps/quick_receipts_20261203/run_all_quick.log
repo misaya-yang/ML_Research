@@ -1,0 +1,674 @@
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/test_smoke.py
+smoke tests passed
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/exp1_fractional_separation.py --quick --out /tmp/claude-0/-home-user-ml-research/e2ef7da6-7b70-5e00-933a-544110994501/scratchpad/smoke2
+two_heads_tail|9/4|8|wald 26.216666666666665 30.420324920415222
+two_heads_tail|9/4|8|two_stage 27.35 32.17732550049786
+two_heads_tail|9/4|8|calibrated 128.38333333333333 None
+two_heads_tail|9/4|8|rejection 43.61666666666667 42.54772534065286
+two_heads_tail|9/4|16|wald 54.1 56.68977339067598
+two_heads_tail|9/4|16|two_stage 56.833333333333336 67.61126668785064
+two_heads_tail|9/4|16|calibrated 215.83333333333334 None
+two_heads_tail|9/4|16|rejection 147.76666666666668 188.33734111086986
+two_heads_tail|9/4|32|wald 93.46666666666667 117.3193315024396
+two_heads_tail|9/4|32|two_stage 169.1 164.55201504247987
+two_heads_tail|9/4|32|calibrated 472.6 None
+two_heads_tail|9/4|32|rejection 809.0333333333333 866.9701059797284
+two_heads_tail|9/4|64|wald 216.85 235.913765036082
+two_heads_tail|9/4|64|two_stage 357.35 387.88429036565276
+two_heads_tail|9/4|64|calibrated 1094.6 None
+two_heads_tail|9/4|64|rejection 4157.15 4066.1282738029026
+two_heads_tail|5/2|8|wald 27.783333333333335 26.91686912703352
+two_heads_tail|5/2|8|two_stage 38.06666666666667 36.0062661986866
+two_heads_tail|5/2|8|calibrated 92.28333333333333 None
+two_heads_tail|5/2|8|rejection 62.71666666666667 59.194777820159736
+two_heads_tail|5/2|16|wald 62.68333333333333 53.42061864977266
+two_heads_tail|5/2|16|two_stage 102.55 96.76439259353035
+two_heads_tail|5/2|16|calibrated 225.66666666666666 None
+two_heads_tail|5/2|16|rejection 313.9 317.29293467467687
+two_heads_tail|5/2|32|wald 106.56666666666666 113.03795558723817
+two_heads_tail|5/2|32|two_stage 267.3 289.0553837668939
+two_heads_tail|5/2|32|calibrated 457.55 None
+two_heads_tail|5/2|32|rejection 1899.3666666666666 1759.4827250648343
+two_heads_tail|5/2|64|wald 221.28333333333333 242.10005635886338
+two_heads_tail|5/2|64|two_stage 804.8333333333334 886.8123293061108
+two_heads_tail|5/2|64|calibrated 1070.45 None
+two_heads_tail|5/2|64|rejection 14543.466666666667 9882.815040709718
+two_heads_tail|11/4|8|wald 33.916666666666664 29.075357703428814
+two_heads_tail|11/4|8|two_stage 54.766666666666666 52.500136961082326
+two_heads_tail|11/4|8|calibrated 89.86666666666666 None
+two_heads_tail|11/4|8|rejection 90.13333333333334 83.4048415387015
+two_heads_tail|11/4|16|wald 59.03333333333333 63.49196147133391
+two_heads_tail|11/4|16|two_stage 159.46666666666667 192.36960282871158
+two_heads_tail|11/4|16|calibrated 222.18333333333334 None
+two_heads_tail|11/4|16|rejection 535.4333333333333 539.2851734246622
+two_heads_tail|11/4|32|wald 118.13333333333334 131.8155913045378
+two_heads_tail|11/4|32|two_stage 654.4833333333333 669.998458286791
+two_heads_tail|11/4|32|calibrated 436.8333333333333 None
+two_heads_tail|11/4|32|rejection 3773.5666666666666 3584.244071347879
+two_heads_tail|11/4|64|wald 250.11666666666667 251.18858295623053
+two_heads_tail|11/4|64|two_stage 1567.1666666666667 2091.3995639809036
+two_heads_tail|11/4|64|calibrated 824.4333333333333 None
+two_heads_tail|11/4|64|rejection 19790.516666666666 24025.041700713635
+two_heads_tail|7/2|8|wald 53.43333333333333 53.55511745289489
+two_heads_tail|7/2|8|two_stage 88.7 80.42371645357882
+two_heads_tail|7/2|8|calibrated 179.6 None
+two_heads_tail|7/2|8|rejection 235.23333333333332 248.9051326260277
+two_heads_tail|7/2|16|wald 129.41666666666666 105.39993791192073
+two_heads_tail|7/2|16|two_stage 201.48333333333332 219.42062852846027
+two_heads_tail|7/2|16|calibrated 394.8833333333333 None
+two_heads_tail|7/2|16|rejection 2172.25 2696.2722021797495
+two_heads_tail|7/2|32|wald 208.25 212.99266977529555
+two_heads_tail|7/2|32|two_stage 659.1166666666667 621.8660021239106
+two_heads_tail|7/2|32|calibrated 837.5166666666667 None
+two_heads_tail|7/2|32|rejection 27490.633333333335 30198.882549232123
+two_heads_tail|7/2|64|wald 417.51666666666665 411.0223563020878
+two_heads_tail|7/2|64|two_stage 1630.3666666666666 1665.38494554447
+two_heads_tail|7/2|64|calibrated 1684.1 None
+two_heads_tail|7/2|64|rejection 306869.3 340865.52155910945
+uniform|9/4|16|wald 52.56666666666667 60.11234044842911
+uniform|9/4|16|two_stage 48.916666666666664 52.53333333333333
+uniform|9/4|16|calibrated 165.93333333333334 None
+uniform|9/4|16|rejection 80.75 80.0
+uniform|9/4|32|wald 91.7 101.97119439834967
+uniform|9/4|32|two_stage 85.06666666666666 85.31611898928867
+uniform|9/4|32|calibrated 277.25 None
+uniform|9/4|32|rejection 170.25 184.2185107203483
+uniform|9/4|64|wald 178.61666666666667 177.0909942422791
+uniform|9/4|64|two_stage 148.08333333333334 138.6704760932994
+uniform|9/4|64|calibrated 369.3333333333333 None
+uniform|9/4|64|rejection 382.35 426.0386719675123
+uniform|9/4|128|wald 330.5833333333333 339.3322173010881
+uniform|9/4|128|two_stage 238.56666666666666 265.57065353550774
+uniform|9/4|128|calibrated 618.4833333333333 None
+uniform|9/4|128|rejection 870.7 989.0779292198038
+uniform|9/4|256|wald 729.6666666666666 636.1032853007282
+uniform|9/4|256|two_stage 580.6666666666666 478.66666666666663
+uniform|9/4|256|calibrated 945.7 None
+uniform|9/4|256|rejection 2318.1833333333334 2304.0
+uniform|5/2|16|wald 80.18333333333334 71.59360830416085
+uniform|5/2|16|two_stage 77.25 82.86666666666666
+uniform|5/2|16|calibrated 208.01666666666668 None
+uniform|5/2|16|rejection 115.5 144.0
+uniform|5/2|32|wald 134.6 132.0009209692841
+uniform|5/2|32|two_stage 174.0 166.0674457129694
+uniform|5/2|32|calibrated 288.15 None
+uniform|5/2|32|rejection 354.78333333333336 394.0386719675123
+uniform|5/2|64|wald 234.68333333333334 243.95047396262112
+uniform|5/2|64|two_stage 332.55 332.26666666666665
+uniform|5/2|64|calibrated 564.5166666666667 None
+uniform|5/2|64|rejection 854.85 1088.0
+uniform|5/2|128|wald 448.8833333333333 417.13782505181325
+uniform|5/2|128|two_stage 696.85 567.160451568925
+uniform|5/2|128|calibrated 816.45 None
+uniform|5/2|128|rejection 3149.1 3024.3093757400984
+uniform|5/2|256|wald 934.6833333333333 787.5161864266304
+uniform|5/2|256|two_stage 1224.65 1142.9333333333334
+uniform|5/2|256|calibrated 1529.75 None
+uniform|5/2|256|rejection 9039.183333333332 8448.0
+uniform|11/4|16|wald 84.68333333333334 93.78496458603394
+uniform|11/4|16|two_stage 165.0 151.6
+uniform|11/4|16|calibrated 247.2 None
+uniform|11/4|16|rejection 264.1166666666667 272.0
+uniform|11/4|32|wald 161.1 176.5934749189586
+uniform|11/4|32|two_stage 378.55 343.6922712540436
+uniform|11/4|32|calibrated 391.8 None
+uniform|11/4|32|rejection 949.15 893.0779292198038
+uniform|11/4|64|wald 344.45 330.644108416943
+uniform|11/4|64|two_stage 770.2 777.1407590526726
+uniform|11/4|64|calibrated 888.9666666666667 None
+uniform|11/4|64|rejection 2798.8 2960.3093757400984
+uniform|11/4|128|wald 656.55 605.1754047225877
+uniform|11/4|128|two_stage 1881.6166666666666 1699.021879392928
+uniform|11/4|128|calibrated 1366.35 None
+uniform|11/4|128|rejection 11374.466666666667 9869.98468610229
+uniform|11/4|256|wald 1155.1666666666667 1179.0535154021343
+uniform|11/4|256|two_stage 3216.116666666667 4108.8
+uniform|11/4|256|calibrated 2669.7 None
+uniform|11/4|256|rejection 35528.166666666664 33024.0
+uniform|7/2|16|wald 191.35 222.83684574220982
+uniform|7/2|16|two_stage 324.28333333333336 376.4
+uniform|7/2|16|calibrated 612.7 None
+uniform|7/2|16|rejection 2128.6 2128.0
+uniform|7/2|32|wald 338.9166666666667 354.0729938649882
+uniform|7/2|32|two_stage 573.1833333333333 686.2151939537938
+uniform|7/2|32|calibrated 968.8833333333333 None
+uniform|7/2|32|rejection 12043.366666666667 11798.25683894415
+uniform|7/2|64|wald 650.0666666666667 640.6713360456348
+uniform|7/2|64|two_stage 1440.6166666666666 1470.8
+uniform|7/2|64|calibrated 1561.0666666666666 None
+uniform|7/2|64|rejection 58779.11666666667 66112.0
+uniform|7/2|128|wald 1180.0 1122.4630487475467
+uniform|7/2|128|two_stage 2771.7833333333333 3004.3218240585584
+uniform|7/2|128|calibrated 2678.25 None
+uniform|7/2|128|rejection 341431.06666666665 372303.75478260266
+uniform|7/2|256|wald 2114.05 1894.5812916901846
+uniform|7/2|256|two_stage 4514.533333333334 5724.8
+uniform|7/2|256|calibrated 5490.35 None
+uniform|7/2|256|rejection 1847686.0166666666 2101504.0
+zipf|9/4|16|wald 28.633333333333333 25.791321059522115
+zipf|9/4|16|two_stage 24.666666666666668 22.57499273131052
+zipf|9/4|16|calibrated 87.68333333333334 None
+zipf|9/4|16|rejection 24.516666666666666 27.72754026767621
+zipf|9/4|32|wald 36.63333333333333 34.72903550146565
+zipf|9/4|32|two_stage 23.983333333333334 31.480420886959433
+zipf|9/4|32|calibrated 125.98333333333333 None
+zipf|9/4|32|rejection 31.366666666666667 40.4217815498507
+zipf|9/4|64|wald 55.1 41.51275281054997
+zipf|9/4|64|two_stage 35.166666666666664 37.6837873950419
+zipf|9/4|64|calibrated 128.88333333333333 None
+zipf|9/4|64|rejection 63.88333333333333 56.0009226723508
+zipf|9/4|128|wald 41.13333333333333 49.1386591233786
+zipf|9/4|128|two_stage 42.63333333333333 44.97156720467626
+zipf|9/4|128|calibrated 141.35 None
+zipf|9/4|128|rejection 85.01666666666667 74.49899629970106
+zipf|9/4|256|wald 51.85 54.95184159742677
+zipf|9/4|256|two_stage 51.88333333333333 49.75861737187619
+zipf|9/4|256|calibrated 160.25 None
+zipf|9/4|256|rejection 90.61666666666666 95.94786835552321
+zipf|5/2|16|wald 29.233333333333334 25.390550767198665
+zipf|5/2|16|two_stage 34.46666666666667 27.041537507028192
+zipf|5/2|16|calibrated 78.53333333333333 None
+zipf|5/2|16|rejection 42.0 36.947295254983615
+zipf|5/2|32|wald 33.916666666666664 35.720540676596926
+zipf|5/2|32|two_stage 44.75 42.22547046244041
+zipf|5/2|32|calibrated 107.51666666666667 None
+zipf|5/2|32|rejection 47.5 56.465102486217425
+zipf|5/2|64|wald 39.93333333333333 41.225510249039566
+zipf|5/2|64|two_stage 74.16666666666667 50.735025409144434
+zipf|5/2|64|calibrated 187.51666666666668 None
+zipf|5/2|64|rejection 80.38333333333334 81.51259673986752
+zipf|5/2|128|wald 52.46666666666667 53.45798662369411
+zipf|5/2|128|two_stage 58.03333333333333 72.14073685283543
+zipf|5/2|128|calibrated 187.5 None
+zipf|5/2|128|rejection 107.8 112.48639294276975
+zipf|5/2|256|wald 64.71666666666667 59.82048666819898
+zipf|5/2|256|two_stage 85.4 84.02259971207046
+zipf|5/2|256|calibrated 163.0 None
+zipf|5/2|256|rejection 163.81666666666666 149.76051458551996
+zipf|11/4|16|wald 32.4 34.031898916922735
+zipf|11/4|16|two_stage 45.85 48.71740524415222
+zipf|11/4|16|calibrated 71.43333333333334 None
+zipf|11/4|16|rejection 50.36666666666667 50.22016140372479
+zipf|11/4|32|wald 44.0 36.69491125360962
+zipf|11/4|32|two_stage 50.13333333333333 56.30008249917033
+zipf|11/4|32|calibrated 109.83333333333333 None
+zipf|11/4|32|rejection 98.65 80.83454759828597
+zipf|11/4|64|wald 46.81666666666667 46.77533982483097
+zipf|11/4|64|two_stage 69.03333333333333 80.96451004503177
+zipf|11/4|64|calibrated 122.7 None
+zipf|11/4|64|rejection 124.03333333333333 122.00969587128455
+zipf|11/4|128|wald 43.8 49.782988214901394
+zipf|11/4|128|two_stage 84.85 91.5352141164262
+zipf|11/4|128|calibrated 152.06666666666666 None
+zipf|11/4|128|rejection 170.96666666666667 175.04441597106776
+zipf|11/4|256|wald 66.46666666666667 54.759807237536506
+zipf|11/4|256|two_stage 134.61666666666667 107.78901980895387
+zipf|11/4|256|calibrated 194.53333333333333 None
+zipf|11/4|256|rejection 204.91666666666666 241.1850639388218
+zipf|7/2|16|wald 60.71666666666667 57.73992819757082
+zipf|7/2|16|two_stage 81.11666666666666 79.45942287902152
+zipf|7/2|16|calibrated 178.03333333333333 None
+zipf|7/2|16|rejection 131.36666666666667 138.8891078628753
+zipf|7/2|32|wald 66.95 60.855242704682304
+zipf|7/2|32|two_stage 100.81666666666666 88.57609819803965
+zipf|7/2|32|calibrated 198.7 None
+zipf|7/2|32|rejection 279.6666666666667 255.5959579287609
+zipf|7/2|64|wald 84.33333333333333 73.41356467385782
+zipf|7/2|64|two_stage 134.11666666666667 115.85140506021315
+zipf|7/2|64|calibrated 276.28333333333336 None
+zipf|7/2|64|rejection 415.43333333333334 433.3328598066604
+zipf|7/2|128|wald 100.45 91.79326794335465
+zipf|7/2|128|two_stage 143.96666666666667 157.61498796521602
+zipf|7/2|128|calibrated 297.18333333333334 None
+zipf|7/2|128|rejection 631.3833333333333 688.4420313882985
+zipf|7/2|256|wald 108.51666666666667 112.17436711413235
+zipf|7/2|256|two_stage 144.01666666666668 207.4591864680487
+zipf|7/2|256|calibrated 312.6666666666667 None
+zipf|7/2|256|rejection 993.0833333333334 1038.426319442687
+# Exp 1: fractional separation
+
+cells: 224; identity |z| (direct MC vs closed form, uncensored): median 0.82, max 4.00 (|z| > 4 in many cells would mean the identity or the code is wrong)
+
+## Verdict (pre-registered: slope gap >= beta/2 on two_heads_tail)
+
+| case | slope_gap | needed | separation | wald_linear |
+|---|---|---|---|---|
+| two_heads_tail alpha=9/4 | 0.276 | 0.125 | CONFIRMED | OK |
+| two_heads_tail alpha=5/2 | 0.484 | 0.250 | CONFIRMED | OK |
+| two_heads_tail alpha=11/4 | 0.690 | 0.375 | CONFIRMED | OK |
+| two_heads_tail alpha=7/2 | 0.473 | 0.250 | CONFIRMED | OK |
+
+## Fitted slopes of cost vs size (upper half of the size grid)
+
+| family | alpha | method | fitted_slope | se | predicted | largest_size | cost@largest | censored@largest |
+|---|---|---|---|---|---|---|---|---|
+| two_heads_tail | 9/4 | wald | 0.993 | 0.055 | 1.000 | 64 | 216.8 | 0 |
+| two_heads_tail | 9/4 | two_stage | 1.270 | 0.072 | 1.250 | 64 | 357.4 | 0 |
+| two_heads_tail | 9/4 | calibrated | 1.041 | 0.076 | 1.000 | 64 | 1094.6 | 0 |
+| two_heads_tail | 9/4 | rejection | 2.218 | 0.110 | 2.250 | 64 | 4157.1 | 0 |
+| two_heads_tail | 9/4 | min(two_stage,rejection) | 1.270 | 0.072 | 1.250 | 64 | 357.4 |  |
+| two_heads_tail | 5/2 | wald | 0.975 | 0.053 | 1.000 | 64 | 221.3 | 0 |
+| two_heads_tail | 5/2 | two_stage | 1.459 | 0.031 | 1.500 | 64 | 804.8 | 0 |
+| two_heads_tail | 5/2 | calibrated | 1.163 | 0.035 | 1.000 | 64 | 1070.5 | 0 |
+| two_heads_tail | 5/2 | rejection | 2.617 | 0.097 | 2.500 | 64 | 1.45e+04 | 0 |
+| two_heads_tail | 5/2 | min(two_stage,rejection) | 1.459 | 0.031 | 1.500 | 64 | 804.8 |  |
+| two_heads_tail | 11/4 | wald | 0.965 | 0.045 | 1.000 | 64 | 250.1 | 0 |
+| two_heads_tail | 11/4 | two_stage | 1.655 | 0.100 | 1.750 | 64 | 1567.2 | 0 |
+| two_heads_tail | 11/4 | calibrated | 1.057 | 0.065 | 1.000 | 64 | 824.4 | 0 |
+| two_heads_tail | 11/4 | rejection | 2.615 | 0.055 | 2.750 | 64 | 1.98e+04 | 0 |
+| two_heads_tail | 11/4 | min(two_stage,rejection) | 1.655 | 0.100 | 1.750 | 64 | 1567.2 |  |
+| two_heads_tail | 7/2 | wald | 0.958 | 0.077 | 1.000 | 64 | 417.5 | 0 |
+| two_heads_tail | 7/2 | two_stage | 1.431 | 0.069 | 1.500 | 64 | 1630.4 | 0 |
+| two_heads_tail | 7/2 | calibrated | 1.077 | 0.020 | 1.000 | 64 | 1684.1 | 0 |
+| two_heads_tail | 7/2 | rejection | 3.471 | 0.062 | 3.500 | 64 | 3.07e+05 | 0 |
+| two_heads_tail | 7/2 | min(two_stage,rejection) | 1.431 | 0.069 | 1.500 | 64 | 1630.4 |  |
+| uniform | 9/4 | wald | 0.944 | 0.032 | 1.000 | 256 | 729.7 | 0 |
+| uniform | 9/4 | two_stage | 0.863 | 0.057 | 1.000 | 256 | 580.7 | 0 |
+| uniform | 9/4 | calibrated | 0.618 | 0.027 | 1.000 | 256 | 945.7 | 0 |
+| uniform | 9/4 | rejection | 1.204 | 0.035 | 1.250 | 256 | 2318.2 | 0 |
+| uniform | 9/4 | min(two_stage,rejection) | 0.863 | 0.057 | 1.000 | 256 | 580.7 |  |
+| uniform | 5/2 | wald | 0.882 | 0.037 | 1.000 | 256 | 934.7 | 0 |
+| uniform | 5/2 | two_stage | 0.998 | 0.033 | 1.000 | 256 | 1224.7 | 0 |
+| uniform | 5/2 | calibrated | 0.726 | 0.044 | 1.000 | 256 | 1529.8 | 0 |
+| uniform | 5/2 | rejection | 1.573 | 0.047 | 1.500 | 256 | 9039.2 | 0 |
+| uniform | 5/2 | min(two_stage,rejection) | 0.998 | 0.033 | 1.000 | 256 | 1224.7 |  |
+| uniform | 11/4 | wald | 0.957 | 0.027 | 1.000 | 256 | 1155.2 | 0 |
+| uniform | 11/4 | two_stage | 1.088 | 0.044 | 1.250 | 256 | 3216.1 | 0 |
+| uniform | 11/4 | calibrated | 0.867 | 0.045 | 1.000 | 256 | 2669.7 | 0 |
+| uniform | 11/4 | rejection | 1.773 | 0.035 | 1.750 | 256 | 3.55e+04 | 0 |
+| uniform | 11/4 | min(two_stage,rejection) | 1.088 | 0.044 | 1.250 | 256 | 3216.1 |  |
+| uniform | 7/2 | wald | 0.873 | 0.00979 | 1.000 | 256 | 2114.1 | 0 |
+| uniform | 7/2 | two_stage | 0.987 | 0.057 | 1.167 | 256 | 4514.5 | 0 |
+| uniform | 7/2 | calibrated | 0.779 | 0.043 | 1.000 | 256 | 5490.4 | 0 |
+| uniform | 7/2 | rejection | 2.435 | 0.020 | 2.500 | 256 | 1.85e+06 | 0 |
+| uniform | 7/2 | min(two_stage,rejection) | 0.987 | 0.057 | 1.167 | 256 | 4514.5 |  |
+| zipf | 9/4 | wald | 0.188 | 0.089 |  | 256 | 51.9 | 0 |
+| zipf | 9/4 | two_stage | 0.298 | 0.046 |  | 256 | 51.9 | 0 |
+| zipf | 9/4 | calibrated | 0.191 | 0.044 |  | 256 | 160.2 | 0 |
+| zipf | 9/4 | rejection | 0.521 | 0.087 |  | 256 | 90.6 | 0 |
+| zipf | 9/4 | min(two_stage,rejection) | 0.299 | 0.045 |  | 256 | 51.9 |  |
+| zipf | 5/2 | wald | 0.292 | 0.019 |  | 256 | 64.7 | 0 |
+| zipf | 5/2 | two_stage | 0.299 | 0.089 |  | 256 | 85.4 | 0 |
+| zipf | 5/2 | calibrated | 0.291 | 0.114 |  | 256 | 163.0 | 0 |
+| zipf | 5/2 | rejection | 0.511 | 0.046 |  | 256 | 163.8 | 0 |
+| zipf | 5/2 | min(two_stage,rejection) | 0.299 | 0.089 |  | 256 | 85.4 |  |
+| zipf | 11/4 | wald | 0.207 | 0.063 |  | 256 | 66.5 | 0 |
+| zipf | 11/4 | two_stage | 0.387 | 0.050 |  | 256 | 134.6 | 0 |
+| zipf | 11/4 | calibrated | 0.336 | 0.038 |  | 256 | 194.5 | 0 |
+| zipf | 11/4 | rejection | 0.484 | 0.072 |  | 256 | 204.9 | 0 |
+| zipf | 11/4 | min(two_stage,rejection) | 0.387 | 0.050 |  | 256 | 134.6 |  |
+| zipf | 7/2 | wald | 0.226 | 0.021 |  | 256 | 108.5 | 0 |
+| zipf | 7/2 | two_stage | 0.217 | 0.049 |  | 256 | 144.0 | 0 |
+| zipf | 7/2 | calibrated | 0.221 | 0.040 |  | 256 | 312.7 | 0 |
+| zipf | 7/2 | rejection | 0.701 | 0.054 |  | 256 | 993.1 | 0 |
+| zipf | 7/2 | min(two_stage,rejection) | 0.217 | 0.049 |  | 256 | 144.0 |  |
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/exp2_eta_exponent.py --quick --out /tmp/claude-0/-home-user-ml-research/e2ef7da6-7b70-5e00-933a-544110994501/scratchpad/smoke2
+11/4|r=1|a=0.058|N=100000000000000 R=17.2 identity/R=34.1 mc/R=33.080611015396364
+11/4|r=1|a=0.01791|N=100000000000000 R=55.8 identity/R=83.3 mc/R=90.94704844730549
+11/4|r=1|a=0.008181|N=100000000000000 R=122 identity/R=143 mc/R=142.62788053403355
+11/4|r=1|a=0.002526|N=100000000000000 R=396 identity/R=410 mc/R=379.5407222729416
+11/4|r=1|a=0.001154|N=100000000000000 R=867 identity/R=665 mc/R=797.942014610273
+11/4|r=2|a=0.08581|N=100000000000000 R=11.7 identity/R=6.26 mc/R=5.813323895269022
+11/4|r=2|a=0.0392|N=100000000000000 R=25.5 identity/R=5.77 mc/R=6.179037751382791
+11/4|r=2|a=0.0121|N=100000000000000 R=82.6 identity/R=6.18 mc/R=6.0983224183342015
+11/4|r=2|a=0.005529|N=100000000000000 R=181 identity/R=6.19 mc/R=5.728860836014149
+11/4|r=2|a=0.001707|N=100000000000000 R=586 identity/R=6.78 mc/R=6.192807679927574
+11/4|r=3|a=0.08581|N=100000000000000 R=11.7 identity/R=7.04 mc/R=6.585573564013246
+11/4|r=3|a=0.0392|N=100000000000000 R=25.5 identity/R=6.96 mc/R=6.515494131374559
+11/4|r=3|a=0.0121|N=100000000000000 R=82.6 identity/R=6.77 mc/R=6.91127069480163
+11/4|r=3|a=0.005529|N=100000000000000 R=181 identity/R=6.88 mc/R=7.292902693441556
+11/4|r=3|a=0.001707|N=100000000000000 R=586 identity/R=7.01 mc/R=7.337930347606646
+7/2|r=1|a=0.058|N=3268027589410 R=17.2 identity/R=25.6 mc/R=25.462907304818707
+7/2|r=1|a=0.01791|N=100000000000000 R=55.8 identity/R=44.4 mc/R=49.133183167614476
+7/2|r=1|a=0.008181|N=100000000000000 R=122 identity/R=65.8 mc/R=75.46229086994896
+7/2|r=1|a=0.002526|N=100000000000000 R=396 identity/R=128 mc/R=99.72419021261285
+7/2|r=1|a=0.001154|N=100000000000000 R=867 identity/R=180 mc/R=178.1995088801395
+7/2|r=2|a=0.058|N=305 R=20.5 identity/R=13.4 mc/R=13.919904262608506
+7/2|r=2|a=0.01791|N=3981 R=60.7 identity/R=13.1 mc/R=12.660089338496194
+7/2|r=2|a=0.008181|N=9363 R=144 identity/R=14.1 mc/R=14.637077997055401
+7/2|r=2|a=0.003737|N=51794 R=294 identity/R=15.9 mc/R=15.211048602063519
+7/2|r=2|a=0.001154|N=286512 R=991 identity/R=15.9 mc/R=16.36156334470275
+7/2|r=3|a=0.08581|N=100000000000000 R=11.7 identity/R=8.79 mc/R=8.923773967663493
+7/2|r=3|a=0.0392|N=100000000000000 R=25.5 identity/R=9.28 mc/R=8.484580668470953
+7/2|r=3|a=0.0121|N=100000000000000 R=82.6 identity/R=9.19 mc/R=8.79396269187988
+7/2|r=3|a=0.005529|N=100000000000000 R=181 identity/R=8.86 mc/R=8.370280317590556
+7/2|r=3|a=0.001707|N=100000000000000 R=586 identity/R=9.08 mc/R=8.918995477984524
+7/2|r=4|a=0.08581|N=100000000000000 R=11.7 identity/R=10.1 mc/R=10.156513256145212
+7/2|r=4|a=0.0392|N=100000000000000 R=25.5 identity/R=10.5 mc/R=10.745698223994012
+7/2|r=4|a=0.0121|N=100000000000000 R=82.6 identity/R=9.72 mc/R=10.248192105234057
+7/2|r=4|a=0.005529|N=100000000000000 R=181 identity/R=9.81 mc/R=9.84530158572468
+7/2|r=4|a=0.001707|N=100000000000000 R=586 identity/R=10.2 mc/R=9.71327597763027
+# Exp 2: fixed-order exponent eta
+
+slope of log(cost/R) vs log R on the worst-case head+tail configs; identity = exact Wald identity with Monte Carlo E[T_k]
+
+| alpha | r | eta_formula | fit_all | se | fit_last3 | fit_direct_mc | R_max | ratio@Rmax |
+|---|---|---|---|---|---|---|---|---|
+| 11/4 | 1 | 0.750 | 0.771 | 0.021 | 0.793 | 0.796 | 866.6 | 664.7 |
+| 11/4 | 2 | 0.000 | 0.025 | 0.016 | 0.049 | 0.0055 | 585.7 | 6.776 |
+| 11/4 | 3 | 0.000 | -0.00185 | 0.00562 | 0.017 | 0.034 | 585.7 | 7.006 |
+| 7/2 | 1 | 0.500 | 0.508 | 0.011 | 0.519 | 0.467 | 866.6 | 180.3 |
+| 7/2 | 2 | 0.083 | 0.056 | 0.017 | 0.055 | 0.053 | 990.7 | 15.9 |
+| 7/2 | 3 | 0.000 | 0.00167 | 0.00859 | -0.004 | -0.000214 | 585.7 | 9.078 |
+| 7/2 | 4 | 0.000 | -0.00495 | 0.011 | 0.027 | -0.019 | 585.7 | 10.2 |
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/exp3_k_dependence.py --quick --out /tmp/claude-0/-home-user-ml-research/e2ef7da6-7b70-5e00-933a-544110994501/scratchpad/smoke2
+fair_coin|k=2|batch 5.28 F_k=9.657
+fair_coin|k=2|cftp 4.37 F_k=9.657
+fair_coin|k=3|batch 17.16 F_k=23.08
+fair_coin|k=3|cftp 14.72 F_k=23.08
+fair_coin|k=4|batch 24.64 F_k=32
+fair_coin|k=4|cftp 45.71 F_k=32
+fair_coin|k=5|batch 62.1 F_k=50
+fair_coin|k=5|cftp 137.93 F_k=50
+fair_coin|k=6|batch 70.08 F_k=97.99
+fair_coin|k=6|cftp 278.78 F_k=97.99
+fair_coin|k=7|batch 100.24 F_k=134.5
+fair_coin|k=7|cftp 784.24 F_k=134.5
+fair_coin|k=8|batch 114.72 F_k=176.8
+fair_coin|k=8|cftp 1456.93 F_k=176.8
+uniform_64|k=2|batch 65.44 F_k=18.29
+uniform_64|k=2|cftp 31.3 F_k=18.29
+uniform_64|k=3|batch 269.52 F_k=64
+uniform_64|k=3|cftp 166.93 F_k=64
+uniform_64|k=4|batch 637.92 F_k=140
+uniform_64|k=4|cftp 648.93 F_k=140
+uniform_64|k=5|batch 1347.0 F_k=246.6
+uniform_64|k=5|cftp 1965.79 F_k=246.6
+uniform_64|k=6|batch 2040.72 F_k=384
+uniform_64|k=6|cftp 6278.78 F_k=384
+uniform_64|k=7|batch 2931.88 F_k=552.1
+uniform_64|k=7|cftp 16289.09 F_k=552.1
+uniform_64|k=8|batch 4118.72 F_k=751
+uniform_64|k=8|cftp 50570.06 F_k=751
+zipf_256|k=2|batch 24.28 F_k=11.3
+zipf_256|k=2|cftp 15.59 F_k=11.3
+zipf_256|k=3|batch 56.82 F_k=15.11
+zipf_256|k=3|cftp 49.05 F_k=15.11
+zipf_256|k=4|batch 95.84 F_k=20.25
+zipf_256|k=4|cftp 111.36 F_k=20.25
+zipf_256|k=5|batch 115.0 F_k=25.86
+zipf_256|k=5|cftp 189.4 F_k=25.86
+zipf_256|k=6|batch 154.32 F_k=31.72
+zipf_256|k=6|cftp 308.17 F_k=31.72
+zipf_256|k=7|batch 176.12 F_k=37.73
+zipf_256|k=7|cftp 546.0 F_k=37.73
+zipf_256|k=8|batch 197.76 F_k=43.84
+zipf_256|k=8|cftp 785.38 F_k=43.84
+# Exp 3: k-dependence, F_k vs C_k
+
+Two-label CFTP formula vs ICLR'27 App B.1 exact fair-coin costs:
+
+| k | formula | paper |
+|---|---|---|
+| 2 | 5.000 | 5.000 |
+| 3 | 16.5 | 16.5 |
+| 4 | 46.5 | 46.5 |
+
+## Verdict (pre-registered: batch cost/F_k inside [log2/12, 720] and log-slope in k < 0.3 on the larger half of the k grid)
+
+| family | batch cost/F_k min | max | log-slope in k | verdict |
+|---|---|---|---|---|
+| fair_coin | 0.547 | 1.242 | -1.256 | FLAT (uniform-in-k holds) |
+| uniform_64 | 3.579 | 5.485 | 0.00179 | FLAT (uniform-in-k holds) |
+| zipf_256 | 2.149 | 4.865 | 0.014 | FLAT (uniform-in-k holds) |
+
+## All cells
+
+| family | k | method | cost | cost/F_k | cost/mu_k | rejection_exact/F_k | censored | source |
+|---|---|---|---|---|---|---|---|---|
+| fair_coin | 2 | batch | 5.280 | 0.547 | 2.112 | 0.414 | 0 | MC |
+| fair_coin | 2 | cftp | 4.370 | 0.453 | 1.748 | 0.414 | 0 | MC |
+| fair_coin | 3 | batch | 17.2 | 0.743 | 4.160 | 0.433 | 0 | MC |
+| fair_coin | 3 | cftp | 14.7 | 0.638 | 3.568 | 0.433 | 0 | MC |
+| fair_coin | 4 | batch | 24.6 | 0.770 | 4.239 | 0.688 | 0 | MC |
+| fair_coin | 4 | cftp | 45.7 | 1.428 | 7.864 | 0.688 | 0 | MC |
+| fair_coin | 5 | batch | 62.1 | 1.242 | 8.237 | 0.920 | 0 | MC |
+| fair_coin | 5 | cftp | 137.9 | 2.759 | 18.3 | 0.920 | 0 | MC |
+| fair_coin | 6 | batch | 70.1 | 0.715 | 7.541 | 0.959 | 0 | MC |
+| fair_coin | 6 | cftp | 278.8 | 2.845 | 30.0 | 0.959 | 0 | MC |
+| fair_coin | 7 | batch | 100.2 | 0.745 | 9.057 | 1.413 | 0 | MC |
+| fair_coin | 7 | cftp | 784.2 | 5.831 | 70.9 | 1.413 | 0 | MC |
+| fair_coin | 8 | batch | 114.7 | 0.649 | 8.922 | 2.161 | 0 | MC |
+| fair_coin | 8 | cftp | 1456.9 | 8.241 | 113.3 | 2.161 | 0 | MC |
+| uniform_64 | 2 | batch | 65.4 | 3.579 | 6.113 | 7.000 | 0 | MC |
+| uniform_64 | 2 | cftp | 31.3 | 1.712 | 2.924 | 7.000 | 0 | MC |
+| uniform_64 | 3 | batch | 269.5 | 4.211 | 9.138 | 129.0 | 0 | MC |
+| uniform_64 | 3 | cftp | 166.9 | 2.608 | 5.660 | 129.0 | 0 | MC |
+| uniform_64 | 4 | batch | 637.9 | 4.556 | 11.7 | 3774.3 | 0 | MC |
+| uniform_64 | 4 | cftp | 648.9 | 4.635 | 11.9 | 3774.3 | 0 | MC |
+| uniform_64 | 5 | batch | 1347.0 | 5.461 | 16.1 | 1.37e+05 | 0 | MC |
+| uniform_64 | 5 | cftp | 1965.8 | 7.970 | 23.5 | 1.37e+05 | 0 | MC |
+| uniform_64 | 6 | batch | 2040.7 | 5.314 | 17.6 | 5.64e+06 | 0 | MC |
+| uniform_64 | 6 | cftp | 6278.8 | 16.4 | 54.1 | 5.64e+06 | 0 | MC |
+| uniform_64 | 7 | batch | 2931.9 | 5.310 | 19.4 | 2.51e+08 | 0 | MC |
+| uniform_64 | 7 | cftp | 1.63e+04 | 29.5 | 108.0 | 2.51e+08 | 0 | MC |
+| uniform_64 | 8 | batch | 4118.7 | 5.485 | 22.0 | 1.18e+10 | 0 | MC |
+| uniform_64 | 8 | cftp | 5.06e+04 | 67.3 | 269.6 | 1.18e+10 | 0 | MC |
+| zipf_256 | 2 | batch | 24.3 | 2.149 | 3.711 | 2.787 | 0 | MC |
+| zipf_256 | 2 | cftp | 15.6 | 1.380 | 2.383 | 2.787 | 0 | MC |
+| zipf_256 | 3 | batch | 56.8 | 3.761 | 4.690 | 13.5 | 0 | MC |
+| zipf_256 | 3 | cftp | 49.0 | 3.246 | 4.049 | 13.5 | 0 | MC |
+| zipf_256 | 4 | batch | 95.8 | 4.732 | 5.492 | 53.1 | 0 | MC |
+| zipf_256 | 4 | cftp | 111.4 | 5.499 | 6.381 | 53.1 | 0 | MC |
+| zipf_256 | 5 | batch | 115.0 | 4.447 | 5.076 | 208.4 | 0 | MC |
+| zipf_256 | 5 | cftp | 189.4 | 7.324 | 8.361 | 208.4 | 0 | MC |
+| zipf_256 | 6 | batch | 154.3 | 4.865 | 5.557 | 834.2 | 0 | MC |
+| zipf_256 | 6 | cftp | 308.2 | 9.715 | 11.1 | 834.2 | 0 | MC |
+| zipf_256 | 7 | batch | 176.1 | 4.668 | 5.364 | 3416.5 | 0 | MC |
+| zipf_256 | 7 | cftp | 546.0 | 14.5 | 16.6 | 3416.5 | 0 | MC |
+| zipf_256 | 8 | batch | 197.8 | 4.511 | 5.225 | 1.43e+04 | 0 | MC |
+| zipf_256 | 8 | cftp | 785.4 | 17.9 | 20.8 | 1.43e+04 | 0 | MC |
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/exp4_exactness.py --quick --out /tmp/claude-0/-home-user-ml-research/e2ef7da6-7b70-5e00-933a-544110994501/scratchpad/smoke2
+third_sixth|3/2|wald|n=3000|chunk=0 draws/output=4.3
+third_sixth|3/2|two_stage|n=3000|chunk=0 draws/output=4.4
+third_sixth|3/2|calibrated|n=3000|chunk=0 draws/output=4.4
+third_sixth|3/2|rejection|n=3000|chunk=0 draws/output=4.3
+third_sixth|3/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+third_sixth|2|cftp|n=3000|chunk=0 draws/output=6.1
+third_sixth|2|batch|n=3000|chunk=0 draws/output=7.0
+third_sixth|2|rejection|n=3000|chunk=0 draws/output=5.2
+third_sixth|2|first_collision|n=3000|chunk=0 draws/output=2.8
+third_sixth|2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+third_sixth|5/2|wald|n=3000|chunk=0 draws/output=12.9
+third_sixth|5/2|two_stage|n=3000|chunk=0 draws/output=12.0
+third_sixth|5/2|calibrated|n=3000|chunk=0 draws/output=43.0
+third_sixth|5/2|rejection|n=3000|chunk=0 draws/output=10.5
+third_sixth|5/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+third_sixth|11/4|wald|n=3000|chunk=0 draws/output=14.1
+third_sixth|11/4|two_stage|n=3000|chunk=0 draws/output=14.1
+third_sixth|11/4|calibrated|n=3000|chunk=0 draws/output=41.0
+third_sixth|11/4|rejection|n=3000|chunk=0 draws/output=12.2
+third_sixth|11/4|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+third_sixth|3|cftp|n=3000|chunk=0 draws/output=19.3
+third_sixth|3|batch|n=3000|chunk=0 draws/output=18.4
+third_sixth|3|rejection|n=3000|chunk=0 draws/output=14.2
+third_sixth|3|first_collision|n=3000|chunk=0 draws/output=4.7
+third_sixth|3|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+third_sixth|7/2|wald|n=3000|chunk=0 draws/output=30.7
+third_sixth|7/2|two_stage|n=3000|chunk=0 draws/output=30.6
+third_sixth|7/2|calibrated|n=3000|chunk=0 draws/output=96.4
+third_sixth|7/2|rejection|n=3000|chunk=0 draws/output=24.0
+third_sixth|7/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|3/2|wald|n=3000|chunk=0 draws/output=8.5
+zipf8|3/2|two_stage|n=3000|chunk=0 draws/output=8.6
+zipf8|3/2|calibrated|n=3000|chunk=0 draws/output=8.4
+zipf8|3/2|rejection|n=3000|chunk=0 draws/output=8.2
+zipf8|3/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|2|cftp|n=3000|chunk=0 draws/output=9.3
+zipf8|2|batch|n=3000|chunk=0 draws/output=11.8
+zipf8|2|rejection|n=3000|chunk=0 draws/output=9.7
+zipf8|2|first_collision|n=3000|chunk=0 draws/output=3.7
+zipf8|2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|5/2|wald|n=3000|chunk=0 draws/output=21.0
+zipf8|5/2|two_stage|n=3000|chunk=0 draws/output=22.3
+zipf8|5/2|calibrated|n=3000|chunk=0 draws/output=67.1
+zipf8|5/2|rejection|n=3000|chunk=0 draws/output=22.8
+zipf8|5/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|11/4|wald|n=3000|chunk=0 draws/output=23.9
+zipf8|11/4|two_stage|n=3000|chunk=0 draws/output=28.6
+zipf8|11/4|calibrated|n=3000|chunk=0 draws/output=65.6
+zipf8|11/4|rejection|n=3000|chunk=0 draws/output=29.0
+zipf8|11/4|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|3|cftp|n=3000|chunk=0 draws/output=27.8
+zipf8|3|batch|n=3000|chunk=0 draws/output=28.7
+zipf8|3|rejection|n=3000|chunk=0 draws/output=37.2
+zipf8|3|first_collision|n=3000|chunk=0 draws/output=6.6
+zipf8|3|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+zipf8|7/2|wald|n=3000|chunk=0 draws/output=41.5
+zipf8|7/2|two_stage|n=3000|chunk=0 draws/output=53.1
+zipf8|7/2|calibrated|n=3000|chunk=0 draws/output=137.2
+zipf8|7/2|rejection|n=3000|chunk=0 draws/output=66.5
+zipf8|7/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|3/2|wald|n=3000|chunk=0 draws/output=7.9
+geometric0.6|3/2|two_stage|n=3000|chunk=0 draws/output=8.2
+geometric0.6|3/2|calibrated|n=3000|chunk=0 draws/output=8.0
+geometric0.6|3/2|rejection|n=3000|chunk=0 draws/output=7.9
+geometric0.6|3/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|2|cftp|n=3000|chunk=0 draws/output=8.5
+geometric0.6|2|batch|n=3000|chunk=0 draws/output=10.1
+geometric0.6|2|rejection|n=3000|chunk=0 draws/output=7.8
+geometric0.6|2|first_collision|n=3000|chunk=0 draws/output=3.4
+geometric0.6|2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|5/2|wald|n=3000|chunk=0 draws/output=18.5
+geometric0.6|5/2|two_stage|n=3000|chunk=0 draws/output=18.6
+geometric0.6|5/2|calibrated|n=3000|chunk=0 draws/output=58.0
+geometric0.6|5/2|rejection|n=3000|chunk=0 draws/output=17.4
+geometric0.6|5/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|11/4|wald|n=3000|chunk=0 draws/output=19.4
+geometric0.6|11/4|two_stage|n=3000|chunk=0 draws/output=22.8
+geometric0.6|11/4|calibrated|n=3000|chunk=0 draws/output=58.2
+geometric0.6|11/4|rejection|n=3000|chunk=0 draws/output=22.2
+geometric0.6|11/4|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|3|cftp|n=3000|chunk=0 draws/output=26.5
+geometric0.6|3|batch|n=3000|chunk=0 draws/output=25.0
+geometric0.6|3|rejection|n=3000|chunk=0 draws/output=27.8
+geometric0.6|3|first_collision|n=3000|chunk=0 draws/output=5.9
+geometric0.6|3|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+geometric0.6|7/2|wald|n=3000|chunk=0 draws/output=39.5
+geometric0.6|7/2|two_stage|n=3000|chunk=0 draws/output=45.6
+geometric0.6|7/2|calibrated|n=3000|chunk=0 draws/output=123.8
+geometric0.6|7/2|rejection|n=3000|chunk=0 draws/output=48.8
+geometric0.6|7/2|empirical_power_16|n=3000|chunk=0 draws/output=16.0
+# Exp 4: exactness
+
+exact cells: 66, rejected after Holm (0.05, 132 tests): 1. Controls rejected: 23/24.
+
+| law | alpha | method | control | n | draws/output | gof_p | indep_p | TV(emp,target) | holm_reject |
+|---|---|---|---|---|---|---|---|---|---|
+| geometric0.6 | 11/4 | calibrated | False | 3000 | 58.2 | 0.715 | 0.283 | 0.011 | False |
+| geometric0.6 | 11/4 | empirical_power_16 | True | 3000 | 16.0 | 2.56e-193 | 0.582 | 0.149 | control: should be rejected |
+| geometric0.6 | 11/4 | rejection | False | 3000 | 22.2 | 0.959 | 0.365 | 0.00397 | False |
+| geometric0.6 | 11/4 | two_stage | False | 3000 | 22.8 | 0.839 | 0.348 | 0.00354 | False |
+| geometric0.6 | 11/4 | wald | False | 3000 | 19.4 | 0.625 | 0.356 | 0.00448 | False |
+| geometric0.6 | 2 | batch | False | 3000 | 10.1 | 0.720 | 0.517 | 0.013 | False |
+| geometric0.6 | 2 | cftp | False | 3000 | 8.525 | 0.981 | 0.856 | 0.00642 | False |
+| geometric0.6 | 2 | empirical_power_16 | True | 3000 | 16.0 | 4.09e-55 | 0.402 | 0.074 | control: should be rejected |
+| geometric0.6 | 2 | first_collision | True | 3000 | 3.382 | 5.63e-26 | 0.385 | 0.081 | control: should be rejected |
+| geometric0.6 | 2 | rejection | False | 3000 | 7.824 | 0.206 | 0.838 | 0.017 | False |
+| geometric0.6 | 3 | batch | False | 3000 | 25.0 | 0.048 | 0.282 | 0.020 | False |
+| geometric0.6 | 3 | cftp | False | 3000 | 26.5 | 0.046 | 0.638 | 0.00742 | False |
+| geometric0.6 | 3 | empirical_power_16 | True | 3000 | 16.0 | 3.99e-210 | 0.742 | 0.143 | control: should be rejected |
+| geometric0.6 | 3 | first_collision | True | 3000 | 5.917 | 2.57e-110 | 0.817 | 0.137 | control: should be rejected |
+| geometric0.6 | 3 | rejection | False | 3000 | 27.8 | 0.040 | 0.157 | 0.011 | False |
+| geometric0.6 | 3/2 | calibrated | False | 3000 | 7.965 | 0.563 | 0.636 | 0.014 | False |
+| geometric0.6 | 3/2 | empirical_power_16 | True | 3000 | 16.0 | 7.6e-45 | 0.680 | 0.062 | control: should be rejected |
+| geometric0.6 | 3/2 | rejection | False | 3000 | 7.902 | 0.592 | 0.426 | 0.010 | False |
+| geometric0.6 | 3/2 | two_stage | False | 3000 | 8.159 | 0.880 | 0.669 | 0.012 | False |
+| geometric0.6 | 3/2 | wald | False | 3000 | 7.936 | 0.740 | 0.403 | 0.014 | False |
+| geometric0.6 | 5/2 | calibrated | False | 3000 | 58.0 | 0.570 | 0.563 | 0.0039 | False |
+| geometric0.6 | 5/2 | empirical_power_16 | True | 3000 | 16.0 | 1.74e-123 | 0.145 | 0.117 | control: should be rejected |
+| geometric0.6 | 5/2 | rejection | False | 3000 | 17.4 | 0.468 | 0.245 | 0.00851 | False |
+| geometric0.6 | 5/2 | two_stage | False | 3000 | 18.6 | 0.513 | 0.456 | 0.00642 | False |
+| geometric0.6 | 5/2 | wald | False | 3000 | 18.5 | 0.191 | 0.473 | 0.00747 | False |
+| geometric0.6 | 7/2 | calibrated | False | 3000 | 123.8 | 0.180 | 0.701 | 0.00804 | False |
+| geometric0.6 | 7/2 | empirical_power_16 | True | 3000 | 16.0 | 7.93e-303 | 0.947 | 0.169 | control: should be rejected |
+| geometric0.6 | 7/2 | rejection | False | 3000 | 48.8 | 0.659 | 0.748 | 0.00824 | False |
+| geometric0.6 | 7/2 | two_stage | False | 3000 | 45.6 | 0.872 | 0.364 | 0.00431 | False |
+| geometric0.6 | 7/2 | wald | False | 3000 | 39.5 | 0.877 | 0.226 | 0.00165 | False |
+| third_sixth | 11/4 | calibrated | False | 3000 | 41.0 | 0.916 | 0.598 | 0.0024 | False |
+| third_sixth | 11/4 | empirical_power_16 | True | 3000 | 16.0 | 2.79e-36 | 0.915 | 0.071 | control: should be rejected |
+| third_sixth | 11/4 | rejection | False | 3000 | 12.2 | 0.246 | 0.118 | 0.014 | False |
+| third_sixth | 11/4 | two_stage | False | 3000 | 14.1 | 0.980 | 0.206 | 0.0016 | False |
+| third_sixth | 11/4 | wald | False | 3000 | 14.1 | 0.450 | 0.323 | 0.00981 | False |
+| third_sixth | 2 | batch | False | 3000 | 6.969 | 0.498 | 0.523 | 0.00952 | False |
+| third_sixth | 2 | cftp | False | 3000 | 6.105 | 0.304 | 0.995 | 0.00724 | False |
+| third_sixth | 2 | empirical_power_16 | True | 3000 | 16.0 | 7.7e-08 | 0.940 | 0.032 | control: should be rejected |
+| third_sixth | 2 | first_collision | True | 3000 | 2.778 | 1.27e-12 | 0.848 | 0.059 | control: should be rejected |
+| third_sixth | 2 | rejection | False | 3000 | 5.230 | 0.306 | 0.460 | 0.00862 | False |
+| third_sixth | 3 | batch | False | 3000 | 18.4 | 0.310 | 0.489 | 0.00633 | False |
+| third_sixth | 3 | cftp | False | 3000 | 19.3 | 0.277 | 0.838 | 0.013 | False |
+| third_sixth | 3 | empirical_power_16 | True | 3000 | 16.0 | 2.17e-29 | 0.499 | 0.078 | control: should be rejected |
+| third_sixth | 3 | first_collision | True | 3000 | 4.687 | 3.03e-73 | 0.884 | 0.113 | control: should be rejected |
+| third_sixth | 3 | rejection | False | 3000 | 14.2 | 0.315 | 0.583 | 0.012 | False |
+| third_sixth | 3/2 | calibrated | False | 3000 | 4.406 | 0.597 | 0.898 | 0.00581 | False |
+| third_sixth | 3/2 | empirical_power_16 | True | 3000 | 16.0 | 0.156 | 0.368 | 0.011 | CONTROL PASSED (no power) |
+| third_sixth | 3/2 | rejection | False | 3000 | 4.338 | 0.482 | 0.255 | 0.011 | False |
+| third_sixth | 3/2 | two_stage | False | 3000 | 4.395 | 0.430 | 0.703 | 0.012 | False |
+| third_sixth | 3/2 | wald | False | 3000 | 4.329 | 0.883 | 0.494 | 0.00281 | False |
+| third_sixth | 5/2 | calibrated | False | 3000 | 43.0 | 0.866 | 0.294 | 0.00258 | False |
+| third_sixth | 5/2 | empirical_power_16 | True | 3000 | 16.0 | 7.58e-23 | 0.579 | 0.075 | control: should be rejected |
+| third_sixth | 5/2 | rejection | False | 3000 | 10.5 | 0.887 | 0.712 | 0.00409 | False |
+| third_sixth | 5/2 | two_stage | False | 3000 | 12.0 | 0.743 | 0.266 | 0.00642 | False |
+| third_sixth | 5/2 | wald | False | 3000 | 12.9 | 0.271 | 0.351 | 0.011 | False |
+| third_sixth | 7/2 | calibrated | False | 3000 | 96.4 | 0.756 | 0.652 | 0.0035 | False |
+| third_sixth | 7/2 | empirical_power_16 | True | 3000 | 16.0 | 2.15e-64 | 0.339 | 0.100 | control: should be rejected |
+| third_sixth | 7/2 | rejection | False | 3000 | 24.0 | 0.600 | 0.927 | 0.00743 | False |
+| third_sixth | 7/2 | two_stage | False | 3000 | 30.6 | 0.870 | 0.053 | 0.00391 | False |
+| third_sixth | 7/2 | wald | False | 3000 | 30.7 | 0.270 | 0.056 | 0.00524 | False |
+| zipf8 | 11/4 | calibrated | False | 3000 | 65.6 | 0.208 | 0.322 | 0.019 | False |
+| zipf8 | 11/4 | empirical_power_16 | True | 3000 | 16.0 | 1.57e-225 | 0.661 | 0.179 | control: should be rejected |
+| zipf8 | 11/4 | rejection | False | 3000 | 29.0 | 0.792 | 0.339 | 0.011 | False |
+| zipf8 | 11/4 | two_stage | False | 3000 | 28.6 | 0.976 | 0.907 | 0.00253 | False |
+| zipf8 | 11/4 | wald | False | 3000 | 23.9 | 0.997 | 0.479 | 0.00493 | False |
+| zipf8 | 2 | batch | False | 3000 | 11.8 | 0.179 | 0.243 | 0.018 | False |
+| zipf8 | 2 | cftp | False | 3000 | 9.310 | 0.905 | 0.524 | 0.00606 | False |
+| zipf8 | 2 | empirical_power_16 | True | 3000 | 16.0 | 2.59e-53 | 0.886 | 0.108 | control: should be rejected |
+| zipf8 | 2 | first_collision | True | 3000 | 3.694 | 1.18e-35 | 0.566 | 0.106 | control: should be rejected |
+| zipf8 | 2 | rejection | False | 3000 | 9.707 | 0.252 | 0.593 | 0.015 | False |
+| zipf8 | 3 | batch | False | 3000 | 28.7 | 0.087 | 0.310 | 0.016 | False |
+| zipf8 | 3 | cftp | False | 3000 | 27.8 | 2.52e-05 | 0.786 | 0.016 | True |
+| zipf8 | 3 | empirical_power_16 | True | 3000 | 16.0 | 3.56e-307 | 0.468 | 0.197 | control: should be rejected |
+| zipf8 | 3 | first_collision | True | 3000 | 6.649 | 1.21e-151 | 0.116 | 0.158 | control: should be rejected |
+| zipf8 | 3 | rejection | False | 3000 | 37.2 | 0.085 | 0.074 | 0.00665 | False |
+| zipf8 | 3/2 | calibrated | False | 3000 | 8.379 | 0.800 | 0.777 | 0.010 | False |
+| zipf8 | 3/2 | empirical_power_16 | True | 3000 | 16.0 | 1.71e-09 | 0.539 | 0.053 | control: should be rejected |
+| zipf8 | 3/2 | rejection | False | 3000 | 8.151 | 0.527 | 0.712 | 0.019 | False |
+| zipf8 | 3/2 | two_stage | False | 3000 | 8.580 | 0.149 | 0.451 | 0.016 | False |
+| zipf8 | 3/2 | wald | False | 3000 | 8.500 | 0.703 | 0.809 | 0.014 | False |
+| zipf8 | 5/2 | calibrated | False | 3000 | 67.1 | 0.884 | 0.946 | 0.00651 | False |
+| zipf8 | 5/2 | empirical_power_16 | True | 3000 | 16.0 | 1.75e-140 | 0.754 | 0.151 | control: should be rejected |
+| zipf8 | 5/2 | rejection | False | 3000 | 22.8 | 0.315 | 0.394 | 0.014 | False |
+| zipf8 | 5/2 | two_stage | False | 3000 | 22.3 | 0.424 | 0.469 | 0.015 | False |
+| zipf8 | 5/2 | wald | False | 3000 | 21.0 | 0.686 | 0.844 | 0.014 | False |
+| zipf8 | 7/2 | calibrated | False | 3000 | 137.2 | 0.858 | 0.417 | 0.00422 | False |
+| zipf8 | 7/2 | empirical_power_16 | True | 3000 | 16.0 | 0.000 | 0.494 | 0.195 | control: should be rejected |
+| zipf8 | 7/2 | rejection | False | 3000 | 66.5 | 0.779 | 0.986 | 0.00637 | False |
+| zipf8 | 7/2 | two_stage | False | 3000 | 53.1 | 0.467 | 0.152 | 0.00398 | False |
+| zipf8 | 7/2 | wald | False | 3000 | 41.5 | 0.091 | 0.156 | 0.00756 | False |
+
+=== /usr/bin/python /home/user/ml_research/Claude_worksapce/a1_theory_exps/exp6_phase_diagram.py --quick --out /tmp/claude-0/-home-user-ml-research/e2ef7da6-7b70-5e00-933a-544110994501/scratchpad/smoke2
+# Exp 6: integrality phase diagram (uniform N)
+
+| alpha | wald | pred_wald | two_stage | pred_two_stage | lower |
+|---|---|---|---|---|---|
+| 5/4 | 0.993 | 1.000 | 0.993 | 1.000 | 1.000 |
+| 3/2 | 0.978 | 1.000 | 0.978 | 1.000 | 1.000 |
+| 7/4 | 0.956 | 1.000 | 0.956 | 1.000 | 1.000 |
+| 2 | 0.501 | 0.500 | 0.501 | 0.500 |  |
+| 9/4 | 0.941 | 1.000 | 0.895 | 1.000 | 1.000 |
+| 5/2 | 0.924 | 1.000 | 1.001 | 1.000 | 1.000 |
+| 11/4 | 0.940 | 1.000 | 1.237 | 1.250 | 1.000 |
+| 3 | 0.613 | 0.667 | 0.613 | 0.667 |  |
+| 13/4 | 0.880 | 1.000 | 0.886 | 1.000 | 1.000 |
+| 7/2 | 0.882 | 1.000 | 1.109 | 1.167 | 1.000 |
+| 15/4 | 0.914 | 1.000 | 1.360 | 1.417 | 1.000 |
+| 4 | 0.639 | 0.750 | 0.639 | 0.750 |  |
+| 17/4 | 0.821 | 1.000 | 0.895 | 1.000 | 1.000 |
+| 9/2 | 0.838 | 1.000 | 1.137 | 1.250 | 1.000 |
+| 19/4 | 0.874 | 1.000 | 1.388 | 1.500 | 1.000 |
+| 5 | 0.544 | 0.800 | 0.544 | 0.800 |  |
