@@ -41,28 +41,18 @@
       "verified_new_blocks": 1,
       "checkpoint_utc": "2026-12-03T21:30:52+00:00",
       "checkpoint_commit": "08569b3984adb2f043db53b1f556c2741c11974c",
-      "last_heartbeat": "2026-12-03T21:37:32+00:00",
-      "gpu_utilization_pct": 95,
+      "last_heartbeat": "2026-12-03T21:47:18+00:00",
+      "gpu_utilization_pct": 90,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-03T21:36:48+00:00",
-        "gpu_utilization_pct": 95,
+        "observed_utc": "2026-12-03T21:46:49+00:00",
+        "gpu_utilization_pct": 90,
         "memory_used_mib": 39142,
         "memory_total_mib": 40960,
         "cuda_process": true,
-        "colab_exec_ok": false,
-        "colab_exec_error": "TimeoutExpired",
+        "colab_exec_ok": true,
         "task": "granite8b-hard-b1-7",
         "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-03T21:16:45+00:00",
-            "gpu_utilization_pct": 0,
-            "memory_used_mib": 16224,
-            "memory_total_mib": 40960,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
           {
             "kind": "gpu_telemetry",
             "observed_utc": "2026-12-03T21:26:47+00:00",
@@ -82,6 +72,15 @@
             "cuda_process": true,
             "colab_exec_ok": false,
             "colab_exec_error": "TimeoutExpired"
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T21:46:49+00:00",
+            "gpu_utilization_pct": 90,
+            "memory_used_mib": 39142,
+            "memory_total_mib": 40960,
+            "cuda_process": true,
+            "colab_exec_ok": true
           }
         ],
         "idle_since": null,
@@ -108,18 +107,18 @@
         "qwen7b-t0.7-hard-b0": "2026-12-03T21:26:05+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-03T21:36:38+00:00",
+      "updated_utc": "2026-12-03T21:45:57+00:00",
       "phase": "running",
       "current": "qwen7b-t0.7-hard-b0",
-      "done_questions": 1,
+      "done_questions": 49,
       "total_questions": 100,
       "error": null,
-      "last_progress_utc": "2026-12-03T21:36:38+00:00",
+      "last_progress_utc": "2026-12-03T21:45:57+00:00",
       "next_task": "qwen1.5b-hard-1024",
       "dataset_counts": {
-        "aime2024": 1,
-        "aime2025-I": 0,
-        "aime2025-II": 0,
+        "aime2024": 30,
+        "aime2025-I": 15,
+        "aime2025-II": 4,
         "amc23": 0
       },
       "hardware": {
@@ -130,16 +129,16 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 1,
+      "verified_new_blocks": 49,
       "waiting_round": 1,
       "checkpoint_utc": "2026-12-03T21:30:52+00:00",
       "checkpoint_commit": "08569b3984adb2f043db53b1f556c2741c11974c",
-      "last_heartbeat": "2026-12-03T21:37:32+00:00",
-      "gpu_utilization_pct": 89,
+      "last_heartbeat": "2026-12-03T21:47:18+00:00",
+      "gpu_utilization_pct": 100,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-03T21:36:55+00:00",
-        "gpu_utilization_pct": 89,
+        "observed_utc": "2026-12-03T21:46:56+00:00",
+        "gpu_utilization_pct": 100,
         "memory_used_mib": 91725,
         "memory_total_mib": 97887,
         "cuda_process": true,
@@ -159,6 +158,15 @@
             "kind": "gpu_telemetry",
             "observed_utc": "2026-12-03T21:36:55+00:00",
             "gpu_utilization_pct": 89,
+            "memory_used_mib": 91725,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T21:46:56+00:00",
+            "gpu_utilization_pct": 100,
             "memory_used_mib": 91725,
             "memory_total_mib": 97887,
             "cuda_process": true,
@@ -336,5 +344,5 @@
       "task": "granite8b-math500-b0"
     }
   },
-  "last_heartbeat": "2026-12-03T21:37:32+00:00"
+  "last_heartbeat": "2026-12-03T21:47:18+00:00"
 }
