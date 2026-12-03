@@ -1,31 +1,32 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-03T21:09:04+00:00",
-  "checkpoint_commit": "b945c03f2164334598d08e3093067ab64fd908de",
+  "checkpoint_utc": "2026-12-03T21:15:26+00:00",
+  "checkpoint_commit": "b55ed871fb1f78cb6f0df155b3021f9498fc4fd9",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
       "card": "a100",
       "finished": {
-        "a100-smoke": "2026-12-03T16:13:28+00:00"
+        "a100-smoke": "2026-12-03T16:13:28+00:00",
+        "qwen7b-1024": "2026-12-03T21:15:08+00:00"
       },
       "started": {
         "a100-smoke": "2026-12-03T16:13:28+00:00",
         "qwen7b-1024": "2026-12-03T16:13:52+00:00"
       },
-      "retry": 2,
-      "updated_utc": "2026-12-03T21:09:02+00:00",
-      "phase": "running",
-      "current": "qwen7b-1024",
-      "done_questions": 77,
+      "retry": 0,
+      "updated_utc": "2026-12-03T21:15:19+00:00",
+      "phase": "connecting",
+      "current": "granite8b-hard-b1-7",
+      "done_questions": 0,
       "total_questions": 100,
-      "next_task": "granite8b-hard-b1-7",
-      "last_progress_utc": "2026-12-03T21:09:02+00:00",
+      "next_task": "granite8b-t0.7-hard-b0",
+      "last_progress_utc": "2026-12-03T21:15:19+00:00",
       "dataset_counts": {
-        "aime2024": 30,
-        "aime2025-I": 15,
-        "aime2025-II": 15,
-        "amc23": 17
+        "aime2024": 0,
+        "aime2025-I": 0,
+        "aime2025-II": 0,
+        "amc23": 0
       },
       "error": null,
       "hardware": {
@@ -36,9 +37,9 @@
         "total_mib": 40960,
         "busy": false
       },
-      "verified_new_blocks": 1449,
-      "checkpoint_utc": "2026-12-03T21:09:04+00:00",
-      "checkpoint_commit": "b945c03f2164334598d08e3093067ab64fd908de"
+      "verified_new_blocks": 1496,
+      "checkpoint_utc": "2026-12-03T21:15:26+00:00",
+      "checkpoint_commit": "b55ed871fb1f78cb6f0df155b3021f9498fc4fd9"
     },
     "g4": {
       "card": "g4",
@@ -57,16 +58,16 @@
         "granite8b-math500-b0": "2026-12-03T19:07:12+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-03T21:05:05+00:00",
+      "updated_utc": "2026-12-03T21:15:05+00:00",
       "phase": "running",
       "current": "granite8b-math500-b0",
-      "done_questions": 417,
+      "done_questions": 449,
       "total_questions": 500,
       "error": null,
-      "last_progress_utc": "2026-12-03T21:05:05+00:00",
+      "last_progress_utc": "2026-12-03T21:15:05+00:00",
       "next_task": "qwen7b-t0.7-hard-b0",
       "dataset_counts": {
-        "math500": 417
+        "math500": 449
       },
       "hardware": {
         "kind": "hardware",
@@ -76,10 +77,10 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 417,
+      "verified_new_blocks": 449,
       "waiting_round": 1,
-      "checkpoint_utc": "2026-12-03T21:09:04+00:00",
-      "checkpoint_commit": "b945c03f2164334598d08e3093067ab64fd908de"
+      "checkpoint_utc": "2026-12-03T21:15:26+00:00",
+      "checkpoint_commit": "b55ed871fb1f78cb6f0df155b3021f9498fc4fd9"
     }
   },
   "pools": {
@@ -172,6 +173,70 @@
         0
       ],
       "task": "qwen1.5b-math500-b0"
+    },
+    "qwen7b/aime2024": {
+      "model": "qwen7b",
+      "dataset": "aime2024",
+      "questions": 30,
+      "blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task": "qwen7b-1024"
+    },
+    "qwen7b/aime2025-I": {
+      "model": "qwen7b",
+      "dataset": "aime2025-I",
+      "questions": 15,
+      "blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task": "qwen7b-1024"
+    },
+    "qwen7b/aime2025-II": {
+      "model": "qwen7b",
+      "dataset": "aime2025-II",
+      "questions": 15,
+      "blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task": "qwen7b-1024"
+    },
+    "qwen7b/amc23": {
+      "model": "qwen7b",
+      "dataset": "amc23",
+      "questions": 40,
+      "blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "task": "qwen7b-1024"
     }
   }
 }
