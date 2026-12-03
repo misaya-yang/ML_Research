@@ -1,0 +1,13 @@
+Wald DP: 136 distributions/orders, 420 exact identities.
+P4 uniform N=256; proposal cost bounded below by integer witness:
+  mu_2 = 20.726105903184359680
+  Wald/R >= 2.897102224652588747
+  Wald/(delta R) >= 11.588408898610354987
+  Wald/(delta R+alpha) >= 11.110983812899816018
+P4 uniform N=2048: Wald / all three repository certificates >= 10.6949106580174274315759408592393232644673726
+CFTP: exact enumeration of 55 finite laws; rational B<4.921 and U/L<27.17 certificates passed.
+C5: extremal one-head family. Secant slope of the witness-based excess (TW/R-r), not the whole cost.
+  alpha=11/4, r=1, log10(1/head)=[24, 48], eta=3/4, measured=0.750000000181
+  alpha=7/2, r=2, log10(1/head)=[24, 48], eta=1/12, measured=0.0833333340119
+  alpha=15/4, r=2, log10(1/head)=[56, 112], eta=9/56, measured=0.160714286024
+  alpha=17/4, r=3, log10(1/head)=[72, 144], eta=1/108, measured=0.00925925925425
