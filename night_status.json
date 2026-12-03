@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-03T16:13:48+00:00",
-  "checkpoint_commit": "2c6c45d3016d179c5ef2f7ce15b6f51ae7a5204b",
+  "checkpoint_utc": "2026-12-03T16:17:26+00:00",
+  "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -36,84 +36,50 @@
         "total_mib": 40960,
         "busy": false
       },
-      "checkpoint_utc": "2026-12-03T16:13:48+00:00",
-      "checkpoint_commit": "2c6c45d3016d179c5ef2f7ce15b6f51ae7a5204b",
-      "last_heartbeat": "2026-12-03T16:17:08+00:00",
-      "gpu_utilization_pct": 87,
-      "gpu_telemetry": {
-        "observed_utc": "2026-12-03T16:16:59+00:00",
-        "gpu_utilization_pct": 87,
-        "memory_used_mib": 38710,
-        "memory_total_mib": 40960,
-        "cuda_process": true,
-        "task": "qwen7b-1024",
-        "samples": [
-          {
-            "observed_utc": "2026-12-03T16:15:56+00:00",
-            "gpu_utilization_pct": null,
-            "memory_used_mib": null,
-            "memory_total_mib": null,
-            "sample_error": "nvidia-smi sample unavailable: TimeoutExpired"
-          },
-          {
-            "observed_utc": "2026-12-03T16:16:59+00:00",
-            "gpu_utilization_pct": 87,
-            "memory_used_mib": 38710,
-            "memory_total_mib": 40960,
-            "cuda_process": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-03T16:17:26+00:00",
+      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c"
     },
     "g4": {
       "card": "g4",
-      "finished": {},
-      "started": {},
+      "finished": {
+        "qwen7b-math500-existing-100x128": "2026-12-03T16:17:08+00:00"
+      },
+      "started": {
+        "g4-waiting-math-0": "2026-12-03T16:17:25+00:00"
+      },
       "retry": 0,
-      "updated_utc": "2026-12-03T16:17:04+00:00",
-      "phase": "running_existing",
-      "current": "qwen7b-math500-existing-100x128",
-      "done_questions": 96,
-      "total_questions": 100,
+      "updated_utc": "2026-12-03T16:17:25+00:00",
+      "phase": "running",
+      "current": "g4-waiting-math-0",
+      "done_questions": 100,
+      "total_questions": 500,
       "error": null,
-      "last_progress_utc": "2026-12-03T16:16:48+00:00",
-      "next_task": "Qwen 7B MATH500 expansion, then Granite when A100 Qwen 1.5B starts",
-      "checkpoint_utc": "2026-12-03T16:13:48+00:00",
-      "checkpoint_commit": "2c6c45d3016d179c5ef2f7ce15b6f51ae7a5204b",
-      "last_heartbeat": "2026-12-03T16:17:08+00:00",
-      "gpu_utilization_pct": 92,
-      "gpu_telemetry": {
-        "observed_utc": "2026-12-03T16:16:57+00:00",
-        "gpu_utilization_pct": 92,
-        "memory_used_mib": 91725,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "task": "qwen7b-math500-existing-100x128",
-        "samples": [
-          {
-            "observed_utc": "2026-12-03T16:15:40+00:00",
-            "gpu_utilization_pct": 89,
-            "memory_used_mib": 91725,
-            "memory_total_mib": 97887,
-            "cuda_process": true
-          },
-          {
-            "observed_utc": "2026-12-03T16:16:57+00:00",
-            "gpu_utilization_pct": 92,
-            "memory_used_mib": 91725,
-            "memory_total_mib": 97887,
-            "cuda_process": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "last_progress_utc": "2026-12-03T16:17:25+00:00",
+      "next_task": "granite8b-1024 after A100 Qwen 1.5B starts",
+      "dataset_counts": {
+        "math500": 100
+      },
+      "hardware": {
+        "kind": "hardware",
+        "uuid": "GPU-60d25929-7a98-7d3d-7b85-43439355056c",
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "free_mib": 97251,
+        "total_mib": 97887,
+        "busy": false
+      },
+      "checkpoint_utc": "2026-12-03T16:17:26+00:00",
+      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c"
     }
   },
-  "pools": {},
-  "last_heartbeat": "2026-12-03T16:17:08+00:00"
+  "pools": {
+    "qwen7b/math500": {
+      "model": "qwen7b",
+      "dataset": "math500",
+      "questions": 100,
+      "blocks": [
+        1
+      ],
+      "task": "qwen7b-math500-existing-100x128"
+    }
+  }
 }
