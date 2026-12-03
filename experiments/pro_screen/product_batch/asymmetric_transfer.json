@@ -1,6 +1,0 @@
-{
-  "decision": "Add one disjoint-question transfer panel before reading the primary 64-document aggregate.",
-  "source": "The earlier fixed MATH-500 ranks 65 through 128 using the shared eligibility and hash-order rules. The question panel and both completed source laws are unchanged.",
-  "oracles": "Qwen2.5-Math-1.5B-Instruct direct answer versus its answer after its own frozen 192-token-capped greedy draft. Both return a complete two-digit label. Qwen3 is not an oracle in this comparison.",
-  "scope": "No algorithm, pilot, policy, or success criterion is changed. These 64 questions are distinct from the original 64 complete-answer questions. Earlier gold-accuracy summaries were known; no asymmetric-query metric was used to choose the rows. Report the actual sign and all 64 rows."
-}

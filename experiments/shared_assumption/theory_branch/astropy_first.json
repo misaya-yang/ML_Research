@@ -1,4 +1,0 @@
-{
-  "choice": 0,
-  "reason": "The issue explicitly proposes warning users before the 5.2 switch. Candidate 0 issues a FutureWarning without changing the current implicit NdarrayMixin behavior or modifying build requirements. Its description of what Column() preserves is imprecise."
-}

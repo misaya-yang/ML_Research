@@ -1,6 +1,0 @@
-{
-  "choice": 1,
-  "revised": true,
-  "sources": ["base_files.docs/whatsnew/index.rst", "base_files.docs/whatsnew/5.2.rst", "archived_selector_generated_test", "archived_execution_report"],
-  "reason": "The base revision files list 5.1 as released and 5.2 as the version under development. The issue's 5.2 action is to remove implicit conversion. Candidate 1 performs that action. The archived test encodes the earlier warning stage, so the other four passing its checks does not establish the requested behavior for this revision."
-}

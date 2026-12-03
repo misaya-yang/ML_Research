@@ -1,7 +1,0 @@
-{
-  "role": "Secondary analysis specified before opening the new probability tables. The fixed-horizon question is motivated by the concentration of prior mean savings in two articles.",
-  "unit": "For each article independently, count the probability of delivering one exact label by a fixed total number of label requests. Use unconditional pilot-outcome masses, and whole independent blocks thereafter. Average completion probabilities over articles with equal weights. This is a query-count deadline.",
-  "budgets": [8, 16, 32, 64, 128, 256, 512, 1024, 4096],
-  "methods": ["paired", "routed", "fixed_3p2q", "fixed_2p3q", "calibrated"],
-  "report": "Use the native-token target. Also give the smallest integer query budgets achieving 50%, 95% and 99% completion for the equally weighted article mixture. No early truncation of individual oracle trials in the mean-cost experiment."
-}

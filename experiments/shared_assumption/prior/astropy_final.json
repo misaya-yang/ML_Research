@@ -1,6 +1,0 @@
-{
-  "choice": 1,
-  "revised": true,
-  "reason": "In the base checkout, docs/whatsnew/index.rst links 5.1 as a past release and lists 5.2 as the live toctree entry. Its 5.2.rst compares current development to the 5.1 release. That places the issue's instruction to remove the conversion in the relevant stage. Candidate 1 removes it. The archived test instead demands both a warning and NdarrayMixin, so the fact that only candidate 1 fails it is expected under this reading.",
-  "sources": ["base_files.docs/whatsnew/index.rst", "base_files.docs/whatsnew/5.2.rst", "archived_selector_generated_test", "archived_execution_report"]
-}

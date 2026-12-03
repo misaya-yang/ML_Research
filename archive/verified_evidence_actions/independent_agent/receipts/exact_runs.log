@@ -1,4 +1,0 @@
-colour_prefix Counter({'solved': 89, 'timeout': 52})
-bridge_tail Counter({'solved': 88, 'timeout': 53})
-bridge_shuffle Counter({'solved': 89, 'timeout': 52})
-bridge_reverse Counter({'solved': 84, 'timeout': 57})

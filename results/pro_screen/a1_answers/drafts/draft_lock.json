@@ -1,9 +1,0 @@
-{
-  "freeze_utc": "2026-11-27T08:20:19.696019+00:00",
-  "protocol_sha256": "2e46336f38e599d74ed484e1a1da56bd41cba52cd6e86bec6599ad9169dae0d6",
-  "documents_sha256": "f96439b3b1144d353908d266914970b7e3cedde6fd628aad24c259c55b21a779",
-  "draft_sha256": {
-    "p": "e2ed64c22fc265699a2d595c41c59dbdec66510619e7dd565eb20f68d0e7dfad",
-    "q": "d1b253ecee193cbe06ebaaaa1830ccf4dab5cfc0d8643a21972a799060d51674"
-  }
-}

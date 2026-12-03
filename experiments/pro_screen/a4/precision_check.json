@@ -1,6 +1,0 @@
-{
-  "locked_after": "Only synthetic discovery group 0 and the released velocity formula were inspected; groups 24..31 and their labels had not been run.",
-  "views": "Store all available independent-simulator displacement and backward-difference registers in float32 exactly as in the benchmark, then convert to float64 for prediction. Include both native registers from every observed snapshot. Include one displacement-only baseline.",
-  "filter": "Rounding-aware batch Gaussian filter with diagonal observation standard deviation (2^-23/sqrt(12)) times sqrt(mean squared + group prior variance per native register), fixed across all groups. Exact implicit conditioning under this approximating observation-noise model; no validation tuning.",
-  "public_sample": "If the original initial condition mask is absent, apply the same independent physics with an all-ones mask as a proxy prior; only first eight released paths choose the 70% thresholds; score remaining eight from group 31 once. Pilot-only, no population extrapolation."
-}

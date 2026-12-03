@@ -1,1 +1,0 @@
-{"first_panel_q_prompts_exact":64,"second_panel_p_direct_and_draft_prompts_exact":128,"reference_doc":"test/algebra/824.json","max_digit_logit_difference":0.40625,"joint_tv":0.025501979643973754,"same_argmax":true,"max_allowed_tv":0.02,"max_allowed_absolute_logit_difference":0.5}

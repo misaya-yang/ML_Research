@@ -1,7 +1,0 @@
-{
-  "source_requests_sha256": "5b49cfe517550db5273cd476efe556dda4d10c950ec1380add81332aef5b33ad",
-  "converted_requests_sha256": "15e51e98a1b7150e3d37389b16b9b3d595f04a5670ac8f4cbb64abc690fc3e30",
-  "rows": 8,
-  "generated_token_cap_sum": 2304,
-  "transformation": "Only map identical system/prompt strings to chat messages; copy seed, sampling parameters, caps; enable_thinking=False for specified off."
-}

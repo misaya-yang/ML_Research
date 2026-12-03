@@ -1,5 +1,0 @@
-{
-  "stage": "protocol only",
-  "S": {"choice": "B", "reason": "I recall named unittest.mock sentinels preserving identity across copying."},
-  "T": {"choice": "A", "reason": "The usual tee lookahead construction relies on the nested cursor advancing independently of its parent. I am less certain about the exact CPython release."}
-}
