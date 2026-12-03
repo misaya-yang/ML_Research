@@ -14,20 +14,20 @@
         "qwen7b-1024": "2026-12-03T16:13:52+00:00"
       },
       "retry": 2,
-      "updated_utc": "2026-12-03T16:17:03+00:00",
-      "phase": "retry_wait",
+      "updated_utc": "2026-12-03T16:17:53+00:00",
+      "phase": "connecting",
       "current": "qwen7b-1024",
       "done_questions": 0,
       "total_questions": 100,
       "next_task": "qwen1.5b-1024",
-      "last_progress_utc": "2026-12-03T16:16:52+00:00",
+      "last_progress_utc": "2026-12-03T16:17:53+00:00",
       "dataset_counts": {
         "aime2024": 0,
         "aime2025-I": 0,
         "aime2025-II": 0,
         "amc23": 0
       },
-      "error": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-a100-1796314612462958000/night_pipeline.py'), 'worker', 'a100', PosixPath('/content/night-a100-1796314612462958000/task.json'), PosixPath('/content/night-a100-1796314612462958000/out')]' returned non-zero exit status 1.",
+      "error": null,
       "hardware": {
         "kind": "hardware",
         "uuid": "GPU-1d1a7c6c-d4b3-330a-de4e-27c905497120",
@@ -37,7 +37,43 @@
         "busy": false
       },
       "checkpoint_utc": "2026-12-03T16:17:26+00:00",
-      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c"
+      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c",
+      "last_heartbeat": "2026-12-03T16:17:57+00:00",
+      "gpu_utilization_pct": null,
+      "gpu_telemetry": {
+        "observed_utc": "2026-12-03T16:17:48+00:00",
+        "gpu_utilization_pct": null,
+        "memory_used_mib": null,
+        "memory_total_mib": null,
+        "sample_error": "nvidia-smi sample unavailable: TimeoutExpired",
+        "task": "qwen7b-1024",
+        "samples": [
+          {
+            "observed_utc": "2026-12-03T16:15:56+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: TimeoutExpired"
+          },
+          {
+            "observed_utc": "2026-12-03T16:16:59+00:00",
+            "gpu_utilization_pct": 87,
+            "memory_used_mib": 38710,
+            "memory_total_mib": 40960,
+            "cuda_process": true
+          },
+          {
+            "observed_utc": "2026-12-03T16:17:48+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: TimeoutExpired"
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     },
     "g4": {
       "card": "g4",
@@ -68,7 +104,31 @@
         "busy": false
       },
       "checkpoint_utc": "2026-12-03T16:17:26+00:00",
-      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c"
+      "checkpoint_commit": "35f406ddb6deb2bac64ff988f12ad46d068f2d4c",
+      "last_heartbeat": "2026-12-03T16:17:57+00:00",
+      "gpu_utilization_pct": 0,
+      "gpu_telemetry": {
+        "kind": "gpu_telemetry",
+        "observed_utc": "2026-12-03T16:17:14+00:00",
+        "gpu_utilization_pct": 0,
+        "memory_used_mib": 0,
+        "memory_total_mib": 97887,
+        "cuda_process": false,
+        "task": "g4-waiting-math-0",
+        "samples": [
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T16:17:14+00:00",
+            "gpu_utilization_pct": 0,
+            "memory_used_mib": 0,
+            "memory_total_mib": 97887,
+            "cuda_process": false
+          }
+        ],
+        "idle_since": "2026-12-03T16:17:14+00:00",
+        "idle_seconds": 35,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -81,5 +141,6 @@
       ],
       "task": "qwen7b-math500-existing-100x128"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-03T16:17:57+00:00"
 }
