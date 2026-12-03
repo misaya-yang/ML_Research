@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-03T23:08:36+00:00",
-  "checkpoint_commit": "832278a6175d53edfd792f914ea9dce1229f358c",
+  "checkpoint_utc": "2026-12-03T23:12:33+00:00",
+  "checkpoint_commit": "e1f63dd7feb265a7299eda47152e7eeabf9f7847",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -39,8 +39,10 @@
         "busy": false
       },
       "verified_new_blocks": 97,
-      "checkpoint_utc": "2026-12-03T23:08:36+00:00",
-      "checkpoint_commit": "832278a6175d53edfd792f914ea9dce1229f358c"
+      "stalled_minutes": 15,
+      "stalled_reason": "No new verified shard during running",
+      "checkpoint_utc": "2026-12-03T23:12:33+00:00",
+      "checkpoint_commit": "e1f63dd7feb265a7299eda47152e7eeabf9f7847"
     },
     "g4": {
       "card": "g4",
@@ -126,8 +128,8 @@
           "amc23/7"
         ]
       },
-      "checkpoint_utc": "2026-12-03T23:08:36+00:00",
-      "checkpoint_commit": "832278a6175d53edfd792f914ea9dce1229f358c"
+      "checkpoint_utc": "2026-12-03T23:12:33+00:00",
+      "checkpoint_commit": "e1f63dd7feb265a7299eda47152e7eeabf9f7847"
     }
   },
   "pools": {
