@@ -1,0 +1,2 @@
+z=11/250; binary TV < .001, exact positive Bernstein coefficients on 8 subintervals for both signs.
+3-draw minimum delivery: 0.283 30-draw minimum delivery: 0.9640919718745982

@@ -1,0 +1,5 @@
+45 finite exhaustive distribution comparisons; exact conditional law.
+n=6,k=2, residual (2,2): h from 1/7 to 7/45; new delivery at p=.5 = 7/8
+n=6: improved 1/5 residual partitions; max local multiplier=1.089
+n=12: improved 32/42 residual partitions; max local multiplier=1.268
+n=24: improved 980/1002 residual partitions; max local multiplier=1.364

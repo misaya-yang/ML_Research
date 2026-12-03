@@ -1,0 +1,877 @@
+{
+  "scope": "24 archived first-token empirical proxy laws, 512 tape draws per budget with replacement from each table; expectation over selector RNG integrated; not live words, not timing, not inference about true p.",
+  "summary": {
+    "384": {
+      "contexts": 24,
+      "emp_median": 0.06558568470941248,
+      "factorial_median": 0.033833222802416504,
+      "factorial_lower": 24
+    },
+    "448": {
+      "contexts": 24,
+      "emp_median": 0.058235961235744316,
+      "factorial_median": 0.03141192371238509,
+      "factorial_lower": 24
+    },
+    "512": {
+      "contexts": 24,
+      "emp_median": 0.050695594501234884,
+      "factorial_median": 0.02770832346044761,
+      "factorial_lower": 24
+    },
+    "576": {
+      "contexts": 24,
+      "emp_median": 0.04559779706522327,
+      "factorial_median": 0.024731018062470446,
+      "factorial_lower": 24
+    },
+    "640": {
+      "contexts": 24,
+      "emp_median": 0.041900236159975124,
+      "factorial_median": 0.02351648838009507,
+      "factorial_lower": 24
+    }
+  },
+  "rows": [
+    {
+      "i": 0,
+      "n": 384,
+      "emp": 0.01496190664720253,
+      "factorial": 0.006938599301843863,
+      "population_sha": "a44e64aded1da6a6db6df281cb2c5ed2ab4da9e277bc9db8d19ae048246dbb68"
+    },
+    {
+      "i": 0,
+      "n": 448,
+      "emp": 0.01258804168104476,
+      "factorial": 0.005977520078548557,
+      "population_sha": "a44e64aded1da6a6db6df281cb2c5ed2ab4da9e277bc9db8d19ae048246dbb68"
+    },
+    {
+      "i": 0,
+      "n": 512,
+      "emp": 0.011154151715891963,
+      "factorial": 0.005543903369253906,
+      "population_sha": "a44e64aded1da6a6db6df281cb2c5ed2ab4da9e277bc9db8d19ae048246dbb68"
+    },
+    {
+      "i": 0,
+      "n": 576,
+      "emp": 0.009472389960995767,
+      "factorial": 0.004639167635359281,
+      "population_sha": "a44e64aded1da6a6db6df281cb2c5ed2ab4da9e277bc9db8d19ae048246dbb68"
+    },
+    {
+      "i": 0,
+      "n": 640,
+      "emp": 0.008559231074790017,
+      "factorial": 0.004311656873048894,
+      "population_sha": "a44e64aded1da6a6db6df281cb2c5ed2ab4da9e277bc9db8d19ae048246dbb68"
+    },
+    {
+      "i": 1,
+      "n": 384,
+      "emp": 0.039839720239427896,
+      "factorial": 0.01937019566684346,
+      "population_sha": "b6056c23bf89e4f7138fad87c56a66da5bcbb034f81f2bde0d3b6dfefb3c9880"
+    },
+    {
+      "i": 1,
+      "n": 448,
+      "emp": 0.03367047529693375,
+      "factorial": 0.016843062866922345,
+      "population_sha": "b6056c23bf89e4f7138fad87c56a66da5bcbb034f81f2bde0d3b6dfefb3c9880"
+    },
+    {
+      "i": 1,
+      "n": 512,
+      "emp": 0.02864639910798969,
+      "factorial": 0.014586044455105363,
+      "population_sha": "b6056c23bf89e4f7138fad87c56a66da5bcbb034f81f2bde0d3b6dfefb3c9880"
+    },
+    {
+      "i": 1,
+      "n": 576,
+      "emp": 0.02517114820293545,
+      "factorial": 0.01315759782394105,
+      "population_sha": "b6056c23bf89e4f7138fad87c56a66da5bcbb034f81f2bde0d3b6dfefb3c9880"
+    },
+    {
+      "i": 1,
+      "n": 640,
+      "emp": 0.022917562898977235,
+      "factorial": 0.012430360061502901,
+      "population_sha": "b6056c23bf89e4f7138fad87c56a66da5bcbb034f81f2bde0d3b6dfefb3c9880"
+    },
+    {
+      "i": 2,
+      "n": 384,
+      "emp": 0.08411320591542197,
+      "factorial": 0.04977220528608766,
+      "population_sha": "18bf2399fce727fce9b89d949ab6216d084b07d3ae56a3a2e7f38cef2e5361c5"
+    },
+    {
+      "i": 2,
+      "n": 448,
+      "emp": 0.0755048014262655,
+      "factorial": 0.046384805270870785,
+      "population_sha": "18bf2399fce727fce9b89d949ab6216d084b07d3ae56a3a2e7f38cef2e5361c5"
+    },
+    {
+      "i": 2,
+      "n": 512,
+      "emp": 0.06644798396715788,
+      "factorial": 0.04114347248316326,
+      "population_sha": "18bf2399fce727fce9b89d949ab6216d084b07d3ae56a3a2e7f38cef2e5361c5"
+    },
+    {
+      "i": 2,
+      "n": 576,
+      "emp": 0.05990698859996416,
+      "factorial": 0.03768015811078807,
+      "population_sha": "18bf2399fce727fce9b89d949ab6216d084b07d3ae56a3a2e7f38cef2e5361c5"
+    },
+    {
+      "i": 2,
+      "n": 640,
+      "emp": 0.055278055785668204,
+      "factorial": 0.035452182494988334,
+      "population_sha": "18bf2399fce727fce9b89d949ab6216d084b07d3ae56a3a2e7f38cef2e5361c5"
+    },
+    {
+      "i": 3,
+      "n": 384,
+      "emp": 0.009076365958739677,
+      "factorial": 0.0034627095186950934,
+      "population_sha": "31ddfbfd09841a73f6ef15baefc7b6a69e0524632e8ea291ebd2280bb26652a4"
+    },
+    {
+      "i": 3,
+      "n": 448,
+      "emp": 0.007475155674329716,
+      "factorial": 0.002771256850424928,
+      "population_sha": "31ddfbfd09841a73f6ef15baefc7b6a69e0524632e8ea291ebd2280bb26652a4"
+    },
+    {
+      "i": 3,
+      "n": 512,
+      "emp": 0.006369327647294256,
+      "factorial": 0.0023823139178246557,
+      "population_sha": "31ddfbfd09841a73f6ef15baefc7b6a69e0524632e8ea291ebd2280bb26652a4"
+    },
+    {
+      "i": 3,
+      "n": 576,
+      "emp": 0.005552563741864977,
+      "factorial": 0.0021190057909148048,
+      "population_sha": "31ddfbfd09841a73f6ef15baefc7b6a69e0524632e8ea291ebd2280bb26652a4"
+    },
+    {
+      "i": 3,
+      "n": 640,
+      "emp": 0.004813219254857679,
+      "factorial": 0.001806535792006341,
+      "population_sha": "31ddfbfd09841a73f6ef15baefc7b6a69e0524632e8ea291ebd2280bb26652a4"
+    },
+    {
+      "i": 4,
+      "n": 384,
+      "emp": 0.00975112983531215,
+      "factorial": 0.005155064256694112,
+      "population_sha": "44de5ebf3e5d858b13a2eac330b597d2c99bd5806f65134f42a435155d14edf6"
+    },
+    {
+      "i": 4,
+      "n": 448,
+      "emp": 0.007963801561043399,
+      "factorial": 0.004168761133766073,
+      "population_sha": "44de5ebf3e5d858b13a2eac330b597d2c99bd5806f65134f42a435155d14edf6"
+    },
+    {
+      "i": 4,
+      "n": 512,
+      "emp": 0.007195281415985323,
+      "factorial": 0.003958446627282875,
+      "population_sha": "44de5ebf3e5d858b13a2eac330b597d2c99bd5806f65134f42a435155d14edf6"
+    },
+    {
+      "i": 4,
+      "n": 576,
+      "emp": 0.0062134651700130735,
+      "factorial": 0.003408015900131448,
+      "population_sha": "44de5ebf3e5d858b13a2eac330b597d2c99bd5806f65134f42a435155d14edf6"
+    },
+    {
+      "i": 4,
+      "n": 640,
+      "emp": 0.005606651590407087,
+      "factorial": 0.003127263814350219,
+      "population_sha": "44de5ebf3e5d858b13a2eac330b597d2c99bd5806f65134f42a435155d14edf6"
+    },
+    {
+      "i": 5,
+      "n": 384,
+      "emp": 0.5599355315836003,
+      "factorial": 0.26815922420522087,
+      "population_sha": "3f425309e20dd7f73623ab3d29ad33b0c75aa1d46560b92f5c89ad8bcef0928c"
+    },
+    {
+      "i": 5,
+      "n": 448,
+      "emp": 0.5227645932390741,
+      "factorial": 0.2448114394307642,
+      "population_sha": "3f425309e20dd7f73623ab3d29ad33b0c75aa1d46560b92f5c89ad8bcef0928c"
+    },
+    {
+      "i": 5,
+      "n": 512,
+      "emp": 0.4926221179567952,
+      "factorial": 0.23031728803867402,
+      "population_sha": "3f425309e20dd7f73623ab3d29ad33b0c75aa1d46560b92f5c89ad8bcef0928c"
+    },
+    {
+      "i": 5,
+      "n": 576,
+      "emp": 0.46329382879851405,
+      "factorial": 0.21463509931788136,
+      "population_sha": "3f425309e20dd7f73623ab3d29ad33b0c75aa1d46560b92f5c89ad8bcef0928c"
+    },
+    {
+      "i": 5,
+      "n": 640,
+      "emp": 0.43869897071346375,
+      "factorial": 0.20095275637766574,
+      "population_sha": "3f425309e20dd7f73623ab3d29ad33b0c75aa1d46560b92f5c89ad8bcef0928c"
+    },
+    {
+      "i": 6,
+      "n": 384,
+      "emp": 0.116397280483859,
+      "factorial": 0.045398718847722515,
+      "population_sha": "499e703061873967322fd1ded7bf08dd86cfb2bb97ff62ac3daa4859b871c69a"
+    },
+    {
+      "i": 6,
+      "n": 448,
+      "emp": 0.09974959736732149,
+      "factorial": 0.042738241986756034,
+      "population_sha": "499e703061873967322fd1ded7bf08dd86cfb2bb97ff62ac3daa4859b871c69a"
+    },
+    {
+      "i": 6,
+      "n": 512,
+      "emp": 0.08733592723535155,
+      "factorial": 0.036924655507741114,
+      "population_sha": "499e703061873967322fd1ded7bf08dd86cfb2bb97ff62ac3daa4859b871c69a"
+    },
+    {
+      "i": 6,
+      "n": 576,
+      "emp": 0.07843681005800046,
+      "factorial": 0.032473843829964044,
+      "population_sha": "499e703061873967322fd1ded7bf08dd86cfb2bb97ff62ac3daa4859b871c69a"
+    },
+    {
+      "i": 6,
+      "n": 640,
+      "emp": 0.07083717582766748,
+      "factorial": 0.030367551032781742,
+      "population_sha": "499e703061873967322fd1ded7bf08dd86cfb2bb97ff62ac3daa4859b871c69a"
+    },
+    {
+      "i": 7,
+      "n": 384,
+      "emp": 0.07402161499082471,
+      "factorial": 0.03277534114676882,
+      "population_sha": "c5c05b0d07aa11ef9987d5ce0ac8ad900b072fb1e9a9dd1dd472cce1692a0708"
+    },
+    {
+      "i": 7,
+      "n": 448,
+      "emp": 0.06360917284623685,
+      "factorial": 0.02918715500830388,
+      "population_sha": "c5c05b0d07aa11ef9987d5ce0ac8ad900b072fb1e9a9dd1dd472cce1692a0708"
+    },
+    {
+      "i": 7,
+      "n": 512,
+      "emp": 0.05587204288041228,
+      "factorial": 0.02612453044559015,
+      "population_sha": "c5c05b0d07aa11ef9987d5ce0ac8ad900b072fb1e9a9dd1dd472cce1692a0708"
+    },
+    {
+      "i": 7,
+      "n": 576,
+      "emp": 0.04935423953967545,
+      "factorial": 0.023001985400672706,
+      "population_sha": "c5c05b0d07aa11ef9987d5ce0ac8ad900b072fb1e9a9dd1dd472cce1692a0708"
+    },
+    {
+      "i": 7,
+      "n": 640,
+      "emp": 0.045013166812597885,
+      "factorial": 0.021591524762479365,
+      "population_sha": "c5c05b0d07aa11ef9987d5ce0ac8ad900b072fb1e9a9dd1dd472cce1692a0708"
+    },
+    {
+      "i": 8,
+      "n": 384,
+      "emp": 0.10503826259108266,
+      "factorial": 0.057195768815177905,
+      "population_sha": "787210e84442d24d71c1f87a5c35ab522034bde543b914632210285e26b8d8d5"
+    },
+    {
+      "i": 8,
+      "n": 448,
+      "emp": 0.09268046515018795,
+      "factorial": 0.05340286665758378,
+      "population_sha": "787210e84442d24d71c1f87a5c35ab522034bde543b914632210285e26b8d8d5"
+    },
+    {
+      "i": 8,
+      "n": 512,
+      "emp": 0.08164945723879831,
+      "factorial": 0.04858262508209005,
+      "population_sha": "787210e84442d24d71c1f87a5c35ab522034bde543b914632210285e26b8d8d5"
+    },
+    {
+      "i": 8,
+      "n": 576,
+      "emp": 0.0736395225755709,
+      "factorial": 0.04546552432800415,
+      "population_sha": "787210e84442d24d71c1f87a5c35ab522034bde543b914632210285e26b8d8d5"
+    },
+    {
+      "i": 8,
+      "n": 640,
+      "emp": 0.0650097088107443,
+      "factorial": 0.040305087806845497,
+      "population_sha": "787210e84442d24d71c1f87a5c35ab522034bde543b914632210285e26b8d8d5"
+    },
+    {
+      "i": 9,
+      "n": 384,
+      "emp": 0.000848931842050617,
+      "factorial": 0.0003665064054782757,
+      "population_sha": "121e5e0e0f9444ee33cd08e7e43e48b3c909bb87eb180ed0b92c5023a3e4b00e"
+    },
+    {
+      "i": 9,
+      "n": 448,
+      "emp": 0.0007238037688040069,
+      "factorial": 0.00032455290223533097,
+      "population_sha": "121e5e0e0f9444ee33cd08e7e43e48b3c909bb87eb180ed0b92c5023a3e4b00e"
+    },
+    {
+      "i": 9,
+      "n": 512,
+      "emp": 0.0006526970644332815,
+      "factorial": 0.00031104962621815734,
+      "population_sha": "121e5e0e0f9444ee33cd08e7e43e48b3c909bb87eb180ed0b92c5023a3e4b00e"
+    },
+    {
+      "i": 9,
+      "n": 576,
+      "emp": 0.0005523929118631161,
+      "factorial": 0.0002568498573029498,
+      "population_sha": "121e5e0e0f9444ee33cd08e7e43e48b3c909bb87eb180ed0b92c5023a3e4b00e"
+    },
+    {
+      "i": 9,
+      "n": 640,
+      "emp": 0.0004925494325668146,
+      "factorial": 0.0002314655551723459,
+      "population_sha": "121e5e0e0f9444ee33cd08e7e43e48b3c909bb87eb180ed0b92c5023a3e4b00e"
+    },
+    {
+      "i": 10,
+      "n": 384,
+      "emp": 0.0646362411760756,
+      "factorial": 0.04127963373777208,
+      "population_sha": "e2ab25296e896ce0ae480b3afcff857f3819ff095bbfe372ca0180c77cabc5a4"
+    },
+    {
+      "i": 10,
+      "n": 448,
+      "emp": 0.05571728951928262,
+      "factorial": 0.0361182046897572,
+      "population_sha": "e2ab25296e896ce0ae480b3afcff857f3819ff095bbfe372ca0180c77cabc5a4"
+    },
+    {
+      "i": 10,
+      "n": 512,
+      "emp": 0.048948925149057035,
+      "factorial": 0.032121425709811836,
+      "population_sha": "e2ab25296e896ce0ae480b3afcff857f3819ff095bbfe372ca0180c77cabc5a4"
+    },
+    {
+      "i": 10,
+      "n": 576,
+      "emp": 0.04340100140941016,
+      "factorial": 0.028700403582812447,
+      "population_sha": "e2ab25296e896ce0ae480b3afcff857f3819ff095bbfe372ca0180c77cabc5a4"
+    },
+    {
+      "i": 10,
+      "n": 640,
+      "emp": 0.04090406956307853,
+      "factorial": 0.027060850575721364,
+      "population_sha": "e2ab25296e896ce0ae480b3afcff857f3819ff095bbfe372ca0180c77cabc5a4"
+    },
+    {
+      "i": 11,
+      "n": 384,
+      "emp": 0.05109581515606391,
+      "factorial": 0.025761052428216396,
+      "population_sha": "75fe2abde92725e33712eceddd8ae8e830866fda9bff8a31f9fa6cc15cd77996"
+    },
+    {
+      "i": 11,
+      "n": 448,
+      "emp": 0.044503827699927265,
+      "factorial": 0.02330234644053195,
+      "population_sha": "75fe2abde92725e33712eceddd8ae8e830866fda9bff8a31f9fa6cc15cd77996"
+    },
+    {
+      "i": 11,
+      "n": 512,
+      "emp": 0.03963371533370391,
+      "factorial": 0.0212531843608577,
+      "population_sha": "75fe2abde92725e33712eceddd8ae8e830866fda9bff8a31f9fa6cc15cd77996"
+    },
+    {
+      "i": 11,
+      "n": 576,
+      "emp": 0.03478496526818175,
+      "factorial": 0.01870194642715743,
+      "population_sha": "75fe2abde92725e33712eceddd8ae8e830866fda9bff8a31f9fa6cc15cd77996"
+    },
+    {
+      "i": 11,
+      "n": 640,
+      "emp": 0.033550780218492976,
+      "factorial": 0.01923950642498326,
+      "population_sha": "75fe2abde92725e33712eceddd8ae8e830866fda9bff8a31f9fa6cc15cd77996"
+    },
+    {
+      "i": 12,
+      "n": 384,
+      "emp": 0.06653512824274936,
+      "factorial": 0.03950947733464776,
+      "population_sha": "65766ef45ade512b431fb444841dc13c001775e8faab96a7990d8a69e23b48fe"
+    },
+    {
+      "i": 12,
+      "n": 448,
+      "emp": 0.06075463295220601,
+      "factorial": 0.03814132608241535,
+      "population_sha": "65766ef45ade512b431fb444841dc13c001775e8faab96a7990d8a69e23b48fe"
+    },
+    {
+      "i": 12,
+      "n": 512,
+      "emp": 0.052442263853412725,
+      "factorial": 0.0328777140552375,
+      "population_sha": "65766ef45ade512b431fb444841dc13c001775e8faab96a7990d8a69e23b48fe"
+    },
+    {
+      "i": 12,
+      "n": 576,
+      "emp": 0.04960312191809885,
+      "factorial": 0.03258705345177548,
+      "population_sha": "65766ef45ade512b431fb444841dc13c001775e8faab96a7990d8a69e23b48fe"
+    },
+    {
+      "i": 12,
+      "n": 640,
+      "emp": 0.044264641775016815,
+      "factorial": 0.029070886473565143,
+      "population_sha": "65766ef45ade512b431fb444841dc13c001775e8faab96a7990d8a69e23b48fe"
+    },
+    {
+      "i": 13,
+      "n": 384,
+      "emp": 0.07212659538601252,
+      "factorial": 0.03489110445806418,
+      "population_sha": "306b1cee9e50bcce36f36c12b6731053251080fc56d1c3e61e5e4e0ece457362"
+    },
+    {
+      "i": 13,
+      "n": 448,
+      "emp": 0.06124529760496109,
+      "factorial": 0.0336366924164663,
+      "population_sha": "306b1cee9e50bcce36f36c12b6731053251080fc56d1c3e61e5e4e0ece457362"
+    },
+    {
+      "i": 13,
+      "n": 512,
+      "emp": 0.05432350160893278,
+      "factorial": 0.029292116475305066,
+      "population_sha": "306b1cee9e50bcce36f36c12b6731053251080fc56d1c3e61e5e4e0ece457362"
+    },
+    {
+      "i": 13,
+      "n": 576,
+      "emp": 0.047794592721036366,
+      "factorial": 0.02623340569610786,
+      "population_sha": "306b1cee9e50bcce36f36c12b6731053251080fc56d1c3e61e5e4e0ece457362"
+    },
+    {
+      "i": 13,
+      "n": 640,
+      "emp": 0.04289640275687172,
+      "factorial": 0.025311934593727985,
+      "population_sha": "306b1cee9e50bcce36f36c12b6731053251080fc56d1c3e61e5e4e0ece457362"
+    },
+    {
+      "i": 14,
+      "n": 384,
+      "emp": 0.3408495089750961,
+      "factorial": 0.12664757932535162,
+      "population_sha": "3bc41694a6ca8f8651d30b108c93431d024bd6f533748d0f45305da24db416d1"
+    },
+    {
+      "i": 14,
+      "n": 448,
+      "emp": 0.3101182923379427,
+      "factorial": 0.11737353390855684,
+      "population_sha": "3bc41694a6ca8f8651d30b108c93431d024bd6f533748d0f45305da24db416d1"
+    },
+    {
+      "i": 14,
+      "n": 512,
+      "emp": 0.27981859199027453,
+      "factorial": 0.10447938300123212,
+      "population_sha": "3bc41694a6ca8f8651d30b108c93431d024bd6f533748d0f45305da24db416d1"
+    },
+    {
+      "i": 14,
+      "n": 576,
+      "emp": 0.25428548557208924,
+      "factorial": 0.09534336990650502,
+      "population_sha": "3bc41694a6ca8f8651d30b108c93431d024bd6f533748d0f45305da24db416d1"
+    },
+    {
+      "i": 14,
+      "n": 640,
+      "emp": 0.2356141451452926,
+      "factorial": 0.09021027905377874,
+      "population_sha": "3bc41694a6ca8f8651d30b108c93431d024bd6f533748d0f45305da24db416d1"
+    },
+    {
+      "i": 15,
+      "n": 384,
+      "emp": 0.04289913316229416,
+      "factorial": 0.028086923543791244,
+      "population_sha": "e2ff09d01fef8b42239237a269b77ebf0566ba414a4ea948b40b810109b9530b"
+    },
+    {
+      "i": 15,
+      "n": 448,
+      "emp": 0.04083338447804277,
+      "factorial": 0.028345461363356445,
+      "population_sha": "e2ff09d01fef8b42239237a269b77ebf0566ba414a4ea948b40b810109b9530b"
+    },
+    {
+      "i": 15,
+      "n": 512,
+      "emp": 0.03589392017366816,
+      "factorial": 0.025155539351568917,
+      "population_sha": "e2ff09d01fef8b42239237a269b77ebf0566ba414a4ea948b40b810109b9530b"
+    },
+    {
+      "i": 15,
+      "n": 576,
+      "emp": 0.030774318501510394,
+      "factorial": 0.021389765634972163,
+      "population_sha": "e2ff09d01fef8b42239237a269b77ebf0566ba414a4ea948b40b810109b9530b"
+    },
+    {
+      "i": 15,
+      "n": 640,
+      "emp": 0.02799069761611009,
+      "factorial": 0.01965385654932105,
+      "population_sha": "e2ff09d01fef8b42239237a269b77ebf0566ba414a4ea948b40b810109b9530b"
+    },
+    {
+      "i": 16,
+      "n": 384,
+      "emp": 0.033006072661233364,
+      "factorial": 0.017761998712280444,
+      "population_sha": "f1f0e2b3825f27734fb770870407b64c795153b19299dcd634c8b235ca4b9f09"
+    },
+    {
+      "i": 16,
+      "n": 448,
+      "emp": 0.02699359927467184,
+      "factorial": 0.014438998782682552,
+      "population_sha": "f1f0e2b3825f27734fb770870407b64c795153b19299dcd634c8b235ca4b9f09"
+    },
+    {
+      "i": 16,
+      "n": 512,
+      "emp": 0.022084677453935355,
+      "factorial": 0.01145345216440026,
+      "population_sha": "f1f0e2b3825f27734fb770870407b64c795153b19299dcd634c8b235ca4b9f09"
+    },
+    {
+      "i": 16,
+      "n": 576,
+      "emp": 0.01809935007320571,
+      "factorial": 0.00886446593108635,
+      "population_sha": "f1f0e2b3825f27734fb770870407b64c795153b19299dcd634c8b235ca4b9f09"
+    },
+    {
+      "i": 16,
+      "n": 640,
+      "emp": 0.0159323111026194,
+      "factorial": 0.007758146900524748,
+      "population_sha": "f1f0e2b3825f27734fb770870407b64c795153b19299dcd634c8b235ca4b9f09"
+    },
+    {
+      "i": 17,
+      "n": 384,
+      "emp": 0.10982590459826644,
+      "factorial": 0.051712545129145866,
+      "population_sha": "001d53372656526364dbf3925608a339d64bd6ad578a6b75b7341e03774fd822"
+    },
+    {
+      "i": 17,
+      "n": 448,
+      "emp": 0.0988824229749782,
+      "factorial": 0.05060360660010715,
+      "population_sha": "001d53372656526364dbf3925608a339d64bd6ad578a6b75b7341e03774fd822"
+    },
+    {
+      "i": 17,
+      "n": 512,
+      "emp": 0.08261474197845708,
+      "factorial": 0.04086318523667033,
+      "population_sha": "001d53372656526364dbf3925608a339d64bd6ad578a6b75b7341e03774fd822"
+    },
+    {
+      "i": 17,
+      "n": 576,
+      "emp": 0.07182885156265735,
+      "factorial": 0.03490301788698395,
+      "population_sha": "001d53372656526364dbf3925608a339d64bd6ad578a6b75b7341e03774fd822"
+    },
+    {
+      "i": 17,
+      "n": 640,
+      "emp": 0.06367180139870666,
+      "factorial": 0.031161682305990993,
+      "population_sha": "001d53372656526364dbf3925608a339d64bd6ad578a6b75b7341e03774fd822"
+    },
+    {
+      "i": 18,
+      "n": 384,
+      "emp": 0.01654941019126629,
+      "factorial": 0.014295936747581808,
+      "population_sha": "9c33c79fed35c299858c8a6f83302216d93afc8b5a88961a7ca1e10025b21895"
+    },
+    {
+      "i": 18,
+      "n": 448,
+      "emp": 0.012773193070546677,
+      "factorial": 0.01083722313880146,
+      "population_sha": "9c33c79fed35c299858c8a6f83302216d93afc8b5a88961a7ca1e10025b21895"
+    },
+    {
+      "i": 18,
+      "n": 512,
+      "emp": 0.011415151023353118,
+      "factorial": 0.009721758141999437,
+      "population_sha": "9c33c79fed35c299858c8a6f83302216d93afc8b5a88961a7ca1e10025b21895"
+    },
+    {
+      "i": 18,
+      "n": 576,
+      "emp": 0.009745827890426736,
+      "factorial": 0.008244517595090007,
+      "population_sha": "9c33c79fed35c299858c8a6f83302216d93afc8b5a88961a7ca1e10025b21895"
+    },
+    {
+      "i": 18,
+      "n": 640,
+      "emp": 0.008702418211819064,
+      "factorial": 0.007349591824035003,
+      "population_sha": "9c33c79fed35c299858c8a6f83302216d93afc8b5a88961a7ca1e10025b21895"
+    },
+    {
+      "i": 19,
+      "n": 384,
+      "emp": 0.05534146272311371,
+      "factorial": 0.028144640703674544,
+      "population_sha": "9113a9fe150a36163718f2c228b86a29c001147b96d12281093bc55ebe7d88aa"
+    },
+    {
+      "i": 19,
+      "n": 448,
+      "emp": 0.04425187841040704,
+      "factorial": 0.021643944525556572,
+      "population_sha": "9113a9fe150a36163718f2c228b86a29c001147b96d12281093bc55ebe7d88aa"
+    },
+    {
+      "i": 19,
+      "n": 512,
+      "emp": 0.03877158694344247,
+      "factorial": 0.019329011752229876,
+      "population_sha": "9113a9fe150a36163718f2c228b86a29c001147b96d12281093bc55ebe7d88aa"
+    },
+    {
+      "i": 19,
+      "n": 576,
+      "emp": 0.034471780116071465,
+      "factorial": 0.017603158166707534,
+      "population_sha": "9113a9fe150a36163718f2c228b86a29c001147b96d12281093bc55ebe7d88aa"
+    },
+    {
+      "i": 19,
+      "n": 640,
+      "emp": 0.0294749578901876,
+      "factorial": 0.014601273276451806,
+      "population_sha": "9113a9fe150a36163718f2c228b86a29c001147b96d12281093bc55ebe7d88aa"
+    },
+    {
+      "i": 20,
+      "n": 384,
+      "emp": 0.45933244860497624,
+      "factorial": 0.17498214265284634,
+      "population_sha": "d047fb064ceef2e55a25eba2bb959bf2d3f4704a7b9643064ab91b8fe2e904d7"
+    },
+    {
+      "i": 20,
+      "n": 448,
+      "emp": 0.4230471572990614,
+      "factorial": 0.1631357797760983,
+      "population_sha": "d047fb064ceef2e55a25eba2bb959bf2d3f4704a7b9643064ab91b8fe2e904d7"
+    },
+    {
+      "i": 20,
+      "n": 512,
+      "emp": 0.3893934657452225,
+      "factorial": 0.1492168099301732,
+      "population_sha": "d047fb064ceef2e55a25eba2bb959bf2d3f4704a7b9643064ab91b8fe2e904d7"
+    },
+    {
+      "i": 20,
+      "n": 576,
+      "emp": 0.35627906828145656,
+      "factorial": 0.13689920401805125,
+      "population_sha": "d047fb064ceef2e55a25eba2bb959bf2d3f4704a7b9643064ab91b8fe2e904d7"
+    },
+    {
+      "i": 20,
+      "n": 640,
+      "emp": 0.32974798830210217,
+      "factorial": 0.12710399115855442,
+      "population_sha": "d047fb064ceef2e55a25eba2bb959bf2d3f4704a7b9643064ab91b8fe2e904d7"
+    },
+    {
+      "i": 21,
+      "n": 384,
+      "emp": 0.3703969605383832,
+      "factorial": 0.14154129895766124,
+      "population_sha": "cc34989599d33de7838d4a5579a5550abcc44f9ebe3cfd1873774705ff942aea"
+    },
+    {
+      "i": 21,
+      "n": 448,
+      "emp": 0.332685631082826,
+      "factorial": 0.12589855758337853,
+      "population_sha": "cc34989599d33de7838d4a5579a5550abcc44f9ebe3cfd1873774705ff942aea"
+    },
+    {
+      "i": 21,
+      "n": 512,
+      "emp": 0.3000530428573639,
+      "factorial": 0.11315558640126394,
+      "population_sha": "cc34989599d33de7838d4a5579a5550abcc44f9ebe3cfd1873774705ff942aea"
+    },
+    {
+      "i": 21,
+      "n": 576,
+      "emp": 0.2751253612319121,
+      "factorial": 0.10401143118154565,
+      "population_sha": "cc34989599d33de7838d4a5579a5550abcc44f9ebe3cfd1873774705ff942aea"
+    },
+    {
+      "i": 21,
+      "n": 640,
+      "emp": 0.2529467408317123,
+      "factorial": 0.09548282757573412,
+      "population_sha": "cc34989599d33de7838d4a5579a5550abcc44f9ebe3cfd1873774705ff942aea"
+    },
+    {
+      "i": 22,
+      "n": 384,
+      "emp": 0.17920981652637785,
+      "factorial": 0.07506822804927252,
+      "population_sha": "027ee677a1251814abdecd9282e5c7235d202c3240532088064abcb52eccf8e9"
+    },
+    {
+      "i": 22,
+      "n": 448,
+      "emp": 0.15680564005242792,
+      "factorial": 0.0689288696498614,
+      "population_sha": "027ee677a1251814abdecd9282e5c7235d202c3240532088064abcb52eccf8e9"
+    },
+    {
+      "i": 22,
+      "n": 512,
+      "emp": 0.13607179183178708,
+      "factorial": 0.06100810972704305,
+      "population_sha": "027ee677a1251814abdecd9282e5c7235d202c3240532088064abcb52eccf8e9"
+    },
+    {
+      "i": 22,
+      "n": 576,
+      "emp": 0.11883078955191323,
+      "factorial": 0.05287688078657176,
+      "population_sha": "027ee677a1251814abdecd9282e5c7235d202c3240532088064abcb52eccf8e9"
+    },
+    {
+      "i": 22,
+      "n": 640,
+      "emp": 0.10387535185816178,
+      "factorial": 0.04624561155548195,
+      "population_sha": "027ee677a1251814abdecd9282e5c7235d202c3240532088064abcb52eccf8e9"
+    },
+    {
+      "i": 23,
+      "n": 384,
+      "emp": 0.051619717994070606,
+      "factorial": 0.03268434846846069,
+      "population_sha": "c96adbb0866c7bcb5b6eb21bd28807638cebec1d29204640db028f6e1b174484"
+    },
+    {
+      "i": 23,
+      "n": 448,
+      "emp": 0.04355595366909868,
+      "factorial": 0.027498973961673397,
+      "population_sha": "c96adbb0866c7bcb5b6eb21bd28807638cebec1d29204640db028f6e1b174484"
+    },
+    {
+      "i": 23,
+      "n": 512,
+      "emp": 0.039157909418625375,
+      "factorial": 0.025317888378354723,
+      "population_sha": "c96adbb0866c7bcb5b6eb21bd28807638cebec1d29204640db028f6e1b174484"
+    },
+    {
+      "i": 23,
+      "n": 576,
+      "emp": 0.03537366719854674,
+      "factorial": 0.023228630428833028,
+      "population_sha": "c96adbb0866c7bcb5b6eb21bd28807638cebec1d29204640db028f6e1b174484"
+    },
+    {
+      "i": 23,
+      "n": 640,
+      "emp": 0.03253458983918184,
+      "factorial": 0.021721042166462156,
+      "population_sha": "c96adbb0866c7bcb5b6eb21bd28807638cebec1d29204640db028f6e1b174484"
+    }
+  ]
+}

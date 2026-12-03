@@ -1,6 +1,6 @@
 # Claude research handoff
 
-**Start here.** Recommend a theory-first ICML submission on the information boundary for exact fractional powering. The strongest theorem is proved; direct superiority on real LLM distributions is not established. Preserve both facts.
+**Latest (2026-12-03):** [A100 evidence and claim boundaries](A_STAR_Long/A100_RESULTS_20261203.md), [Wald-stopped theory](A_STAR_Long/core/WALD_STOPPED.md), and [word-frontier replication](A_STAR_Long/NextCard/START_WORD_FRONTIER.md). CALM held-out timing supports the sampler; its next-word accuracy gate failed. The handoff below is the earlier snapshot.
 
 1. [Theory and claim boundaries](THEORY.md): exact lower bound for all universal algorithms, exact optimum for match-only thinning, and the optimal full-label counterexample to the broad conjecture.
 2. [Experiment plan and stop rules](EXPERIMENT_PLAN.md): complete synthetic results, negative 7B replay, and the frozen CALM-L fractional confirmation.

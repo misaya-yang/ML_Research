@@ -1,0 +1,19 @@
+{
+  "scope":"Existing M4 local artifacts; two different context panels. No model calls. Observed target is an empirical law, not true-model TV.",
+  "legacy_16_contexts":{
+    "n_reference_per_context":16384,
+    "n_evaluation_trials_per_arm_and_context":2000,
+    "k2_finite_evaluation_empirical_tv_floor_median":0.8619482522406676,
+    "k2_tv_official_median":0.876625,
+    "k2_tv_leaveout_median":0.875975,
+    "k8_leaveout_median_completion_rate":0.0455,
+    "k8_leaveout_median_completed_only_tv":0.01375
+  },
+  "separate_fractional_24_contexts":{
+    "n_raw_draws_per_context":4096,
+    "all_draws_unique_contexts":11,
+    "median_largest_label_count":2,
+    "median_fraction_of_60_random_split_half_checks_where_head_repeats_in_other_half":0
+  },
+  "derived_floor":"TV >= q(never emitted in evaluation). At most 2000 distinct emitted labels. On a frozen histogram with D positive counts and n draws, each remaining positive label has mass >=1/(n^2 Z_2), yielding (D-2000)/(n^2 Z_2). Accounted for upward rounding of Z_2."
+}

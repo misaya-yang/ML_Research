@@ -1,0 +1,269 @@
+{
+  "status": "CPU known-shape synthetic stress; informed specialized method vs uniform-domain methods, not equal information",
+  "target": "11/4",
+  "rho": "2",
+  "code_sha": {
+    "calibrated_power.py": "78a5b425dbbaf0a5505e85df62113a428f17550874fbd4bebc018ae2c9332323",
+    "collision_power.py": "a718c931f2d4073c82983f26ec79c74f26eb4507a9b5b149bcf3e2f05723f7ab",
+    "fractional_power.py": "6152b5dd9860ecf77e983245a2c691e6ac82e2fb66d16ee86a3a931dcaaf84c0"
+  },
+  "results": [
+    {
+      "m": 48,
+      "method": "promised",
+      "calls": {
+        "avg": 34.1640625,
+        "se": 1.4884635660206187,
+        "n": 128
+      },
+      "max_calls": 79,
+      "observed_high": {
+        "avg": 0.8359375,
+        "se": 0.032861675748836264,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 48,
+      "method": "collision2",
+      "calls": {
+        "avg": 430.0859375,
+        "se": 35.07053850009972,
+        "n": 128
+      },
+      "max_calls": 2145,
+      "observed_high": {
+        "avg": 0.875,
+        "se": 0.02934655810211727,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 48,
+      "method": "calibrated",
+      "calls": {
+        "avg": 1100.109375,
+        "se": 104.58253757039114,
+        "n": 128
+      },
+      "max_calls": 6119,
+      "observed_high": {
+        "avg": 0.8515625,
+        "se": 0.0315484639796987,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 48,
+      "method": "joint",
+      "calls": {
+        "avg": 688.640625,
+        "se": 43.82116222395683,
+        "n": 128
+      },
+      "max_calls": 2265,
+      "observed_high": {
+        "avg": 0.8984375,
+        "se": 0.02680456515850638,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 192,
+      "method": "promised",
+      "calls": {
+        "avg": 73.875,
+        "se": 3.3497157300942635,
+        "n": 128
+      },
+      "max_calls": 167,
+      "observed_high": {
+        "avg": 0.921875,
+        "se": 0.023813825861573653,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 192,
+      "method": "collision2",
+      "calls": {
+        "avg": 1648.515625,
+        "se": 129.98446444515352,
+        "n": 128
+      },
+      "max_calls": 9817,
+      "observed_high": {
+        "avg": 0.8828125,
+        "se": 0.02854125206846796,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 192,
+      "method": "calibrated",
+      "calls": {
+        "avg": 3494.03125,
+        "se": 260.314065390152,
+        "n": 128
+      },
+      "max_calls": 16020,
+      "observed_high": {
+        "avg": 0.9140625,
+        "se": 0.02487009494926453,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 192,
+      "method": "joint",
+      "calls": {
+        "avg": 2055.5703125,
+        "se": 164.48148091629804,
+        "n": 128
+      },
+      "max_calls": 10954,
+      "observed_high": {
+        "avg": 0.8671875,
+        "se": 0.030114393430435732,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 768,
+      "method": "promised",
+      "calls": {
+        "avg": 181.9375,
+        "se": 8.766195290549215,
+        "n": 128
+      },
+      "max_calls": 455,
+      "observed_high": {
+        "avg": 0.921875,
+        "se": 0.023813825861573653,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 768,
+      "method": "collision2",
+      "calls": {
+        "avg": 6320.3515625,
+        "se": 519.3544648040868,
+        "n": 128
+      },
+      "max_calls": 34713,
+      "observed_high": {
+        "avg": 0.8828125,
+        "se": 0.02854125206846796,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 768,
+      "method": "calibrated",
+      "calls": {
+        "avg": 10611.609375,
+        "se": 845.6753481349717,
+        "n": 128
+      },
+      "max_calls": 41492,
+      "observed_high": {
+        "avg": 0.8671875,
+        "se": 0.030114393430435732,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 768,
+      "method": "joint",
+      "calls": {
+        "avg": 6412.6484375,
+        "se": 462.97957414078763,
+        "n": 128
+      },
+      "max_calls": 27009,
+      "observed_high": {
+        "avg": 0.9296875,
+        "se": 0.022687304775629108,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 3072,
+      "method": "promised",
+      "calls": {
+        "avg": 432.8203125,
+        "se": 21.90616855291044,
+        "n": 128
+      },
+      "max_calls": 1059,
+      "observed_high": {
+        "avg": 0.8515625,
+        "se": 0.0315484639796987,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 3072,
+      "method": "collision2",
+      "calls": {
+        "avg": 20869.0625,
+        "se": 1977.5315666358129,
+        "n": 128
+      },
+      "max_calls": 118850,
+      "observed_high": {
+        "avg": 0.859375,
+        "se": 0.030847556262404395,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 3072,
+      "method": "calibrated",
+      "calls": {
+        "avg": 42293.3671875,
+        "se": 3514.913209306255,
+        "n": 128
+      },
+      "max_calls": 249756,
+      "observed_high": {
+        "avg": 0.890625,
+        "se": 0.02769520686450485,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    },
+    {
+      "m": 3072,
+      "method": "joint",
+      "calls": {
+        "avg": 24572.859375,
+        "se": 2137.4324109166596,
+        "n": 128
+      },
+      "max_calls": 143513,
+      "observed_high": {
+        "avg": 0.8515625,
+        "se": 0.0315484639796987,
+        "n": 128
+      },
+      "target_high": 0.8705865369971728
+    }
+  ],
+  "cost": "all source calls, uncapped; no wall-clock or model evidence"
+}

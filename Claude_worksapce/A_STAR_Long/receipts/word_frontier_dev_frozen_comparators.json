@@ -1,0 +1,43 @@
+{
+  "frozen_at": "2026-12-03T12:19:54.707Z",
+  "source_dev_zip": "results/local_runs/a1-a100hm-20261203/word_frontier_dev.zip",
+  "wf_script_sha256": "3ceb8df6b9196521",
+  "dev_contexts": 16,
+  "dev_reps": 24,
+  "wald_64_dev": {
+    "delivery": 1,
+    "rmst_ms": 62.7,
+    "p95_ms": 130.67,
+    "physical": 560,
+    "tv": 0.1393,
+    "abs_top5": 0.0361
+  },
+  "comparator_1_mean_matched": {
+    "arm": "factorial_640",
+    "rule": "min dev uncond_plugin_tv among approx arms with dev mean RMST <= wald_64",
+    "dev_rmst_ms": 59.44,
+    "dev_p95_ms": 61.72,
+    "dev_tv": 0.1875,
+    "dev_dTV_vs_wald": {
+      "mean": 0.048273,
+      "ci95": [
+        0.024839,
+        0.072056
+      ]
+    }
+  },
+  "comparator_2_p95_matched": {
+    "arm": "factorial_1024",
+    "rule": "min dev uncond_plugin_tv among approx arms with dev mean p95 <= wald_64",
+    "dev_rmst_ms": 84.79,
+    "dev_p95_ms": 88.12,
+    "dev_tv": 0.17,
+    "dev_dTV_vs_wald": {
+      "mean": 0.030763,
+      "ci95": [
+        -0.005087,
+        0.068456
+      ]
+    }
+  }
+}

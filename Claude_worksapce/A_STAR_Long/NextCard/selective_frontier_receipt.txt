@@ -1,0 +1,4 @@
+90 configurations, verified each true orientation separately; rational exact.
+M=2 rho=2 n=3 alpha=log2(5): delivery >=  1/10 max heavy= 118/135 minimum conditional TV= 0
+M=2 rho=2 n=3 alpha=log2(5): delivery >=  1/2 max heavy= 22/27 minimum conditional TV= 1/54
+M=2 rho=2 n=3 alpha=log2(5): delivery >=  1 max heavy= 20/27 minimum conditional TV= 5/54
