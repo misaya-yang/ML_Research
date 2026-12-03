@@ -10,10 +10,10 @@ Data commit `b55ed871fb1f78cb6f0df155b3021f9498fc4fd9`
 
 ## A100 40GB
 
-- Current task `granite8b-hard-b1-7` · connecting
+- Current task `granite8b-hard-b1-7` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-03T21:15:26+00:00 · `b55ed871fb1f78cb6f0df155b3021f9498fc4fd9`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T21:17:18+00:00 · 0% GPU
 - Retries 0 · No reported error
 - Next `granite8b-t0.7-hard-b0`
 
@@ -22,7 +22,7 @@ Data commit `b55ed871fb1f78cb6f0df155b3021f9498fc4fd9`
 - Current task `granite8b-math500-b0` · running
 - Questions 449/500
 - Last checkpoint UTC 2026-12-03T21:15:26+00:00 · `b55ed871fb1f78cb6f0df155b3021f9498fc4fd9`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T21:17:18+00:00 · 93% GPU
 - Retries 0 · No reported error
 - Next `qwen7b-t0.7-hard-b0`
 
