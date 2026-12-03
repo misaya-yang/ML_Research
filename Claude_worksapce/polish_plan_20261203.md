@@ -2,7 +2,7 @@
 
 **结论先说：** ICLR'27 在结论里亲口列了四个开放问题（对幂次的最优依赖、分数幂的碰撞尺度、跨输出共享样本、近似采样的代价），我们对四个都有结果，其中前两个是完整解答。论文的定位因此可以非常清楚：**"Exact Probability Powering 的完整复杂度：回答 [ICLR'27] 留下的开放问题"**。最大的新信息是分数幂**根本没有碰撞尺度**：最优成本是 R=Z_{α−1}/Z_α，在均匀分布上是线性的，而整数幂是次线性的。对方在结论里提出的分数方案（CFTP 加 Mendo）正好落在我们证明注定更慢的"只看匹配"类里。最该先做的三件事是：(1) 12/8 前独立审整数全 k 定理，并做新颖性清查；(2) 补上 Lean 4 形式化，因为对方所有定理都形式化了，这是审稿人会拿来对比的门槛；(3) 实验在对方的同一套 Qwen 答案池和协议上做，并延伸到对方做不了的大 k 和分数 α。
 
-> 资料来源：本版依据你上传的 ICLR'27 原文（`/mnt/project-files/references/ICLR27_KegWkHURAG.txt`，行号指该文本文件左侧编号），不再依赖仓库笔记。**审稿意见和作者回复不在这份 PDF 里**，第 5 节中涉及审稿人的部分仍然来自仓库笔记，未核实。
+> 资料来源：本版依据你上传的 ICLR'27 原文（`/mnt/project-files/references/ICLR27_KegWkHURAG.txt`，l.N 指该文本文件的第 N 行，不是论文页边的行号），不再依赖仓库笔记。**审稿意见和作者回复不在这份 PDF 里**，第 5 节中涉及审稿人的部分仍然来自仓库笔记，未核实。
 
 ---
 
@@ -10,12 +10,12 @@
 
 | # | 要点 | 核对结果 | 原文位置 |
 |---|---|---|---|
-| 1 | 结论把"对幂次的最优依赖"和"分数幂的碰撞尺度"列为开放；分数方案 = 整数采样器 + Mendo 以 p_x^β 接受 = CALM 两段式 | **属实。** 原文："The optimal dependence on the power is open. Noninteger powers α = k + β ≥ 2 can be sampled exactly by accepting our output x with probability p_x^β through a Bernoulli factory (Mendo, 2019), which is the exact two-stage scheme of CALM … Open questions include the collision scale for fractional powers, sharing samples across outputs …, and the cost of approximate sampling." 这只是一段话，**没有分析、没有成本界、没有下界**。另外 C.1 写道 "a noninteger power has no direct analogue of the stopping rule that waits for a label's kth occurrence" | 文本 l.829–835（原文行 529–535）；l.2236–2238（原文行 1424–1427） |
+| 1 | 结论把"对幂次的最优依赖"和"分数幂的碰撞尺度"列为开放；分数方案 = 整数采样器 + Mendo 以 p_x^β 接受 = CALM 两段式 | **属实。** 原文："The optimal dependence on the power is open. Noninteger powers α = k + β ≥ 2 can be sampled exactly by accepting our output x with probability p_x^β through a Bernoulli factory (Mendo, 2019), which is the exact two-stage scheme of CALM … Open questions include the collision scale for fractional powers, sharing samples across outputs …, and the cost of approximate sampling." 这只是一段话，**没有分析、没有成本界、没有下界**。另外 C.1 写道 "a noninteger power has no direct analogue of the stopping rule that waits for a label's kth occurrence" | l.829–835；l.2236–2238 |
 | 1b | 我们的分离是否正好覆盖他们的方案 | **覆盖。** 他们的方案每轮先用 CFTP 产生 x（只保留 x），再用新鲜样本是否等于 x 喂给 Mendo 工厂，失败就整轮重来。这正是我们"只看匹配、平稳重启"类，接受常数 c=1。我们的类内最优成本恒等式给出其成本 = R + (Z_k/Z_α)·E[T_CFTP]，而 E[T_CFTP] ≥ μ_k（他们自己的定理 2）。所以在"两稀有头加长尾"族上，他们的方案 ≥ Θ(m^{1+β})，而最优是 Θ(m)。这个下界只用到他们自己的定理，不依赖 C_k 有多大。唯一的前提是"拒绝后整轮重来"，原文描述的就是这种 | 我们：`experiments/a1_fractional/THEOREM.md` §2、§4 |
-| 2 | B.1：此构造 C_k ≥ 2^{k−1}；证明的 C_5 = 1.3×10^9；k² 只对已知两标签成立；ℓ 次幂复合得到 q_{kℓ} | **属实。** 命题 12：公平硬币上 E T = 2^{k−1}，因此 C_k ≥ 2^{k−1}；表中"Proven bound C_k"在 k=5 为 1.3e9；赌徒破产走只在 "a known two-label alphabet" 上 k²；复合 q_k → q_{kℓ} 出现在结论，**不在 B.1** | l.1096–1136；l.1553；l.822–823 |
-| 2b | 重查我们旧笔记"B.1 递归在 k 为 2 的幂时匹配" | **旧笔记不对，应撤回。** B.1 没有递归。用结论里的复合做递归：公平硬币上 k=2 的 CFTP 每次输出耗 5 抽（原文 l.1120），q_2 作用于公平硬币仍是公平硬币，所以 k=2^j 的递归成本是 5^j = k^{log₂5} ≈ k^{2.32}，是多项式，但不是 k²。而在均匀 n 上递归完全丢掉碰撞尺度：k=4 时约为 n，而 μ_4 约为 n^{3/4}；k=8 时约为 n^{3/2}，而 μ_8 约为 n^{7/8}。对照之下，我们的整数定理在公平硬币上给出 F_k = 2k/(2^{1/k}−1) ≈ 2.9k²，与已知字母表的赌徒破产同阶，而且是对所有输入成立的通用采样器 | 推导见本行；原文 l.1117–1121 |
+| 2 | B.1：此构造 C_k ≥ 2^{k−1}；证明的 C_5 = 1.3×10^9；k² 只对已知两标签成立；ℓ 次幂复合得到 q_{kℓ} | **属实。** 命题 12：公平硬币上 E T = 2^{k−1}，因此 C_k ≥ 2^{k−1}；表中"Proven bound C_k"在 k=5 为 1.3e9；赌徒破产走只在 "a known two-label alphabet" 上 k²；复合 q_k → q_{kℓ} 出现在结论，**不在 B.1** | l.1697–1760；l.2424；l.822–823 |
+| 2b | 重查我们旧笔记"B.1 递归在 k 为 2 的幂时匹配" | **旧笔记不对，应撤回。** B.1 没有递归。用结论里的复合做递归：公平硬币上 k=2 的 CFTP 每次输出耗 5 抽（原文 l.1728），q_2 作用于公平硬币仍是公平硬币，所以 k=2^j 的递归成本是 5^j = k^{log₂5} ≈ k^{2.32}，是多项式，但不是 k²。而在均匀 n 上递归完全丢掉碰撞尺度：k=4 时约为 n，而 μ_4 约为 n^{3/4}；k=8 时约为 n^{3/2}，而 μ_8 约为 n^{7/8}。对照之下，我们的整数定理在公平硬币上给出 F_k = 2k/(2^{1/k}−1) ≈ 2.9k²，与已知字母表的赌徒破产同阶，而且是对所有输入成立的通用采样器 | 推导见本行；原文 l.1723–1728 |
 | 3 | 所有定理都在 Lean 4 中形式化 | **属实。** "All theorems, lemmas, and propositions are formally verified (Appendix D) in Lean 4 with Mathlib"；附录 D 说没有 sorry，只用标准公理 | l.161；l.2332–2356 |
-| 4 | 实验：Qwen2.5-7B/1.5B，MATH500/AIME，k=2..5，池化经验 oracle，实时延迟，精确混合；提到给只给输出的教师做锐化目标 | **属实。** 7B 做 MATH500 和 AIME 2024+2025 共 60 题，1.5B 做 MATH500，每题池约 87/64/330 条；k=2..5；1060 个答案分布；F.3 在 RTX A5000 上测实时延迟（k=4 首个输出 3.0×、1.9× 快于拒绝）；F.4 混合只比更便宜的一方贵 1%；F.5 测 CALM 批近似的偏差；每个设置 100 万输出过 48 项检验；结论提到 "potentially as sharpened targets when a teacher model exposes only its outputs" | l.711–810；l.1589–1725；l.823–824 |
+| 4 | 实验：Qwen2.5-7B/1.5B，MATH500/AIME，k=2..5，池化经验 oracle，实时延迟，精确混合；提到给只给输出的教师做锐化目标 | **属实。** 7B 做 MATH500 和 AIME 2024+2025 共 60 题，1.5B 做 MATH500，每题池约 87/64/330 条；k=2..5；1060 个答案分布；F.3 在 RTX A5000 上测实时延迟（k=4 首个输出 3.0×、1.9× 快于拒绝）；F.4 混合只比更便宜的一方贵 1%；F.5 测 CALM 批近似的偏差；每个设置 100 万输出过 48 项检验；结论提到 "potentially as sharpened targets when a teacher model exposes only its outputs" | l.711–810；l.2481–2625；l.823–824 |
 
 ---
 
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | 整数 k 上界 | CFTP：≤ C_k μ_k ≤ kC_k/‖p‖_k，C_2<11；C_k ≥ 2^{k−1}（此构造），证明值 C_5=1.3e9（定理 1，B.1） | 倍增留出批次：显式函数 F_k(p)，**(log2/12)F_k ≤ OPT_k ≤ 720F_k，常数与 p、k、支持大小都无关** | 我们：`experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md` 定理 1，**agent 写的证明，尚未独立审** |
 | 整数 k 下界 | 任何通用精确采样器 ≥ J_k（几乎处处），即 ≥ μ_k（定理 2） | 同一组绝对常数下的匹配下界，含集中分布的分支（q_*>1/2） | 同上 |
-| 对 k 的依赖 | **结论明说开放**；B.3 命题 14：支持一致的常数增长快于 2^k；"sharp growth rate … remains open" | 一致于 k 的显式刻画，**回答开放问题 1**；公平硬币上 ≈2.9k²，与已知字母表的赌徒破产同阶 | 同上；原文 l.829、l.2083、l.1377 |
+| 对 k 的依赖 | **结论明说开放**；B.3 命题 14：支持一致的常数增长快于 2^k；"sharp growth rate … remains open" | 一致于 k 的显式刻画，**回答开放问题 1**；公平硬币上 ≈2.9k²，与已知字母表的赌徒破产同阶 | 同上；原文 l.829、l.2083、l.2163 |
 | 分数 α 算法 | 结论一句话：CFTP + Mendo（α≥2），无成本分析 | Wald 停止碰撞门（r=⌊α⌋），无调参，闭式期望成本；也覆盖 1<α<2 | `Claude_worksapce/A_STAR_Long/core/WALD_STOPPED.md` 定理 1–2 |
 | 分数 α 的复杂度 | **结论明说开放**（"collision scale for fractional powers"） | **回答开放问题 2，而且答案是否定的：分数幂没有碰撞尺度。** 对所有通用精确采样器，E[T] ≥ (1−β)R；Wald 门达到 O_α(R)。均匀 N 上 R=N（线性），而整数幂是 N^{1−1/k} | `experiments/a1_fractional/THEOREM.md` §1；WALD_STOPPED 定理 2 |
 | 他们的分数方案有多差 | 未分析 | 属于"只看匹配"类，类内最优恰为 R+(Z_k/Z_α)inf E[T_k]；在两稀有头加长尾族上 Θ(m^{1+β}) 对最优 Θ(m)。只用他们自己的定理 2 即可得到 | THEOREM.md §2、§4；本文 §0 第 1b 行 |
@@ -120,7 +120,7 @@
 - **标题候选：** 《Fractional Powers Have No Collision Scale: The Complete Complexity of Exact Probability Powering from Samples》《Exact Probability Powering at Every Power》。
 - **一句话主张：** "只能抽样时，整数幂的最优成本可以对所有 k 一致地刻画；分数幂没有碰撞尺度，最优成本是 Z_{α−1}/Z_α，只有看完整标签、阶数不低于 ⌊α⌋ 的方法才能达到。"
 - **引言第一段直接引用对方结论里的开放问题**，逐条说明我们回答了哪几个、回答到什么程度。语气是延续，不是对抗。
-- **"为什么要精确"：** 对方已经给了标准答案（无调参、保持下游蒙特卡洛无偏、作为近似锐化的基准，原文 l.57–59），直接沿用并引用。我们补一条自己的：已知谱前沿定理说明，即使把整个谱告诉算法，次线性近似也可能有 ≥1/7 的最坏误差。**不要**说精确能提高准确率。
+- **"为什么要精确"：** 对方已经给了标准答案（无调参、保持下游蒙特卡洛无偏、作为近似锐化的基准，原文 l.84–86），直接沿用并引用。我们补一条自己的：已知谱前沿定理说明，即使把整个谱告诉算法，次线性近似也可能有 ≥1/7 的最坏误差。**不要**说精确能提高准确率。
 - **投稿去向：** ICML 主会理论方向。若 12/20 时 1.1 和 1.3 都没进展、Lean 保底也没完成，考虑改投 COLT（截止日期请核对）。
 
 ---
