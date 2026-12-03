@@ -353,6 +353,8 @@ def run_task(store, task_spec, direct):
                total_questions=sum(expect.values()) or 4, dataset_counts=dict(store.counts(task_spec)),
                error=None, last_progress_utc=utc())
     complete = False
+    received_blocks = 0
+    last_display = 0.0
     with (root / "run.log").open("w", buffering=1) as log:
         with subprocess.Popen(command, stdin=subprocess.PIPE if payload else subprocess.DEVNULL,
                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1) as proc:
@@ -366,8 +368,12 @@ def run_task(store, task_spec, direct):
                 e = json.loads(line.removeprefix(EVENT))
                 if e["kind"] == "shard":
                     if store.receive(e):
-                        counts = store.counts(task_spec)
-                        store.mark(done_questions=sum(counts.values()), dataset_counts=dict(counts), last_progress_utc=utc())
+                        received_blocks += 1
+                        if time.monotonic() - last_display >= 2:
+                            counts = store.counts(task_spec)
+                            store.mark(done_questions=sum(counts.values()), dataset_counts=dict(counts),
+                                       verified_new_blocks=received_blocks, last_progress_utc=utc())
+                            last_display = time.monotonic()
                 else:
                     log.write(line)
                     if e["kind"] == "generator_started":
@@ -384,6 +390,9 @@ def run_task(store, task_spec, direct):
     if code or not complete or store.partial:
         detail = (root / "run.log").read_text(errors="replace").splitlines()[-1:]
         raise RuntimeError(f"Colab exit {code}. {' '.join(detail)[:480]}")
+    if task_spec["kind"] != "smoke":
+        counts = store.counts(task_spec)
+        store.mark(done_questions=sum(counts.values()), dataset_counts=dict(counts), verified_new_blocks=received_blocks)
     store.finish(task_spec)
 
 
@@ -401,7 +410,8 @@ def absorb_old_g4(store, legacy):
         completed = len(list((store.shards / "qwen7b/math500").glob("*.b1.jsonl.gz")))
         old = read(legacy / "status.json", {})
         store.mark(phase="running_existing", current="qwen7b-math500-existing-100x128", done_questions=completed,
-                   total_questions=100, error=old.get("reason"), last_progress_utc=utc() if completed != store.state.get("done_questions") else store.state.get("last_progress_utc", utc()))
+                   total_questions=100, error=old.get("reason"), next_task="Qwen 7B MATH500 expansion, then Granite when A100 Qwen 1.5B starts",
+                   last_progress_utc=utc() if completed != store.state.get("done_questions") else store.state.get("last_progress_utc", utc()))
         if completed == 100 and old.get("phase") in {"answer_pool_complete_screening", "complete"}:
             # The CUDA process is already done. Only retire our previous local screening bridge if still present.
             pid = int((legacy / "dispatch.pid").read_text())
@@ -414,7 +424,8 @@ def absorb_old_g4(store, legacy):
             store.finish(task("qwen7b", ["math500"], [1], name="qwen7b-math500-existing-100x128", question_limit=100))
             return
         if old.get("phase") in {"incomplete", "session_disconnected"}:
-            raise RuntimeError(f"Previous G4 generation stopped at {completed}/100: {old.get('reason')}")
+            store.mark(phase="resuming_existing", error=f"Previous G4 generation stopped at {completed}/100: {old.get('reason')}")
+            return
         time.sleep(4)
 
 
@@ -422,9 +433,11 @@ def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
     store = Store(base, card)
     with locked(store.base / "queue.lock"):
         if smoke_log and "a100-smoke" not in store.state["finished"]:
+            smoke_started = store.state.get("last_progress_utc", utc())
             for _ in range(180):
                 text = smoke_log.read_text(errors="replace") if smoke_log.is_file() else ""
-                store.mark(phase="smoke", current="a100-smoke", done_questions=0, total_questions=4)
+                store.mark(phase="smoke", current="a100-smoke", done_questions=0, total_questions=4,
+                           next_task="qwen7b-1024", last_progress_utc=smoke_started)
                 if "NIGHT_SMOKE_DONE 4 512" in text:
                     store.state["started"]["a100-smoke"] = utc()
                     store.mark(done_questions=4, dataset_counts={d: COUNTS[d] for d in SHORT})
@@ -574,6 +587,7 @@ def status_markdown(header):
         rows += [f"## {'A100 40GB' if card == 'a100' else 'G4 96GB'}", "",
                  f"- Current task `{s.get('current') or 'waiting'}` · {s.get('phase')}",
                  f"- Questions {s.get('done_questions', 0)}/{s.get('total_questions', 0)}",
+                 f"- Last checkpoint UTC {s.get('checkpoint_utc', 'pending')} · `{s.get('checkpoint_commit', 'pending')}`",
                  f"- Retries {s.get('retry', 0)} · {s.get('stalled_reason') or s.get('error') or 'No reported error'}",
                  f"- Next `{s.get('next_task') or 'waiting'}`", ""]
     return ("\n".join(rows) + "\n").encode()
@@ -586,7 +600,7 @@ def checkpoint(base, owners):
              else previous.get("cards", {}).get(card) or card_status(base, card, None) for card in SESSIONS}
     paths, seals = copy_checkpoints(base, owners, previous, prior_commit)
     files = ["night_pipeline.py", "requirements_colab.txt", "RUNBOOK_COLAB.md", ".gitattributes"]
-    if "colab_night_protocol" not in previous:
+    if "colab_night_protocol" not in previous or len(owners) == 2:
         paths += files
     with tempfile.TemporaryDirectory(prefix="night-index-") as directory:
         env = {**os.environ, "GIT_INDEX_FILE": str(Path(directory) / "index")}
@@ -599,7 +613,10 @@ def checkpoint(base, owners):
                     raise RuntimeError("Git LFS did not filter the canonical pool; checkpoint withheld")
         tree = git("write-tree", env=env)
         data_commit = git("commit-tree", tree, "-p", prior_commit, "-m", "Checkpoint Colab answer shards", env=env)
-        status = dict(colab_night_protocol=1, checkpoint_utc=utc(), checkpoint_commit=data_commit,
+        stamp = utc()
+        for card in owners:
+            cards[card].update(checkpoint_utc=stamp, checkpoint_commit=data_commit)
+        status = dict(colab_night_protocol=1, checkpoint_utc=stamp, checkpoint_commit=data_commit,
                       source_commit=BASE, cards=cards, pools=seals)
         write(REPO / "night_status.json", status)
         write(REPO / "NIGHT_STATUS.md", status_markdown(status))
