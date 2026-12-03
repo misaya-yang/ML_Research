@@ -1,0 +1,33 @@
+{
+  "colab_night_protocol": 1,
+  "checkpoint_utc": "2026-12-03T16:11:41+00:00",
+  "checkpoint_commit": "2780a74f8a02fe9d1f1d4996b45c908cab6cfa37",
+  "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
+  "cards": {
+    "a100": {
+      "card": "a100",
+      "finished": {},
+      "started": {},
+      "retry": 0,
+      "updated_utc": "2026-12-03T16:11:37+00:00",
+      "phase": "smoke",
+      "current": "a100-smoke",
+      "done_questions": 0,
+      "total_questions": 4
+    },
+    "g4": {
+      "card": "g4",
+      "finished": {},
+      "started": {},
+      "retry": 0,
+      "updated_utc": "2026-12-03T16:11:37+00:00",
+      "phase": "running_existing",
+      "current": "qwen7b-math500-existing-100x128",
+      "done_questions": 48,
+      "total_questions": 100,
+      "error": null,
+      "last_progress_utc": "2026-12-03T16:11:37+00:00"
+    }
+  },
+  "pools": {}
+}
