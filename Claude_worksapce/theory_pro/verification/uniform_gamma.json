@@ -1,0 +1,31 @@
+{
+  "rational_coordinate_equalities": 20,
+  "gamma_sampler": {
+    "seed": 12032026,
+    "outputs": 120000,
+    "p": [
+      0.5,
+      0.3333333333333333,
+      0.16666666666666666
+    ],
+    "n": 8,
+    "h": 3,
+    "delta": 0.25,
+    "c": 0.25,
+    "expected_success": 0.4131852765433104,
+    "expected_cost": 20.990085344814535,
+    "observed_cost": 20.99705,
+    "cost_standard_error": 0.04789654377838232,
+    "observed_source_calls": 2519646,
+    "target": [
+      0.7264014491770467,
+      0.23819121488839987,
+      0.0354073359345534
+    ],
+    "observed_frequencies": [
+      0.72625,
+      0.23844166666666666,
+      0.03530833333333333
+    ]
+  }
+}

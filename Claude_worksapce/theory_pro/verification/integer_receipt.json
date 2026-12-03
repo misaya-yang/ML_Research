@@ -1,0 +1,92 @@
+{
+  "integer_grid_denominator": 12,
+  "primitive_positive_laws_by_support": {
+    "1": 1,
+    "2": 23,
+    "3": 44,
+    "4": 48,
+    "5": 40,
+    "6": 29,
+    "7": 19,
+    "8": 12
+  },
+  "batches": "n in unique {k,k+2,2k}, k=2,...,6, support=1,...,8",
+  "single_batch": [
+    {
+      "k": 2,
+      "histograms": 912,
+      "heldout_coefficients": 786,
+      "rational_evaluations": 432
+    },
+    {
+      "k": 3,
+      "histograms": 5478,
+      "heldout_coefficients": 2964,
+      "rational_evaluations": 648
+    },
+    {
+      "k": 4,
+      "histograms": 15664,
+      "heldout_coefficients": 6198,
+      "rational_evaluations": 648
+    },
+    {
+      "k": 5,
+      "histograms": 39975,
+      "heldout_coefficients": 12798,
+      "rational_evaluations": 648
+    },
+    {
+      "k": 6,
+      "histograms": 92392,
+      "heldout_coefficients": 25239,
+      "rational_evaluations": 648
+    }
+  ],
+  "exact_joint_checks": 72,
+  "minimal_budget_binary": [
+    {
+      "m": 1,
+      "n": 2,
+      "union_bound": "1/2",
+      "optimal_delivery": "1/2"
+    },
+    {
+      "m": 2,
+      "n": 4,
+      "union_bound": "1",
+      "optimal_delivery": "1/4"
+    },
+    {
+      "m": 3,
+      "n": 6,
+      "union_bound": "1",
+      "optimal_delivery": "1/8"
+    },
+    {
+      "m": 4,
+      "n": 8,
+      "union_bound": "1",
+      "optimal_delivery": "1/16"
+    },
+    {
+      "m": 8,
+      "n": 16,
+      "union_bound": "1",
+      "optimal_delivery": "1/256"
+    },
+    {
+      "m": 16,
+      "n": 32,
+      "union_bound": "1",
+      "optimal_delivery": "1/65536"
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "union_bound": "1",
+      "optimal_delivery": "1/4294967296"
+    }
+  ],
+  "constant_certificates": "passed"
+}

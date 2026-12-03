@@ -89,11 +89,17 @@ def load_problems(name):
     cols = ds.column_names
     pick = lambda cands: next((c for c in cands if c in cols), None)
     p, a, i = pick(pf), pick(af), pick(idf)
-    if p is None:
-        raise SystemExit(f"{name}: none of {pf} in columns {cols}; edit DATASETS")
+    if p is None or a is None:
+        raise ValueError(f"{name}: expected problem {pf} and answer {af}, got columns {cols}")
+    if len(ds) != DATASETS[name][8]:
+        raise ValueError(f"{name}: expected {DATASETS[name][8]} problems, got {len(ds)}")
+    seen = set()
     out = []
     for j, row in enumerate(ds):
-        pid = f"{name}/{row[i] if i else j}"
+        pid = f"{name}/{row[i] if i and row[i] is not None else j}"
+        if pid in seen:
+            raise ValueError(f"{name}: duplicate problem ID {pid}")
+        seen.add(pid)
         if kind == "mc":
             opts = [row["Correct Answer"], row["Incorrect Answer 1"], row["Incorrect Answer 2"],
                     row["Incorrect Answer 3"]]
@@ -155,6 +161,8 @@ def plan(args):
     for model, dsets, n in PLANS[args.plan]:
         for blk in range((n + BLOCK - 1) // BLOCK):  # block-major: every pool reaches 128, then 256, ...
             for d in dsets:
+                if d == "gpqa_diamond" and not args.include_gpqa:
+                    continue
                 j = job_id(model, d, blk)
                 if j not in seen:
                     seen.add(j)
@@ -169,7 +177,7 @@ def plan(args):
         rows.append({"job": j, "est_gpu_hours": round(h, 2), "assumed_tok_s": round(tps), "mean_out_tokens": round(mt)})
     path = Path(args.out) / f"manifest_{args.plan}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps({"plan": args.plan, "block": BLOCK, "jobs": rows, "est_gpu_hours_total": tot},
+    path.write_text(json.dumps({"plan": args.plan, "block": BLOCK, "gpqa_included": args.include_gpqa, "jobs": rows, "est_gpu_hours_total": tot},
                                indent=1))
     by = {}
     for r in rows:
@@ -183,6 +191,11 @@ def plan(args):
 
 def run_manifest(args):
     man = json.loads(Path(args.manifest).read_text())
+    jobs = [r["job"] for r in man["jobs"]]
+    if man.get("block") != BLOCK or len(set(jobs)) != len(jobs):
+        raise SystemExit("manifest has incorrect block size or duplicate jobs")
+    if any(j.split(":")[1] == "gpqa_diamond" for j in jobs) and not args.include_gpqa:
+        raise SystemExit("GPQA manifest requires --include-gpqa; otherwise build the default public-only plan")
     mine = [r["job"] for i, r in enumerate(man["jobs"]) if i % args.workers == args.worker]
     print(f"worker {args.worker}/{args.workers}: {len(mine)} jobs", flush=True)
     i = 0
@@ -194,6 +207,12 @@ def run_manifest(args):
         i += len(grp)
         cmd = [sys.executable, __file__, "--out", args.out, "--model", model, "--jobs", ",".join(grp),
                "--gpu_mem", str(args.gpu_mem), "--requests_per_call", str(args.requests_per_call)]
+        if args.limit is not None:
+            cmd += ["--limit", str(args.limit)]
+        if args.include_gpqa:
+            cmd += ["--include-gpqa"]
+        if args.keep_text:
+            cmd += ["--keep_text"]
         print("\n=== " + " ".join(cmd), flush=True)
         r = subprocess.run(cmd)
         if r.returncode:
@@ -202,6 +221,8 @@ def run_manifest(args):
 
 def generate(args, model_tag, jobs):
     """jobs: list of (dataset, block). Writes missing (problem, block) files only."""
+    if any(d == "gpqa_diamond" for d, _ in jobs) and not args.include_gpqa:
+        raise SystemExit("GPQA requires --include-gpqa and approval/access on Hugging Face")
     hf, ctx_cap, _ = MODELS[model_tag]
     probs = {}
     for d in sorted({d for d, _ in jobs}):
@@ -243,7 +264,9 @@ def generate(args, model_tag, jobs):
             text = tok.apply_chat_template([{"role": "system", "content": SYSTEM}, {"role": "user", "content": u}],
                                            tokenize=False, add_generation_prompt=True)
             plen = len(tok(text)["input_ids"])
-            mt = DATASETS[d][7] if not ctx_cap else min(DATASETS[d][7], ctx_cap - plen - 8)
+            mt = min(DATASETS[d][7], max_len - plen - 8)
+            if mt <= 0:
+                raise ValueError(f"{p['pid']}: prompt does not fit model context cap")
             for idx in range(b * BLOCK, (b + 1) * BLOCK):
                 s = seed_for(hf, p["pid"], idx)
                 prompts.append(text)
@@ -253,6 +276,8 @@ def generate(args, model_tag, jobs):
         tg = time.time()
         outs = llm.generate(prompts, params, use_tqdm=False)
         sec = time.time() - tg
+        if len(outs) != len(owners):
+            raise RuntimeError(f"vLLM returned {len(outs)} outputs for {len(owners)} requests")
         rows, ntok = {}, 0
         for (d, p, b, idx, s, plen, mt), o in zip(owners, outs):
             c = o.outputs[0]
@@ -268,6 +293,8 @@ def generate(args, model_tag, jobs):
             rows.setdefault((d, p["pid"], b), []).append(r)
         for d, p, b in group:
             rr = rows[(d, p["pid"], b)]
+            if len(rr) != BLOCK:
+                raise RuntimeError(f"{p['pid']}: refusing to checkpoint a partial block")
             rr[0]["gold"] = p["gold"]
             write_atomic(shard_path(Path(args.out) / "pools" / model_tag / d, p["pid"], b), rr)
         with open(Path(args.out) / "pools" / model_tag / f"THROUGHPUT.{socket.gethostname()}.jsonl", "a") as f:
@@ -296,9 +323,30 @@ def main():
     ap.add_argument("--requests_per_call", type=int, default=4096,
                     help="requests per vLLM call (= work lost on preemption; files are written after each call)")
     ap.add_argument("--keep_text", action="store_true", help="store full generations (not for GPQA)")
-    ap.add_argument("--list", action="store_true", help="print dataset sizes and one example, then exit")
+    ap.add_argument("--list", action="store_true", help="validate dataset fields and report counts, then exit")
+    ap.add_argument("--include-gpqa", action="store_true", help="explicitly opt into licensed GPQA-Diamond")
     ap.add_argument("--gpu_mem", type=float, default=0.90)
     args = ap.parse_args()
+    if args.workers < 1 or not 0 <= args.worker < args.workers or (args.limit is not None and args.limit < 1):
+        ap.error("require 0 <= worker < workers, and limit >= 1 if specified")
+    if args.list:
+        dsets = args.datasets or (PRESETS[args.preset][1] if args.preset else list(DATASETS))
+        failed = []
+        for d in dsets:
+            if d == "gpqa_diamond":
+                from huggingface_hub import get_token
+                if not args.include_gpqa or not get_token():
+                    print(f"{d}: SKIP (gated, expected {DATASETS[d][8]}; needs opt-in and authorized HF login)")
+                    continue
+            try:
+                ps = load_problems(d)
+                print(f"{d}: {len(ps)} problems (expected {DATASETS[d][8]})")
+            except Exception as e:
+                failed.append(d)
+                print(f"{d}: FAIL {type(e).__name__}: {e}", file=sys.stderr)
+        if failed:
+            raise SystemExit(2)
+        return
     if args.plan:
         return plan(args)
     if args.manifest:
@@ -310,12 +358,6 @@ def main():
         if not (args.model and (args.datasets or args.jobs)):
             ap.error("give --preset, or --model with --datasets/--jobs, or --plan, or --manifest")
         model, dsets, n = args.model, args.datasets or [], args.n_per_problem or BLOCK
-    if args.list:
-        for d in dsets:
-            ps = load_problems(d)
-            print(f"{d}: {len(ps)} problems (expected {DATASETS[d][8]}); first:",
-                  json.dumps(ps[0], ensure_ascii=False)[:400] if DATASETS[d][6] != "mc" else ps[0]["pid"])
-        return
     if args.jobs:
         jobs = [(j.split(":")[1], int(j.split(":")[2][1:])) for j in args.jobs.split(",")]
     else:

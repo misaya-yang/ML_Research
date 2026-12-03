@@ -185,22 +185,27 @@ def summarize(args):
             t = tops[0]
             mc = [r for r in p2 if r["rbin"] == j]
             w = max(mc, key=lambda r: r["total_ratio"]) if mc else None
-            desc = (f"{t['shape']}: masses[:3]={[float(f'{x:.3g}') for x in t['masses'][:3]]} "
-                    f"counts[:3]={t['counts'][:3]}")
+            def describe(v):
+                return (f"{v['shape']}: masses[:3]={[float(f'{x:.3g}') for x in v['masses'][:3]]} "
+                        f"counts[:3]={v['counts'][:3]}")
+            desc = describe(t)
+            total_desc = describe(p1["top"][w["rank"]]) if w else None
             rows.append({"alpha": a, "beta": float(eval(a)) % 1, "R bin": f"[{R_BINS[j]:g}, {R_BINS[j + 1]:g})",
                          "max gate_ratio": t["gate_ratio"],
                          "max total_ratio (MC)": w["total_ratio"] if w else None,
                          "its se": w["total_ratio_se"] if w else None,
                          "its E[T_k]/mu_k": w["ETk_over_mu_k"] if w else None,
-                         "max wald/R (MC)": max((r["wald_over_R"] for r in mc), default=None), "argmax": desc})
+                         "max wald/R (MC)": max((r["wald_over_R"] for r in mc), default=None),
+                         "total winner censored": w["ETk"].get("censored") if w else None,
+                         "gate argmax": desc, "total argmax": total_desc})
     text = ["# Exp 7: worst-case constant gap of the Wald gate, by R bin", "",
             "gate_ratio = (kR + (k/mu_k)^beta (Z_k/Z_alpha) mu_k) / ((1-beta)R): closed form, the gap that remains "
-            "even with an optimal inner integer sampler (ICLR'27 Thm 2). total_ratio uses the Monte Carlo E[T_k] "
-            "of the CFTP stage actually used. Both are maxima over the searched candidates, i.e. lower bounds on "
+            "with the collision lower bound substituted for the actual integer sampler cost (ICLR'27 Thm 2). total_ratio uses the Monte Carlo inner cost "
+            "of the CFTP stage actually used; if censored, it estimates restricted cost, not uncapped cost. The searched maxima do not bound "
             "the true worst case. The R < 10 bin is dominated by near-point masses, where (1-beta)R ~ 1 is a weak "
             "lower bound; the constant that matters asymptotically is the one in the large-R bins.", "",
             md_table(rows, ["alpha", "beta", "R bin", "max gate_ratio", "max total_ratio (MC)", "its se",
-                            "its E[T_k]/mu_k", "max wald/R (MC)", "argmax"])]
+                            "its E[T_k]/mu_k", "max wald/R (MC)", "total winner censored", "gate argmax", "total argmax"])]
     write_text(store.dir / "SUMMARY.md", "\n".join(text) + "\n")
     print("\n".join(text))
 

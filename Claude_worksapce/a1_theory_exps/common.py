@@ -389,8 +389,14 @@ class Store:
 
     def put(self, key, rec):
         rec = dict(rec, key=key, t=time.strftime("%Y-%m-%dT%H:%M:%S"))
-        with open(self.path, "a") as f:
-            f.write(json.dumps(rec) + "\n")
+        # A crash can leave the last JSON record without a final newline.
+        # Separate it before appending so the *next* complete record survives reload.
+        with open(self.path, "a+b") as f:
+            if f.tell():
+                f.seek(-1, os.SEEK_END)
+                if f.read(1) != b"\n":
+                    f.write(b"\n")
+            f.write((json.dumps(rec) + "\n").encode("utf-8"))
             f.flush()
             os.fsync(f.fileno())
         self.done[key] = rec

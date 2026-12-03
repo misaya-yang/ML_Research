@@ -40,6 +40,7 @@ PAPER_TABLE3 = {  # ICLR'27 App F.2 Table 3 / rebuttal r.335-338: (CFTP, early-a
     "qwen7b_aime": {2: (16.2, 34.4), 3: (65.3, 687), 4: (190, 14700), 5: (477, 3.34e5)},
     "qwen1.5b_math500": {2: (12.0, 26.9), 3: (41.8, 734), 4: (111, 42500), 5: (260, 3.19e6)},
 }
+PAPER_QUESTIONS = {"qwen7b_math500": 500, "qwen7b_aime": 60, "qwen1.5b_math500": 500}
 PAPER_SIZES = {"qwen7b_math500": 87, "qwen7b_aime": 64, "qwen1.5b_math500": 328}
 LEGACY = {"7b_math500": "qwen7b_math500", "7b_aime": "qwen7b_aime", "1.5b_math500": "qwen1.5b_math500"}
 
@@ -84,8 +85,30 @@ def load_pools(dirs, files, subsample=None):
         n = PAPER_SIZES.get(tag) if subsample == "paper" else (int(subsample) if subsample else None)
         if subsample == "paper" and n is None:
             continue
-        out[tag] = {pid: [lab for i, lab in sorted(v) if n is None or i < n] for pid, v in probs.items()}
+        out[tag] = {}
+        for pid, v in probs.items():
+            by_index = {}
+            for idx, label in v:
+                if n is not None and idx >= n:
+                    continue
+                if idx < 0 or idx in by_index:
+                    raise ValueError(f"{tag}/{pid}: invalid or duplicate sample index {idx}")
+                by_index[idx] = label
+            if subsample == "paper" and set(by_index) != set(range(n)):
+                raise ValueError(f"{tag}/{pid}: expected contiguous sample indices 0..{n-1}")
+            out[tag][pid] = [by_index[i] for i in sorted(by_index)]
     return out
+
+
+def validate_table3_pools(pools):
+    actual = {tag: len(qs) for tag, qs in pools.items()}
+    if actual != PAPER_QUESTIONS:
+        raise ValueError(f"Table 3 requires complete pools: expected {PAPER_QUESTIONS}, observed {actual}")
+    return actual
+
+
+def selected_grid(args):
+    return (["2", "3", "4", "5"], []) if args.table3_only else grid(args.grid)
 
 
 def law(labels):
@@ -148,7 +171,7 @@ def one_cell(job):
 
 def exp_dir(args):
     sub = f"_sub{args.subsample}" if args.subsample else ""
-    return f"{EXP}{sub}_{args.grid}"
+    return f"{EXP}{sub}_{args.grid}" + ("_table3_only" if args.table3_only else "")
 
 
 def mine(pid, args):
@@ -157,13 +180,17 @@ def mine(pid, args):
 
 def run(args):
     pools = load_pools(args.pools, args.pool_jsonl, args.subsample)
+    if args.table3_only:
+        print("Verified Table 3 pool coverage:", validate_table3_pools(pools))
+    if args.validate_pools_only:
+        return
     if not pools:
         raise SystemExit("no pools found: pass --pools DIR or --pool_jsonl FILE")
     name = exp_dir(args) + (f"/shard{args.shard}of{args.nshards}" if args.nshards > 1 else "")
     store = Store(args.out, name)
     clock = Clock(args.max_hours)
     max_out, min_out, budget = (200, 200, 2e5) if args.quick else (10000, 200, 1e6)
-    ints, fracs = grid(args.grid)
+    ints, fracs = selected_grid(args)
     with Pool(args.workers) as pool:
         lj = []
         for tag, probs in pools.items():
@@ -180,7 +207,7 @@ def run(args):
                 continue
             p = np.array(rec["probs"])
             for a in ints + fracs:
-                for meth in methods_for(a):
+                for meth in (["cftp"] if args.table3_only else methods_for(a)):
                     ck = f"{rec['tag']}|{rec['pid']}|{a}|{meth}"
                     if not store.has(ck):
                         guess = rec[f"rejection|{a}"]
@@ -195,7 +222,7 @@ def run(args):
             batch = []
             for j in (j for j in jobs if int(split_alpha(j[2])[1]) == k):
                 tag, pid, a, meth = j[0].split("|")
-                if meth == "cftp" and (tag, pid) in censored:
+                if not args.table3_only and meth == "cftp" and (tag, pid) in censored:
                     store.put(j[0], {"kind": "cost", "tag": tag, "pid": pid, "alpha": a, "method": meth, "n": 0,
                                      "mean": float(j[7]), "se": None, "censored": 1, "cap": j[7],
                                      "skipped": "cftp censored at a smaller k", "git": git_rev()})
@@ -238,7 +265,7 @@ def summarize(args):
     for r in recs:
         if r.get("kind") == "cost":
             cost[(r["tag"], r["pid"], r["alpha"])][r["method"]] = r
-    ints, fracs = grid(args.grid)
+    ints, fracs = selected_grid(args)
     tags = sorted({t for t, _ in laws})
     rep, ext, poe = [], [], []
     mean_str = lambda rs: (">=" if any(r["censored"] for r in rs) else "") + f"{np.mean([r['mean'] for r in rs]):.4g}"
@@ -323,6 +350,8 @@ def summarize(args):
 
 if __name__ == "__main__":
     ap = base_args(__doc__)
+    ap.add_argument("--table3-only", action="store_true", help="only comparable k=2..5, strict complete paper pools")
+    ap.add_argument("--validate-pools-only", action="store_true", help="validate pool coverage without simulation")
     ap.add_argument("--pools", nargs="*", help="OUT/pools written by exp5_llm_generate.py")
     ap.add_argument("--pool_jsonl", nargs="*", help="JSONL(.gz) with fields pid and label (or answer)")
     ap.add_argument("--grid", choices=["paper", "extreme"], default="paper")
@@ -334,6 +363,11 @@ if __name__ == "__main__":
     ap.add_argument("--nshards", type=int, default=1)
     ap.add_argument("--export_laws", default=None, help="write the 20 most diffuse p-hat laws here for exp3 --pools")
     a = ap.parse_args()
+    if a.table3_only and (a.subsample != "paper" or a.limit is not None):
+        ap.error("--table3-only requires --subsample paper and no --limit")
+    if a.validate_pools_only and a.summarize_only:
+        ap.error("cannot combine --validate-pools-only with --summarize_only")
     if not a.summarize_only:
         run(a)
-    summarize(a)
+    if not a.validate_pools_only:
+        summarize(a)
