@@ -1,6 +1,0 @@
-{
-  "decision": "cancel before model inference",
-  "reason": "Independent ordinary D4 patch kNN already delivered all 4 reachable tasks, including 7e0986d6; selected paid role comparison no longer has decisive improvement value",
-  "request_sha256": "d8e7f4e8d6c46d8b10fbb8e8f1e95db8d70ca59a1bc682b7221d103759d5bb39",
-  "completed_role_calls_before_cancellation": 0
-}

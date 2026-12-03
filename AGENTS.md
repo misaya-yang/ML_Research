@@ -11,10 +11,7 @@
 ## 1 诚信（任何情况下都适用）
 
 - 不编造、不改动任何数字。每个数字都要能追溯到原始输出。
-- 不覆盖冻结证据，包括：
-  - `results/{disclosure,ewt,finite_state,diagnostics,pro}/`；
-  - `archive/` 下的全部内容（只读）；
-  - 不是自己创建的 `results/local_runs/*`。
+- 不覆盖冻结证据（当前 Git 保留的回执、本机同级 archive 的原始快照，以及不是自己创建的本机运行）。
 - 新输出写进新的 `results/local_runs/<名字>/`。
 - 用户没要求时，不做 git commit、push、reset 或 checkout。
 - 不调用付费 API，不上传，不公开发布，除非用户要求。
@@ -57,6 +54,6 @@
 
 - 固定开发入口是 `~/paper_project/ICML_2027`。新增成果跟随 Git；不在 `paper_project` 顶层复制同名仓库。必要的额外 Git worktree 放在 `~/paper_project/archive/worktrees/`。本机归档和私人配置不入 Git。
 
-- 已批准的题，代码放 `experiments/<题>/`。题结束或被停，就原样移到 `archive/<题>/`，并在 `RESEARCH_INDEX.md` 补一行。
+- 已批准的题，代码放 `experiments/<题>/`。题结束或被停，把全量原件放到本机同级 `~/paper_project/archive/`，当前 Git 仅保裁决、能改变下步决策的结论和最小可复核证据，在 `RESEARCH_INDEX.md` 留入口。
 - 不在仓库根目录新增计划或策略文档。
 - 11-28 结束的周末 resolution-law 计划（`archive/plans/WEEKEND_MASTER_PLAN.md`）已不再约束任何人。

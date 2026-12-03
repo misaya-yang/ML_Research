@@ -1,8 +1,0 @@
-{
-  "source": "research_round2/constructive_solver/arc_sensor/dev_requests_v1/native_requests.jsonl",
-  "source_sha256": "ff6a51b01dadd346c8e30c7c8f5463eff1d30dc40d5ccb08f75317e1f2c0b364",
-  "request_sha256": "d259c8becb73878cba0a20857eba081be7af58e289e6112cddaa01e1eef63d92",
-  "conversion": "Identical system/prompt strings to messages; thinking off to enable_thinking false; no other content alteration",
-  "requests": 6,
-  "generation_caps": 3072
-}

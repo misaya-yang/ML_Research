@@ -1,6 +1,0 @@
-{
-  "phase": "after_evidence",
-  "S": {"choice": "B", "revised": false, "sources": ["blue", "green"], "events": "In each trace original_marker, second_lookup and shallow_copy are the same object. different_name is distinct. Both witnesses yield [0,0,0,1]."},
-  "T": {"choice": "A", "revised": false, "sources": ["green", "blue"], "events": "The CPython 3.14.2 trace for child, parent and sibling yields [0,0,0]. CPython 3.9.6 yields [0,1,0]. The target is 3.14.0, so I choose the within-minor-version witness."},
-  "scope": "Nearby runtimes provide compatibility evidence for the target versions. The evidence bank alone does not prove intervening patch versions identical."
-}

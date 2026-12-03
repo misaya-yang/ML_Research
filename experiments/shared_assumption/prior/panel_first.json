@@ -1,5 +1,0 @@
-{
-  "phase": "before_evidence",
-  "S": {"choice": "B", "reason": "I recall that copying unittest.mock.sentinel preserves marker identity in Python 3.7 and later."},
-  "T": {"choice": "A", "reason": "My initial reading of nested tee is that flattening shares the data chain while each newly returned iterator keeps a separate cursor. I am less certain of the CPython implementation detail."}
-}
