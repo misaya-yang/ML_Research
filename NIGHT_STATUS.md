@@ -13,7 +13,7 @@ Data commit `f490205267b7798f90b1fff7bc50698cae4727cd`
 - Current task `qwen7b-1024` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-03T17:42:52+00:00 · `f490205267b7798f90b1fff7bc50698cae4727cd`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T17:47:18+00:00 · 86% GPU
 - Retries 2 · No reported error
 - Next `granite8b-hard-b1-7`
 
@@ -22,7 +22,7 @@ Data commit `f490205267b7798f90b1fff7bc50698cae4727cd`
 - Current task `granite8b-hard-b0` · running
 - Questions 65/100
 - Last checkpoint UTC 2026-12-03T17:42:52+00:00 · `f490205267b7798f90b1fff7bc50698cae4727cd`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T17:47:18+00:00 · 96% GPU
 - Retries 0 · No reported error
 - Next `g4-waiting-math-0`
 
