@@ -16,6 +16,7 @@ import night_pipeline as q
 
 
 HEARTBEAT_SECONDS = 10 * 60
+COLAB_PULSE = "print('NIGHT_HEARTBEAT', flush=True)\n"
 
 PROBE = """import subprocess
 line=subprocess.check_output(['nvidia-smi','--query-gpu=utilization.gpu,memory.used,memory.total',
@@ -45,23 +46,34 @@ def from_stream(base, card):
 
 def measure(base, card, direct):
     report = from_stream(base, card)
-    if report:
+    if direct and report:
         return report
     command = [str(Path.home() / ".local/bin/colab"), "exec", "-s", q.SESSIONS[card], "--timeout", "10"]
+    payload = COLAB_PULSE if report else PROBE
     if direct:
         command = [sys.executable, "-c", PROBE]
     try:
-        r = subprocess.run(command, input=None if direct else PROBE, text=True, capture_output=True,
+        r = subprocess.run(command, input=None if direct else payload, text=True, capture_output=True,
                            check=True, timeout=22)
+        if report:
+            if "NIGHT_HEARTBEAT" not in r.stdout.strip().splitlines():
+                raise RuntimeError("Missing Colab heartbeat acknowledgement")
+            return {**report, "colab_exec_ok": True}
         matches = re.findall(r"NIGHT_GPU\s+(\d+),\s*(\d+),\s*(\d+)\s+(busy|idle)", r.stdout)
         if len(matches) != 1:
             raise RuntimeError("No unique nvidia-smi telemetry row")
         util, used, total, busy = matches[0]
-        return dict(observed_utc=q.utc(), gpu_utilization_pct=int(util), memory_used_mib=int(used),
-                    memory_total_mib=int(total), cuda_process=busy == "busy")
+        sample = dict(observed_utc=q.utc(), gpu_utilization_pct=int(util), memory_used_mib=int(used),
+                      memory_total_mib=int(total), cuda_process=busy == "busy")
+        if not direct:
+            sample["colab_exec_ok"] = True
+        return sample
     except (OSError, RuntimeError, subprocess.SubprocessError) as err:
-        return dict(observed_utc=q.utc(), gpu_utilization_pct=None, memory_used_mib=None,
-                    memory_total_mib=None, sample_error=f"nvidia-smi sample unavailable: {type(err).__name__}")
+        sample = report or dict(observed_utc=q.utc(), gpu_utilization_pct=None, memory_used_mib=None,
+                                memory_total_mib=None, sample_error=f"nvidia-smi sample unavailable: {type(err).__name__}")
+        if not direct:
+            sample = {**sample, "colab_exec_ok": False, "colab_exec_error": type(err).__name__}
+        return sample
 
 
 def rolling(base, card, sample, state):
