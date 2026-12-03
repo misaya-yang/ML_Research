@@ -3,7 +3,9 @@
 Base main: 23f0cd799d729bb7df8fb43de9059873f4896a09.
 Duet source: 93c375704f57d81d0c57d1ab4ce0e095822f078d.
 This integrates the cross-tokenizer experiment only. The separate APD target
-audit is not part of this branch. No raw runs or credentials are included.
+audit is not part of this branch. For tonight's paper decision, APD is the
+closer continuation of the powering main line; cross-tokenizer is a backup
+and its A smoke does not justify allocating the only GPU. No raw runs or credentials are included.
 
 ## First job: validate the pipeline without a GPU allocation
 
@@ -40,9 +42,29 @@ to its current directory and does not load model weights.
 
 Inspect same-drafter gaps and both search diagnostics (`tail`, `cut`) first.
 Large residuals mean the estimate can be inconclusive, not that the methods
-tie. The script's default bootstrap resamples contexts, not source prompts:
-treat it as exploratory because positions from the same prompt may correlate.
-Do not report it as a confirmatory interval. The script measures one-step
+tie. This Air branch charges pruned draft mass in the upper bounds and
+bootstraps by prompt, not by token position. An apparent gap below 5% on the
+lower-bound estimate cannot establish a tie; a small-gap verdict requires
+the upper certificate. Intervals for the smoke are exploratory. The script measures one-step
 acceptance, not decoding speed or task accuracy. Outputs are written at the
 end of each pair, so keep each pair as a separate job and save its JSON before
 starting the next one. No idle keepalive is part of this workflow.
+
+## Decision before using the main card
+
+The separate Claude APD plan asks whether answer-level powering is useful
+as a student training target, rather than promising better inference
+answer accuracy. Its current stage 0 compares a B-capped Wald+empirical
+fallback arm against tuned empirical power. Name it as a hybrid, not an
+exact finite-B output. Log uncapped exact cost, capped cost and fallback
+rate separately; the uncapped mean <=B gate in the upstream audit is a
+different eligibility condition than the hard-B hybrid comparison.
+
+Before regenerating 300 x 512 completions, use available answer banks for
+a CPU *screen*, not a confirmatory result. Compare tuned empirical power,
+falling-factorial weights, and capped Wald with identical B and shared
+prefixes; stratify gold-is-mode vs gold-is-not-mode and report unparsed
+mass separately from genuine answer diversity. Freeze one primary budget
+on dev or use simultaneous test intervals. Only fresh held-out evidence
+supports a decision to train. Stage 0 target correctness alone does not
+prove student pass@1/pass@k gains.

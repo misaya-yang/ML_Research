@@ -164,8 +164,11 @@ def measure_context(p_by_bytes, draft_next, dv, draft_token_bytes,
     r["tail"] = tail
     r["cut"] = cut
     r["states"] = nst
-    r["slrs_upper"] = r["slrsK"] + tail
-    r["alpha_upper"] = r["alphaK"] + tail
+    # Pruning censors source strings. On the event of censorship the
+    # deepest K-prefix category can change; its TV change is <= cut.
+    # The target outside K can contribute at most tail to either method.
+    r["slrs_upper"] = min(1.0, r["slrsK"] + cut + tail)
+    r["alpha_upper"] = min(1.0, r["alphaK"] + cut + tail)
     r["tli"] = tli(p_by_bytes, draft_next(()), draft_token_bytes)
     # TLI changes the drafter: it samples only shared-vocabulary tokens (q').
     # Its fair optimum is alpha* under that drafter's string law, computed the
@@ -179,8 +182,10 @@ def measure_context(p_by_bytes, draft_next, dv, draft_token_bytes,
     r2 = single_step(K, Qs)
     r["alphaK_shared"] = r2["alphaK"]
     r["slrsK_shared"] = r2["slrsK"]
+    r["alpha_upper_shared"] = min(1.0, r["alphaK_shared"] + cut2 + tail)
     r["cut_shared"] = cut2
     r["states"] += nst2
     r["best_baseline_upper"] = max(r["slrs_upper"], r["tli"])
     r["best_optimal"] = max(r["alphaK"], r["alphaK_shared"])
+    r["best_optimal_upper"] = max(r["alpha_upper"], r["alpha_upper_shared"])
     return r

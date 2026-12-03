@@ -147,7 +147,7 @@ def build_contexts(target, n_prompts, per_prompt, gen_len, seed):
     target-token boundaries that are valid UTF-8."""
     rng = np.random.default_rng(seed)
     ctxs = []
-    for prompt in PROMPTS[:n_prompts]:
+    for prompt_id, prompt in enumerate(PROMPTS[:n_prompts]):
         ids = target.encode(prompt)
         cont = []
         for _ in range(gen_len):
@@ -160,16 +160,23 @@ def build_contexts(target, n_prompts, per_prompt, gen_len, seed):
                 text = prompt + raw.decode("utf-8")
             except UnicodeDecodeError:
                 continue
-            ctxs.append(text)
+            ctxs.append((prompt_id, text))
     return ctxs
 
 
-def bootstrap_ci(x, B=2000, seed=0):
+def bootstrap_ci(x, prompt_ids, B=2000, seed=0):
+    """Resample independent prompts, not correlated positions."""
+    groups = {}
+    for gid, value in zip(prompt_ids, x):
+        groups.setdefault(gid, []).append(value)
+    if len(groups) < 2:
+        return None
+    totals = np.array([sum(v) for v in groups.values()])
+    counts = np.array([len(v) for v in groups.values()])
     rng = np.random.default_rng(seed)
-    x = np.asarray(x)
-    m = [x[rng.integers(0, len(x), len(x))].mean() for _ in range(B)]
-    return float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))
-
+    ix = rng.integers(0, len(groups), size=(B, len(groups)))
+    means = totals[ix].sum(axis=1) / counts[ix].sum(axis=1)
+    return [float(v) for v in np.quantile(means, [.025, .975])]
 
 def main():
     ap = argparse.ArgumentParser()
@@ -201,7 +208,7 @@ def main():
     ctxs = build_contexts(target, a.prompts, a.per_prompt, a.gen_len, a.seed)
     print(f"{len(ctxs)} contexts", flush=True)
     rows, t0 = [], time.time()
-    for k, text in enumerate(ctxs):
+    for k, (prompt_id, text) in enumerate(ctxs):
         p = target.next_probs(target.encode(text))
         p_by = {}
         for i, b in enumerate(target.tb):
@@ -212,13 +219,17 @@ def main():
         dn = DraftContext(draft, draft.encode(text))
         r = gc.measure_context(p_by, dn, dv, draft.tb, a.cover, a.kmax, a.prune)
         r["ctx_index"] = k
+        r["prompt_id"] = prompt_id
         rows.append(r)
         if k in (0, 4) or (k + 1) % 20 == 0:
             el = time.time() - t0
             print(f"[{k+1}/{len(ctxs)}] {el/(k+1):.1f}s/context, ETA {el/(k+1)*(len(ctxs)-k-1)/60:.1f} min",
                   flush=True)
 
-    keys = ["alphaK", "slrsK", "slrs_upper", "tli", "alphaK_shared", "best_optimal",
+    if not rows:
+        raise SystemExit("no valid contexts")
+    prompt_ids = [r["prompt_id"] for r in rows]
+    keys = ["best_optimal_upper", "alphaK", "slrsK", "slrs_upper", "tli", "alphaK_shared", "best_optimal",
             "best_baseline_upper", "tail", "cut", "cut_shared", "bytes_greedy", "bytes_slrsK"]
     mean = {k: float(np.mean([r[k] for r in rows])) for k in keys}
     gap_slrs = [r["alphaK"] - r["slrs_upper"] for r in rows]          # same drafter, conservative
@@ -226,18 +237,28 @@ def main():
     gap_best = [r["best_optimal"] - r["best_baseline_upper"] for r in rows]
     rel_best = (mean["best_optimal"] - mean["best_baseline_upper"]) / max(mean["best_baseline_upper"], 1e-12)
     summary = {
-        "draft": a.draft, "target": a.target, "contexts": len(rows), "means": mean,
-        "gap_vs_SLRS_same_drafter": {"mean": float(np.mean(gap_slrs)), "ci95": bootstrap_ci(gap_slrs)},
-        "gap_vs_TLI_same_drafter": {"mean": float(np.mean(gap_tli)), "ci95": bootstrap_ci(gap_tli)},
-        "gap_best_vs_best": {"mean": float(np.mean(gap_best)), "ci95": bootstrap_ci(gap_best)},
+        "draft": a.draft, "target": a.target, "contexts": len(rows),
+        "prompt_clusters": len(set(prompt_ids)), "bootstrap_unit": "prompt",
+        "means": mean,
+        "gap_vs_SLRS_same_drafter": {"mean": float(np.mean(gap_slrs)), "ci95": bootstrap_ci(gap_slrs, prompt_ids)},
+        "gap_vs_TLI_same_drafter": {"mean": float(np.mean(gap_tli)), "ci95": bootstrap_ci(gap_tli, prompt_ids)},
+        "gap_best_vs_best": {"mean": float(np.mean(gap_best)), "ci95": bootstrap_ci(gap_best, prompt_ids)},
         "relative_gap_best_vs_best": rel_best,
     }
-    if rel_best >= 0.10:
-        verdict = "GAP >= 10%: cross-tokenizer line is live on this pair"
-    elif rel_best < 0.05:
-        verdict = "GAP < 5%: kill condition met on this pair (only engineering value left)"
+    # The conservative gap is a lower bound, so a small value is
+    # not evidence of a small true gap. Only an upper bound can kill.
+    denom_lower = mean["tli"]
+    ratio_upper = (
+        (mean["best_optimal_upper"] - denom_lower) / denom_lower
+        if denom_lower > 0 else None
+    )
+    summary["relative_gap_upper_using_tli_lower"] = ratio_upper
+    if rel_best >= .10 and len(set(prompt_ids)) >= 10:
+        verdict = "SCREEN PASS: the conservative point gap is >=10%; inspect prompt-level intervals"
+    elif ratio_upper is not None and ratio_upper < .05:
+        verdict = "SMALL GAP on measured contexts: even the conservative upper bound is <5%"
     else:
-        verdict = "GAP between 5% and 10%: grey zone"
+        verdict = "INCONCLUSIVE: neither a useful lower bound nor a small-gap upper bound"
     summary["verdict"] = verdict
     out = a.out or f"gap_{a.draft.split('/')[-1]}__{a.target.split('/')[-1]}.json"
     with open(out, "w") as f:
