@@ -2,6 +2,10 @@
 
 真实 A100 已完成固定 2 题 × 2 次的模型生成与原评分器联通检查，后续按固定 **24 道开发题 × 每题 64 个样本** 分片。云端新采 Mistral‑7B‑Instruct‑v0.3 BF16，检验不同模型家族的自由推理是否能补足既有 Qwen 答案分布。原 M4 的 Qwen2.5‑1.5B 及 Qwen2.5‑7B‑Instruct‑4bit 只读复用。第二项独立实验直接计时三种单源精确锐化算法。首个全长 4 题分片已完成，256 条均自然结束；原操作者已接续第 1 号后续分片。[首分片回执](../../results/local_runs/a1-colab-ready-goal-20261202/completed-first-pilot.json)[公开包](../../results/local_runs/a1-colab-prep-20261202/a1-colab.zip) · [CPU 验收](../../results/local_runs/a1-colab-prep-20261202/cpu-qa.json) · [三法 CPU 验收](../../results/local_runs/a1-colab-prep-20261202/live-cpu-qa.json)
 
+## 申请 GPU 会话
+
+两条入口的启动命令、轮转顺序、日志和耗时见 [Colab GPU 申请脚本](GPU_CLAIM.md)。
+
 ## 已分配 GPU 的统一入口
 
 从仓库根目录运行以下命令。默认会话为 `a1-math`；另一个已经分配的研究会话可用 `--session NAME` 指定。`status` 仅查分配，输出硬件和忙闲标记。生成前检查唯一匹配的空闲 GPU，识别到忙会话时会退出。GPU 按实际 BF16 运算、可用显存和固定权重预算验收，可使用兼容的 A100、H100、G4 或 L4。首次 L4 smoke 的系统 venv 初始化失败已在新入口修复；真实 A100 已完成模型加载和生成。[实际运行回执](../../results/local_runs/a1-colab-ready-goal-20261202/actual-smoke-and-pilot.json)

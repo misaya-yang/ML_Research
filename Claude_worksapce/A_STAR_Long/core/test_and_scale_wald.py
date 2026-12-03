@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Exact rational + Monte Carlo verification of Theorems 1-3 for Unified Wald-Stopped Gate."""
-import json, math, random, statistics, sys, time
+import json, math, random, statistics, sys, tempfile, time
 from fractions import Fraction
 from pathlib import Path
 
@@ -35,14 +35,17 @@ def exact_wald_check(probs_frac, r):
     return {"r": r, "mu_r": str(mu_r), "exact_identities_verified": m}
 
 class RareOracle:
-    def __init__(self, m, rng, dust_exp=6):
+    def __init__(self, m, rng):
         self.p0 = 2.0 / m
         self.p1 = 3.0 / m
-        self.dust = m ** (dust_exp // 2) if dust_exp <= 4 else m * m * m
-        # Exact match with experiments/a1_fractional/sweep.py: 2/m, 1/m, remaining over m^6? Use large collision-free dust m^4
         self.dust = m ** 4
         self.rng = rng
         self.n = 0
+
+    def power_sum(self, exponent):
+        tail = 1.0 - self.p0 - self.p1
+        return self.p0 ** exponent + self.p1 ** exponent + tail * (tail / self.dust) ** (exponent - 1)
+
     def draw_one(self):
         self.n += 1
         u = self.rng.random()
@@ -86,20 +89,16 @@ def main():
                     fn(o, random.Random(90000 + m * 31 + i))
                     cs.append(o.n)
                 row["arms"][aname] = {"mean": statistics.mean(cs), "median": statistics.median(cs), "reps": reps}
-            # Exact analytical E[T_cftp_mendo] = R + (Z_2/Z_a) * E[T_cftp(2)] via 128 CFTP draws!
-            p0, p1 = 2.0 / m, 1.0 / m
-            Z2 = p0**2 + p1**2
-            a_f = float(alpha)
-            Za = p0**a_f + p1**a_f
-            Zam1 = p0**(a_f - 1) + p1**(a_f - 1) + (1.0 - 3.0 / m) * (1.0 / (m**4))**(a_f - 2) if False else (p0**(a_f - 1) + p1**(a_f - 1))
-            # Note: with dust size m^4, dust contribution to Z_{a-1} = (1-3/m)*m^{-4(a-2)} -> tiny for a>=2.25
-            Z_dust_am1 = (1.0 - 3.0 / m) * ((1.0 - 3.0 / m) / (m**4)) ** (a_f - 2)
-            R = (p0**(a_f - 1) + p1**(a_f - 1) + Z_dust_am1) / Za
+            # Reconstruct the fractional gate and retry costs from 64 integer trials.
             tk_samples = []
             for i in range(64):
-                o = RareOracle(m, random.Random(77000 + m * 13 + i))
-                cftp(o, 2)
-                tk_samples.append(o.n)
+                cftp_oracle = RareOracle(m, random.Random(77000 + m * 13 + i))
+                cftp(cftp_oracle, 2)
+                tk_samples.append(cftp_oracle.n)
+            a_f = float(alpha)
+            Za = cftp_oracle.power_sum(a_f)
+            Z2 = cftp_oracle.power_sum(2)
+            R = cftp_oracle.power_sum(a_f - 1) / Za
             e_tk = statistics.mean(tk_samples)
             cftp_mendo_est = R + (Z2 / Za) * e_tk
             row["arms"]["cftp_mendo_rb"] = {"mean": cftp_mendo_est, "e_tk": e_tk, "R": R}
@@ -142,8 +141,11 @@ def main():
         print(f"UNIF k=3 a=3.75 m={m:5d}: r1/m={cost_r1/m:8.1f}  r2/m={cost_r2/m:6.2f}  r3/m={cost_r3/m:6.2f}  (r2/r3={cost_r2/cost_r3:.2f}x)", flush=True)
 
     out["elapsed_s"] = time.time() - t0
-    Path("results/local_runs/wald-theory-cpu-20261203/wald_cpu_results.json").write_text(json.dumps(out, indent=2) + "\n")
-    print("WALD_CPU_DONE elapsed=", round(out["elapsed_s"], 1), "s", flush=True)
+    base = Path("results/local_runs")
+    base.mkdir(parents=True, exist_ok=True)
+    receipt = Path(tempfile.mkdtemp(prefix="wald-theory-cpu-", dir=base)) / "wald_cpu_results.json"
+    receipt.write_text(json.dumps(out, indent=2) + "\n")
+    print("WALD_CPU_DONE elapsed=", round(out["elapsed_s"], 1), "s", receipt, flush=True)
 
 if __name__ == "__main__":
     main()

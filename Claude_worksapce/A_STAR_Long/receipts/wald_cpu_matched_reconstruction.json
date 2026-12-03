@@ -1,0 +1,173 @@
+{
+  "scope": "Reconstruction of expected logical draws for existing CPU rare-family runs",
+  "original_receipt_sha256": "dc86ab624f4cf3e5a87a37673c04fb2068fdf44cec9a6c9779f8a17764ecd53d",
+  "original_cpu_source_sha256": "035d14c53c6f239896ed361b4e5758b6c12090d1fce625c4803d26412a469d29",
+  "correction": "RareOracle draws p0=2/m and p1=3/m. The archived Rao\u2013Blackwell reconstruction incorrectly plugged in p1=1/m. Existing integer CFTP sample means were measured on RareOracle and are retained.",
+  "rao_blackwell_formula": "Z_(alpha-1)/Z_alpha + (Z2/Z_alpha) * E[T_CFTP(2)]",
+  "raw_integer_cftp_draw_replicates_per_setting": 64,
+  "additional_trials": 0,
+  "rows": [
+    {
+      "alpha": "2.25",
+      "m": 128,
+      "head_masses": [
+        0.015625,
+        0.0234375
+      ],
+      "dust_atoms": 268435456,
+      "R": 73.45299856790685,
+      "Z2_over_Zalpha": 2.6339073931366195,
+      "integer_cftp_mean_draws_64_trials": 292,
+      "wald_mean_draws_64_trials": 438.4375,
+      "calibrated_mean_draws_64_trials": 1810.515625,
+      "joint_mean_draws_64_trials": 7389.640625,
+      "matched_cftp_mendo_rb_mean_draws": 842.5539573637998,
+      "matched_cftp_mendo_over_wald": 1.921719646161197,
+      "calibrated_over_wald": 4.129472558802566
+    },
+    {
+      "alpha": "2.25",
+      "m": 512,
+      "head_masses": [
+        0.00390625,
+        0.005859375
+      ],
+      "dust_atoms": 68719476736,
+      "R": 340.03204387316265,
+      "Z2_over_Zalpha": 3.7248928016044065,
+      "integer_cftp_mean_draws_64_trials": 1046.9375,
+      "wald_mean_draws_64_trials": 1705.4375,
+      "calibrated_mean_draws_64_trials": 7864.296875,
+      "joint_mean_draws_64_trials": 42574.78125,
+      "matched_cftp_mendo_rb_mean_draws": 4239.762001352876,
+      "matched_cftp_mendo_over_wald": 2.4860260205096205,
+      "calibrated_over_wald": 4.611307582365229
+    },
+    {
+      "alpha": "2.25",
+      "m": 2048,
+      "head_masses": [
+        0.0009765625,
+        0.00146484375
+      ],
+      "dust_atoms": 17592186044416,
+      "R": 1607.8170456221321,
+      "Z2_over_Zalpha": 5.2677925095791345,
+      "integer_cftp_mean_draws_64_trials": 4978.875,
+      "wald_mean_draws_64_trials": 7376.515625,
+      "calibrated_mean_draws_64_trials": 39351.5625,
+      "joint_mean_draws_64_trials": 165199.78125,
+      "matched_cftp_mendo_rb_mean_draws": 27835.497476752942,
+      "matched_cftp_mendo_over_wald": 3.7735292503705558,
+      "calibrated_over_wald": 5.334708756886826
+    },
+    {
+      "alpha": "2.50",
+      "m": 128,
+      "head_masses": [
+        0.015625,
+        0.0234375
+      ],
+      "dust_atoms": 268435456,
+      "R": 48.8485891004302,
+      "Z2_over_Zalpha": 6.922884973488483,
+      "integer_cftp_mean_draws_64_trials": 292,
+      "wald_mean_draws_64_trials": 441.28125,
+      "calibrated_mean_draws_64_trials": 1914.703125,
+      "joint_mean_draws_64_trials": 6890.578125,
+      "matched_cftp_mendo_rb_mean_draws": 2070.331001359067,
+      "matched_cftp_mendo_over_wald": 4.691636006195748,
+      "calibrated_over_wald": 4.338963246229021
+    },
+    {
+      "alpha": "2.50",
+      "m": 512,
+      "head_masses": [
+        0.00390625,
+        0.005859375
+      ],
+      "dust_atoms": 68719476736,
+      "R": 194.43732307924063,
+      "Z2_over_Zalpha": 13.845713929136993,
+      "integer_cftp_mean_draws_64_trials": 1046.9375,
+      "wald_mean_draws_64_trials": 1826.75,
+      "calibrated_mean_draws_64_trials": 7793.65625,
+      "joint_mean_draws_64_trials": 22992.484375,
+      "matched_cftp_mendo_rb_mean_draws": 14690.034449765102,
+      "matched_cftp_mendo_over_wald": 8.041622799926154,
+      "calibrated_over_wald": 4.266405501573833
+    },
+    {
+      "alpha": "2.50",
+      "m": 2048,
+      "head_masses": [
+        0.0009765625,
+        0.00146484375
+      ],
+      "dust_atoms": 17592186044416,
+      "R": 775.6736401138553,
+      "Z2_over_Zalpha": 27.691420396279046,
+      "integer_cftp_mean_draws_64_trials": 4978.875,
+      "wald_mean_draws_64_trials": 7973.53125,
+      "calibrated_mean_draws_64_trials": 34335.421875,
+      "joint_mean_draws_64_trials": 103762.328125,
+      "matched_cftp_mendo_rb_mean_draws": 138647.79436563767,
+      "matched_cftp_mendo_over_wald": 17.38850579730752,
+      "calibrated_over_wald": 4.306175118458337
+    },
+    {
+      "alpha": "2.75",
+      "m": 128,
+      "head_masses": [
+        0.015625,
+        0.0234375
+      ],
+      "dust_atoms": 268435456,
+      "R": 47.94478085491614,
+      "Z2_over_Zalpha": 18.159421496480352,
+      "integer_cftp_mean_draws_64_trials": 292,
+      "wald_mean_draws_64_trials": 459.921875,
+      "calibrated_mean_draws_64_trials": 1659.71875,
+      "joint_mean_draws_64_trials": 3334.53125,
+      "matched_cftp_mendo_rb_mean_draws": 5350.495857827179,
+      "matched_cftp_mendo_over_wald": 11.633488530692695,
+      "calibrated_over_wald": 3.6086971292678784
+    },
+    {
+      "alpha": "2.75",
+      "m": 512,
+      "head_masses": [
+        0.00390625,
+        0.005859375
+      ],
+      "dust_atoms": 68719476736,
+      "R": 191.74599665585427,
+      "Z2_over_Zalpha": 51.36239243563093,
+      "integer_cftp_mean_draws_64_trials": 1046.9375,
+      "wald_mean_draws_64_trials": 2017.375,
+      "calibrated_mean_draws_64_trials": 6942.03125,
+      "joint_mean_draws_64_trials": 15271.625,
+      "matched_cftp_mendo_rb_mean_draws": 53964.96072723421,
+      "matched_cftp_mendo_over_wald": 26.75008896572735,
+      "calibrated_over_wald": 3.4411208872916537
+    },
+    {
+      "alpha": "2.75",
+      "m": 2048,
+      "head_masses": [
+        0.0009765625,
+        0.00146484375
+      ],
+      "dust_atoms": 17592186044416,
+      "R": 766.9590786274587,
+      "Z2_over_Zalpha": 145.27474480751147,
+      "integer_cftp_mean_draws_64_trials": 4978.875,
+      "wald_mean_draws_64_trials": 8594.765625,
+      "calibrated_mean_draws_64_trials": 34650.078125,
+      "joint_mean_draws_64_trials": 60524.8125,
+      "matched_cftp_mendo_rb_mean_draws": 724071.7541321261,
+      "matched_cftp_mendo_over_wald": 84.24566599303004,
+      "calibrated_over_wald": 4.031532637051985
+    }
+  ]
+}

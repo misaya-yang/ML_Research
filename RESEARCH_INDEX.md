@@ -7,6 +7,7 @@
 | 路线 | 结论边界 |
 |---|---|
 | 精确整数幂采样 | [单源草稿](experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md)给统一于次数的点态复杂度；[异质多源](experiments/pro_screen/theory_review_20261130/exact_monomial_instance_optimality_full.md)的常数可随总次数变化。[差异与审查](experiments/pro_screen/theory_review_20261130/pro_theorem_audit_and_group_overlap.md)。这两个条件不能混讲；不是模型端推理提速。 |
+| 非整数锐化与 CALM | [Wald 门与理论边界](Claude_worksapce/A_STAR_Long/core/WALD_STOPPED.md) · [A100 实测](Claude_worksapce/A_STAR_Long/A100_RESULTS_20261203.md#4-frozen-word-frontier-holdout-a100-80gb)。词级留出共 48 个语境、87,552 次 GPU 试验。Wald 在与 factorial-640 均值延迟接近时降低经验 TV，两个冻结近似对照的 p95 均更低。 |
 | A2 非整数幂 | [展平 (0<\alpha<1)](theory/proofs/a2_power_flattening.md)的有界/无界、稀有新标签代价是内部理论组件；没有做完优先权核验，不替代锐化 (\alpha>1) 的最优复杂度。 |
 | Agent 失败机制 | [四题逐候选评分](results/shared_assumption/official-score-receipt.json)：20 个候选里 9 个通过，但仍有两题候选全错；当代对照都 2/4，未显示新选择器增益。Astropy #13453 的 callable 自测给五个补丁都打 9/10；[改用题时契约的等价格式串](experiments/agent_correctness/paired_ceiling/format-tests-13453/scores.json)后只有两个官方通过的补丁保留 9/10，不过原最短补丁本身就对，最终增益为零。重复生成同类自测不能补足不同契约；不要只换一种投票。 |
 
