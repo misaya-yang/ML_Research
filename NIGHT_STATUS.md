@@ -13,16 +13,16 @@ Data commit `d64dfcdb4cf78b2d9b4a2aee3eea51d2666c0049`
 - Current task `qwen7b-1024` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-03T17:48:13+00:00 · `d64dfcdb4cf78b2d9b4a2aee3eea51d2666c0049`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T17:57:18+00:00 · 85% GPU
 - Retries 2 · No reported error
 - Next `granite8b-hard-b1-7`
 
 ## G4 96GB
 
-- Current task `g4-waiting-math-0` · connecting
-- Questions 212/500
+- Current task `g4-waiting-math-0` · running
+- Questions 245/500
 - Last checkpoint UTC 2026-12-03T17:48:13+00:00 · `d64dfcdb4cf78b2d9b4a2aee3eea51d2666c0049`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-03T17:57:18+00:00 · 90% GPU
 - Retries 0 · No reported error
 - Next `qwen1.5b-math500-b0`
 
