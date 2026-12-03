@@ -174,6 +174,9 @@ def generator(task, output):
             items = sorted(items, key=lambda row: sha(("a1-mainline-math500-v1/" + row["pid"]).encode()))
         if task.get("question_limit"):
             items = items[:task["question_limit"]]
+        if task.get("pids"):  # Claude Code 2026-12-03: targeted depth on advantage-zone questions only
+            wanted = set(task["pids"])
+            items = [row for row in items if row["pid"] in wanted]
         return items
 
     def shard(path, rows):
@@ -436,16 +439,18 @@ class Store:
 
     def counts(self, task):
         matching = Counter()
+        stems = {sha(p.encode())[:20] for p in task["pids"]} if task.get("pids") else None
         for dataset in task.get("datasets", ()):
             found = defaultdict_set(self.shards / task["model"] / dataset)
             required = set(task["blocks"])
-            matching[dataset] = sum(required <= blocks for blocks in found.values())
+            matching[dataset] = sum(required <= blocks for stem, blocks in found.items()
+                                    if stems is None or stem in stems)
         return matching
 
     def finish(self, task):
         if task["kind"] != "smoke":
             actual = self.counts(task)
-            expect = {name: task.get("question_limit", COUNTS[name]) for name in task["datasets"]}
+            expect = expected_counts(task)
             if dict(actual) != expect:
                 raise ValueError(f"Incomplete finished task {task['name']}: {dict(actual)}, expected {expect}")
             # Only seal datasets with the complete defined panel; interim warm-up slices are checkpoints.
@@ -470,8 +475,30 @@ def task(model, datasets, blocks=range(8), **extra):
                 datasets=list(datasets), blocks=list(blocks), **extra)
 
 
+def expected_counts(task_spec):
+    if task_spec.get("pids"):
+        return {d: sum(p.startswith(d + "/") for p in task_spec["pids"]) for d in task_spec["datasets"]}
+    return {d: task_spec.get("question_limit", COUNTS[d]) for d in task_spec.get("datasets", ())}
+
+
+# Claude Code 2026-12-03: an editable queue. The controller re-reads night_plan.json before every task, so the
+# cards can be re-tilted without restarting it. Tasks listed under "superseded" are skipped (and a running one
+# that is stopped on purpose is not counted as a failed retry).
+PLAN = REPO / "night_plan.json"
+
+
+def plan_entries(card):
+    plan = read(PLAN, {}) or {}
+    skip = set(plan.get("superseded", {}).get(card, []))
+    return [spec for spec in plan.get("cards", {}).get(card, []) if spec["name"] not in skip], skip
+
+
 def next_task(store, base):
     done = store.state["finished"]
+    entries, _ = plan_entries(store.card)
+    for spec in entries:
+        if spec["name"] not in done:
+            return dict(spec)
     if store.card == "a100" and "a100-smoke" not in done:
         return dict(name="a100-smoke", kind="smoke")
     if store.card == "g4" and "qwen7b-math500-existing-100x128" not in done:
@@ -539,12 +566,13 @@ def run_task(store, task_spec, direct):
         payload = json.dumps({"card": store.card, "namespace": target, "zip": base64.b64encode(package).decode(),
                               "sha256": sha(package)})
     store.partial.clear()
-    expect = {d: task_spec.get("question_limit", COUNTS[d]) for d in task_spec.get("datasets", ())}
+    expect = expected_counts(task_spec)
     store.mark(phase="connecting", current=task_spec["name"], done_questions=sum(store.counts(task_spec).values()),
                total_questions=sum(expect.values()) or 4, dataset_counts=dict(store.counts(task_spec)),
                error=None, last_progress_utc=utc())
     complete = False
     received_blocks = 0
+    store.last_received = 0
     last_display = 0.0
     with (root / "run.log").open("w", buffering=1) as log:
         with subprocess.Popen(command, stdin=subprocess.PIPE if payload else subprocess.DEVNULL,
@@ -560,6 +588,7 @@ def run_task(store, task_spec, direct):
                 if e["kind"] == "shard":
                     if store.receive(e):
                         received_blocks += 1
+                        store.last_received = received_blocks
                         if time.monotonic() - last_display >= 2:
                             counts = store.counts(task_spec)
                             store.mark(done_questions=sum(counts.values()), dataset_counts=dict(counts),
@@ -651,12 +680,25 @@ def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
             try:
                 run_task(store, spec, direct)
             except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
-                tries = store.state.get("retry", 0) + 1
+                # Claude Code 2026-12-03: a deliberate stop (task listed as superseded in night_plan.json) or an
+                # attempt that delivered verified blocks before a transport drop is not a failure of the card.
+                if spec["name"] in plan_entries(card)[1]:
+                    store.mark(phase="superseded", error=f"{spec['name']} superseded by night_plan.json", retry=0)
+                    continue
+                progressed = getattr(store, "last_received", 0) > 0
+                tries = 1 if progressed else store.state.get("retry", 0) + 1
+                fails = store.state.get("task_fails", {})
+                fails[spec["name"]] = 0 if progressed else fails.get(spec["name"], 0) + 1
+                store.state["task_fails"] = fails
                 store.mark(phase="retry_wait", error=str(error), retry=tries)
-                if tries >= 3:
+                if tries >= 6:
                     store.mark(phase="waiting_for_replacement", error=str(error))
                     return
-                time.sleep(20 * tries)
+                if fails[spec["name"]] >= 3 and any(s["name"] == spec["name"] for s in plan_entries(card)[0]):
+                    # Skip a plan task that keeps failing without progress, so the card moves on.
+                    store.state["finished"][spec["name"]] = "skipped-after-3-failures " + utc()
+                    store.mark(error=f"skipped {spec['name']} after 3 failures: {error}")
+                time.sleep(20 * min(tries, 3))
             else:
                 if "-plus-b" in spec["name"]:
                     store.state["fallback_block"] = spec["blocks"][-1] + 1
@@ -666,6 +708,11 @@ def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
 
 
 def next_label(store, current):
+    entries, _ = plan_entries(store.card)
+    names = [s["name"] for s in entries if s["name"] not in store.state["finished"]]
+    if current["name"] in names:
+        later = names[names.index(current["name"]) + 1:]
+        return later[0] if later else "plan exhausted: original Codex queue"
     if store.card == "a100" and current["name"] in {"a100-smoke", "qwen7b-1024"}:
         return "qwen7b-1024" if current["name"] == "a100-smoke" else "qwen1.5b-1024"
     if store.card == "g4" and current["name"].startswith("g4-waiting-"):
@@ -778,8 +825,11 @@ def card_status(base, card, previous):
 
 
 def status_markdown(header):
-    rows = ["# Colab answer-pool generation", "", f"Checkpoint UTC {header['checkpoint_utc']}",
-            f"Data commit `{header['checkpoint_commit']}`", ""]
+    rows = ["# Colab answer-pool generation", ""]
+    note = (read(PLAN, {}) or {}).get("note")
+    if note:  # Claude Code 2026-12-03: change log for other agents; lives in night_plan.json
+        rows += [line for line in note] + [""]
+    rows += [f"Checkpoint UTC {header['checkpoint_utc']}", f"Data commit `{header['checkpoint_commit']}`", ""]
     for card, s in header["cards"].items():
         gpu = s.get("gpu_utilization_pct")
         rows += [f"## {'A100 40GB' if card == 'a100' else 'G4 96GB'}", "",
@@ -799,6 +849,7 @@ def checkpoint(base, owners):
              else previous.get("cards", {}).get(card) or card_status(base, card, None) for card in SESSIONS}
     paths, seals = copy_checkpoints(base, owners, previous, prior_commit)
     files = ["night_pipeline.py", "requirements_colab.txt", "RUNBOOK_COLAB.md", ".gitattributes"]
+    files += [f for f in ("night_plan.json", "night_heartbeat.py") if (REPO / f).is_file()]
     if "colab_night_protocol" not in previous or len(owners) == 2:
         paths += files
     with tempfile.TemporaryDirectory(prefix="night-index-") as directory:
