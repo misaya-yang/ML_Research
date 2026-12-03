@@ -103,7 +103,7 @@
 
 原则：直接用对方的协议做基线，每张图对应一个可证伪的预测。
 
-> **代码已写好**：`Claude_worksapce/a1_theory_exps/`（README 里有 Colab 单元和每个实验的证实/推翻标准）。对应关系：2.1/2.2/2.3 → exp5 与 exp3；2.4 → exp1、exp2；2.5 → exp6；2.6 → exp4。CPU 快速版已全部跑通，回执在 `quick_receipts_20261203/`。
+> **代码已写好**：`Claude_worksapce/a1_theory_exps/`（README 里有 Colab 单元和每个实验的证实/推翻标准）。对应关系：2.1/2.2/2.3 → exp5 与 exp3；2.4 → exp1、exp2；2.5 → exp6；2.6 → exp4；P1.2 常数 → exp7。所有实验都有 `--extreme` 极限档（README「极限档」一节，含约 209 A100 小时的生成清单和运行顺序）。CPU 快速版已全部跑通，回执在 `quick_receipts_20261203/`。
 
 | # | 实验 | 验证什么 | 负责 | 工作量 |
 |---|---|---|---|---|

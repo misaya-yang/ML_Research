@@ -14,14 +14,14 @@ from fractions import Fraction
 
 import numpy as np
 
-from common import (Clock, Store, base_args, cell_seed, cftp_cost_mc, family, fit_slope, md_table, tiers_of,
+from common import (Clock, Store, base_args, cell_seed, cftp_cost_mc, family, fit_slope, md_table, mu, tiers_of,
                     try_plt, wald_identity, write_text, git_rev)
 
 EXP = "exp6_phase_diagram"
 
 
-def alphas(quick):
-    step = Fraction(1, 4) if quick else Fraction(1, 20)
+def alphas(quick, extreme=False):
+    step = Fraction(1, 4) if quick else Fraction(1, 40) if extreme else Fraction(1, 20)
     a, out = Fraction(5, 4), []
     while a <= 5:
         out.append(a)
@@ -29,19 +29,51 @@ def alphas(quick):
     return out
 
 
+def _etk(job):
+    key, N, k, reps = job
+    return key, cftp_cost_mc("uniform", N, str(k), reps, cell_seed(key))
+
+
+def Ns_for(args):
+    if args.quick:
+        return [2 ** j for j in range(6, 11)]
+    if args.extreme:  # up to N = 10^7 (their App E stops at 2^20)
+        return [2 ** j for j in range(8, 24)] + [10 ** 7]
+    return [2 ** j for j in range(8, 17)]
+
+
 def run(args):
     reps = args.reps or (100 if args.quick else 400)
-    Ns = [2 ** j for j in (range(6, 11) if args.quick else range(8, 17))]
+    Ns = Ns_for(args)
     store = Store(args.out, EXP)
     clock = Clock(args.max_hours)
+    # Monte Carlo E[T_k] of the CFTP stage, in parallel; reps shrink so a cell stays under --budget
+    # (uniform: E[N]/mu_k tends to a value in [k, k+1] per ICLR'27 Sec 2, so guess (k+1) mu_k)
+    jobs = []
     for N in Ns:
         M, C = tiers_of(family("uniform", N, 0))
-        for k in range(1, 6):
+        for k in range(2, 6):
             key = f"ETk|N={N}|k={k}"
             if not store.has(key):
-                et = cftp_cost_mc("uniform", N, str(k), reps, cell_seed(key)) if k > 1 else {"mean": 1.0}
+                guess = (k + 1) * mu(k, M, C)
+                jobs.append((key, N, k, int(max(30, min(reps, args.budget / guess)))))
+    if jobs:
+        from multiprocessing import Pool
+        print(f"{len(jobs)} E[T_k] cells on {args.workers} workers", flush=True)
+        with Pool(args.workers) as pool:
+            for key, et in pool.imap_unordered(_etk, jobs):
+                N, k = int(key.split("|")[1][2:]), int(key.split("=")[-1])
                 store.put(key, {"kind": "ETk", "N": N, "k": k, **et})
-        for a in alphas(args.quick):
+                print(key, et.get("mean"), flush=True)
+                if clock.over():
+                    print("time limit reached; rerun to resume")
+                    pool.terminate()
+                    return
+    for N in Ns:
+        M, C = tiers_of(family("uniform", N, 0))
+        if not store.has(f"ETk|N={N}|k=1"):
+            store.put(f"ETk|N={N}|k=1", {"kind": "ETk", "N": N, "k": 1, "mean": 1.0})
+        for a in alphas(args.quick, args.extreme):
             key = f"N={N}|alpha={a}"
             if store.has(key):
                 continue

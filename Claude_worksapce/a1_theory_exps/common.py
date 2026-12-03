@@ -226,7 +226,7 @@ def mu(r, masses, counts, grid=8000):
     lp = np.zeros_like(t)
     for m, c in zip(masses, counts):
         lp += c * log_cdf_lt(r, m * t)
-    return float(np.trapezoid(np.exp(lp + u), u)) + lo
+    return float(getattr(np, "trapezoid", getattr(np, "trapz", None))(np.exp(lp + u), u)) + lo
 
 
 def F_k(k, masses, counts):
@@ -564,13 +564,26 @@ def git_rev():
 
 def base_args(desc):
     import argparse
-    ap = argparse.ArgumentParser(description=desc)
+
+    class _AP(argparse.ArgumentParser):
+        def parse_args(self, *a, **k):
+            ns = super().parse_args(*a, **k)
+            if getattr(ns, "budget", 0) is None:
+                ns.budget = 3e9 if getattr(ns, "extreme", False) else 3e8
+            return ns
+
+    ap = _AP(description=desc)
     ap.add_argument("--out", default=str(HERE / "out"),
                     help="output root (point at /content/drive/MyDrive/... on Colab to survive resets)")
     ap.add_argument("--quick", action="store_true", help="tiny grid, finishes in minutes on a laptop")
+    ap.add_argument("--extreme", action="store_true",
+                    help="largest grids (ICLR'27 App E scale or beyond); hours to days, resumable")
     ap.add_argument("--reps", type=int, default=None, help="outputs per cell (default depends on exp)")
-    ap.add_argument("--budget", type=float, default=3e8,
-                    help="max predicted oracle draws per Monte Carlo cell; larger cells use the exact formula only")
+    ap.add_argument("--budget", type=float, default=None,
+                    help="max predicted oracle draws per Monte Carlo cell (default 3e8, 3e9 with --extreme); "
+                         "larger cells use the exact formula only")
+    ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1),
+                    help="processes for experiments that parallelise (exp4, exp5 replay, exp7)")
     ap.add_argument("--max_hours", type=float, default=11.0, help="stop cleanly after this wall time")
     ap.add_argument("--summarize_only", action="store_true")
     ap.add_argument("--seed", type=int, default=20261203)

@@ -23,7 +23,12 @@ EXP = "exp1_fractional_separation"
 METHODS = ["wald", "two_stage", "calibrated", "rejection"]
 
 
-def grid(quick):
+def grid(quick, extreme=False):
+    if extreme:  # beyond their App E (uniform up to 2^20); m up to 2^14 on the separating family
+        alphas = ["17/8", "9/4", "5/2", "11/4", "7/2", "15/4", "9/2"]
+        return alphas, {"two_heads_tail": [2 ** j for j in range(3, 15)],
+                        "uniform": [2 ** j for j in range(4, 21)],
+                        "zipf": [2 ** j for j in range(4, 21)]}
     alphas = ["9/4", "5/2", "11/4", "7/2"]
     fams = {
         "two_heads_tail": [2 ** j for j in range(3, 7 if quick else 11)],
@@ -55,10 +60,10 @@ def predicted_slope(fam, alpha, method):
 
 
 def run(args):
-    reps = args.reps or (60 if args.quick else 400)
+    reps = args.reps or (60 if args.quick else 1000 if args.extreme else 400)
     store = Store(args.out, EXP)
     clock = Clock(args.max_hours)
-    alphas, fams = grid(args.quick)
+    alphas, fams = grid(args.quick, args.extreme)
     for fam, sizes in fams.items():
         for alpha in alphas:
             kw = fam_kw(fam, alpha)

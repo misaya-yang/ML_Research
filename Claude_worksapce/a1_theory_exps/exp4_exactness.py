@@ -21,13 +21,18 @@ from common import (BudgetExceeded, Categorical, Clock, Geometric, Store, base_a
 
 EXP = "exp4_exactness"
 ALPHAS = ["3/2", "2", "5/2", "11/4", "3", "7/2"]
+ALPHAS_EXTREME = ALPHAS + ["4", "17/4", "9/2", "5", "21/4", "6"]  # their App E goes to k = 8 on small laws
 
 
 def laws():
     z = 1.0 / np.arange(1, 9)
     return {"third_sixth": lambda s: Categorical([1 / 2, 1 / 3, 1 / 6], s),
             "zipf8": lambda s: Categorical(z / z.sum(), s),
-            "geometric0.6": lambda s: Geometric(0.6, s)}
+            "geometric0.6": lambda s: Geometric(0.6, s),
+            "coin0.9": lambda s: Categorical([0.9, 0.1], s),
+            "uniform4": lambda s: Categorical([0.25] * 4, s)}
+
+BASE_LAWS = ["third_sixth", "zipf8", "geometric0.6"]
 
 
 def target(law, alpha):
@@ -49,35 +54,45 @@ def methods(alpha):
     return exact, controls
 
 
+def one_chunk(job):
+    key, law, alpha, meth, n, seed, control = job
+    o = laws()[law](seed)
+    rng = random.Random(seed)
+    labels = []
+    for _ in range(n):
+        o.start_output(None)
+        labels.append(int(run_method(meth, o, rng, alpha)))
+    hist = Counter(labels)
+    pairs = Counter(f"{labels[i]},{labels[i + 1]}" for i in range(0, len(labels) - 1, 2))
+    return key, {"law": law, "alpha": alpha, "method": meth, "n": len(labels), "draws": o.n,
+                 "hist": {str(k): v for k, v in hist.items()}, "pairs": dict(pairs), "control": control}
+
+
 def run(args):
-    n_total = args.n or (3000 if args.quick else 100000)
+    n_total = args.n or (3000 if args.quick else 1000000 if args.extreme else 100000)
     chunk = min(n_total, 20000)
     store = Store(args.out, EXP)
     clock = Clock(args.max_hours)
-    for law, fac in laws().items():
-        for alpha in ALPHAS:
+    jobs = []
+    for law in (list(laws()) if args.extreme else BASE_LAWS):
+        for alpha in (ALPHAS_EXTREME if args.extreme else ALPHAS):
             exact, controls = methods(alpha)
             for meth in exact + controls:
                 for c in range(math.ceil(n_total / chunk)):
                     key = f"{law}|{alpha}|{meth}|n={n_total}|chunk={c}"
-                    if store.has(key):
-                        continue
-                    if clock.over():
-                        print("time limit reached; rerun to resume")
-                        return
-                    seed = cell_seed(key, args.seed)
-                    o = fac(seed)
-                    rng = random.Random(seed)
-                    labels = []
-                    for _ in range(min(chunk, n_total - c * chunk)):
-                        o.start_output(None)
-                        labels.append(int(run_method(meth, o, rng, alpha)))
-                    hist = Counter(labels)
-                    pairs = Counter(f"{labels[i]},{labels[i + 1]}" for i in range(0, len(labels) - 1, 2))
-                    store.put(key, {"law": law, "alpha": alpha, "method": meth, "chunk": c, "n": len(labels),
-                                    "draws": o.n, "hist": {str(k): v for k, v in hist.items()},
-                                    "pairs": dict(pairs), "control": meth in controls, "git": git_rev()})
-                    print(key, f"draws/output={o.n / len(labels):.1f}", flush=True)
+                    if not store.has(key):
+                        jobs.append((key, law, alpha, meth, min(chunk, n_total - c * chunk),
+                                     cell_seed(key, args.seed), meth in controls))
+    print(f"{len(jobs)} chunks to run on {args.workers} workers", flush=True)
+    from multiprocessing import Pool
+    with Pool(args.workers) as pool:  # chunks are independent streams; each is sequential inside
+        for key, rec in pool.imap_unordered(one_chunk, jobs):
+            store.put(key, dict(rec, chunk=int(key.rsplit("=", 1)[1]), git=git_rev()))
+            print(key, f"draws/output={rec['draws'] / rec['n']:.1f}", flush=True)
+            if clock.over():
+                print("time limit reached; rerun to resume")
+                pool.terminate()
+                return
 
 
 def indep_from_pairs(pairs, top=8, min_expected=5.0):
@@ -115,14 +130,14 @@ def summarize(args):
     store = Store(args.out, EXP)
     groups = {}
     for r in store.records():
-        g = groups.setdefault((r["law"], r["alpha"], r["method"], r["control"]),
+        g = groups.setdefault((r["law"], r["alpha"], r["method"], r["control"], r["key"].split("|")[3]),
                               {"hist": Counter(), "pairs": Counter(), "n": 0, "draws": 0})
         g["hist"].update({int(k): v for k, v in r["hist"].items()})
         g["pairs"].update(r["pairs"])
         g["n"] += r["n"]
         g["draws"] += r["draws"]
     rows = []
-    for (law, alpha, meth, ctrl), g in sorted(groups.items()):
+    for (law, alpha, meth, ctrl, _n), g in sorted(groups.items()):
         support, q = target(law, alpha)
         labels = [x for x, v in g["hist"].items() for _ in range(v)]
         gof = chi2_gof(labels, support, q)

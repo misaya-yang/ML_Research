@@ -81,6 +81,23 @@ def label(text, finish_reason):
     return normalize(b)
 
 
+_LETTER = re.compile(r"^\(?([A-Da-d])\)?\.?$")
+
+
+def label_mc(text, finish_reason):
+    """Multiple choice (GPQA): the boxed content reduced to one letter A-D when it is one; any other boxed
+    content keeps its normalised string (it is still an answer label), no box -> NONE."""
+    lab = label(text, finish_reason)
+    if lab == NONE:
+        return NONE
+    s = lab
+    for pre in (r"\textbf{", r"\mathrm{", r"\text{"):
+        if s.startswith(pre) and s.endswith("}"):
+            s = s[len(pre):-1]
+    m = _LETTER.match(s)
+    return m.group(1).upper() if m else s
+
+
 if __name__ == "__main__":
     tests = [(r"so \boxed{\dfrac{2}{4}}", "1/2"), (r"\boxed{ 0.50 }", "1/2"), (r"\boxed{\left( 3, 4 \right)}", "(3,4)"),
              (r"x \boxed{10} y \boxed{12}", "12"), (r"\boxed{\frac{\sqrt{3}}{2}}", r"\frac{\sqrt{3}}{2}"),
@@ -90,4 +107,7 @@ if __name__ == "__main__":
         got = label(t, "stop")
         assert got == want, (t, got, want)
     assert label(r"\boxed{5}", "length") == NONE
+    for t, want in [(r"\boxed{C}", "C"), (r"\boxed{\text{(b)}}", "B"), (r"\boxed{(D)}", "D"), (r"\boxed{\textbf{A}}", "A"),
+                    (r"\boxed{42}", "42"), ("none", NONE)]:
+        assert label_mc(t, "stop") == want, (t, label_mc(t, "stop"), want)
     print("answer_label self-test ok")

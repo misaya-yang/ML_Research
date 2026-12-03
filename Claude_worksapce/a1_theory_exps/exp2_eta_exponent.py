@@ -53,12 +53,13 @@ def worst_configs(alpha, r, Rmax, nbins):
 
 
 def run(args):
-    reps = args.reps or (60 if args.quick else 300)
-    Rmax = 1e3 if args.quick else 1e5
-    nbins = 5 if args.quick else 10
+    reps = args.reps or (60 if args.quick else 1000 if args.extreme else 300)
+    Rmax = 1e3 if args.quick else 1e7 if args.extreme else 1e5
+    nbins = 5 if args.quick else 16 if args.extreme else 10
     store = Store(args.out, EXP)
     clock = Clock(args.max_hours)
-    alphas = ["11/4", "7/2"] if args.quick else ["11/4", "7/2", "15/4", "17/4"]
+    alphas = (["11/4", "7/2"] if args.quick else
+              ["9/4", "11/4", "7/2", "15/4", "17/4", "9/2", "11/2"] if args.extreme else ["11/4", "7/2", "15/4", "17/4"])
     for alpha in alphas:
         _, k, _ = split_alpha(alpha)
         for r in range(1, k + 2):

@@ -39,9 +39,13 @@ def two_label_cftp_exact(k, p):
     return float(tot / (P ** k + Q ** k)), float(tot)
 
 
-def families(quick, pools):
+def families(quick, pools, extreme=False):
     fams = [("fair_coin", 2, {}), ("uniform", 64, {}), ("uniform", 1024, {}), ("zipf", 1024, {"s": 1.1}),
             ("geometric", 0, {"q": 0.5})]
+    if extreme:  # their App E families and sizes (uniform up to 2^20, Zipf s in {0.5,1,1.5,2} on 64 and 1e4)
+        fams += [("uniform", n, {}) for n in (3, 5, 16, 256, 4096, 2 ** 16, 2 ** 20)]
+        fams += [("zipf", n, {"s": s}) for n in (64, 10 ** 4) for s in (0.5, 1.0, 1.5, 2.0)]
+        fams += [("geometric", 0, {"q": q}) for q in (0.2, 0.8)]
     if quick:
         fams = fams[:2] + [("zipf", 256, {"s": 1.1})]
     out = [(f"{n}_{s}" if n not in ("fair_coin", "geometric") else n,
@@ -56,7 +60,8 @@ def families(quick, pools):
 
 def run(args):
     reps = args.reps or (100 if args.quick else 1000)
-    ks = list(range(2, 9)) if args.quick else [2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32]
+    ks = (list(range(2, 9)) if args.quick else list(range(2, 33)) if args.extreme
+          else [2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32])
     store = Store(args.out, EXP)
     clock = Clock(args.max_hours)
     for k in (2, 3, 4):
@@ -64,7 +69,7 @@ def run(args):
         if not store.has(key):
             store.put(key, {"kind": "check", "k": k, "formula": two_label_cftp_exact(k, 0.5)[0],
                             "paper": {2: 5.0, 3: 16.5, 4: 46.5}[k]})
-    for name, fac in families(args.quick, args.pools):
+    for name, fac in families(args.quick, args.pools, args.extreme):
         o = fac(0)
         M, C = tiers_of(o)
         for k in ks:
