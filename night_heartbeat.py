@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import time
 
@@ -23,10 +24,30 @@ print('NIGHT_GPU',line, 'busy' if processes else 'idle',flush=True)
 """
 
 
-def measure(card, direct):
+def from_stream(base, card):
+    logs = sorted((base / card / "attempts").glob("*/run.log"))
+    if not logs:
+        return None
+    with logs[-1].open("rb") as stream:
+        stream.seek(0, 2)
+        stream.seek(max(0, stream.tell() - 60000))
+        for line in reversed(stream.read().splitlines()):
+            if line.startswith(b"NIGHT_EVENT ") and b'"gpu_telemetry"' in line:
+                report = json.loads(line.split(b" ", 1)[1])
+                lag = datetime.now(timezone.utc) - datetime.fromisoformat(report["observed_utc"])
+                if lag.total_seconds() < 95:
+                    return report
+                break
+    return None
+
+
+def measure(base, card, direct):
+    report = from_stream(base, card)
+    if report:
+        return report
     command = [str(Path.home() / ".local/bin/colab"), "exec", "-s", q.SESSIONS[card], "--timeout", "10"]
     if direct:
-        command = [os.sys.executable, "-c", PROBE]
+        command = [sys.executable, "-c", PROBE]
     try:
         r = subprocess.run(command, input=None if direct else PROBE, text=True, capture_output=True,
                            check=True, timeout=22)
@@ -103,19 +124,39 @@ def publish(base, telemetry, code=()):
     print("HEARTBEAT_PUSHED", tip, stamp, flush=True)
 
 
+def recover_if_idle(base, card, owner, state, telemetry):
+    if state.get("phase") != "waiting_for_replacement" or telemetry.get("cuda_process") is not False:
+        return
+    try:
+        with q.locked(base / card / "queue.lock"):
+            output = base / card / "idle-recovery.log"
+            command = [sys.executable, "-B", q.REPO / "night_pipeline.py", "card-only", base, card,
+                       "air" if owner == "air" else "local"]
+            with output.open("a") as log:
+                worker = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
+                                          start_new_session=True)
+            print("RECOVERING_IDLE_CARD", card, worker.pid, flush=True)
+    except BlockingIOError:
+        return
+
+
 def watch(base, owner, deploy):
     cards = list(q.SESSIONS) if owner == "air" else [owner]
     with q.locked(base / "heartbeat.lock"), ThreadPoolExecutor(max_workers=len(cards)) as executor:
         previous = None
+        checkpoint = None
         next_time = 0.0
         while True:
             states = {card: q.card_status(base, card, None) for card in cards}
             running = {card: (state.get("current"), state.get("phase") == "running") for card, state in states.items()}
             started = previous is not None and any(v[1] and previous.get(card) != v for card, v in running.items())
-            if started or time.monotonic() >= next_time:
+            data_tip = q.read(base / "published.json", {}).get("commit")
+            if started or data_tip != checkpoint or time.monotonic() >= next_time:
                 next_time = time.monotonic() + 120
-                samples = dict(zip(cards, executor.map(lambda card: measure(card, owner != "air"), cards)))
+                samples = dict(zip(cards, executor.map(lambda card: measure(base, card, owner != "air"), cards)))
                 result = {card: rolling(base, card, samples[card], states[card]) for card in cards}
+                for card in cards:
+                    recover_if_idle(base, card, owner, states[card], result[card])
                 for _ in range(4):
                     try:
                         publish(base, result, deploy)
@@ -126,6 +167,7 @@ def watch(base, owner, deploy):
                         q.write(base / "heartbeat-error.json", {"utc": q.utc(), "error": detail[-800:]})
                         time.sleep(5)
             previous = running
+            checkpoint = data_tip
             time.sleep(5)
 
 

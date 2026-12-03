@@ -20,7 +20,9 @@ import signal
 import subprocess
 import sys
 import tempfile
+from threading import Event, Thread
 import time
+from types import SimpleNamespace
 from zipfile import ZIP_DEFLATED, ZipFile
 
 
@@ -81,11 +83,65 @@ def emit(kind, **data):
     print(EVENT + json.dumps(dict(kind=kind, **data)), flush=True)
 
 
+class TransformersWarmup:
+    """Use the existing model stack for real, seeded exp5 blocks during setup."""
+
+    def __init__(self, model, revision, tokenizer_revision, **kwargs):
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        self.torch = torch
+        self.tokenizer = AutoTokenizer.from_pretrained(model, revision=tokenizer_revision)
+        self.tokenizer.padding_side = "left"
+        if self.tokenizer.pad_token_id is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        self.backend = AutoModelForCausalLM.from_pretrained(model, revision=revision,
+                                                          torch_dtype=torch.bfloat16).to("cuda").eval()
+
+    def get_tokenizer(self):
+        return self.tokenizer
+
+    def generate(self, prompts, params, use_tqdm=False):
+        from transformers import LogitsProcessor, LogitsProcessorList
+
+        torch = self.torch
+        output = []
+        eos = self.backend.generation_config.eos_token_id
+        end_tokens = set(eos if isinstance(eos, list) else [eos]) - {None}
+        for start in range(0, len(prompts), 16):
+            batch = params[start:start + 16]
+            streams = [torch.Generator(device="cuda").manual_seed(item.seed) for item in batch]
+
+            class Draw(LogitsProcessor):
+                def __call__(self, _, scores):
+                    picks = [torch.multinomial(row.softmax(-1), 1, generator=g)
+                             for row, g in zip(scores.float(), streams)]
+                    return torch.full_like(scores, -float("inf")).scatter_(1, torch.stack(picks), 0.)
+
+            inputs = self.tokenizer(prompts[start:start + len(batch)], padding=True, add_special_tokens=False,
+                                    return_tensors="pt").to("cuda")
+            assert all(row.max_tokens == batch[0].max_tokens for row in batch)
+            with torch.inference_mode():
+                ids = self.backend.generate(**inputs, max_new_tokens=batch[0].max_tokens, do_sample=False,
+                                            logits_processor=LogitsProcessorList([Draw()]),
+                                            pad_token_id=self.tokenizer.pad_token_id)
+            for row in ids[:, inputs.input_ids.shape[1]:].tolist():
+                end = next((i for i, token in enumerate(row) if token in end_tokens), None)
+                tokens = row[:end + 1] if end is not None else row
+                output.append(SimpleNamespace(outputs=[SimpleNamespace(
+                    token_ids=tokens, finish_reason="stop" if end is not None else "length",
+                    text=self.tokenizer.decode(tokens, skip_special_tokens=True))]))
+        return output
+
+
 def generator(task, output):
     """Call the repository generator with its existing row format and pinned HF revisions."""
     sys.path.insert(0, str(REPO / GENERATOR))
     import datasets
     import exp5_llm_generate as gen
+    warm = os.environ.get("NIGHT_TRANSFORMERS_STOP")
+    if warm:
+        sys.modules["vllm"] = SimpleNamespace(LLM=TransformersWarmup, SamplingParams=SimpleNamespace)
     import vllm
 
     datasets_load = datasets.load_dataset
@@ -98,6 +154,9 @@ def generator(task, output):
 
     def model(*args, **kwargs):
         revision = REV[kwargs["model"]]
+        tuning = task.get("gpu_tuning", {})
+        if not warm and tuning.get("max_num_seqs"):
+            kwargs["max_num_seqs"] = tuning["max_num_seqs"]
         return original_llm(*args, **kwargs, revision=revision, tokenizer_revision=revision)
 
     def panel(name):
@@ -118,11 +177,14 @@ def generator(task, output):
             for offset in range(0, len(data), 2300):
                 emit("shard", path=name, sha256=sha(data), length=len(data), offset=offset,
                      bytes=base64.b64encode(data[offset:offset + 2300]).decode())
+        if warm and Path(warm).exists():
+            raise SystemExit(0)
 
     datasets.load_dataset, vllm.LLM = load_dataset, model
     gen.load_problems, gen.write_atomic = panel, shard
     out = ["--out", str(output)]
-    emit("generator_started", task=task["name"], arguments=task)
+    emit("fallback_started" if warm else "generator_started", task=task["name"], arguments=task,
+         engine="transformers" if warm else "vllm")
     if task["kind"] == "smoke":
         sys.argv = [str(REPO / GENERATOR / "exp5_llm_generate.py"), *out, "--model", "qwen7b", "--datasets",
                     "aime2024", "--limit", "4", "--requests_per_call", "512", "--gpu_mem", "0.93"]
@@ -135,8 +197,9 @@ def generator(task, output):
         emit("smoke_verified", questions=4, rows=512, dataset_counts={d: COUNTS[d] for d in SHORT})
         return
     jobs = [f"{task['model']}:{name}:b{block}" for block in task["blocks"] for name in task["datasets"]]
+    memory = str(task.get("gpu_tuning", {}).get("gpu_memory_utilization", .93))
     sys.argv = [str(REPO / GENERATOR / "exp5_llm_generate.py"), *out, "--model", task["model"], "--jobs",
-                ",".join(jobs), "--requests_per_call", "1024", "--gpu_mem", "0.93"]
+                ",".join(jobs), "--requests_per_call", "128" if warm else "1024", "--gpu_mem", memory]
     gen.main()
 
 
@@ -151,7 +214,7 @@ def gpu_info():
     return dict(uuid=uuid, gpu=name, free_mib=int(free), total_mib=int(total), busy=bool(busy))
 
 
-def python_for_gpu():
+def python_for_gpu(task_path, output):
     check = ("import torch,vllm,datasets,transformers; assert torch.cuda.is_available(); "
              "assert vllm.__version__=='0.12.0' and datasets.__version__=='4.4.1' "
              "and transformers.__version__=='4.57.3'")
@@ -160,6 +223,33 @@ def python_for_gpu():
     for python in candidates:
         if python.is_file() and subprocess.run([python, "-c", check], capture_output=True, timeout=60).returncode == 0:
             return python
+    warm_check = "import torch,datasets,transformers; assert torch.cuda.is_available()"
+    warm_candidates = [Path(sys.executable), Path("/content/a1-calm-frac-py312/bin/python")]
+    warm_python = next((p for p in warm_candidates if p.is_file() and subprocess.run(
+        [p, "-c", warm_check], capture_output=True, timeout=35).returncode == 0), None)
+    sentinel = task_path.with_name("stop-transformers")
+    fallback = None
+    if warm_python:
+        warm_out = output.with_name("warm-smoke") if read(task_path)["kind"] == "smoke" else output
+        fallback = subprocess.Popen([warm_python, "-B", Path(__file__).resolve(), "generate", task_path, warm_out],
+                                    env={**os.environ, "NIGHT_TRANSFORMERS_STOP": str(sentinel),
+                                         "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1"})
+        emit("fallback_scheduled", python=str(warm_python))
+    else:
+        emit("fallback_unavailable", reason="No existing Python has importable torch, datasets, transformers and CUDA")
+    try:
+        return install_vllm(envdir, check)
+    finally:
+        if fallback:
+            sentinel.touch()
+            try:
+                fallback.wait(timeout=90)
+            except subprocess.TimeoutExpired:
+                fallback.terminate()
+                fallback.wait(timeout=20)
+
+
+def install_vllm(envdir, check):
     uv = shutil.which("uv")
     if not uv:
         subprocess.run([sys.executable, "-m", "pip", "install", "--index-url", "https://pypi.org/simple",
@@ -184,10 +274,29 @@ def worker(card, task_path, output):
         raise RuntimeError(f"Wrong, occupied, or low-free-memory GPU: {gpu}")
     with locked(Path(f"/tmp/a1-table3-{gpu['uuid']}.lock")):
         emit("hardware", **gpu)
-        python = python_for_gpu()
-        subprocess.run([python, "-B", Path(__file__).resolve(), "generate", str(task_path), str(output)],
-                       check=True, env={**os.environ, "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1", "PYTHONUNBUFFERED": "1"})
-        emit("task_complete")
+        finished = Event()
+
+        def monitor():
+            while not finished.is_set():
+                try:
+                    raw = subprocess.check_output(["nvidia-smi", "--query-gpu=utilization.gpu,memory.used,memory.total",
+                                                  "--format=csv,noheader,nounits"], text=True, timeout=10)
+                    util, used, total = map(int, raw.strip().split(","))
+                    emit("gpu_telemetry", observed_utc=utc(), gpu_utilization_pct=util, memory_used_mib=used,
+                         memory_total_mib=total, cuda_process=gpu_info()["busy"])
+                except (OSError, ValueError, subprocess.SubprocessError):
+                    pass
+                finished.wait(30)
+
+        Thread(target=monitor, daemon=True).start()
+        try:
+            python = python_for_gpu(task_path, output)
+            env = {k: v for k, v in os.environ.items() if k not in {"GH_TOKEN", "GITHUB_TOKEN", "GIT_ASKPASS"}}
+            subprocess.run([python, "-B", Path(__file__).resolve(), "generate", str(task_path), str(output)],
+                           check=True, env={**env, "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1", "PYTHONUNBUFFERED": "1"})
+            emit("task_complete")
+        finally:
+            finished.set()
 
 
 def checked_shard(key, blob):
@@ -323,7 +432,8 @@ def bundle(store, task_spec):
         for rel in ("night_pipeline.py", "requirements_colab.txt", GENERATOR / "exp5_llm_generate.py",
                     GENERATOR / "answer_label.py"):
             archive.write(REPO / rel, str(rel))
-        archive.writestr("task.json", json.dumps(task_spec))
+        tuning = read(store.base / "gpu_tuning.json", {})
+        archive.writestr("task.json", json.dumps({**task_spec, "gpu_tuning": tuning}))
         for dataset in task_spec.get("datasets", ()):
             for src in (store.shards / task_spec["model"] / dataset).glob("*.jsonl.gz"):
                 key = src.relative_to(store.shards).as_posix()
@@ -381,6 +491,10 @@ def run_task(store, task_spec, direct):
                         store.mark(phase="running", last_progress_utc=utc())
                     if e["kind"] == "setup":
                         store.mark(phase="preparing_dependencies", error=e["reason"], last_progress_utc=utc())
+                    if e["kind"] in {"fallback_scheduled", "fallback_started"}:
+                        store.mark(phase="transformers_fallback", fallback=e, last_progress_utc=utc())
+                    if e["kind"] == "fallback_unavailable":
+                        store.mark(fallback=e)
                     if e["kind"] == "hardware":
                         store.mark(hardware=e, last_progress_utc=utc())
                     if e["kind"] == "smoke_verified":
@@ -584,10 +698,12 @@ def status_markdown(header):
     rows = ["# Colab answer-pool generation", "", f"Checkpoint UTC {header['checkpoint_utc']}",
             f"Data commit `{header['checkpoint_commit']}`", ""]
     for card, s in header["cards"].items():
+        gpu = s.get("gpu_utilization_pct")
         rows += [f"## {'A100 40GB' if card == 'a100' else 'G4 96GB'}", "",
                  f"- Current task `{s.get('current') or 'waiting'}` · {s.get('phase')}",
                  f"- Questions {s.get('done_questions', 0)}/{s.get('total_questions', 0)}",
                  f"- Last checkpoint UTC {s.get('checkpoint_utc', 'pending')} · `{s.get('checkpoint_commit', 'pending')}`",
+                 f"- GPU heartbeat {s.get('last_heartbeat', 'pending')} · {'unavailable' if gpu is None else f'{gpu}% GPU'}",
                  f"- Retries {s.get('retry', 0)} · {s.get('stalled_reason') or s.get('error') or 'No reported error'}",
                  f"- Next `{s.get('next_task') or 'waiting'}`", ""]
     return ("\n".join(rows) + "\n").encode()
@@ -686,6 +802,11 @@ def main():
         return
     if sys.argv[1] == "generate":
         generator(read(Path(sys.argv[2])), Path(sys.argv[3]))
+        return
+    if sys.argv[1] == "card-only":
+        base, card = Path(sys.argv[2]), sys.argv[3]
+        restore(base, card)
+        gpu_queue(base, card, direct=sys.argv[4] == "local")
         return
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=("run", "checkpoint"))
