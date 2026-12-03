@@ -44,9 +44,10 @@ REV = {
     "math-ai/amc23": "80815d37005feb82cd7f8fbc6901d5d3eff43057",
 }
 TASKS = {"a100": [("qwen7b", SHORT), ("qwen1.5b", ALL)], "g4": [("granite8b", ALL)]}
-SHARD = re.compile(r"^(qwen7b|qwen1\.5b|granite8b)/(aime2024|aime2025-I|aime2025-II|amc23|math500)/([a-f0-9]{20})\.b(\d+)\.jsonl\.gz$")
+SHARD = re.compile(r"^((?:qwen7b|qwen1\.5b|granite8b)(?:-t\d+(?:\.\d+)?)?)/(aime2024|aime2025-I|aime2025-II|amc23|math500)/([a-f0-9]{20})\.b(\d+)\.jsonl\.gz$")
 EVENT = "NIGHT_EVENT "
 CHECKPOINT_SECONDS = 30 * 60
+EXPORT_SECONDS = 120
 
 
 def utc():
@@ -191,6 +192,18 @@ def generator(task, output):
             raise SystemExit(0)
 
     datasets.load_dataset, vllm.LLM = load_dataset, model
+    if task.get("base_model"):
+        # Claude Code 2026-12-03: temperature arm. Pool tag (task["model"], e.g. qwen7b-t0.7) aliases the base
+        # model's weights; every exp5 SamplingParams gets task["temperature"]. Seeds are exp5's, so draw idx at
+        # T and at T=1 share a seed (common random numbers); they are separate pools, never merged.
+        gen.MODELS[task["model"]] = gen.MODELS[task["base_model"]]
+        temperature = float(task["temperature"])
+        original_params = vllm.SamplingParams
+
+        def params(*args, **kwargs):
+            kwargs["temperature"] = temperature
+            return original_params(*args, **kwargs)
+        vllm.SamplingParams = params
     gen.load_problems, gen.write_atomic = panel, shard
     out = ["--out", str(output)]
     emit("fallback_started" if warm else "generator_started", task=task["name"], arguments=task,
@@ -209,7 +222,7 @@ def generator(task, output):
     jobs = [f"{task['model']}:{name}:b{block}" for block in task["blocks"] for name in task["datasets"]]
     memory = str(task.get("gpu_tuning", {}).get("gpu_memory_utilization", .93))
     sys.argv = [str(REPO / GENERATOR / "exp5_llm_generate.py"), *out, "--model", task["model"], "--jobs",
-                ",".join(jobs), "--requests_per_call", "128" if warm else "1024", "--gpu_mem", memory]
+                ",".join(jobs), "--requests_per_call", "128" if warm else str(task.get("requests_per_call", 2048)), "--gpu_mem", memory]
     gen.main()
 
 
@@ -363,12 +376,14 @@ def worker(card, task_path, output):
 
     # Leave a short margin ahead of the publisher's 30-minute checkpoint. A
     # reattachment is itself a checkpoint trigger for any unmirrored files.
-    next_export = 0 if previous_pid else time.monotonic() + 28 * 60
+    # Claude Code 2026-12-03: mirror finished blocks to the controller every 2 minutes (was 28) so a reclaimed VM
+    # loses at most ~2 minutes of verified shards; git pushes stay on the 30-minute checkpoint cadence.
+    next_export = 0 if previous_pid else time.monotonic() + EXPORT_SECONDS
     with stdout.open("r", errors="replace") as events:
         while True:
             if time.monotonic() >= next_export:
                 export_ready()
-                next_export = time.monotonic() + 28 * 60
+                next_export = time.monotonic() + EXPORT_SECONDS
             line = events.readline()
             if line:
                 print(line, end="", flush=True)
@@ -493,12 +508,49 @@ def plan_entries(card):
     return [spec for spec in plan.get("cards", {}).get(card, []) if spec["name"] not in skip], skip
 
 
+def zone_candidates(store, model, datasets, from_block):
+    """Gated or borderline questions on this card's verified block `from_block` (frozen screen.py gate)."""
+    sys.path.insert(0, str(REPO / "experiments/a1_fractional"))
+    from screen import metrics, good
+    picked = []
+    for dataset in datasets:
+        for path in sorted((store.shards / model / dataset).glob(f"*.b{from_block}.jsonl.gz")):
+            rows = [json.loads(line) for line in gzip.decompress(path.read_bytes()).splitlines()]
+            counts = Counter(r["label"] for r in rows if r["label"] != "<none>")
+            if not counts:
+                continue
+            x = metrics(list(counts.values()))
+            if good(x) or (x["top1"] <= .40 and x["top2"] <= .50 and x["powered2"] >= .70):
+                picked.append(rows[0]["pid"])
+    return sorted(set(picked))
+
+
+def expand(store, spec):
+    """Claude Code 2026-12-03: plan entries of kind auto_depth become a pids task, frozen at first expansion so a
+    controller restart re-attaches to the identical manifest."""
+    if spec.get("kind") != "auto_depth":
+        return dict(spec)
+    frozen = store.state.setdefault("auto_depth", {})
+    if spec["name"] not in frozen:
+        frozen[spec["name"]] = zone_candidates(store, spec["model"], spec["datasets"], spec.get("from_block", 0))
+        store.mark()
+    pids = frozen[spec["name"]]
+    extra = {k: v for k, v in spec.items() if k not in {"name", "kind", "model", "datasets", "blocks", "from_block"}}
+    datasets = [d for d in spec["datasets"] if any(p.startswith(d + "/") for p in pids)]
+    return task(spec["model"], datasets, spec["blocks"], name=spec["name"], pids=pids, seal=False, **extra)
+
+
 def next_task(store, base):
     done = store.state["finished"]
     entries, _ = plan_entries(store.card)
     for spec in entries:
         if spec["name"] not in done:
-            return dict(spec)
+            spec = expand(store, spec)
+            if spec.get("pids") == []:  # nothing in or near the zone: record and move on
+                done[spec["name"]] = "no-candidates " + utc()
+                store.mark()
+                continue
+            return spec
     if store.card == "a100" and "a100-smoke" not in done:
         return dict(name="a100-smoke", kind="smoke")
     if store.card == "g4" and "qwen7b-math500-existing-100x128" not in done:
