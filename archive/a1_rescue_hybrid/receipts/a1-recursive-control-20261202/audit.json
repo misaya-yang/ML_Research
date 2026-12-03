@@ -1,0 +1,259 @@
+{
+  "source_hashes": {
+    "law_counts.json": "ad2d9cb35b64e285c63b5a5a1ba75b5ef0aeabddafa98506e56aa41ddc5828c6",
+    "integer_certified_panel.json": "d6a22c790efe53ddac150d412f509dbde493faa94392c56e91786c86d47a6d3d"
+  },
+  "summary": {
+    "original_median": 11.292883652872582,
+    "new_median": 9.468418780386779,
+    "over_1p5_point": 20,
+    "over_1p5_lower": 20,
+    "over_1p5_upper": 20,
+    "less_than_one": [
+      "test/intermediate_algebra/128.json",
+      "test/precalculus/1289.json"
+    ]
+  },
+  "rows": [
+    {
+      "pid": "test/intermediate_algebra/2146.json",
+      "recursive_mean_valid_draws": "29280256/827",
+      "original_ratio": 7.321617169166124,
+      "strengthened_ratio": 7.321617169166124,
+      "propagated_pointwise_numeric_bounds": [
+        7.241905804591147,
+        7.402697432297611
+      ]
+    },
+    {
+      "pid": "test/prealgebra/1747.json",
+      "recursive_mean_valid_draws": "112217738240/3863759941",
+      "original_ratio": 1.646745322704239,
+      "strengthened_ratio": 1.039432482789267,
+      "propagated_pointwise_numeric_bounds": [
+        1.024879764656412,
+        1.0544043819513544
+      ]
+    },
+    {
+      "pid": "test/intermediate_algebra/128.json",
+      "recursive_mean_valid_draws": "83785340334024/2821942421957",
+      "original_ratio": 5.176282514930281,
+      "strengthened_ratio": 0.8491771965055945,
+      "propagated_pointwise_numeric_bounds": [
+        0.8365115418919319,
+        0.8622274565367158
+      ]
+    },
+    {
+      "pid": "test/number_theory/417.json",
+      "recursive_mean_valid_draws": "25524160/1467",
+      "original_ratio": 14.852119769950907,
+      "strengthened_ratio": 14.852119769950907,
+      "propagated_pointwise_numeric_bounds": [
+        14.654918123868399,
+        15.047958357183045
+      ]
+    },
+    {
+      "pid": "test/algebra/694.json",
+      "recursive_mean_valid_draws": "21826560/2791",
+      "original_ratio": 15.959908624581765,
+      "strengthened_ratio": 11.36748044363318,
+      "propagated_pointwise_numeric_bounds": [
+        11.23731120315997,
+        11.497723701600552
+      ]
+    },
+    {
+      "pid": "test/geometry/795.json",
+      "recursive_mean_valid_draws": "20275200/71",
+      "original_ratio": 13.199997820650287,
+      "strengthened_ratio": 13.199997820650287,
+      "propagated_pointwise_numeric_bounds": [
+        13.009446956910436,
+        13.346448314208326
+      ]
+    },
+    {
+      "pid": "test/counting_and_probability/377.json",
+      "recursive_mean_valid_draws": "2097152",
+      "original_ratio": 16.49236526070189,
+      "strengthened_ratio": 16.49236526070189,
+      "propagated_pointwise_numeric_bounds": [
+        16.333003044575612,
+        16.578936624656755
+      ]
+    },
+    {
+      "pid": "test/intermediate_algebra/199.json",
+      "recursive_mean_valid_draws": "4646504192/4210891",
+      "original_ratio": 7.09168218684683,
+      "strengthened_ratio": 4.426707099998552,
+      "propagated_pointwise_numeric_bounds": [
+        4.3725370631916505,
+        4.4822253883046
+      ]
+    },
+    {
+      "pid": "test/intermediate_algebra/1232.json",
+      "recursive_mean_valid_draws": "158918760/317",
+      "original_ratio": 10.371689844450113,
+      "strengthened_ratio": 10.371689844450113,
+      "propagated_pointwise_numeric_bounds": [
+        10.230410560538663,
+        10.47937884971968
+      ]
+    },
+    {
+      "pid": "test/precalculus/117.json",
+      "recursive_mean_valid_draws": "2573208/13",
+      "original_ratio": 15.322784881548294,
+      "strengthened_ratio": 15.322784881548294,
+      "propagated_pointwise_numeric_bounds": [
+        15.12547889782757,
+        15.474664624207982
+      ]
+    },
+    {
+      "pid": "test/algebra/2570.json",
+      "recursive_mean_valid_draws": "28114944/53",
+      "original_ratio": 10.359966672945616,
+      "strengthened_ratio": 10.359966672945616,
+      "propagated_pointwise_numeric_bounds": [
+        10.22675517790046,
+        10.457284116057899
+      ]
+    },
+    {
+      "pid": "test/counting_and_probability/10.json",
+      "recursive_mean_valid_draws": "49961433600/108130501",
+      "original_ratio": 8.192718047901717,
+      "strengthened_ratio": 2.6557024951093378,
+      "propagated_pointwise_numeric_bounds": [
+        2.6225589291024187,
+        2.6896753777909317
+      ]
+    },
+    {
+      "pid": "test/algebra/2592.json",
+      "recursive_mean_valid_draws": "51249152/143",
+      "original_ratio": 13.160347730290303,
+      "strengthened_ratio": 13.160347730290303,
+      "propagated_pointwise_numeric_bounds": [
+        12.979476672448405,
+        13.2866345751565
+      ]
+    },
+    {
+      "pid": "test/precalculus/927.json",
+      "recursive_mean_valid_draws": "124007144/313",
+      "original_ratio": 10.417816094976821,
+      "strengthened_ratio": 10.417816094976821,
+      "propagated_pointwise_numeric_bounds": [
+        10.295396797210374,
+        10.513032403473868
+      ]
+    },
+    {
+      "pid": "test/counting_and_probability/199.json",
+      "recursive_mean_valid_draws": "16881680384/6158183",
+      "original_ratio": 16.260160889655843,
+      "strengthened_ratio": 5.636130417631732,
+      "propagated_pointwise_numeric_bounds": [
+        5.566923903173721,
+        5.706492675089307
+      ]
+    },
+    {
+      "pid": "test/precalculus/1289.json",
+      "recursive_mean_valid_draws": "328023627464704/26729864461171",
+      "original_ratio": 1.7100292333620908,
+      "strengthened_ratio": 0.8824133624164259,
+      "propagated_pointwise_numeric_bounds": [
+        0.8748355913636674,
+        0.8901230689427319
+      ]
+    },
+    {
+      "pid": "test/intermediate_algebra/1992.json",
+      "recursive_mean_valid_draws": "1722112/33",
+      "original_ratio": 12.167951210768342,
+      "strengthened_ratio": 12.167951210768342,
+      "propagated_pointwise_numeric_bounds": [
+        12.004973260980261,
+        12.330282303012952
+      ]
+    },
+    {
+      "pid": "test/prealgebra/1733.json",
+      "recursive_mean_valid_draws": "9863102464/2939291",
+      "original_ratio": 9.884340601015474,
+      "strengthened_ratio": 8.576870887827942,
+      "propagated_pointwise_numeric_bounds": [
+        8.462731751626642,
+        8.693426488055962
+      ]
+    },
+    {
+      "pid": "test/prealgebra/1784.json",
+      "recursive_mean_valid_draws": "162259206144/3970209679",
+      "original_ratio": 1.7703716808626686,
+      "strengthened_ratio": 1.1438342297925839,
+      "propagated_pointwise_numeric_bounds": [
+        1.129302002167092,
+        1.1587453306042168
+      ]
+    },
+    {
+      "pid": "test/counting_and_probability/508.json",
+      "recursive_mean_valid_draws": "162463744/667",
+      "original_ratio": 17.494850156470882,
+      "strengthened_ratio": 17.494850156470882,
+      "propagated_pointwise_numeric_bounds": [
+        17.277958076615366,
+        17.64723427388196
+      ]
+    },
+    {
+      "pid": "test/prealgebra/1742.json",
+      "recursive_mean_valid_draws": "2307195576/2870761",
+      "original_ratio": 4.7996470767830415,
+      "strengthened_ratio": 3.9605932591081943,
+      "propagated_pointwise_numeric_bounds": [
+        3.909978489609922,
+        4.01253230091253
+      ]
+    },
+    {
+      "pid": "test/precalculus/477.json",
+      "recursive_mean_valid_draws": "31982080/697",
+      "original_ratio": 16.191970812086886,
+      "strengthened_ratio": 16.191970812086886,
+      "propagated_pointwise_numeric_bounds": [
+        15.98755871568684,
+        16.38144077488186
+      ]
+    },
+    {
+      "pid": "test/algebra/1343.json",
+      "recursive_mean_valid_draws": "121279272408/214802219",
+      "original_ratio": 16.892487993227853,
+      "strengthened_ratio": 2.154864878466388,
+      "propagated_pointwise_numeric_bounds": [
+        2.1251498920315703,
+        2.1853703210878845
+      ]
+    },
+    {
+      "pid": "test/number_theory/1000.json",
+      "recursive_mean_valid_draws": "1484324864/615751",
+      "original_ratio": 13.049702993584336,
+      "strengthened_ratio": 6.08505483389887,
+      "propagated_pointwise_numeric_bounds": [
+        6.001009014686187,
+        6.171307701548062
+      ]
+    }
+  ]
+}

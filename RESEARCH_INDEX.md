@@ -2,7 +2,7 @@
 
 更新至 2026-12-02。本页把仓库里做过的每个题按时间排开，写清问题、实测结果、结局、还能用的部分和文件位置。数字都摘自所链接的原始报告，引用前请回原报告核对口径。已停的题全部移到 [`archive/`](archive/README.md)。
 
-**现状：主投未定。** A1 精确交付仍在实测；Agent 方向作为备选，当前仅有条件定理和诊断证据。ICML 2027 摘要截止 2027-01-14，全文截止 2027-01-22（AoE）。
+**现状：主投未定。** A1 主线判退、理论组件保留；Agent 仍为备选，未达到同预算强基线胜出。ICML 2027 摘要截止 2027-01-14，全文截止 2027-01-22（AoE）。
 
 ## 总表
 
@@ -16,13 +16,14 @@
 | 6 | 扩散奖励引导与稀有模式审计 | 11-26~27 | 收口 | 多找到稀有模式不等于估准其质量 | [审计](archive/diffusion_audit/README.md) |
 | 7 | 视觉基础模型谱方向（dense spectra） | 11-26 | 停 | 首个冻结 VFM 试点两道门槛都没过 | 仅本机：`results/local_runs/dense-spectra-20261126/PIVOT_REPORT.md` |
 | 8 | 外部分析包（原 `dot研究/`：Track 1–3 等） | 11-25~28 | 多数 KILL 或 INCONCLUSIVE | Track 1 是对一篇 ICML26 Oral 的勘误级发现 | [包说明](archive/dot_analysis_pack/README_先读这个.md) |
-| 9 | **A1 双源精确乘积采样** | 11-27 | **开发验证继续** | 查询复杂度上下界匹配；真实模型上有赢有输 | [结论](results/pro_screen/README.md) |
+| 9 | **A1 双源精确乘积采样** | 11-27 | **主线判退** | 60/60 AIME 阶段 0 终稿通过，子后验应用未过；混合访问单独留档 | [最终裁决](archive/a1_rescue_evaluation/DECISION.md) · [理论组件](archive/a1_rescue_hybrid/README.md) |
 | 10 | Resolution law（周末计划 Track C） | 11-27~28 | K3 停 | 8 个格子只有 2 个达到分类精度，要求 6 个 | [最终报告](archive/resolution_law/FINAL_REPORT.md) |
 | 11 | 评测配比迁移（witness transfer） | 11-28 | PASS | 选出的任务配比在新题上大幅缩水 | [报告](archive/benchmark_witness_transfer/FINAL_REPORT.md) |
 | 12 | 反超预报（两轮） | 11-29~30 | KILL / NOT_ESTABLISHED | 精确率、召回率都没到预注册门槛 | [第一轮](archive/prospective_rank_reversal/KILL_REPORT.md) · [第二轮](archive/rank_reversal_decisions/FINAL_REPORT.md) |
 | 13 | 知识库发版后的缓存答复更新 | 11-29~30 | 停（G1 未开），新增方法已自行撤下 | 盲审下新增方法 0/8 | [方法止损](archive/kb_cache_updates/METHOD_DECISION.md) |
 | 14 | Goedel / Lean 证明器实验（first-proof-study） | 11-23 | 未汇总；进程仍挂着 | 无报告，只有原始运行 | 仅本机：`results/local_runs/first-proof-study-20261123/` |
-| 15 | 固定候选的共享盲点（Agent） | 12-02 | 备选，不宣称正确率提升 | 同材料四类选择器均 2/4 | [报告](experiments/shared_assumption/REPORT.md) |
+| 15 | 固定候选的共享盲点（Agent） | 12-02 | 备选，不宣称正确率提升 | 同材料四类选择器均 2/4 | [报告](experiments/shared_assumption/REPORT.md) · [统一入口](experiments/agent_correctness/README.md) |
+| 16 | Duet 部分原生后继行 | 12-02 | 前向 top-20 判退；其余读数条件分开保留 | 证书和可执行复现齐备，本机与归档原件分别保留 | [入口](experiments/duet_partial_rows/README.md) |
 
 ## 反复出现的教训
 
@@ -127,6 +128,7 @@
 - **扩展（11-30，等用户批准）：** 把问题从 $pq$ 推广到任意单项式目标 $\prod_jp_j^{\alpha_j}$，同时覆盖单模型锐化 $p^k$、多模型乘积和 A1。同一个留出批次采样器对所有单项式精确，60 个有理情形的 TV 全为 0。在 $p^k$ 上，它对 $k$ 的依赖是多项式：公平硬币上约 $2.1k^2$，而 ICLR'27 方法为 $2^{k-1}\mu_k$。在大而分散的支撑、小 $k$ 上，它比 CFTP 贵 2–4 倍，所以两者合用。[简报草稿](experiments/pro_screen/STUDY.md) · [探索报告](experiments/pro_screen/explore/REPORT.md) · [GPT 理论任务书](experiments/pro_screen/GPT_THEORY_BRIEF.md)
 - **更新（12-01）：** [完整理论与审核](experiments/pro_screen/theory_review_20261130/README.md)收录固定整数次数、未知可数支撑上的逐实例上下界，以及单源全次数、同目标不同成本、近似和非等价查询扩展。[M4 Max 1.5B 快照](experiments/pro_screen/a1_pool_snapshot/REPORT.md)：MATH500 32,000 条、单抽 43.61%；AIME60 15,360 条、单抽 0.89%。答案池已评分，不代表成本门或多模型应用门已过。
 - **更新（12-02）：** [A100 开发结果](results/a1_colab/README.md)收齐 24 题、1,536 条。固定面板的 Qwen-7B × Mistral 乘积为 43.68%，最强固定单源为 86.77%；相同经验 \(p^8\) 目标的前缀法对完整 CFTP 中位调用成本比为 11.29×，不是墙钟加速。
+- **最终裁决（12-02）：** [60/60 题终稿](archive/a1_rescue_evaluation/DECISION.md)确认阶段 0 通过，阶段 1 不如单特征，阶段 2 未过；A1 不作为 ICML 主线。[同名混合访问分支](archive/a1_rescue_hybrid/README.md)仅作独立理论组件，不能推翻本裁决。
 - **位置：** 代码在 `experiments/pro_screen/`，结果在 `results/pro_screen/`，6 篇证明是 `theory/proofs/two_source_*.md`，本机运行目录是 `pro-a1-*`。同一轮筛掉的 C1 和 A4 也在 `experiments/pro_screen/`。
 
 ## 10 Resolution law（周末计划 Track C）

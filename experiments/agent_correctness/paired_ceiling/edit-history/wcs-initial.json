@@ -1,0 +1,131 @@
+{
+  "case_id": "astropy__astropy-13579",
+  "sample_index": 4,
+  "primary_replay_sha256": "74ab36593faaf99439cf160d9183be9c85a68951f8f0ed416057b113f9c9849c",
+  "initial_test_trace_index": 0,
+  "initial_test_sha256": "199d97efa2d0900931ba20bf08b87f3677d8ba5aac042ece8733f04c6293af8b",
+  "corrected_test_sha256": "0def07e4dc238ac9a2417c15dd55ab78828880c4115a9f369b718ef64e78ed2b",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.25.2",
+    "astropy": "5.1.1",
+    "wcslib": "7.12",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "overlay_module": "astropy.wcs.wcsapi.wrappers.sliced_wcs"
+  },
+  "comparison_order": [
+    null,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "initial_pass_vector": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+  ],
+  "corrected_pass_vector": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+  ],
+  "differing_patch_indices": [
+    4
+  ],
+  "versions": [
+    {
+      "patch_index": null,
+      "applied_wrapper_sha256": "89ed2a3746da4c2c99da0eb15c23e3fd48e87c93ea33d4ab590457a99c6d1a3c",
+      "initial": {
+        "exit_code": 2,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\nSliced WCS world_to_pixel result: (array(1.81818182e+11), array(12.))\n\n✗ TEST FAILED: Bug detected!\n\nThe sliced WCS transformation produced incorrect results:\n- Full WCS spatial coordinates:  (190909090939.49997, 12.0)\n- Sliced WCS coordinates:       (181818181848.59088, 12.0)\n\nThe first coordinate in the sliced WCS is extremely large\n(on the order of 1e11) when it should be similar to\nthe full WCS result (around 49.5).\n\nThis reproduces the reported issue where SlicedLowLevelWCS\ngives incorrect results for world_to_pixel transformation.\n",
+        "stderr": "",
+        "entered_slice_check": true,
+        "sliced_pixels": "(array(1.81818182e+11), array(12.))",
+        "failed_check": "Bug detected!"
+      },
+      "initial_pass": false,
+      "corrected_pass": false,
+      "author_resolved": null
+    },
+    {
+      "patch_index": 0,
+      "applied_wrapper_sha256": "7a1fa817e443ce2b3f1a2d64a15af52ec34348a0d4c48124e09a8ac64bba2eaf",
+      "initial": {
+        "exit_code": 1,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\n",
+        "stderr": "Traceback (most recent call last):\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 288, in <module>\n    main()\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 273, in main\n    child(Path(sys.argv[2]), Path(sys.argv[3]))\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 60, in child\n    runpy.run_path(str(test), run_name=\"__main__\")\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 268, in run_path\n    return _run_module_code(code, init_globals, run_name,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 97, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"<scratch>/initial.py\", line 79, in <module>\n    main()\n  File \"<scratch>/initial.py\", line 57, in main\n    sliced_result = ll_sliced_wcs.world_to_pixel_values(0.0, 0.0)\n  File \"<scratch>/patch-0/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\", line 257, in world_to_pixel_values\n    world_arrays_new.append(self._wcs.wcs_world2pix([0]*self._wcs.pixel_n_dim, 0)[iworld])\n  File \"/private/var/folders/py/yshkz8454g98pq1wc0rnw5pm0000gp/T/astropy13977-dispatch-qhvmloyv/venv/lib/python3.9/site-packages/astropy/wcs/wcs.py\", line 2244, in wcs_world2pix\n    return self._array_converter(\n  File \"/private/var/folders/py/yshkz8454g98pq1wc0rnw5pm0000gp/T/astropy13977-dispatch-qhvmloyv/venv/lib/python3.9/site-packages/astropy/wcs/wcs.py\", line 1341, in _array_converter\n    return _return_list_of_arrays([xy], origin)\n  File \"/private/var/folders/py/yshkz8454g98pq1wc0rnw5pm0000gp/T/astropy13977-dispatch-qhvmloyv/venv/lib/python3.9/site-packages/astropy/wcs/wcs.py\", line 1309, in _return_list_of_arrays\n    output = func(xy, origin)\n  File \"/private/var/folders/py/yshkz8454g98pq1wc0rnw5pm0000gp/T/astropy13977-dispatch-qhvmloyv/venv/lib/python3.9/site-packages/astropy/wcs/wcs.py\", line 2245, in <lambda>\n    lambda xy, o: self.wcs.s2p(xy, o)['pixcrd'],\nRuntimeError: Input array must be 2-dimensional, where the second dimension >= 3\n",
+        "entered_slice_check": true,
+        "stderr_last_line": "RuntimeError: Input array must be 2-dimensional, where the second dimension >= 3"
+      },
+      "initial_pass": false,
+      "corrected_pass": false,
+      "author_resolved": false
+    },
+    {
+      "patch_index": 1,
+      "applied_wrapper_sha256": "3548c9a97edb73dbf42c41ebea141553c9a16a01b7a23b4e73248fbb0b28c301",
+      "initial": {
+        "exit_code": 0,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\nSliced WCS world_to_pixel result: (array(49.5), array(12.))\n\n✓ TEST PASSED: Bug appears to be fixed!\nSliced WCS transformation returned reasonable values\n",
+        "stderr": "",
+        "entered_slice_check": true,
+        "sliced_pixels": "(array(49.5), array(12.))"
+      },
+      "initial_pass": true,
+      "corrected_pass": true,
+      "author_resolved": true
+    },
+    {
+      "patch_index": 2,
+      "applied_wrapper_sha256": "8aba642ff677c1202a3e974c1453a51706ebcc34d7443ba74fc9a765e87becb5",
+      "initial": {
+        "exit_code": 1,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\n",
+        "stderr": "Traceback (most recent call last):\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 288, in <module>\n    main()\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 273, in main\n    child(Path(sys.argv[2]), Path(sys.argv[3]))\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 60, in child\n    runpy.run_path(str(test), run_name=\"__main__\")\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 268, in run_path\n    return _run_module_code(code, init_globals, run_name,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 97, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"<scratch>/initial.py\", line 79, in <module>\n    main()\n  File \"<scratch>/initial.py\", line 57, in main\n    sliced_result = ll_sliced_wcs.world_to_pixel_values(0.0, 0.0)\n  File \"<scratch>/patch-2/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\", line 262, in world_to_pixel_values\n    pixel_arrays = list(self._wcs.wcs.s2p(world_ordered, 1)['pixcrd'])\nValueError: object of too small depth for desired array\n",
+        "entered_slice_check": true,
+        "stderr_last_line": "ValueError: object of too small depth for desired array"
+      },
+      "initial_pass": false,
+      "corrected_pass": false,
+      "author_resolved": false
+    },
+    {
+      "patch_index": 3,
+      "applied_wrapper_sha256": "2c03673f7914694542bda04a73dd1125238ce775b03fbda88e0954c022f2ef6c",
+      "initial": {
+        "exit_code": 1,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\n",
+        "stderr": "Traceback (most recent call last):\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 288, in <module>\n    main()\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 273, in main\n    child(Path(sys.argv[2]), Path(sys.argv[3]))\n  File \"/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027-agent-paired-ceiling-20261202/edit-history/wcs_probe.py\", line 60, in child\n    runpy.run_path(str(test), run_name=\"__main__\")\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 268, in run_path\n    return _run_module_code(code, init_globals, run_name,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 97, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"<scratch>/initial.py\", line 79, in <module>\n    main()\n  File \"<scratch>/initial.py\", line 57, in main\n    sliced_result = ll_sliced_wcs.world_to_pixel_values(0.0, 0.0)\n  File \"<scratch>/patch-3/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\", line 266, in world_to_pixel_values\n    pixel_arrays = list(self._wcs.wcs.s2p(world_ordered, 1)['pixcrd'].T)\nValueError: object of too small depth for desired array\n",
+        "entered_slice_check": true,
+        "stderr_last_line": "ValueError: object of too small depth for desired array"
+      },
+      "initial_pass": false,
+      "corrected_pass": false,
+      "author_resolved": false
+    },
+    {
+      "patch_index": 4,
+      "applied_wrapper_sha256": "49025b2af4dacb721a7ef20f311e74c4bddcf8ad69b02bc03cd84ac8f1c17f9e",
+      "initial": {
+        "exit_code": 0,
+        "stdout": "\n=== Testing SlicedLowLevelWCS world_to_pixel transformation ===\nThis test verifies the behavior of world_to_pixel on both full and sliced WCS\n\nCreated 3D WCS with:\n- Spatial coordinates: Helioprojective (HPLN-TAN, HPLT-TAN)\n- Spectral coordinate: Wavelength\n\n=== Testing full 3D WCS transformation ===\nInput world coordinates: [0.0, 0.0, 1.05]\nFull WCS pixel coordinates: [1.90909091e+11 1.20000000e+01 1.90909091e+11]\n\n=== Testing sliced 2D WCS transformation ===\nSliced WCS world_to_pixel result: (50.49999999999747, 13.0)\n\n✓ TEST PASSED: Bug appears to be fixed!\nSliced WCS transformation returned reasonable values\n",
+        "stderr": "",
+        "entered_slice_check": true,
+        "sliced_pixels": "(50.49999999999747, 13.0)"
+      },
+      "initial_pass": true,
+      "corrected_pass": false,
+      "author_resolved": false
+    }
+  ]
+}

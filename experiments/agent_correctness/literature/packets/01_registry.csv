@@ -1,0 +1,18 @@
+title,date,paper_id,primary_url
+SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,2023-10-10,2310.06770,https://arxiv.org/abs/2310.06770
+SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?,2025-02-17,2502.12115,https://arxiv.org/abs/2502.12115
+SWE-bench Goes Live!,2025-05-29,2505.23419,https://arxiv.org/abs/2505.23419
+SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark,2026-02-28,2603.00520,https://arxiv.org/abs/2603.00520
+Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks,2026-04-02,2604.01518,https://arxiv.org/abs/2604.01518
+"SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark",2026-10-16,2610.24206,https://arxiv.org/abs/2610.24206
+SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents,2026-09-08,2609.08149,https://arxiv.org/abs/2609.08149
+Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks,2026-11-24,2611.31839,https://arxiv.org/abs/2611.31839
+From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents,2026-10-23,2610.32338,https://arxiv.org/abs/2610.32338
+Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub,2026-01-21,2601.15195,https://arxiv.org/abs/2601.15195
+"Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents",2026-09-29,2609.37985,https://arxiv.org/abs/2609.37985
+SWE-bench Science: Can Coding Agents Resolve Engineering Tasks in Science?,2026-08-20,2608.19799,https://arxiv.org/abs/2608.19799
+FeatureArc: Benchmarking Coding Agents on Evolving Features,2026-10-27,2610.37434,https://arxiv.org/abs/2610.37434
+"A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents",2026-08-10,2608.09072,https://arxiv.org/abs/2608.09072
+"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",2026-07-08,2607.07946,https://arxiv.org/abs/2607.07946
+SWE-Explore: Benchmarking How Coding Agents Explore Repositories,2026-06-05,2606.07297,https://arxiv.org/abs/2606.07297
+LoLBench: Evaluating Coding Agents with Long-Horizon Proposals on Large Software Systems,2026-09-29,2609.37143,https://arxiv.org/abs/2609.37143

@@ -1,0 +1,85 @@
+{
+  "synthetic": true,
+  "actual_model_calls": 0,
+  "plans": [
+    [
+      "gpt2",
+      "full",
+      148,
+      23932
+    ],
+    [
+      "qwen",
+      "named",
+      78,
+      174
+    ],
+    [
+      "gpt2",
+      "named",
+      191,
+      375
+    ],
+    [
+      "gpt2",
+      "top20",
+      510,
+      0
+    ],
+    [
+      "qwen",
+      "top256",
+      192,
+      0
+    ],
+    [
+      "gpt2",
+      "top256",
+      192,
+      0
+    ]
+  ],
+  "sample_fake_backend_record": {
+    "source": "openai-community/gpt2@607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "doc": 35,
+    "parent_native_id": 1941,
+    "history_sha256": "2ecd012b7d96bc4a6e8a554d4fbe06e0811c0646754884f9fa108ba72ed0c788",
+    "mode": "named",
+    "top_k": null,
+    "entries": [
+      {
+        "id": 82,
+        "probability_interval": [
+          "25/12589",
+          "572385368479847/288230376151711744"
+        ]
+      }
+    ],
+    "weights_sha256": "e6527a9f35e10037f656e290fc5009f49a996d64d3af2e8cde6ebbef6df6878d"
+  },
+  "partial_panel_readout": {
+    "source": "openai-community/gpt2@607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "panel_sha256": "bd035c75799120a74407a12a24e7256d4b1e50f9b18d84c5b65721ffe9a2dc28",
+    "observed_rows": 1,
+    "observed_entries": 1,
+    "panel_outer": [
+      -0.00916053023892382,
+      0.006960635738818309
+    ],
+    "unconditional_verdict": "unresolved",
+    "margin": "1/200",
+    "conditional_verdict": "unresolved",
+    "numeric_slack_in_each_panel_direction": "1/100000000000",
+    "rows": [
+      {
+        "doc": 35,
+        "parent_native_id": 1941,
+        "entries": 1,
+        "outer": [
+          0.0006321669444040372,
+          0.0006321669444040372
+        ]
+      }
+    ]
+  }
+}

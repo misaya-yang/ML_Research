@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "runner": {
+    "run_cards": {
+      "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/shared_assumption/panel/run_cards.py",
+      "sha256": "9cd352d7cf1e1f77c881dd2a60d3795be1e1651499f063e01b9f97dcf336aae0"
+    },
+    "run_pi": {
+      "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/experiments/shared_assumption/agent_runs/run_pi.py",
+      "sha256": "dee3d33dc40d084d4163b4ce0f46b9c0f2f925dbf339c2a4427e3993befdaad8"
+    },
+    "runtime": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/shared-assumption-agent-harness-20261202/runtime",
+    "revision": "cf8c2dc0fd0e23303cdd435ab603a97f6edf2daf",
+    "input_budget": [
+      "dashscope-singapore",
+      "qwen3.8-flash",
+      "inline",
+      1,
+      4096,
+      200
+    ]
+  },
+  "arms": {
+    "free": {
+      "pi_arm": "free",
+      "vote_path": "{case}/{arm}/locked.json",
+      "candidate_pointer": "/decision/candidate",
+      "valid_pointer": "/valid_choice",
+      "verify_pi_cards": true
+    },
+    "active": {
+      "pi_arm": "active",
+      "vote_path": "{case}/{arm}/locked.json",
+      "candidate_pointer": "/decision/candidate",
+      "valid_pointer": "/valid_choice",
+      "verify_pi_cards": true
+    }
+  },
+  "cases": [
+    {
+      "id": "astropy__astropy-14309",
+      "reader": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14309/reader",
+      "files": {
+        "CASE.md": "a4374ecc8c2af7c79ee8990e6c40ed4cbc679dd8cb62d88b2c5f5cb6ea635382",
+        "base/astropy/io/fits/connect.py": "76590403e445d506aedd3ba5e10f2144d7659a54efbf19924429755883eaa6f8",
+        "probes/round-1-outputs.txt": "eb19cd35a97d437e0847a007e75b96f31ee2dd5fbe7ba042a924f646e36101df",
+        "probes/round-1.py": "ccea0325c77532b34a12f1c49a4aec916a9300088d6f9112cc8a61bcc632e522",
+        "probes/round-2-outputs.txt": "c5cf6a91005a8813087b80039cc7e98f78ea63ffb458faa99f2369b92a0f9ade",
+        "probes/round-2.py": "09d3395eb0d451bc2704c2ba52bb3a63dc2a5216725cde60fc1de40f89723514",
+        "probes/round-3-outputs.txt": "35fe24f72f44d107c92d0f0299d2995ab965620477d2a1ffeb1d9bee2d67187f",
+        "probes/round-3.py": "72262ba7179124a00b6788beac14219b86235fee302f28b0d44bd1a7021fe74b"
+      },
+      "reader_sha256": "96f74f9e0391140a927459e2133f96faf0d8fe5dd238c140882cd4a1dc3b15af",
+      "candidate_sha256": {
+        "A": "0665faebfb0c60519f78e4a9c94fd95855b3641af0c0282f9130ef0ef11d49f6",
+        "B": "2b8be63699b33675c1800708b31c32c8d0806c15c66d14f0a497d891facd31a2",
+        "C": "5a413b7630a42e8aebf44cc6fe902dc91f02ac79c8ef50ebe174dde8fa534927",
+        "D": "766aa13bd05d5955b7250ec2c4951b28ed309010e5228d5e59f987c01245f364",
+        "E": "9ef183707ccc5f3bbed9fc2ca4034c50f33a81daa5bad8998704c8bd3b96f218"
+      }
+    },
+    {
+      "id": "astropy__astropy-14365",
+      "reader": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14365/reader",
+      "files": {
+        "CASE.md": "77378ca852f04c5f38e3e45935e210a4cce7b00a6cf29e4f6dbc86c15b228805",
+        "base/astropy/io/ascii/qdp.py": "db64d64d72e032b6975da362dbd55f875f10942fbb9c868b14f96c5de06f2cb7",
+        "probes/round-1-outputs.txt": "6c0daf80e5546534a71456cd69d8afb53a753829c62fe3d84876a5fe2fff9a12",
+        "probes/round-1.py": "e5c618a8966c633ee164815ce2fd43f215a8cfbb428b3192c2ce1eab144fb443",
+        "probes/round-2-outputs.txt": "8845a6a127c58bc7862abe825b826920c00bd12a88a68bc0e48de021d4831696",
+        "probes/round-2.py": "06f0844cd3982ef2e0bbee6628b9fae24018c8d020de93ca83c46933ffd6582b"
+      },
+      "reader_sha256": "9c9240d61a052497305e68d92e760a17a617c9a0eaa3821e2b71fdb76ab08132",
+      "candidate_sha256": {
+        "A": "359de072e3a26ff9bb1fdac04e689367f4dbe21f5a3f2309feeb78443caaf389",
+        "B": "7b73e474760242c278bd3643372556b13b61f15eb76783d990a9107daac47f2d",
+        "C": "7cfd2b439c517993577ba7b90c84858d3da27a5e6d633cc948d01a8e45bc8261",
+        "D": "c599d84854b2095a8ce30286fa9c2c2cd8b90d1ed572af7149378e99a0648b55",
+        "E": "e21cc35a096b9ef1472a55ac0c8209d323e38d75bb775d592ad04d233c0d8dfa"
+      }
+    },
+    {
+      "id": "astropy__astropy-14369",
+      "reader": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14369/reader",
+      "files": {
+        "CASE.md": "32ab0bbcd20e98639c12a66ddf7f34bfae75dc15b93a2c58cec90355984a150c",
+        "base/astropy/io/ascii/cds.py": "82382bc451297ab3252dc17967fe427faae0e6e4cd966a6430bcf0a2d6427d69",
+        "base/astropy/units/format/cds.py": "8e10e9fbaccfcab438b05e88dc51c00275e7c6770d8a587366286f17a4ea8266",
+        "probes/round-1-outputs.txt": "8f5b41e2d9b218e3463a3017e37110ec0e1f1cfe1749fcc966cdd11529b0e002",
+        "probes/round-1.py": "5421a964189eca0f64ef98597f280393205f218cb1da03b3475bf009b6532081",
+        "probes/round-2-outputs.txt": "b2f436f3dd7eb7bd52141e38609e93a7077d297bda90e49eb46d1b5b6f418177",
+        "probes/round-2.py": "97a84cbe3ca25234079f4ce4983bf554a7e161e294cfc01b7c57a43ecfaee597"
+      },
+      "reader_sha256": "91e5710d8aac29e0da082a7432ca86f1cb8e343077fc909e96c5a64ac04bf444",
+      "candidate_sha256": {
+        "A": "2d37bb80bc8808a404c453b1ca37120ae154194fc37034c03b2f1b8a842fd445",
+        "B": "5073bb77c672b75c0bf2ae8ef203fd4429385c78ebd4bf7bd1925626f62b1052",
+        "C": "5e2e8ae99d1d44c96b67badec180d81d2a8cf2acd1006112e927ba9cfcefa39e",
+        "D": "827ad4e3b465ec12bf6cd1fe9d99a51628a29ba88563c14175f5bd8019169782",
+        "E": "8b6d26a573c55b2d04014e55a248746e4c728025278aac5d1f74dc3da63a043a"
+      }
+    },
+    {
+      "id": "astropy__astropy-14508",
+      "reader": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14508/reader",
+      "files": {
+        "CASE.md": "4d93fb3aef804867ce05cf64cf0ea39762c400de3354f1ff04347b44fe29c76b",
+        "base/astropy/io/fits/card.py": "5c89a2399b2ca5ecb00e92f13483ac823f1127f65219bd8c9bc199f49f831ca9",
+        "probes/round-1-outputs.txt": "3eb94a09682edc98774a74cb619ce080edcb8f8c8a7bdf42676558d93ea38fd0",
+        "probes/round-1.py": "2d50cbd51b1968db207d6d6078ee5d4d142a4cc72ac5a576af37fcdcc8b1f338",
+        "probes/round-2-outputs.txt": "98dbf69d2efb3b4b5bff946f7359746015b072a20f40cd724cdf8a9ea176f0a5",
+        "probes/round-2.py": "f751a623516acf04a347d5b37f79022d0e21a9f0626e38946007e06b59db9554"
+      },
+      "reader_sha256": "304dc38481ed3362998abd4731765ffc63c496ff64410bf783e940e463862d6a",
+      "candidate_sha256": {
+        "A": "85d45cf100856f61687ce2e14896a075f01bd28b74f7084ed155f92e662a3b25",
+        "B": "93171132f62fd6c82a3afcf3187bb5edd9598be86ec0806b51ff46296af7ccf8",
+        "C": "a3754fa5d40ecf4fab792c19c6ec6043b3baab2ff1bf375e8dd99154fd73ec37",
+        "D": "a40c168182ba8e0af39be2f0f2f2e54dca8d185338c1a005bb7260a605f8e1b0",
+        "E": "d0da75c8298a55e7c54fffa38a99d78b572d3c26d62f86b22ac50c9674748aeb"
+      }
+    }
+  ]
+}

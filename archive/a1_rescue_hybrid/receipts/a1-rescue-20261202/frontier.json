@@ -1,0 +1,267 @@
+{
+  "price_unit": "one independent raw sample; named scores cost lambda once per source-label key",
+  "type": "rational expectation bounds for a cold start; no large arrays, empirical replay or wall-clock measurements",
+  "family": [
+    {
+      "t": 4,
+      "N": 256,
+      "D": 1024,
+      "h_verifier_only": 16,
+      "theta_verifier_only": 16,
+      "score_price": 16,
+      "block_pairs_upper": 49,
+      "hybrid_cost_upper": "50470753/69632",
+      "pure_sample_cost_lower": "2798251/4096",
+      "one_direction_or_enumeration_cost_lower": "1680/17",
+      "best_endpoint_over_hybrid_lower": "6881280/50470753",
+      "ratio_display": 0.136342
+    },
+    {
+      "t": 8,
+      "N": 4096,
+      "D": 16384,
+      "h_verifier_only": 64,
+      "theta_verifier_only": 64,
+      "score_price": 64,
+      "block_pairs_upper": 368,
+      "hybrid_cost_upper": "18961685517/3407872",
+      "pure_sample_cost_lower": "11453377195/262144",
+      "one_direction_or_enumeration_cost_lower": "124992/65",
+      "best_endpoint_over_hybrid_lower": "10921967616/31602809195",
+      "ratio_display": 0.345601
+    },
+    {
+      "t": 16,
+      "N": 65536,
+      "D": 262144,
+      "h_verifier_only": 256,
+      "theta_verifier_only": 256,
+      "score_price": 256,
+      "block_pairs_upper": 2908,
+      "hybrid_cost_upper": "189558402108673/4311744512",
+      "pure_sample_cost_lower": "46912504507051/16777216",
+      "one_direction_or_enumeration_cost_lower": "8290560/257",
+      "best_endpoint_over_hybrid_lower": "139092515880960/189558402108673",
+      "ratio_display": 0.733771
+    },
+    {
+      "t": 32,
+      "N": 1048576,
+      "D": 4194304,
+      "h_verifier_only": 1024,
+      "theta_verifier_only": 1024,
+      "score_price": 1024,
+      "block_pairs_upper": 23194,
+      "hybrid_cost_upper": "76957237992122573/220117073920",
+      "pure_sample_cost_lower": "192153584638012075/1073741824",
+      "one_direction_or_enumeration_cost_lower": "535299072/1025",
+      "best_endpoint_over_hybrid_lower": "574773001954787328/384786189960612865",
+      "ratio_display": 1.493746
+    },
+    {
+      "t": 64,
+      "N": 16777216,
+      "D": 67108864,
+      "h_verifier_only": 4096,
+      "theta_verifier_only": 4096,
+      "score_price": 4096,
+      "block_pairs_upper": 185410,
+      "hybrid_cost_upper": "785130818985501437953/281543696187392",
+      "pure_sample_cost_lower": "787061080512633940651/68719476736",
+      "one_direction_or_enumeration_cost_lower": "34334576640/4097",
+      "best_endpoint_over_hybrid_lower": "337064877236127006720/112161545569357348279",
+      "ratio_display": 3.005173
+    },
+    {
+      "t": 128,
+      "N": 268435456,
+      "D": 1073741824,
+      "h_verifier_only": 16384,
+      "theta_verifier_only": 16384,
+      "score_price": 16384,
+      "block_pairs_upper": 1483001,
+      "hybrid_cost_upper": "321056731931270795119821/14412398416887808",
+      "pure_sample_cost_lower": "3223802185641210155805355/4398046511104",
+      "one_direction_or_enumeration_cost_lower": "2198620618752/16385",
+      "best_endpoint_over_hybrid_lower": "3223211913847850439540736/535094553218784658533035",
+      "ratio_display": 6.023631
+    }
+  ],
+  "wrong_coarse_then_retry": {
+    "N": 8,
+    "h": 2,
+    "theta": 2,
+    "coarse_anchor": "1/33",
+    "target_anchor": "1/2",
+    "background_local_overlap": "1/32"
+  },
+  "private_h_price_schedule": [
+    {
+      "price": 1,
+      "warm_pairs": 0,
+      "fallback_probability": "1",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": "anchor",
+          "paid": {
+            "q_score": 4,
+            "q": 1,
+            "p": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": 6,
+          "paid": {
+            "q_score": 6,
+            "q": 1,
+            "p": 15
+          }
+        },
+        {
+          "seed": 2,
+          "label": 7,
+          "paid": {
+            "q_score": 4,
+            "q": 2,
+            "p": 4
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "q_score": 4,
+            "q": 1,
+            "p": 3
+          }
+        },
+        {
+          "seed": 4,
+          "label": "anchor",
+          "paid": {
+            "q_score": 4,
+            "q": 2,
+            "p": 6
+          }
+        }
+      ]
+    },
+    {
+      "price": 2,
+      "warm_pairs": 1,
+      "fallback_probability": "32/33",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": 6,
+          "paid": {
+            "p": 14,
+            "q": 12,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": 6,
+          "paid": {
+            "p": 18,
+            "q": 13,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 2,
+          "label": "anchor",
+          "paid": {
+            "p": 4,
+            "q": 3,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "p": 3,
+            "q": 3,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 4,
+          "label": "anchor",
+          "paid": {
+            "p": 14,
+            "q": 4,
+            "q_score": 2
+          }
+        }
+      ]
+    },
+    {
+      "price": 128,
+      "warm_pairs": 64,
+      "fallback_probability": "2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576/15307072958184811420872246488959899899488864500972168001373202692974419469010486491951430830622721",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": 6,
+          "paid": {
+            "p": 86,
+            "q": 77,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": "anchor",
+          "paid": {
+            "p": 42,
+            "q": 42
+          }
+        },
+        {
+          "seed": 2,
+          "label": "anchor",
+          "paid": {
+            "p": 35,
+            "q": 35
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "p": 3,
+            "q": 3
+          }
+        },
+        {
+          "seed": 4,
+          "label": 6,
+          "paid": {
+            "p": 14,
+            "q": 14
+          }
+        }
+      ]
+    }
+  ]
+}

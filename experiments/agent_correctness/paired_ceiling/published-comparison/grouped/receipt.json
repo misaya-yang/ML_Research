@@ -1,0 +1,117 @@
+{
+  "archive_sha256": {
+    "bindings.json": "3707a6f10afb2ca3583d3fd68e88a4d65add4124da847b9e0968374f66eb433b",
+    "counts.json": "a476bbf966605c0a6ed81feb195aed468cea4596b765bcaf47b4927e626bd224",
+    "known.json": "1fe01373bea599c50c9b51850a3539162ca819818be33052ca93c845b5f3c012",
+    "population.json": "be45f490fd4006ca7030201520c18f7d1aa5f908a7fcb08adad67e3590260ebf",
+    "witness-327.json": "4e52c4cf6dc7997debc452be1a0b40815ba7c8736eb4fa4f0f56461a6f807cb2",
+    "witness-396.json": "3ec620c49066b71423ca2539f64726d9f96b43925a2dec28572c083634f5a151"
+  },
+  "checked_extremes": [
+    {
+      "additional_wide_only_by_excluded_external_in_remaining": 7,
+      "distinct_uniform_expected_correct_full": "1522/5",
+      "historical_loss_vs_incumbent_possible": 0,
+      "known_and_remaining_actual_coverage": 334,
+      "native_extra_inside_offered_positive": 0,
+      "native_extra_on_new_wide_tasks": 62,
+      "remaining_coverage": 327,
+      "remaining_historical_recoverable_errors": 0
+    },
+    {
+      "additional_wide_only_by_excluded_external_in_remaining": 0,
+      "distinct_uniform_expected_correct_full": "1522/5",
+      "historical_loss_vs_incumbent_possible": 69,
+      "known_and_remaining_actual_coverage": 403,
+      "native_extra_inside_offered_positive": 62,
+      "native_extra_on_new_wide_tasks": 0,
+      "remaining_coverage": 396,
+      "remaining_historical_recoverable_errors": 69
+    }
+  ],
+  "fixed_population_sizes_verified_on_remaining": [
+    487,
+    487
+  ],
+  "full_best_direct_source_by_group": {
+    "repo": 331,
+    "year": 325
+  },
+  "historical_selected_full": 331,
+  "historical_selected_remaining": 327,
+  "missing_vs_duplicate_example": {
+    "backup": "codemonkeys",
+    "historical_selected_in_both_worlds": 327,
+    "primary_map_from_full_group_counts": {
+      "astropy/astropy": "blackbox",
+      "django/django": "codestory",
+      "matplotlib/matplotlib": "blackbox",
+      "pooled_small": "interact",
+      "pydata/xarray": "interact",
+      "pylint-dev/pylint": "codemonkeys",
+      "pytest-dev/pytest": "devlo",
+      "scikit-learn/scikit-learn": "codemonkeys",
+      "sphinx-doc/sphinx": "blackbox",
+      "sympy/sympy": "interact"
+    },
+    "remaining_when_primary_has_valid_duplicate": 325,
+    "remaining_when_primary_is_missing": 328,
+    "synthetic_changed_rows": [
+      {
+        "bits": "10101",
+        "group": "astropy/astropy",
+        "other_failed_source_with_same_patch": "interact",
+        "primary": "blackbox"
+      },
+      {
+        "bits": "10101",
+        "group": "astropy/astropy",
+        "other_failed_source_with_same_patch": "interact",
+        "primary": "blackbox"
+      },
+      {
+        "bits": "10011",
+        "group": "django/django",
+        "other_failed_source_with_same_patch": "blackbox",
+        "primary": "codestory"
+      }
+    ]
+  },
+  "old_unknown_source_logs": [
+    [
+      "astropy__astropy-13033",
+      "interact"
+    ],
+    [
+      "astropy__astropy-13977",
+      "interact"
+    ],
+    [
+      "astropy__astropy-14182",
+      "interact"
+    ]
+  ],
+  "remaining_best_direct_source_by_group_lower": {
+    "repo": 325,
+    "year": 320
+  },
+  "remaining_best_direct_source_by_group_upper": {
+    "repo": 325,
+    "year": 320
+  },
+  "remaining_direct_source_lower": {
+    "blackbox": 308,
+    "codemonkeys": 282,
+    "codestory": 306,
+    "devlo": 285,
+    "interact": 293
+  },
+  "remaining_direct_source_upper": {
+    "blackbox": 308,
+    "codemonkeys": 282,
+    "codestory": 306,
+    "devlo": 285,
+    "interact": 296
+  },
+  "remaining_single_best": 308
+}

@@ -1,0 +1,225 @@
+{
+  "tasks_enrolled": 4,
+  "pair_order": {
+    "left": "free",
+    "right": "active"
+  },
+  "reader_unavailable": 0,
+  "pool": {
+    "solvable": 2,
+    "unsolvable": 2,
+    "unknown": 0
+  },
+  "vote_status_by_arm": {
+    "free": {
+      "selected": 4,
+      "missing": 0,
+      "invalid": 0,
+      "unavailable": 0
+    },
+    "active": {
+      "selected": 4,
+      "missing": 0,
+      "invalid": 0,
+      "unavailable": 0
+    }
+  },
+  "both_votes_scored": 4,
+  "paired_table_by_pool": {
+    "solvable": {
+      "both_pass": 2,
+      "left_only": 0,
+      "right_only": 0,
+      "both_fail": 0
+    },
+    "unsolvable": {
+      "both_pass": 0,
+      "left_only": 0,
+      "right_only": 0,
+      "both_fail": 2
+    }
+  },
+  "verified_delivered_passes": {
+    "free": 2,
+    "active": 2
+  },
+  "historical": {
+    "pass": 1,
+    "unknown": 0
+  },
+  "observed_recoverable_valid_votes": {
+    "by_arm": {
+      "free": 0,
+      "active": 0
+    },
+    "at_least_one": 0,
+    "both": 0
+  },
+  "selection_completion_count_bounds": {
+    "oracle_pass": [
+      2,
+      2
+    ],
+    "correct_by_arm": {
+      "free": [
+        2,
+        2
+      ],
+      "active": [
+        2,
+        2
+      ]
+    },
+    "right_minus_left": [
+      0,
+      0
+    ],
+    "recoverable_by_arm": {
+      "free": [
+        0,
+        0
+      ],
+      "active": [
+        0,
+        0
+      ]
+    },
+    "at_least_one_arm_misses_solvable": [
+      0,
+      0
+    ],
+    "both_arms_miss_solvable": [
+      0,
+      0
+    ],
+    "gap_above_best_fixed_arm": [
+      0,
+      0
+    ]
+  },
+  "sealed_delivery_count_bounds": {
+    "oracle_pass": [
+      2,
+      2
+    ],
+    "correct_by_arm": {
+      "free": [
+        2,
+        2
+      ],
+      "active": [
+        2,
+        2
+      ]
+    },
+    "right_minus_left": [
+      0,
+      0
+    ],
+    "recoverable_by_arm": {
+      "free": [
+        0,
+        0
+      ],
+      "active": [
+        0,
+        0
+      ]
+    },
+    "at_least_one_arm_misses_solvable": [
+      0,
+      0
+    ],
+    "both_arms_miss_solvable": [
+      0,
+      0
+    ],
+    "gap_above_best_fixed_arm": [
+      0,
+      0
+    ]
+  },
+  "cases": {
+    "astropy__astropy-14309": {
+      "reader_available": true,
+      "oracle": true,
+      "candidate_count": 5,
+      "passing_candidates": 5,
+      "arms": {
+        "free": {
+          "status": "selected",
+          "label": "C",
+          "scored_correct": true
+        },
+        "active": {
+          "status": "selected",
+          "label": "D",
+          "scored_correct": true
+        }
+      },
+      "historical_scored_correct": true
+    },
+    "astropy__astropy-14365": {
+      "reader_available": true,
+      "oracle": false,
+      "candidate_count": 5,
+      "passing_candidates": 0,
+      "arms": {
+        "free": {
+          "status": "selected",
+          "label": "C",
+          "scored_correct": false
+        },
+        "active": {
+          "status": "selected",
+          "label": "C",
+          "scored_correct": false
+        }
+      },
+      "historical_scored_correct": false
+    },
+    "astropy__astropy-14369": {
+      "reader_available": true,
+      "oracle": false,
+      "candidate_count": 5,
+      "passing_candidates": 0,
+      "arms": {
+        "free": {
+          "status": "selected",
+          "label": "D",
+          "scored_correct": false
+        },
+        "active": {
+          "status": "selected",
+          "label": "D",
+          "scored_correct": false
+        }
+      },
+      "historical_scored_correct": false
+    },
+    "astropy__astropy-14508": {
+      "reader_available": true,
+      "oracle": true,
+      "candidate_count": 5,
+      "passing_candidates": 4,
+      "arms": {
+        "free": {
+          "status": "selected",
+          "label": "A",
+          "scored_correct": true
+        },
+        "active": {
+          "status": "selected",
+          "label": "A",
+          "scored_correct": true
+        }
+      },
+      "historical_scored_correct": false
+    }
+  },
+  "input_sha256": {
+    "manifest": "5f8987db96b816605b9deef150b8dd98a0841fec9b60a73813e098b46c133703",
+    "blind_seal": "489fb57113978d60b418af107cb53465e473f68eed302a412a8e6dd3209593f8",
+    "scores": "d889c2f7983b690aac75aa7e3dd062165e06ca64c8df14801c2f499309f6b005"
+  }
+}

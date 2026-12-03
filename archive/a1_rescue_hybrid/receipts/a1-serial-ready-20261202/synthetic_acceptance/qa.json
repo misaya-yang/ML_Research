@@ -1,0 +1,74 @@
+{
+  "all_checks_pass": true,
+  "input": "synthetic questions and generations only; frozen public ID metadata and source",
+  "real_model_calls": 0,
+  "network_or_colab_calls": 0,
+  "original_archive_sha256": "72b4f15325381d22e23d5d3096e58f2aa1f7dae12da90554825c7985431fb797",
+  "archived_bridge_sha256": "f7ec8c33cdf987d97bb31de32d9d8918c351d593cdb51362f36ac7a174d015a6",
+  "example_development_shards": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "example_id_list_sha256": "04141d078f49f5a3ed328d3bfb8aa2b75fa10e27a900c5e173a180b22ab3255e",
+  "example_ids": 24,
+  "example_pilot_overlap": 0,
+  "example_reserve_overlap": 0,
+  "variable_size_one_id_and_last_two_id_shard": true,
+  "synthetic_rows": 96,
+  "synthetic_empty_or_no_boxed": 2,
+  "synthetic_length_finishes": 3,
+  "successful_clean_resume": {
+    "distinct_research_seeds": 96,
+    "research_calls": 96,
+    "warmup_calls": 4,
+    "initializations": 2,
+    "physical_generator_calls": 100,
+    "repeat_after_complete_new_calls": 0
+  },
+  "ambiguous_resume": {
+    "confirmed_research_calls": 5,
+    "uncertain_next_call": 1,
+    "new_calls_after_retry": 0,
+    "error": "Unresolved possibly charged intent; evidence preserved; no automatic retry: {\"generator_pid\": \"timing/synthetic/constant/0\", \"kind\": \"research\", \"max_tokens\": 4096, \"pid\": \"synthetic/constant\", \"prompt_text_sha256\": \"841ac35d1e58e061b845350f74e2a4b6dedabcf888df991f951e3ee6d1cf2027\", \"sample_idx\": 5, \"session\": \"60d543e1430742f9af14b0cde284b21d\"}"
+  },
+  "lost_run_error": "Prior VM journal absent; earlier charges unknown; no automatic restart",
+  "bad_cases_rejected": [
+    "duplicate ID",
+    "reserve ID",
+    "invalid shard",
+    "changed worker",
+    "nondevelopment bundle",
+    "missing journal",
+    "workstation versus VM checkpoint conflict",
+    "native seed",
+    "decoded hash",
+    "changed prompt signature",
+    "incomplete tape",
+    "duplicate score key"
+  ],
+  "synthetic_position_crosschecks": 192,
+  "constant_returns_at_raw_position": 9,
+  "unique_censored_calls": 32,
+  "mixed_example_return_probability": {
+    "single_prefix": "4624877761763164788741773929016447245934573369300477113109979523354971555105451/4624877886624442107991876857737532576206034178804617675193645798579227448657951",
+    "dyadic": "0",
+    "early": "0",
+    "collision": "0"
+  },
+  "mock_cli_actions_only": [
+    "upload",
+    "exec",
+    "download",
+    "download",
+    "download",
+    "download",
+    "download",
+    "download"
+  ],
+  "verified_download_after_local_checkpoint_removed": true,
+  "synthetic_raw_sha256": "ff22867c6d42abb36f0220753264d70f76117bc297e5285778cc1a147bbecba7"
+}

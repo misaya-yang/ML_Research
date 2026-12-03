@@ -1,0 +1,35 @@
+{
+  "direction": "Qwen draft, GPT-2 target; native root retokenization",
+  "candidates": 2048,
+  "documents": 64,
+  "cached_rows_per_document": 32,
+  "real_successor_rows_observed": 0,
+  "model_calls": 0,
+  "worker_threads": 1,
+  "input_sha256": {
+    "distributions.npz": "9b75c2c9be9045f0f6e22dfb2d974470e7e695dfbf775de0efcfe0a18f121b13",
+    "frozen_inputs.json": "d42b0c75d5b1285aec133abd8e309cfbb93e4cd8c6af395a48d92b29b89d10a6",
+    "documents.csv": "b528cda75a0b3cbec7b4ef62827e36f59a46255a20c512d3f3f33fb6f5335a76",
+    "vocabulary.tsv.gz": "644d6141b3d0ffbc675eb1e03f3accad322163f3d48ef58c6e7687f04eda8dc4",
+    "measure.py": "06baeff7e3e034255b6f397ff03201fc016bfe3a2061ac76cf6d582cf6c0e13c",
+    "panel.json": "bd035c75799120a74407a12a24e7256d4b1e50f9b18d84c5b65721ffe9a2dc28",
+    "rows.jsonl.gz": "b2a5820e3e0c8f52c3d6371f95c5115d66077c62d92e14e9a0c81de05112cddf"
+  },
+  "output_bytes": 3098841,
+  "output_sha256": "1b374d7584a703bf507361b3e588a880e1b3f0bc19c4b66c55ad37b5771b8c92",
+  "prefix_reverse_192_all_fields_uncompressed_bytes_identical": true,
+  "prefix_reverse_192_uncompressed_sha256": "0e2359c8d06fdc1ddd58029a1a820006da085072965c5da7a6fe0dde37cf056a",
+  "rank_order": [
+    "descending frozen whole-row 5%-margin width",
+    "ascending doc",
+    "ascending GPT-2 native parent ID"
+  ],
+  "certified_global_through_inclusive": 436,
+  "rank_437_through_2048": "rank within the cached 64 by 32 candidate set",
+  "max_any_unlisted_width_upper_bound": 0.0003287506463525748,
+  "last_strictly_certified_width": 0.00032952783975792176,
+  "first_cached_only_width": 0.0003287506463525748,
+  "exposed_scalars": 199551,
+  "nonrecipient_rows": 66,
+  "max_frozen_whole_row_width_abs_difference": 2.7321894746634712e-17
+}

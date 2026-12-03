@@ -1,0 +1,113 @@
+[
+  {
+    "K": 2,
+    "rows": [
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/8",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "10"
+      },
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/4",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "20/3"
+      },
+      {
+        "secret_for_verifier": 1,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/8",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "10"
+      },
+      {
+        "secret_for_verifier": 1,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/4",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "20/3"
+      }
+    ],
+    "average_informative_visits_lower": "1/4",
+    "complete_scan_mean_slots": "3/2",
+    "optimal_cheap_score_mean_visits": "1/4",
+    "q_sample_only_lower": "4/3"
+  },
+  {
+    "K": 8,
+    "rows": [
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/32",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "34"
+      },
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/16",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "68/3"
+      },
+      {
+        "secret_for_verifier": 7,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/32",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "34"
+      },
+      {
+        "secret_for_verifier": 7,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/16",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "68/3"
+      }
+    ],
+    "average_informative_visits_lower": "3/4",
+    "complete_scan_mean_slots": "9/2",
+    "optimal_cheap_score_mean_visits": "3/4",
+    "q_sample_only_lower": "16/3"
+  },
+  {
+    "K": 32,
+    "rows": [
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/128",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "130"
+      },
+      {
+        "secret_for_verifier": 0,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/64",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "260/3"
+      },
+      {
+        "secret_for_verifier": 31,
+        "at_secret_A": "1/4",
+        "marginal_q_A": "1/128",
+        "product_A": "1/2",
+        "unscored_pair_expected_total_draws": "130"
+      },
+      {
+        "secret_for_verifier": 31,
+        "at_secret_A": "1/2",
+        "marginal_q_A": "1/64",
+        "product_A": "2/3",
+        "unscored_pair_expected_total_draws": "260/3"
+      }
+    ],
+    "average_informative_visits_lower": "11/4",
+    "complete_scan_mean_slots": "33/2",
+    "optimal_cheap_score_mean_visits": "11/4",
+    "q_sample_only_lower": "64/3"
+  }
+]

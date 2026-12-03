@@ -1,0 +1,21 @@
+{
+  "name": "aime60_n64",
+  "planned_tasks": 60,
+  "planned_depth": 64,
+  "verified_equal_depth_tasks": 27,
+  "raw": {
+    "name": "aime60_n64.jsonl",
+    "opening_size": 4639586,
+    "complete_bytes": 4639586,
+    "tail_partial_bytes": 0,
+    "open_mtime_utc": "2026-12-02T16:51:00.379298+00:00",
+    "prefix_sha256": "8f7c474d222556da072101365c79adf24f80a0f1a2d8b7f93ef1bcc5e7fee933",
+    "rows": 1728,
+    "questions": 27,
+    "count_histogram": {
+      "64": 27
+    }
+  },
+  "scored_summary_available": false,
+  "inspected_utc": "2026-12-02T16:51:09.706300+00:00"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "astropy__astropy-13977",
+  "base_commit": "5250b2442501e6c671c6b380536f1edb352602d1",
+  "candidate_sha256": "28dfbcc903e9efac83d5345150d5e38c3e6ca605ef07570d6188dae76757fca5",
+  "author_reference_sha256": "6a2d03521c0568e0943442ff42743ebafb4d7785c793d63b6a21a6d2b19123da",
+  "archive_evaluation_sha256": "9fd45a4ca1fb6b34a8bdea081b07eb37964a85744c2439b59dbcbb80c64dbd93",
+  "base_tar_sha256": "23038f1940f698595a00fa064fba55e59e15e36c8312c2ce71c4a5efcc6ef2a4",
+  "variants": {
+    "base": {
+      "python": "3.9.6",
+      "numpy": "1.25.2",
+      "observations": [
+        {
+          "type": "Quantity",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "Quantity",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        }
+      ]
+    },
+    "candidate": {
+      "python": "3.9.6",
+      "numpy": "1.25.2",
+      "observations": [
+        {
+          "type": "Quantity",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "Quantity",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": null,
+            "raw": 2.0
+          },
+          "less": true
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": null,
+            "raw": 1.001
+          },
+          "less": false
+        }
+      ]
+    },
+    "author_reference": {
+      "python": "3.9.6",
+      "numpy": "1.25.2",
+      "observations": [
+        {
+          "type": "Quantity",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "Quantity",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 1.0,
+          "right_unit": "mm",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        },
+        {
+          "type": "UnitValue",
+          "right_value": 0.001,
+          "right_unit": "m",
+          "add": {
+            "unit": "m",
+            "metres": 1.001
+          },
+          "less": false
+        }
+      ]
+    }
+  }
+}

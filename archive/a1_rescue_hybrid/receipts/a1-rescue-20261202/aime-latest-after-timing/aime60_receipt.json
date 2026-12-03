@@ -1,0 +1,22 @@
+{
+  "name": "aime60",
+  "planned_tasks": 60,
+  "planned_depth": 256,
+  "verified_equal_depth_tasks": 4,
+  "raw": {
+    "name": "aime60.jsonl",
+    "opening_size": 2719909,
+    "complete_bytes": 2719909,
+    "tail_partial_bytes": 0,
+    "open_mtime_utc": "2026-12-02T14:25:47.852813+00:00",
+    "prefix_sha256": "b4a93b6256cee4946b67e64b90ec8190c004a5cef201434c1d7699e7c9d4f4b0",
+    "rows": 1224,
+    "questions": 5,
+    "count_histogram": {
+      "200": 1,
+      "256": 4
+    }
+  },
+  "scored_summary_available": false,
+  "inspected_utc": "2026-12-02T16:51:09.693205+00:00"
+}

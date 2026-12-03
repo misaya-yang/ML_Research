@@ -4,8 +4,9 @@
 
 ## 当前状态
 
-- **A1 继续，主投未定。** [A100 开发快照](results/a1_colab/README.md)区分了三件事：跨家族乘积没赢准确率；保留精确目标的前缀法改善了调用成本；实际墙钟计时还没有结论。此前的 [M4 1.5B 基准](experiments/pro_screen/a1_pool_snapshot/REPORT.md)仍单列。
-- **Agent 备选。** [固定候选的共享错误解释](results/shared_assumption/README.md)保留条件定理和可复核的失败案例；目前没有比同材料强基线更准。
+- **A1 不再作为 ICML 主线。** [60/60 题终稿及裁决](archive/a1_rescue_evaluation/DECISION.md)取代 17/60 的临时报表；独立的[混合访问理论与单源对照](archive/a1_rescue_hybrid/README.md)只是组件。历史 [A100 开发快照](results/a1_colab/README.md)和 [M4 1.5B 基准](experiments/pro_screen/a1_pool_snapshot/REPORT.md)仍保留。
+- **Agent 备选。** [统一入口](experiments/agent_correctness/README.md)汇集 100 篇登记表、强基线、配对复现和封存协议；未证同预算增益。
+- **Duet 原生后继行。** [报告、证书和复现](experiments/duet_partial_rows/README.md)；和 A1、Agent 分开。
 - **截止：** 摘要 2027-01-14，全文 2027-01-22（AoE）。
 
 ## 目录
@@ -33,6 +34,10 @@ ICML_2027/
 | 某个旧题的代码或报告 | [archive/README.md](archive/README.md)，有原路径到新路径的对照表 |
 | 某个本机运行目录属于哪个题 | [results/README.md](results/README.md) |
 | 旧论文（冷启动 IMH）的复现 | [experiments/REPRODUCE_zh.md](experiments/REPRODUCE_zh.md) |
+
+## 本机工作目录
+
+后续在 `~/paper_project/ICML_2027` 开发：代码和报告按主题入本仓，不在 `paper_project` 顶层新建 `ICML_2027-*` 副本。实验原始输出放本仓的 `results/local_runs/`；必须用额外 Git worktree 时，集中建在 `~/paper_project/archive/worktrees/`，不得在原始归档上继续写。仓内的 `archive/` 是随 Git 保存的历史结果；同级的 `~/paper_project/archive/` 是本机原件归档。
 
 ## 规则摘要
 

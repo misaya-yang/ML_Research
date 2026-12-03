@@ -1,0 +1,404 @@
+{
+  "price_unit": "one independent raw sample; named scores cost lambda once per source-label key",
+  "type": "rational expectation bounds for a cold start; no large arrays, empirical replay or wall-clock measurements",
+  "family": [
+    {
+      "t": 4,
+      "N": 256,
+      "D": 1024,
+      "h_verifier_only": 16,
+      "theta_verifier_only": 16,
+      "score_price": 16,
+      "block_pairs_upper": 49,
+      "hybrid_cost_upper": "50470753/69632",
+      "pure_sample_cost_lower": "2798251/4096",
+      "one_direction_or_enumeration_cost_lower": "1680/17",
+      "best_endpoint_over_hybrid_lower": "6881280/50470753",
+      "ratio_display": 0.136342
+    },
+    {
+      "t": 8,
+      "N": 4096,
+      "D": 16384,
+      "h_verifier_only": 64,
+      "theta_verifier_only": 64,
+      "score_price": 64,
+      "block_pairs_upper": 368,
+      "hybrid_cost_upper": "18961685517/3407872",
+      "pure_sample_cost_lower": "11453377195/262144",
+      "one_direction_or_enumeration_cost_lower": "124992/65",
+      "best_endpoint_over_hybrid_lower": "10921967616/31602809195",
+      "ratio_display": 0.345601
+    },
+    {
+      "t": 16,
+      "N": 65536,
+      "D": 262144,
+      "h_verifier_only": 256,
+      "theta_verifier_only": 256,
+      "score_price": 256,
+      "block_pairs_upper": 2908,
+      "hybrid_cost_upper": "189558402108673/4311744512",
+      "pure_sample_cost_lower": "46912504507051/16777216",
+      "one_direction_or_enumeration_cost_lower": "8290560/257",
+      "best_endpoint_over_hybrid_lower": "139092515880960/189558402108673",
+      "ratio_display": 0.733771
+    },
+    {
+      "t": 32,
+      "N": 1048576,
+      "D": 4194304,
+      "h_verifier_only": 1024,
+      "theta_verifier_only": 1024,
+      "score_price": 1024,
+      "block_pairs_upper": 23194,
+      "hybrid_cost_upper": "76957237992122573/220117073920",
+      "pure_sample_cost_lower": "192153584638012075/1073741824",
+      "one_direction_or_enumeration_cost_lower": "535299072/1025",
+      "best_endpoint_over_hybrid_lower": "574773001954787328/384786189960612865",
+      "ratio_display": 1.493746
+    },
+    {
+      "t": 64,
+      "N": 16777216,
+      "D": 67108864,
+      "h_verifier_only": 4096,
+      "theta_verifier_only": 4096,
+      "score_price": 4096,
+      "block_pairs_upper": 185410,
+      "hybrid_cost_upper": "785130818985501437953/281543696187392",
+      "pure_sample_cost_lower": "787061080512633940651/68719476736",
+      "one_direction_or_enumeration_cost_lower": "34334576640/4097",
+      "best_endpoint_over_hybrid_lower": "337064877236127006720/112161545569357348279",
+      "ratio_display": 3.005173
+    },
+    {
+      "t": 128,
+      "N": 268435456,
+      "D": 1073741824,
+      "h_verifier_only": 16384,
+      "theta_verifier_only": 16384,
+      "score_price": 16384,
+      "block_pairs_upper": 1483001,
+      "hybrid_cost_upper": "321056731931270795119821/14412398416887808",
+      "pure_sample_cost_lower": "3223802185641210155805355/4398046511104",
+      "one_direction_or_enumeration_cost_lower": "2198620618752/16385",
+      "best_endpoint_over_hybrid_lower": "3223211913847850439540736/535094553218784658533035",
+      "ratio_display": 6.023631
+    }
+  ],
+  "small_finite_occupancy_certificates": [
+    {
+      "t": 4,
+      "N": 256,
+      "h": 16,
+      "theta": 16,
+      "price": 16,
+      "step": 6,
+      "stop": 144,
+      "survival_upper": [
+        "1",
+        "984791613/1000000000",
+        "941627521/1000000000",
+        "109452651/125000000",
+        "79307973/100000000",
+        "175160229/250000000",
+        "604538803/1000000000",
+        "255038511/500000000",
+        "52666829/125000000",
+        "68216949/200000000",
+        "270878627/1000000000",
+        "105618529/500000000",
+        "40473269/250000000",
+        "12204089/100000000",
+        "3622393/40000000",
+        "8274521/125000000",
+        "47697143/1000000000",
+        "33899397/1000000000",
+        "23778989/1000000000",
+        "16471889/1000000000",
+        "11273921/1000000000",
+        "1525591/200000000",
+        "638059/125000000",
+        "3379869/1000000000",
+        "2215347/1000000000"
+      ],
+      "virtual_pairs_upper": "49469012814/997784653",
+      "hybrid_cost_upper": "12019577589483005/69477740957696",
+      "endpoint_cost_lower": "1680/17",
+      "guaranteed_ratio": "1373207115399168/2403915517896601",
+      "display": [
+        172.99897,
+        98.823529,
+        0.571238
+      ]
+    },
+    {
+      "t": 6,
+      "N": 1296,
+      "h": 36,
+      "theta": 36,
+      "price": 36,
+      "step": 19,
+      "stop": 456,
+      "survival_upper": [
+        "1",
+        "246409729/250000000",
+        "472249391/500000000",
+        "220224601/250000000",
+        "20011569/25000000",
+        "354685891/500000000",
+        "306830713/500000000",
+        "259334363/500000000",
+        "13395923/31250000",
+        "173357861/500000000",
+        "274645819/1000000000",
+        "42644729/200000000",
+        "162352947/1000000000",
+        "121320167/1000000000",
+        "89027929/1000000000",
+        "4012177/62500000",
+        "22754789/500000000",
+        "6347489/200000000",
+        "2722981/125000000",
+        "7361699/500000000",
+        "9803933/1000000000",
+        "6434441/1000000000",
+        "416419/100000000",
+        "2658537/1000000000",
+        "209379/125000000"
+      ],
+      "virtual_pairs_upper": "157513168497/998324968",
+      "hybrid_cost_upper": "229874348381372443/430845109789824",
+      "endpoint_cost_lower": "21420/37",
+      "guaranteed_ratio": "35632055025861120/32839192625910349",
+      "display": [
+        533.542898,
+        578.918919,
+        1.085047
+      ]
+    },
+    {
+      "t": 8,
+      "N": 4096,
+      "h": 64,
+      "theta": 64,
+      "price": 64,
+      "step": 46,
+      "stop": 1104,
+      "survival_upper": [
+        "1",
+        "196926139/200000000",
+        "470267971/500000000",
+        "218099713/250000000",
+        "786472943/1000000000",
+        "689693557/1000000000",
+        "294415821/500000000",
+        "489815687/1000000000",
+        "99323201/250000000",
+        "62888563/200000000",
+        "243012973/1000000000",
+        "183512591/1000000000",
+        "135497511/1000000000",
+        "3915213/40000000",
+        "69217741/1000000000",
+        "47945393/1000000000",
+        "16273989/500000000",
+        "21666071/1000000000",
+        "442169/31250000",
+        "9070123/1000000000",
+        "1141937/200000000",
+        "441413/125000000",
+        "1073359/500000000",
+        "128327/100000000",
+        "94331/125000000"
+      ],
+      "virtual_pairs_upper": "45604894661/124905669",
+      "hybrid_cost_upper": "2569924765143665477/2128312660131840",
+      "endpoint_cost_lower": "124992/65",
+      "guaranteed_ratio": "4092647015618445312/2569924765143665477",
+      "display": [
+        1207.493999,
+        1922.953846,
+        1.592516
+      ]
+    }
+  ],
+  "wrong_coarse_then_retry": {
+    "N": 8,
+    "h": 2,
+    "theta": 2,
+    "coarse_anchor": "1/33",
+    "target_anchor": "1/2",
+    "background_local_overlap": "1/32"
+  },
+  "private_h_price_schedule": [
+    {
+      "price": 1,
+      "warm_pairs": 0,
+      "fallback_probability": "1",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": "anchor",
+          "paid": {
+            "q_score": 4,
+            "q": 1,
+            "p": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": 6,
+          "paid": {
+            "q_score": 6,
+            "q": 1,
+            "p": 15
+          }
+        },
+        {
+          "seed": 2,
+          "label": 7,
+          "paid": {
+            "q_score": 4,
+            "q": 2,
+            "p": 4
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "q_score": 4,
+            "q": 1,
+            "p": 3
+          }
+        },
+        {
+          "seed": 4,
+          "label": "anchor",
+          "paid": {
+            "q_score": 4,
+            "q": 2,
+            "p": 6
+          }
+        }
+      ]
+    },
+    {
+      "price": 2,
+      "warm_pairs": 1,
+      "fallback_probability": "32/33",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": 6,
+          "paid": {
+            "p": 14,
+            "q": 12,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": 6,
+          "paid": {
+            "p": 18,
+            "q": 13,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 2,
+          "label": "anchor",
+          "paid": {
+            "p": 4,
+            "q": 3,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "p": 3,
+            "q": 3,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 4,
+          "label": "anchor",
+          "paid": {
+            "p": 14,
+            "q": 4,
+            "q_score": 2
+          }
+        }
+      ]
+    },
+    {
+      "price": 128,
+      "warm_pairs": 64,
+      "fallback_probability": "2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576/15307072958184811420872246488959899899488864500972168001373202692974419469010486491951430830622721",
+      "exact_law": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "execution_smokes": [
+        {
+          "seed": 0,
+          "label": 6,
+          "paid": {
+            "p": 86,
+            "q": 77,
+            "q_score": 2
+          }
+        },
+        {
+          "seed": 1,
+          "label": "anchor",
+          "paid": {
+            "p": 42,
+            "q": 42
+          }
+        },
+        {
+          "seed": 2,
+          "label": "anchor",
+          "paid": {
+            "p": 35,
+            "q": 35
+          }
+        },
+        {
+          "seed": 3,
+          "label": 7,
+          "paid": {
+            "p": 3,
+            "q": 3
+          }
+        },
+        {
+          "seed": 4,
+          "label": 6,
+          "paid": {
+            "p": 14,
+            "q": 14
+          }
+        }
+      ]
+    }
+  ]
+}

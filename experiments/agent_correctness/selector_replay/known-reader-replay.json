@@ -1,0 +1,66 @@
+{
+  "source": {
+    "repository": "Naqu6/swe-bench-experiments",
+    "commit": "592fab009250df780b068ea6523e3c5110c6e76a",
+    "path": "evaluation/verified/20250126_codemonkeys/trajs"
+  },
+  "frame_sha256": "0a6d27753a27179da7c5f7082ec54794b6d34de7748e404b7d50667105456296",
+  "frame_tree_oid": "c427a4f9890802ba69f0d504b6a0ec852d25e1e0",
+  "tasks_in_frame": 500,
+  "known_excluded_ids": 13,
+  "eligible_on_known_exclusions": 487,
+  "known_case_replay": [
+    {
+      "id": "astropy__astropy-14309",
+      "tree_oid": "a9c8ac1ffcfa5e8bc4143c46da0eea6f7461f10f",
+      "reader_sha256": "96f74f9e0391140a927459e2133f96faf0d8fe5dd238c140882cd4a1dc3b15af",
+      "matches_all_prior_reader_file_and_candidate_digests": true,
+      "public_file_count": 8
+    },
+    {
+      "id": "astropy__astropy-14365",
+      "tree_oid": "a4d6cce06d7f4a17b91cb5d39942f75bf781e794",
+      "reader_sha256": "9c9240d61a052497305e68d92e760a17a617c9a0eaa3821e2b71fdb76ab08132",
+      "matches_all_prior_reader_file_and_candidate_digests": true,
+      "public_file_count": 6
+    },
+    {
+      "id": "astropy__astropy-14369",
+      "tree_oid": "96db276b86e239a4f6662f23d24ae48b808466c2",
+      "reader_sha256": "91e5710d8aac29e0da082a7432ca86f1cb8e343077fc909e96c5a64ac04bf444",
+      "matches_all_prior_reader_file_and_candidate_digests": true,
+      "public_file_count": 7
+    },
+    {
+      "id": "astropy__astropy-14508",
+      "tree_oid": "7d76fe7366560c0c2f03990c6667129415b69546",
+      "reader_sha256": "304dc38481ed3362998abd4731765ffc63c496ff64410bf783e940e463862d6a",
+      "matches_all_prior_reader_file_and_candidate_digests": true,
+      "public_file_count": 6
+    }
+  ],
+  "offline_plan_count": 8,
+  "sealed_existing_valid_votes": 8,
+  "missing_reader_empty_score_source_fixture": {
+    "tasks": 1,
+    "patches": 0,
+    "passing_patches": 0,
+    "oracle_tasks": 0,
+    "correct_counts": {
+      "free": 0,
+      "active": 0,
+      "historical": 0
+    },
+    "graded_tasks": 0,
+    "unknown_tasks": 1,
+    "unavailable_readers": 1
+  },
+  "known_ids_sampling_fixture": {
+    "frame_tasks": 4,
+    "excluded_tasks": 1,
+    "eligible_tasks": 3,
+    "selected_tasks": 2,
+    "repeat_is_byte_identical": true,
+    "tampered_exclusions_rejected": true
+  }
+}

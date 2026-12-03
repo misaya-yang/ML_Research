@@ -1,0 +1,176 @@
+{
+  "archived_future_warning_vectors_matching_replay": {
+    "2": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    "base": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "unmodified_test_0": {
+    "0": {
+      "exit": 0,
+      "warnings": [
+        {
+          "frames": [
+            {
+              "function": "<lambda>",
+              "line": 14,
+              "masked_locals": [
+                "x"
+              ],
+              "module": "archived_test_0"
+            },
+            {
+              "function": "<lambda>",
+              "line": 86,
+              "masked_locals": [
+                "val"
+              ],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_auto_format_func",
+              "line": 104,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "format_col_str",
+              "line": 485,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_pformat_col_iter",
+              "line": 493,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "<listcomp>",
+              "line": 276,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_pformat_col",
+              "line": 276,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "write",
+              "line": 355,
+              "masked_locals": [],
+              "module": "astropy.io.ascii.html"
+            },
+            {
+              "function": "main",
+              "line": 14,
+              "masked_locals": [],
+              "module": "archived_test_0"
+            },
+            {
+              "function": "<module>",
+              "line": 42,
+              "masked_locals": [],
+              "module": "archived_test_0"
+            }
+          ],
+          "message": "Format strings passed to MaskedConstant are ignored, but in future may error or produce different behavior"
+        }
+      ]
+    },
+    "3": {
+      "exit": 0,
+      "warnings": []
+    },
+    "base": {
+      "exit": 2,
+      "warnings": [
+        {
+          "frames": [
+            {
+              "function": "<lambda>",
+              "line": 33,
+              "masked_locals": [
+                "x"
+              ],
+              "module": "archived_test_0"
+            },
+            {
+              "function": "<lambda>",
+              "line": 86,
+              "masked_locals": [
+                "val"
+              ],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_auto_format_func",
+              "line": 104,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "format_col_str",
+              "line": 485,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_pformat_col_iter",
+              "line": 493,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "<listcomp>",
+              "line": 276,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "_pformat_col",
+              "line": 276,
+              "masked_locals": [],
+              "module": "astropy.table.pprint"
+            },
+            {
+              "function": "main",
+              "line": 33,
+              "masked_locals": [],
+              "module": "archived_test_0"
+            },
+            {
+              "function": "<module>",
+              "line": 42,
+              "masked_locals": [],
+              "module": "archived_test_0"
+            }
+          ],
+          "message": "Format strings passed to MaskedConstant are ignored, but in future may error or produce different behavior"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": "math500",
+  "n": 500,
+  "depth": 64,
+  "raw_sha256": "14dba9ce4351c04daa979072c347254be6a6bd971062ae27633b7b8d930e5f30",
+  "scored_sha256": "6ceb283da564d8d9916ec42989d3ada42cae3c8e00cb0a826ea6d4545c241013",
+  "source_counts_sha256": "37bbd5b8196c985a1fdc8e971153e19c83c5c601d9b84676e8328f7e1db7dbe9",
+  "source_receipt_sha256": "30796dc27f20fb6be8fbf84ab58959192906989a911f9dd3d324917356d09cd9",
+  "k": {
+    "2": {
+      "original_early_median": 1.1490493465952867,
+      "median_ceiling": 1.1490493465952867,
+      "median_ceiling_exact": "528525570158362624/459967686961766025",
+      "below_1_5": 325,
+      "equal_1_5": 0,
+      "above_1_5": 175,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.1490493465952867,
+      "single_balanced_tree_median_exact": "528525570158362624/459967686961766025",
+      "single_balanced_tree_below_1_5": 325,
+      "recursive_strictly_cheaper_tasks": 0,
+      "cheapest_tree_root_split_small_side": {
+        "1": 500
+      }
+    },
+    "3": {
+      "original_early_median": 1.2088616835943289,
+      "median_ceiling": 1.2088616835943289,
+      "median_ceiling_exact": "6801665541499664488778557853372776448/5626504366716427822138729671889546161",
+      "below_1_5": 293,
+      "equal_1_5": 0,
+      "above_1_5": 207,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.2088616835943289,
+      "single_balanced_tree_median_exact": "6801665541499664488778557853372776448/5626504366716427822138729671889546161",
+      "single_balanced_tree_below_1_5": 293,
+      "recursive_strictly_cheaper_tasks": 0,
+      "cheapest_tree_root_split_small_side": {
+        "1": 500
+      }
+    },
+    "4": {
+      "original_early_median": 1.2852106697960823,
+      "median_ceiling": 1.1528703296879466,
+      "median_ceiling_exact": "469440163774514320575611360174368745463264962555150336/407192510454822941207755318336244413202704782559388703",
+      "below_1_5": 309,
+      "equal_1_5": 0,
+      "above_1_5": 191,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.1528703296879466,
+      "single_balanced_tree_median_exact": "469440163774514320575611360174368745463264962555150336/407192510454822941207755318336244413202704782559388703",
+      "single_balanced_tree_below_1_5": 309,
+      "recursive_strictly_cheaper_tasks": 367,
+      "cheapest_tree_root_split_small_side": {
+        "1": 133,
+        "2": 367
+      }
+    },
+    "5": {
+      "original_early_median": 1.3746951522346587,
+      "median_ceiling": 1.1877286319191442,
+      "median_ceiling_exact": "2460631230096018790213669492786421244735694713475706769512571321079820189696/2071711638474274428213498925755983814520335171009134808628836006722314515105",
+      "below_1_5": 297,
+      "equal_1_5": 0,
+      "above_1_5": 203,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.1877286319191442,
+      "single_balanced_tree_median_exact": "2460631230096018790213669492786421244735694713475706769512571321079820189696/2071711638474274428213498925755983814520335171009134808628836006722314515105",
+      "single_balanced_tree_below_1_5": 297,
+      "recursive_strictly_cheaper_tasks": 367,
+      "cheapest_tree_root_split_small_side": {
+        "1": 133,
+        "2": 367
+      }
+    },
+    "6": {
+      "original_early_median": 1.4757855884481303,
+      "median_ceiling": 1.1556231688961496,
+      "median_ceiling_exact": "451644094720391182642190160620641165936566800689113281456404091075964235507572128509591552/390822983543849557825078646270551074672623865134004276616397153093251619737028935511055375",
+      "below_1_5": 308,
+      "equal_1_5": 0,
+      "above_1_5": 192,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.2077288678464402,
+      "single_balanced_tree_median_exact": "55224959334922419467114500291183534773394495425242226447035878989809754932536866468112891904/45726289074630398265534201613654475736696992220678500364118466911910439509232385454793478875",
+      "single_balanced_tree_below_1_5": 293,
+      "recursive_strictly_cheaper_tasks": 367,
+      "cheapest_tree_root_split_small_side": {
+        "1": 133,
+        "2": 367
+      }
+    },
+    "7": {
+      "original_early_median": 1.5884884156887975,
+      "median_ceiling": 1.1762018678780894,
+      "median_ceiling_exact": "2130393592698921295167310992474084066251155494457599938250631760923330154686539925269799880598075473953554432/1811248265182768569201629566021589395528333887400969861220042956954504241509777459719094394842726550425584383",
+      "below_1_5": 304,
+      "equal_1_5": 0,
+      "above_1_5": 196,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.1762018678780894,
+      "single_balanced_tree_median_exact": "2130393592698921295167310992474084066251155494457599938250631760923330154686539925269799880598075473953554432/1811248265182768569201629566021589395528333887400969861220042956954504241509777459719094394842726550425584383",
+      "single_balanced_tree_below_1_5": 304,
+      "recursive_strictly_cheaper_tasks": 367,
+      "cheapest_tree_root_split_small_side": {
+        "1": 133,
+        "3": 367
+      }
+    },
+    "8": {
+      "original_early_median": 1.7134768815743477,
+      "median_ceiling": 1.152415239560547,
+      "median_ceiling_exact": "6147627611010744894737590817257810708063443582108199180271090188890007979803822899752417191552936802983486527900150136832/5334559453895311227618058266876366661986224188184520248008729076501912641575956176419410196619146494140505358516177176499",
+      "below_1_5": 309,
+      "equal_1_5": 0,
+      "above_1_5": 191,
+      "excluded_at_1_5_median": true,
+      "single_balanced_tree_median": 1.152415239560547,
+      "single_balanced_tree_median_exact": "6147627611010744894737590817257810708063443582108199180271090188890007979803822899752417191552936802983486527900150136832/5334559453895311227618058266876366661986224188184520248008729076501912641575956176419410196619146494140505358516177176499",
+      "single_balanced_tree_below_1_5": 309,
+      "recursive_strictly_cheaper_tasks": 367,
+      "cheapest_tree_root_split_small_side": {
+        "1": 133,
+        "4": 367
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# 多个补丁都可接受时，哪些选择算法已经存在
+
+**若给定候选、可能世界、可接受关系和检查结果模型，选择下一项证据并提交任一正确候选已有直接先例。** Javdani 等处理相互重叠的可接受行动。固定调用预算、按最终提交是否通过评分时，按同一损失枚举决策树还能给出精确基线。真实 Agent 仍要从当时可见的材料构造可信检查，判断其与需求是否相关。这个能力需要单独测量。[Javdani 等，AISTATS 2014，§2–3](https://proceedings.mlr.press/v33/javdani14.pdf) · [Golovin 等，NeurIPS 2010，§4](https://arxiv.org/pdf/1010.3091#page=6)
+
+| 原件 | 输入、行动与噪声 | 实际目标和代码 |
+|---|---|---|
+| DRD / HEC | 有先验的有限世界 \(h\)、已知测试菜单和每个世界的确定结果。候选 \(a\) 对应区域 \(R_a=\{h:a\in C_h\}\)，同一世界可落入多个区域。所有相容世界共享某个候选就能停。例如两个世界分别接受 \(\{A,B\},\{A,C\}\)，直接交 \(A\) 即可。 | 最小化保证提交可接受动作所需的期望测试数，HEC 给出近似保证。作者 C++ 输入世界权重、各世界区域列表和测试结果矩阵；`workingRegion` 返回剩余世界共享的一个区域。已知持久噪声的完整联合律可通过把噪声实现加入世界来表示，状态数可能骤增，且看完测试也可能无法保证正确。原文要求区域覆盖世界。全错补丁池的官方得分仍应为零。[原文](https://proceedings.mlr.press/v33/javdani14.pdf) · [输入接口](https://github.com/personalrobotics/hyperedge_cutting/blob/ffcb41e85ee008a94303a9581ca88605e84b9e9d/Metric.h#L48) · [提交共享区域](https://github.com/personalrobotics/hyperedge_cutting/blob/ffcb41e85ee008a94303a9581ca88605e84b9e9d/Metric.cpp#L208) |
+| ECED | 给定根因先验、单值目标 \(Y=r(h)\) 和已知似然 \(P(X_e\mid h)\)。不同测试给定根因独立，给定目标可以相关。同一测试的结果持久，重复读不会得到一份独立证据。主要近似定理进一步要求二元结果、每项测试的翻转率与根因无关。 | 按折扣边权选测试，最终交 MAP 类别，目标是在给定期望错率下控制最坏测试次数。把“究竟是哪一个正确集合”当单值类别会惩罚本可接受的提交。已核作者算法 1、论文与长版；作者条目未列可执行源码。[原文 §2–4、§6](https://proceedings.mlr.press/v54/chen17b/chen17b.pdf) · [作者发布页](https://yuxinchen.org/publications/#chen2017eced) |
+| TiCoder | 生成程序与测试，在候选上执行，优先询问能分开候选的测试。真实用户可确认、否决或提供期望输出。一个查询可以留下多个程序；真实用户也可能判断有误。 | `pass@1@m` 检查 \(m\) 次询问后排名第一的程序是否通过隐藏测试。大规模评测以参考程序模拟用户，公开实现的模拟选项还保护通过隐藏验证的候选。公平基线可使用相同可见材料，不可移植这些答案权限。[论文 §IV、VII](https://arxiv.org/html/2404.10100#S7) · [测试排序](https://github.com/microsoft/TiCoder/blob/3362f0019a8e5152fcab19cacd1a09e69d8d2f1d/src/test_ranking.py#L125) · [模拟与剪枝](https://github.com/microsoft/TiCoder/blob/3362f0019a8e5152fcab19cacd1a09e69d8d2f1d/src/user_interaction.py#L24) |
+| CodeMonkeys | 终选读 issue、仓库材料和固定补丁，可把自写检查同时跑在 base 与各候选上，再改检查或直接提交一个编号。各候选均可通过官方评分。 | 官方按最终选中补丁的通过情况记分，自写检查可以出错。Barrel 异源实验将至多五份补丁直接送终选。相同预算下的自由执行和选解已有代码入口。[原论文 §2.3](https://arxiv.org/html/2501.14723v1#S2.SS3) · [运行及选解](https://github.com/ScalingIntelligence/codemonkeys/blob/7c35e1a79f4ebe40f94e5d0052f4daa7681412a5/codemonkeys/stages/selection_state_machine.py#L113) · [补丁评分连接](https://github.com/ScalingIntelligence/codemonkeys/blob/7c35e1a79f4ebe40f94e5d0052f4daa7681412a5/codemonkeys/trajectory_data/correctness.py#L26) |
+
+## 可否决独立算法贡献的对照
+
+**若方法拿到有限观测表和联合律，两方拿同一份。** 历史为 \(s\)，提交即得 \(v(s)=\max_a P(a\in C_h\mid s)\)。一问时直接比较各测试的 \(\sum_y P(y\mid s,e)v(s,e,y)\) 与立即提交。多问时把 \(v(s,e,y)\) 换成下一层预算的最优值，逐层枚举。可接受集为空时所有提交收益为零。这个终端效用正是已发表的任意决策损失取 \(\ell(a,h)=\mathbf1\{a\notin C_h\}\)；早期 EC² 为重现全测试最优决策而固定打破平局，一问的价值公式本身允许多个动作得满分。[正式的一步信息价值公式](https://arxiv.org/pdf/1010.3091#page=6) · [有预算的条件观测计划与终端效用](https://arxiv.org/pdf/1401.3474#page=5)
+
+若只给边际校准或相容集合 \(\mathcal P\)，两方使用同一不确定集与随机化权限。小合同可枚举所有合法策略树 \(\pi\)，直接求 \(\max_{\mu}\min_{P\in\mathcal P} E_{P,\pi\sim\mu}\mathbf1\{\pi\text{ 提交的 }a\in C_h\}\)。有限多面体可按极点列线性规划，整个交互共用同一个 \(P\)，保留同一来源的持续错误与不同检查间的相关性。用隐藏通过标签反建先验、可接受关系或检查似然只能产生事后上限，不能交给部署方。
+
+**回到现有四题。** 两臂第一轮已经看到同一完整 reader，第二轮看到同一 reader 加本臂最多两条核过原文的引用。两份引用不是两次新观测。四池的官方通过数依次为 5、0、0、4，各池五项；自由读者及通用主动读者均交对 2/4，已达池内上限。在已知世界与观测表的合同中，枚举已达到最优值；可另证达到该值所需的更少计算或更弱信息。真实任务的否决式对照则交换两臂的匿名证据表：让自由读者和拟议方法用相同菜单、预算找证据，再让二者及通用裁决器各读同一张表。若通用裁决器追平，撤下独立裁决算法贡献；若只在新方法找到的表上提升，待检验的贡献限于从材料中找到可定向的检查。额外提供真实适用来源、参考实现或隐藏标签会破坏此项归因。当前四题没有能改善这两个已部署读者的案例，40 题阶段仍待批准。[冻结权限](</Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-selector-20261202/protocol.json>) · [逐题配对评分](</Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-selector-20261202/paired_scores.json>)

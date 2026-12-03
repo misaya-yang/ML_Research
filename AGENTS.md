@@ -55,6 +55,8 @@
 
 ## 5 仓库整洁
 
+- 固定开发入口是 `~/paper_project/ICML_2027`。新增成果跟随 Git；不在 `paper_project` 顶层复制同名仓库。必要的额外 Git worktree 放在 `~/paper_project/archive/worktrees/`。本机归档和私人配置不入 Git。
+
 - 已批准的题，代码放 `experiments/<题>/`。题结束或被停，就原样移到 `archive/<题>/`，并在 `RESEARCH_INDEX.md` 补一行。
 - 不在仓库根目录新增计划或策略文档。
 - 11-28 结束的周末 resolution-law 计划（`archive/plans/WEEKEND_MASTER_PLAN.md`）已不再约束任何人。

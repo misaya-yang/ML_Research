@@ -1,0 +1,169 @@
+{
+  "rate_p": 1,
+  "rate_q": 2,
+  "N": 8,
+  "h_verifier_only": 2,
+  "rng": "seeded traces exercise exact dyadic comparisons; probabilities are proved analytically",
+  "traces": [
+    {
+      "theta": "0",
+      "seed": 0,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 1,
+        "q": 18,
+        "p": 8
+      }
+    },
+    {
+      "theta": "0",
+      "seed": 1,
+      "label": 6,
+      "paid_both_scales": {
+        "q_score": 1,
+        "q": 13,
+        "p": 28
+      }
+    },
+    {
+      "theta": "0",
+      "seed": 2,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 1,
+        "q": 8,
+        "p": 4
+      }
+    },
+    {
+      "theta": "0",
+      "seed": 3,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 1,
+        "q": 3,
+        "p": 3
+      }
+    },
+    {
+      "theta": "2",
+      "seed": 0,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 13,
+        "p": 2
+      }
+    },
+    {
+      "theta": "2",
+      "seed": 1,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 2,
+        "p": 6
+      }
+    },
+    {
+      "theta": "2",
+      "seed": 2,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 7,
+        "p": 11
+      }
+    },
+    {
+      "theta": "2",
+      "seed": 3,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 9,
+        "p": 3
+      }
+    },
+    {
+      "theta": "5/2",
+      "seed": 0,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 11,
+        "p": 2
+      }
+    },
+    {
+      "theta": "5/2",
+      "seed": 1,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 2,
+        "p": 6
+      }
+    },
+    {
+      "theta": "5/2",
+      "seed": 2,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 7,
+        "p": 7
+      }
+    },
+    {
+      "theta": "5/2",
+      "seed": 3,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 9,
+        "p": 1
+      }
+    },
+    {
+      "theta": "3/4",
+      "seed": 0,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 19,
+        "p": 8
+      }
+    },
+    {
+      "theta": "3/4",
+      "seed": 1,
+      "label": "anchor",
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 6,
+        "p": 17
+      }
+    },
+    {
+      "theta": "3/4",
+      "seed": 2,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 7,
+        "p": 4
+      }
+    },
+    {
+      "theta": "3/4",
+      "seed": 3,
+      "label": 7,
+      "paid_both_scales": {
+        "q_score": 2,
+        "q": 9,
+        "p": 3
+      }
+    }
+  ]
+}

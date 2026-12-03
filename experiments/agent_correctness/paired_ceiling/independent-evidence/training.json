@@ -1,0 +1,63 @@
+{
+  "calibration_and_deployment_radius_and_majority_observed": true,
+  "calibration_tasks": {
+    "0": {
+      "gain_in_probability_bounds_times_1e10": [
+        0,
+        0
+      ],
+      "total_accuracy_bounds_times_1e10": [
+        8366968325,
+        8366968326
+      ]
+    },
+    "1": {
+      "gain_in_probability_bounds_times_1e10": [
+        0,
+        0
+      ],
+      "total_accuracy_bounds_times_1e10": [
+        8366968325,
+        8366968326
+      ]
+    },
+    "10": {
+      "gain_in_probability_bounds_times_1e10": [
+        231,
+        232
+      ],
+      "total_accuracy_bounds_times_1e10": [
+        8366968557,
+        8366968558
+      ]
+    },
+    "3": {
+      "gain_in_probability_bounds_times_1e10": [
+        0,
+        0
+      ],
+      "total_accuracy_bounds_times_1e10": [
+        8366968325,
+        8366968326
+      ]
+    },
+    "40": {
+      "gain_in_probability_bounds_times_1e10": [
+        853087,
+        855197
+      ],
+      "total_accuracy_bounds_times_1e10": [
+        8367821413,
+        8367823523
+      ]
+    }
+  },
+  "deployment_views_per_task": 2,
+  "first_possible_override_after_tasks": 7,
+  "grid_base": "4097/4096",
+  "largest_single_task_likelihood_ratio": "213/178",
+  "posterior_odds_threshold": "561/169",
+  "training_views_per_task": 3,
+  "two_external_baseline": "18491/22100",
+  "two_external_known_world": "149449/176800"
+}

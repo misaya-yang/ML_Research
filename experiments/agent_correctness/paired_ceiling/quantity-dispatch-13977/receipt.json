@@ -1,0 +1,589 @@
+{
+  "id": "astropy__astropy-13977",
+  "base_commit": "5250b2442501e6c671c6b380536f1edb352602d1",
+  "candidate_sha256": "28dfbcc903e9efac83d5345150d5e38c3e6ca605ef07570d6188dae76757fca5",
+  "author_reference_sha256": "6a2d03521c0568e0943442ff42743ebafb4d7785c793d63b6a21a6d2b19123da",
+  "archive_evaluation_sha256": "9fd45a4ca1fb6b34a8bdea081b07eb37964a85744c2439b59dbcbb80c64dbd93",
+  "base_tar_sha256": "23038f1940f698595a00fa064fba55e59e15e36c8312c2ce71c4a5efcc6ef2a4",
+  "variants": {
+    "base": {
+      "python": "3.9.6",
+      "platform": "Darwin",
+      "architecture": "arm64",
+      "dependencies": {
+        "astropy": "5.1.1",
+        "numpy": "1.25.2",
+        "pytest": "7.4.0",
+        "pyerfa": "2.0.0.3",
+        "PyYAML": "6.0.1",
+        "packaging": "23.1"
+      },
+      "units_modules_loaded": 39,
+      "units_modules_sha256_index": "63a3a4330bb7cd2e5a75c1886de4d8506723fc9012a628b04a40f3d10e14d36d",
+      "quantity_sha256": "359e348abc8561c0b0df4b64834733cd2ab16b0febfea4d8b10dcd43109ee93a",
+      "converters_sha256": "6acf2644f1b33cf20ff93962ebc59d4013687cc179d9621d6aba1ec398d04b5f",
+      "author_error_pattern": "(Unsupported operand type\\(s\\) for ufunc .*)|(unsupported operand type\\(s\\) for .*)|(Value not scalar compatible or convertible to an int, float, or complex array)",
+      "test_cases": [
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        }
+      ],
+      "issue_examples": [
+        {
+          "issue_expression": "duck(mm) + m",
+          "result_type": "DuckArray",
+          "mm": 1001.0
+        },
+        {
+          "issue_expression": "mm + duck(mm)",
+          "result_type": "DuckArray",
+          "mm": 2.0
+        },
+        {
+          "issue_expression": "m + duck(mm)",
+          "exception": "ValueError",
+          "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+        }
+      ]
+    },
+    "candidate": {
+      "python": "3.9.6",
+      "platform": "Darwin",
+      "architecture": "arm64",
+      "dependencies": {
+        "astropy": "5.1.1",
+        "numpy": "1.25.2",
+        "pytest": "7.4.0",
+        "pyerfa": "2.0.0.3",
+        "PyYAML": "6.0.1",
+        "packaging": "23.1"
+      },
+      "units_modules_loaded": 39,
+      "units_modules_sha256_index": "56c079297c0ff42375df2afc1873b8b1152cb3f3ef260b25baa24aa31ba2e497",
+      "quantity_sha256": "359e348abc8561c0b0df4b64834733cd2ab16b0febfea4d8b10dcd43109ee93a",
+      "converters_sha256": "0c61dcb4af74a3762151ecd32194c8240c4a854a158a2b9a0fa3b9c1aa614ff8",
+      "author_error_pattern": "(Unsupported operand type\\(s\\) for ufunc .*)|(unsupported operand type\\(s\\) for .*)|(Value not scalar compatible or convertible to an int, float, or complex array)",
+      "test_cases": [
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for +: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "'<' not supported between instances of 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": false,
+          "author_assertion_pass": false
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for +: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "'<' not supported between instances of 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": false,
+          "author_assertion_pass": false
+        }
+      ],
+      "issue_examples": [
+        {
+          "issue_expression": "duck(mm) + m",
+          "result_type": "DuckArray",
+          "mm": 1001.0
+        },
+        {
+          "issue_expression": "mm + duck(mm)",
+          "result_type": "DuckArray",
+          "mm": 2.0
+        },
+        {
+          "issue_expression": "m + duck(mm)",
+          "result_type": "DuckArray",
+          "mm": 1000.9999999999999
+        }
+      ]
+    },
+    "author_reference": {
+      "python": "3.9.6",
+      "platform": "Darwin",
+      "architecture": "arm64",
+      "dependencies": {
+        "astropy": "5.1.1",
+        "numpy": "1.25.2",
+        "pytest": "7.4.0",
+        "pyerfa": "2.0.0.3",
+        "PyYAML": "6.0.1",
+        "packaging": "23.1"
+      },
+      "units_modules_loaded": 39,
+      "units_modules_sha256_index": "98d67caaaeb22cabe78f5045c249ad1f6e643fff1ffd2bb865dcdb445334bd0b",
+      "quantity_sha256": "edce6f44144b597cf95b2b076ad085758e83386323d15675d22f116160fd93c0",
+      "converters_sha256": "6acf2644f1b33cf20ff93962ebc59d4013687cc179d9621d6aba1ec398d04b5f",
+      "author_error_pattern": "(Unsupported operand type\\(s\\) for ufunc .*)|(unsupported operand type\\(s\\) for .*)|(Value not scalar compatible or convertible to an int, float, or complex array)",
+      "test_cases": [
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc add: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity1",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "Unsupported operand type(s) for ufunc less: 'Quantity,DuckQuantity1'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "scalar",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "add",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "multiply",
+          "observed": {
+            "kind": "raised",
+            "type": "TypeError",
+            "message": "unsupported operand type(s) for *: 'float' and 'DuckQuantity2'"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        },
+        {
+          "duck": "DuckQuantity2",
+          "shape": "array",
+          "ufunc": "less",
+          "observed": {
+            "kind": "raised",
+            "type": "ValueError",
+            "message": "Value not scalar compatible or convertible to an int, float, or complex array"
+          },
+          "exception_class_allowed": true,
+          "message_matches": true,
+          "author_assertion_pass": true
+        }
+      ],
+      "issue_examples": [
+        {
+          "issue_expression": "duck(mm) + m",
+          "result_type": "DuckArray",
+          "mm": 1001.0
+        },
+        {
+          "issue_expression": "mm + duck(mm)",
+          "result_type": "DuckArray",
+          "mm": 2.0
+        },
+        {
+          "issue_expression": "m + duck(mm)",
+          "result_type": "DuckArray",
+          "mm": 1000.9999999999999
+        }
+      ]
+    }
+  }
+}

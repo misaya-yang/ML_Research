@@ -1,0 +1,60 @@
+{
+  "cases": {
+    "astropy__astropy-14309": {
+      "author": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14309/archive/official.json",
+        "sha256": "54df154bff33707d5073279c54f05893f8f89c50bc55852c6d1cf507684c45fa",
+        "results_pointer": "/patch_to_results"
+      },
+      "historical": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14309/archive/selector.json",
+        "sha256": "996f292c5e6b5b037fabe2cab9d2266536126f3e42047c7d76ecaefecfffcfaf",
+        "candidates_pointer": "/candidates",
+        "index_pointer": "/selected_patch",
+        "patch_pointer": "/patch"
+      }
+    },
+    "astropy__astropy-14365": {
+      "author": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14365/archive/official.json",
+        "sha256": "d9d86787ab21b1188bc37849c0b0e54bff8f2a6d8852dd87ebfa86e276f6222e",
+        "results_pointer": "/patch_to_results"
+      },
+      "historical": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14365/archive/selector.json",
+        "sha256": "d3ba176a8b2c0051cf4d3861f4f9b67b9fa9134b79335d2d988598f71f845832",
+        "candidates_pointer": "/candidates",
+        "index_pointer": "/selected_patch",
+        "patch_pointer": "/patch"
+      }
+    },
+    "astropy__astropy-14369": {
+      "author": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14369/archive/official.json",
+        "sha256": "d9bbd04dcbeba5dddc1fcaf2b0680d48c21ae2cfee07c0961bf2969056cfc575",
+        "results_pointer": "/patch_to_results"
+      },
+      "historical": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14369/archive/selector.json",
+        "sha256": "e0fbc0254333fb59bb979142f4b2d5820cd0926c58a5e1cd20b8ea24d990dac1",
+        "candidates_pointer": "/candidates",
+        "index_pointer": "/selected_patch",
+        "patch_pointer": "/patch"
+      }
+    },
+    "astropy__astropy-14508": {
+      "author": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14508/archive/official.json",
+        "sha256": "0fb1937e62bf3b4cbbf3f224c6edb23cfb8ecf47759a23678f255f0c41c07a46",
+        "results_pointer": "/patch_to_results"
+      },
+      "historical": {
+        "path": "/Users/misaya.yanghejazfs.com.au/paper_project/ICML_2027/results/local_runs/agent-prospective-cohort-20261202/astropy__astropy-14508/archive/selector.json",
+        "sha256": "bb1cd7778c8e8d2986da0fa04275472779b88af44c7b0d5771854379df9474a0",
+        "candidates_pointer": "/candidates",
+        "index_pointer": "/selected_patch",
+        "patch_pointer": "/patch"
+      }
+    }
+  }
+}

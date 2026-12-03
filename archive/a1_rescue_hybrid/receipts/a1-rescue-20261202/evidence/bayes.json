@@ -1,0 +1,207 @@
+{
+  "theta": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "prior": [
+    "1/4",
+    "1/2",
+    "1/4"
+  ],
+  "ordered_data": [
+    [
+      1,
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "likelihood_evidence": "7/64",
+  "canonical_shard_scores_p": [
+    "3/32",
+    "sqrt(2)/8",
+    "3/32"
+  ],
+  "canonical_shard_scores_q": [
+    "1/8",
+    "sqrt(2)/4",
+    "3/8"
+  ],
+  "p": [
+    {
+      "exact": "9/2 - 3*sqrt(2)",
+      "decimal": 0.25735931288071484
+    },
+    {
+      "exact": "-8 + 6*sqrt(2)",
+      "decimal": 0.4852813742385703
+    },
+    {
+      "exact": "9/2 - 3*sqrt(2)",
+      "decimal": 0.25735931288071484
+    }
+  ],
+  "q": [
+    {
+      "exact": "1/2 - sqrt(2)/4",
+      "decimal": 0.14644660940672624
+    },
+    {
+      "exact": "-1 + sqrt(2)",
+      "decimal": 0.41421356237309503
+    },
+    {
+      "exact": "3/2 - 3*sqrt(2)/4",
+      "decimal": 0.4393398282201787
+    }
+  ],
+  "pi": [
+    "3/28",
+    "4/7",
+    "9/28"
+  ],
+  "Z": {
+    "exact": "35 - 49*sqrt(2)/2",
+    "decimal": 0.3517677218591713
+  },
+  "independent_pair_rejection_queries": {
+    "exact": "2*sqrt(2) + 20/7",
+    "decimal": 5.6855699818890475
+  },
+  "directions": {
+    "p_to_q": {
+      "anchor": "3/4",
+      "acceptance": {
+        "exact": "14 - 28*sqrt(2)/3",
+        "decimal": 0.8006734178511129
+      },
+      "proposals_per_output": {
+        "exact": "3*sqrt(2)/7 + 9/14",
+        "decimal": 1.2489486695884693
+      },
+      "first_touch_probabilities": [
+        {
+          "exact": "9/34",
+          "decimal": 0.2647058823529412
+        },
+        {
+          "exact": "2 - sqrt(2)",
+          "decimal": 0.585786437626905
+        },
+        {
+          "exact": "9/28",
+          "decimal": 0.32142857142857145
+        }
+      ],
+      "mean_distinct_score_reads_given_free_envelope": {
+        "exact": "1231/476 - sqrt(2)",
+        "decimal": 1.1719208914084176
+      },
+      "mean_first_output_reads_buying_anchor": {
+        "exact": "111/34 - sqrt(2)",
+        "decimal": 1.8504923199798462
+      }
+    },
+    "q_to_p": {
+      "anchor": "1/2",
+      "acceptance": {
+        "exact": "-7/4 + 7*sqrt(2)/4",
+        "decimal": 0.7248737341529163
+      },
+      "proposals_per_output": {
+        "exact": "4/7 + 4*sqrt(2)/7",
+        "decimal": 1.37955060707034
+      },
+      "first_touch_probabilities": [
+        {
+          "exact": "-32/593 + 100*sqrt(2)/593",
+          "decimal": 0.1845216799954629
+        },
+        {
+          "exact": "4/7",
+          "decimal": 0.5714285714285714
+        },
+        {
+          "exact": "-288/73 + 228*sqrt(2)/73",
+          "decimal": 0.4717903043981599
+        }
+      ],
+      "mean_distinct_score_reads_given_free_envelope": {
+        "exact": "-1038684/303023 + 142504*sqrt(2)/43289",
+        "decimal": 1.2277405558221943
+      },
+      "mean_first_output_reads_buying_anchor": {
+        "exact": "-129831/43289 + 142504*sqrt(2)/43289",
+        "decimal": 1.6563119843936227
+      }
+    }
+  },
+  "mean_theta": "31/56",
+  "two_scores_identify_success_count_per_size": {
+    "1": [
+      "3*sqrt(2)/4",
+      "sqrt(2)/4"
+    ],
+    "2": [
+      "9*sqrt(2)/8",
+      "3*sqrt(2)/8",
+      "sqrt(2)/8"
+    ]
+  },
+  "exact_stream_demo": {
+    "p": {
+      "state_indices_zero_based": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bit_tape": "010001001100010101010101110110101001001101011110001000011011100110111001100110011101001111010101001100001001100"
+    },
+    "q": {
+      "state_indices_zero_based": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "bit_tape": "11100110100000110111010101111101111111101100100111"
+    },
+    "posterior": {
+      "state_indices_zero_based": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "bit_tape": "0000010100010001000000010111111011011110100101100001001100110000101001"
+    }
+  },
+  "meaning": "Fresh fair bits driving exact source generators. Saved tapes replay these calls; they do not define any source distribution."
+}

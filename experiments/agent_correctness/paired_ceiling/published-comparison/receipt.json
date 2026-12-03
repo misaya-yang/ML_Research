@@ -1,0 +1,205 @@
+{
+  "anonymous_synthetic_extremes_on_487": {
+    "lower": {
+      "actual_pool_errors_with_solution": 0,
+      "actual_pool_oracle": 327,
+      "all_right": 282,
+      "all_wrong": 160,
+      "mixed": 45,
+      "pairs_incumbent_selected": {
+        "00": 160,
+        "01": 45,
+        "11": 282
+      },
+      "uniform_distinct_expected_count": "299"
+    },
+    "upper": {
+      "actual_pool_errors_with_solution": 69,
+      "actual_pool_oracle": 396,
+      "all_right": 213,
+      "all_wrong": 91,
+      "mixed": 183,
+      "pairs_incumbent_selected": {
+        "00": 91,
+        "01": 114,
+        "10": 69,
+        "11": 213
+      },
+      "uniform_distinct_expected_count": "299"
+    }
+  },
+  "archive_head_verified_in_pr171": "592fab009250df780b068ea6523e3c5110c6e76a",
+  "countermodel_uniform_distinct_expected_correct_on_500": "1522/5",
+  "full_panel": {
+    "actual_pool_oracle_bounds_if_reported_wide_union_matches": [
+      334,
+      403
+    ],
+    "best_single_source": 314,
+    "historical_selection": 331,
+    "incumbent": 287,
+    "native_generation_oracle": 349,
+    "net_gain_over_best_single_source": 17,
+    "net_gain_over_incumbent": 44,
+    "reported_oracle_count": 404
+  },
+  "known_13_receipt_sha256": "28f36cbc3edbeb77cc1ea05a511ef07c5a5c2884dbea949d9d0a0f580003fce8",
+  "known_wide_only_example": {
+    "example_actual_pool_url": "https://raw.githubusercontent.com/Naqu6/swe-bench-experiments/592fab009250df780b068ea6523e3c5110c6e76a/evaluation/verified/20250126_codemonkeys/trajs/astropy__astropy-14369/09_solution_ensemble.json",
+    "example_extra_patch_present_in_actual_pool": false,
+    "example_extra_patch_sha256": "fba70bd53ce36b73d046cdb5461ed9ae963d982a9a79cebdfe2fd9e3ff1bc0bb",
+    "example_extra_patch_url": "https://swe-bench-submissions.s3.amazonaws.com/verified/20241029_OpenHands-CodeAct-2.1-sonnet-20241022/logs/astropy__astropy-14369/patch.diff",
+    "per_task_reports": {
+      "astropy__astropy-13033": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "705c4ec835d6e35aba6abe2c4c762b44b6d82b62f49b39e0bf869ae95eed67b7"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "705c4ec835d6e35aba6abe2c4c762b44b6d82b62f49b39e0bf869ae95eed67b7"
+        },
+        "open_hands": {
+          "resolved": false,
+          "sha256": "705c4ec835d6e35aba6abe2c4c762b44b6d82b62f49b39e0bf869ae95eed67b7"
+        }
+      },
+      "astropy__astropy-13398": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "c002eef4968015ee4e33f0cd47b7fdbc1a7816ee1ef5407e3b2ccc284ee49da0"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "584cf4388f61fa1327ca8650902c895bf0ed11591e425e424d270a85ba44e211"
+        },
+        "open_hands": {
+          "resolved": false,
+          "sha256": "584cf4388f61fa1327ca8650902c895bf0ed11591e425e424d270a85ba44e211"
+        }
+      },
+      "astropy__astropy-13977": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "843cf5411510630d24a5cb7c571a2faaffd4bd2b788745c2abc9a3278c1def60"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "843cf5411510630d24a5cb7c571a2faaffd4bd2b788745c2abc9a3278c1def60"
+        },
+        "open_hands": {
+          "resolved": false,
+          "sha256": "fae62e533bb6ca74932db821e1c6cf6a4c1397303ce9a5c8f6744acd49579853"
+        }
+      },
+      "astropy__astropy-14182": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "c916b93f99f25786c3a8f1c3064546c6df7f2054b7bc75d019209572a18c1530"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "fbd7e1172fae15ae92dcd195864c4ad7b286671886ace08fbacf5e467e1e0e2d"
+        },
+        "open_hands": {
+          "resolved": false,
+          "sha256": "c916b93f99f25786c3a8f1c3064546c6df7f2054b7bc75d019209572a18c1530"
+        }
+      },
+      "astropy__astropy-14365": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "3d0a029a77f67580264eedb1225096fa5e4eede936e814076653b72205b73fef"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "8ed67fd48bf8a95ae8b52d8494f988fdf19cf2e27b37c5d832bf2a4ad75f6136"
+        },
+        "open_hands": {
+          "resolved": false,
+          "sha256": "3d0a029a77f67580264eedb1225096fa5e4eede936e814076653b72205b73fef"
+        }
+      },
+      "astropy__astropy-14369": {
+        "amazon": {
+          "resolved": false,
+          "sha256": "3ad360df57894dab740adae336a49d69a6f074cf3cc4bd2ebd31531d49f4e9fb"
+        },
+        "gru": {
+          "resolved": false,
+          "sha256": "08b8888a78976c7345f8fa478c414dd2b2b714ad0c382e29ebb1f2809d06c57d"
+        },
+        "open_hands": {
+          "resolved": true,
+          "sha256": "ce689746c2e631ae103d247fccace6fa2e6c2915c7a47d5187f6ddee1829ade9"
+        }
+      }
+    },
+    "report_url_template": "https://swe-bench-submissions.s3.amazonaws.com/verified/{run}/logs/{task}/report.json",
+    "run_names": {
+      "amazon": "20241202_amazon-q-developer-agent-20241202-dev",
+      "gru": "20241208_gru",
+      "open_hands": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022"
+    },
+    "verified_wide_only_tasks": [
+      "astropy__astropy-14369"
+    ]
+  },
+  "model_or_new_task_inferences": 0,
+  "paper_versions_checked": [
+    "2501.14723v1",
+    "2501.14723v2"
+  ],
+  "published_404_reproduced_from_all_500_rows": false,
+  "remaining_487_conditional_on_common_run_and_wide_union": {
+    "actual_pool_oracle": [
+      327,
+      396
+    ],
+    "historical_errors_recoverable_by_return_to_incumbent": [
+      0,
+      69
+    ],
+    "historical_errors_with_correct_candidate": [
+      0,
+      69
+    ],
+    "historical_selection_correct": 327,
+    "incumbent_correct": 282,
+    "minimum_mixed_pools": 45,
+    "net_gain": 45,
+    "probability_to_see_at_least_one_historical_recoverable_error_if_sample_size_40": [
+      0,
+      0.9983255461519418
+    ]
+  },
+  "source_code_revision": "7c35e1a79f4ebe40f94e5d0052f4daa7681412a5",
+  "table2_reported_percent": {
+    "Barrel of Monkeys": "66.2",
+    "Barrel of Monkeys (Oracle Selection)": "80.8",
+    "Blackbox AI Agent": "62.8",
+    "CodeMonkeys": "57.4",
+    "CodeMonkeys (Oracle Selection)": "69.8",
+    "CodeStory": "62.2",
+    "Emergent E1": "57.2",
+    "Gru": "57.0",
+    "Learn-by-interact": "60.2",
+    "devlo": "58.2",
+    "o3": "71.7"
+  },
+  "terminal_pool_external_names_in_instructions": [
+    "blackbox",
+    "codestory",
+    "interact",
+    "devlo"
+  ],
+  "wide_oracle_external_names_in_code": [
+    "blackbox",
+    "interact",
+    "gru",
+    "amazon",
+    "devlo",
+    "codestory",
+    "open_hands"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "equal_band_example": {
+    "accuracy": "33/40",
+    "advantage": "13/20",
+    "rule": "random_pair",
+    "values": {
+      "external": "1/2",
+      "external_on_unanimity": "73/200",
+      "majority": "14/25",
+      "random_pair": "13/20",
+      "self_on_unanimity": "127/200"
+    },
+    "worst_h": "9/40",
+    "worst_m": "1/5"
+  },
+  "independent_fixed_source_necessary_h_lower_in_reverse_example": "9/64",
+  "parameter_cases": 360,
+  "reverse_example_improvement_over_monotone_accuracy": "7/384",
+  "reverse_gate_observational_example": {
+    "accuracy": "87/128",
+    "advantage": "23/64",
+    "rule": "external_on_unanimity",
+    "values": {
+      "external": "5/16",
+      "external_on_unanimity": "23/64",
+      "majority": "31/96",
+      "random_pair": "13/48",
+      "self_on_unanimity": "69/320"
+    },
+    "worst_h": "1/16",
+    "worst_m": "5/48"
+  }
+}

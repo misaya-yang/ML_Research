@@ -1,0 +1,345 @@
+{
+  "rounding": "displayed cost intervals are outward rational bounds",
+  "rows": [
+    {
+      "N": 8,
+      "h": 1,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "90033961/5000000",
+        "180067923/10000000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "185414809/10000000",
+        "18541481/1000000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "194266397/10000000",
+        "97133199/5000000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "194541713/10000000",
+          "97270857/5000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "307814/204625",
+            "803161/533916"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.029693723778452,
+      "continuous_over_new": 1.0788506652660215,
+      "known_h_clock_also_pays_calibration": [
+        "148751669/10000000",
+        "14875167/1000000"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "1003/96",
+      "pure_pair_mean_draws": "88",
+      "full_enumeration_known_universe_safe_max_reads": 66,
+      "pure_sample_information_lower": "715/64",
+      "one_direction_free_reference_reads_lower": "175/192",
+      "price_interval_beating_both_lower_bounds_strict": null
+    },
+    {
+      "N": 8,
+      "h": 2,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "151605349/10000000",
+        "3032107/200000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "157274579/10000000",
+        "7863729/500000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "33265447/2000000",
+        "41581809/2500000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "166499709/10000000",
+          "16649971/1000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "1748117/1122234",
+            "267632/171811"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.0373946595971337,
+      "continuous_over_new": 1.0971066400583227,
+      "known_h_clock_also_pays_calibration": [
+        "27616033/2000000",
+        "69040083/5000000"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "1397/160",
+      "pure_pair_mean_draws": "66",
+      "full_enumeration_known_universe_safe_max_reads": 66,
+      "pure_sample_information_lower": "187/32",
+      "one_direction_free_reference_reads_lower": "83/112",
+      "price_interval_beating_both_lower_bounds_strict": null
+    },
+    {
+      "N": 32,
+      "h": 1,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "310794639/5000000",
+        "621589279/10000000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "40166461/625000",
+        "642663377/10000000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "169389717/2500000",
+        "677558869/10000000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "678744257/10000000",
+          "339372129/5000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "486977/318148",
+            "708101/462611"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.0339035749789862,
+      "continuous_over_new": 1.0900427224867482,
+      "known_h_clock_also_pays_calibration": [
+        "249130063/5000000",
+        "498260127/10000000"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "49795/1536",
+      "pure_pair_mean_draws": "1368",
+      "full_enumeration_known_universe_safe_max_reads": 258,
+      "pure_sample_information_lower": "175275/1024",
+      "one_direction_free_reference_reads_lower": "15283/3072",
+      "price_interval_beating_both_lower_bounds_strict": [
+        20.221930869614724,
+        55.504032191176925
+      ]
+    },
+    {
+      "N": 32,
+      "h": 2,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "31816891/625000",
+        "509070257/10000000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "132852147/2500000",
+        "531408589/10000000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "567095653/10000000",
+        "283547827/5000000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "283919421/5000000",
+          "567838843/10000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "377227/237633",
+            "1357527/855170"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.0438806460384893,
+      "continuous_over_new": 1.1139830816750114,
+      "known_h_clock_also_pays_calibration": [
+        "227897783/5000000",
+        "455795567/10000000"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "13057/512",
+      "pure_pair_mean_draws": "1026",
+      "full_enumeration_known_universe_safe_max_reads": 258,
+      "pure_sample_information_lower": "43947/512",
+      "one_direction_free_reference_reads_lower": "38185/7936",
+      "price_interval_beating_both_lower_bounds_strict": [
+        17.394619987395142,
+        18.4634793486172
+      ]
+    },
+    {
+      "N": 128,
+      "h": 1,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "1197203749/5000000",
+        "2394407499/10000000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "2478624887/10000000",
+        "309828111/1250000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "2618078133/10000000",
+        "1309039067/5000000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "655710333/2500000",
+          "2622841333/10000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "1094344/714161",
+            "225761/147330"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.0351725381340275,
+      "continuous_over_new": 1.0934137718226749,
+      "known_h_clock_also_pays_calibration": [
+        "380315827/2000000",
+        "14856087/78125"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "2959363/24576",
+      "pure_pair_mean_draws": "21848",
+      "full_enumeration_known_universe_safe_max_reads": 1026,
+      "pure_sample_information_lower": "44747435/16384",
+      "one_direction_free_reference_reads_lower": "1031875/49152",
+      "price_interval_beating_both_lower_bounds_strict": [
+        12.501124965359779,
+        1246.862968597047
+      ]
+    },
+    {
+      "N": 128,
+      "h": 2,
+      "theta": 2,
+      "price": 1,
+      "two_moment_optimal_clock": [
+        "1944665559/10000000",
+        "48616639/250000"
+      ],
+      "three_moment_baseline_lower_and_achievable_bounds": [
+        "1016966763/5000000",
+        "2033933527/10000000"
+      ],
+      "continuous_universal_clock_best_variable_pace": [
+        "2176549859/10000000",
+        "108827493/500000"
+      ],
+      "continuous_clock_best_constant_pace": {
+        "cost": [
+          "2179536341/10000000",
+          "1089768171/5000000"
+        ],
+        "positive_critical_rate_brackets": [
+          [
+            "578179/363786",
+            "865107/544319"
+          ]
+        ]
+      },
+      "three_moment_lower_over_new": 1.0459040198604486,
+      "continuous_over_new": 1.119241222696009,
+      "known_h_clock_also_pays_calibration": [
+        "346355021/2000000",
+        "865887553/5000000"
+      ],
+      "calibrated_direction_guaranteed_upper_at_price_one": "3796997/40960",
+      "pure_pair_mean_draws": "16386",
+      "full_enumeration_known_universe_safe_max_reads": 1026,
+      "pure_sample_information_lower": "11188907/8192",
+      "one_direction_free_reference_reads_lower": "10834593/520192",
+      "price_interval_beating_both_lower_bounds_strict": [
+        10.222322465857179,
+        586.6834090143634
+      ]
+    }
+  ],
+  "scale_and_schedule_traces": [
+    {
+      "h": 1,
+      "seed": 0,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 1
+      }
+    },
+    {
+      "h": 1,
+      "seed": 1,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 17,
+        "p": 15
+      }
+    },
+    {
+      "h": 1,
+      "seed": 2,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 2
+      }
+    },
+    {
+      "h": 1,
+      "seed": 3,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 1
+      }
+    },
+    {
+      "h": 2,
+      "seed": 0,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 1
+      }
+    },
+    {
+      "h": 2,
+      "seed": 1,
+      "label": 6,
+      "paid": {
+        "q_score": 2,
+        "q": 16,
+        "p": 15
+      }
+    },
+    {
+      "h": 2,
+      "seed": 2,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 2
+      }
+    },
+    {
+      "h": 2,
+      "seed": 3,
+      "label": "anchor",
+      "paid": {
+        "q_score": 2,
+        "q": 1
+      }
+    }
+  ]
+}
