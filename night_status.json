@@ -40,7 +40,51 @@
       },
       "verified_new_blocks": 145,
       "checkpoint_utc": "2026-12-03T23:42:53+00:00",
-      "checkpoint_commit": "75cc1e46f6c326cbb40b902eaeb72d1b28e1fc48"
+      "checkpoint_commit": "75cc1e46f6c326cbb40b902eaeb72d1b28e1fc48",
+      "last_heartbeat": "2026-12-03T23:47:22+00:00",
+      "gpu_utilization_pct": 93,
+      "gpu_telemetry": {
+        "kind": "gpu_telemetry",
+        "observed_utc": "2026-12-03T23:46:36+00:00",
+        "gpu_utilization_pct": 93,
+        "memory_used_mib": 39926,
+        "memory_total_mib": 40960,
+        "cuda_process": true,
+        "colab_exec_ok": true,
+        "task": "granite8b-hard-b1-7",
+        "samples": [
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:26:33+00:00",
+            "gpu_utilization_pct": 94,
+            "memory_used_mib": 39926,
+            "memory_total_mib": 40960,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:36:34+00:00",
+            "gpu_utilization_pct": 89,
+            "memory_used_mib": 39926,
+            "memory_total_mib": 40960,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:46:36+00:00",
+            "gpu_utilization_pct": 93,
+            "memory_used_mib": 39926,
+            "memory_total_mib": 40960,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     },
     "g4": {
       "card": "g4",
@@ -65,13 +109,13 @@
         "qwen7b-t0.7-hard-depth": "2026-12-03T23:07:51+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-03T23:42:48+00:00",
+      "updated_utc": "2026-12-03T23:43:44+00:00",
       "phase": "running",
       "current": "qwen7b-t0.7-hard-depth",
       "done_questions": 0,
       "total_questions": 33,
       "error": null,
-      "last_progress_utc": "2026-12-03T23:42:48+00:00",
+      "last_progress_utc": "2026-12-03T23:43:44+00:00",
       "next_task": "qwen1.5b-math500-depth",
       "dataset_counts": {
         "aime2024": 0,
@@ -87,7 +131,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 81,
+      "verified_new_blocks": 97,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -127,7 +171,51 @@
         ]
       },
       "checkpoint_utc": "2026-12-03T23:42:53+00:00",
-      "checkpoint_commit": "75cc1e46f6c326cbb40b902eaeb72d1b28e1fc48"
+      "checkpoint_commit": "75cc1e46f6c326cbb40b902eaeb72d1b28e1fc48",
+      "last_heartbeat": "2026-12-03T23:47:22+00:00",
+      "gpu_utilization_pct": 90,
+      "gpu_telemetry": {
+        "kind": "gpu_telemetry",
+        "observed_utc": "2026-12-03T23:46:44+00:00",
+        "gpu_utilization_pct": 90,
+        "memory_used_mib": 91725,
+        "memory_total_mib": 97887,
+        "cuda_process": true,
+        "colab_exec_ok": true,
+        "task": "qwen7b-t0.7-hard-depth",
+        "samples": [
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:26:42+00:00",
+            "gpu_utilization_pct": 94,
+            "memory_used_mib": 91725,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:36:43+00:00",
+            "gpu_utilization_pct": 95,
+            "memory_used_mib": 91725,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-03T23:46:44+00:00",
+            "gpu_utilization_pct": 90,
+            "memory_used_mib": 91725,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -358,5 +446,6 @@
       ],
       "task": "qwen7b-t0.7-hard-b0"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-03T23:47:22+00:00"
 }
