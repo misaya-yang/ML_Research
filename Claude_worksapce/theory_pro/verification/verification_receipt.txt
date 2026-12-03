@@ -1,0 +1,6 @@
+rational exactness cases=18, per-label equalities=48, TV=0
+max independent recursive probability bracket width=9.030e-24
+negative-binomial tail inequality cases=343, max ratio=1.00000000
+Monte Carlo U_9 h=2 δ=1/16 reps=220 total=11148 mean=50.67 SEM=2.80 chi2/df=0.77
+Monte Carlo U_64 h=2 δ=1/8 reps=220 total=37294 mean=169.52 SEM=10.11 chi2/df=0.88
+Monte Carlo U_16 h=3 δ=1/8 reps=220 total=375501 mean=1706.82 SEM=108.96 chi2/df=1.35
