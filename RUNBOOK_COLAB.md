@@ -41,7 +41,7 @@ with (base / f"{CARD}-heartbeat.log").open("xb") as out:
 print(f"Queue {CARD} started as PID {p.pid}. Log {log}")
 ```
 
-- Each verified generation block is an original exp5 128-row shard. Recovery reads completed blocks in `results/checkpoints/<card>/<model>/<dataset>/` and skips them. When an allocation disappears, work after the last remote checkpoint may need regeneration.
+- Each verified generation block is an original exp5 128-row shard. A detached process keeps generating if the monitoring connection drops. It writes blocks on the Colab VM, and the connection transfers them on the checkpoint cadence, at task completion, and when reattaching. Recovery after reclamation reads completed blocks in `results/checkpoints/<card>/<model>/<dataset>/` and skips them. Work after the last remote checkpoint may need regeneration.
 - Consumers use `results/pools/<model>/<dataset>.jsonl` only when `<dataset>.done` exists in the same commit. The marker contains the SHA-256, exact number of questions, index blocks and rows. The initial G4 Qwen 7B MATH500 cohort covers 100 of 500 questions and original sample indices 128–255. Later fallback checkpoints expand the same pool.
 - The full JSONL files are Git LFS objects. Use `git lfs pull` for a consumer checkout. A replacement runner can use `GIT_LFS_SKIP_SMUDGE=1` because it restores from compressed checkpoints.
 - `night_status.json` and `NIGHT_STATUS.md` identify the last data checkpoint. A status-only heartbeat updates `last_heartbeat`, utilization and VRAM every two minutes and on new generator starts. Raw checkpoints are pushed every 30 minutes, after task completion and on the first reported stall. All pushes are fast-forward updates to this branch.

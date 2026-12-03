@@ -83,6 +83,14 @@ def emit(kind, **data):
     print(EVENT + json.dumps(dict(kind=kind, **data)), flush=True)
 
 
+def export_shard(path, key):
+    data = path.read_bytes()
+    digest = sha(data)
+    for offset in range(0, len(data), 2300):
+        emit("shard", path=key, sha256=digest, length=len(data), offset=offset,
+             bytes=base64.b64encode(data[offset:offset + 2300]).decode())
+
+
 class TransformersWarmup:
     """Use the existing model stack for real, seeded exp5 blocks during setup."""
 
@@ -171,12 +179,11 @@ def generator(task, output):
     def shard(path, rows):
         original_write(path, rows)
         if task["kind"] != "smoke":
-            data = path.read_bytes()
             name = path.relative_to(output / "pools").as_posix()
-            # Small pipe writes prevent unrelated process output interleaving a receipt.
-            for offset in range(0, len(data), 2300):
-                emit("shard", path=name, sha256=sha(data), length=len(data), offset=offset,
-                     bytes=base64.b64encode(data[offset:offset + 2300]).decode())
+            if os.environ.get("NIGHT_BATCH_EXPORT"):
+                emit("block_written", path=name)
+            else:
+                export_shard(path, name)
         if warm and Path(warm).exists():
             raise SystemExit(0)
 
@@ -266,7 +273,7 @@ def install_vllm(envdir, check):
     return python
 
 
-def worker(card, task_path, output):
+def worker_process(card, task_path, output):
     gpu = gpu_info()
     supported = "A100" in gpu["gpu"] and 38000 <= gpu["total_mib"] <= 45000 if card == "a100" else (
         "RTX PRO 6000 Blackwell" in gpu["gpu"] and gpu["total_mib"] >= 90000)
@@ -297,6 +304,80 @@ def worker(card, task_path, output):
             emit("task_complete")
         finally:
             finished.set()
+
+
+def worker(card, task_path, output):
+    """Reattach an SSH client to a VM-local task instead of killing it on a transport loss."""
+    spec = read(task_path)
+    if not re.fullmatch(r"[A-Za-z0-9.-]+", spec["name"]):
+        raise ValueError("Invalid durable task name")
+    state = Path("/content/night-answer-workers") / card / spec["name"]
+    state.mkdir(parents=True, exist_ok=True)
+    manifest = state / "spec.json"
+    receipt = state / "exit.json"
+    proc_file = state / "process.json"
+    stdout = state / "events.log"
+    durable = state / "out"
+    with (state / "attach.lock").open("a") as attach:
+        fcntl.flock(attach, fcntl.LOCK_EX)
+        old = read(manifest)
+        identity = lambda x: {k: v for k, v in x.items() if k != "gpu_tuning"}
+        if old and identity(old) != identity(spec):
+            raise ValueError("A durable task exists with a different frozen manifest")
+        previous = read(proc_file, {})
+        previous_pid = previous.get("pid")
+        try:
+            cmdline = Path(f"/proc/{previous_pid}/cmdline").read_bytes() if previous_pid else b""
+        except FileNotFoundError:
+            cmdline = b""
+        alive = os.fsencode(str(receipt)) in cmdline.split(b"\0")
+        exit_state = read(receipt)
+        if not alive and (not exit_state or exit_state["returncode"]):
+            write(manifest, spec)
+            for source in (output / "pools").rglob("*.jsonl.gz"):
+                dest = durable / source.relative_to(output)
+                if not dest.is_file():
+                    write(dest, source.read_bytes())
+            if receipt.exists():
+                receipt.unlink()
+            with stdout.open("ab") as out:
+                proc = subprocess.Popen([sys.executable, "-u", str(Path(__file__).resolve()), "worker-process",
+                                         card, manifest, durable, receipt], stdin=subprocess.DEVNULL,
+                                         stdout=out, stderr=subprocess.STDOUT, start_new_session=True,
+                                         env={**os.environ, "NIGHT_BATCH_EXPORT": "1"})
+            write(proc_file, {"pid": proc.pid})
+
+    restored = {p.relative_to(output / "pools").as_posix() for p in (output / "pools").rglob("*.jsonl.gz")}
+
+    def export_ready():
+        if spec["kind"] == "smoke":
+            return
+        for path in sorted((durable / "pools").rglob("*.jsonl.gz")):
+            key = path.relative_to(durable / "pools").as_posix()
+            if key not in restored and SHARD.fullmatch(key):
+                export_shard(path, key)
+                restored.add(key)
+
+    # Leave a short margin ahead of the publisher's 30-minute checkpoint. A
+    # reattachment is itself a checkpoint trigger for any unmirrored files.
+    next_export = 0 if previous_pid else time.monotonic() + 28 * 60
+    with stdout.open("r", errors="replace") as events:
+        while True:
+            if time.monotonic() >= next_export:
+                export_ready()
+                next_export = time.monotonic() + 28 * 60
+            line = events.readline()
+            if line:
+                print(line, end="", flush=True)
+                continue
+            result = read(receipt)
+            if result is not None:
+                print(events.read(), end="", flush=True)
+                export_ready()
+                if result["returncode"]:
+                    raise RuntimeError(result.get("reason") or "Durable GPU process failed")
+                return
+            time.sleep(1)
 
 
 def checked_shard(key, blob):
@@ -495,11 +576,13 @@ def run_task(store, task_spec, direct):
                         store.mark(phase="transformers_fallback", fallback=e, last_progress_utc=utc())
                     if e["kind"] == "fallback_unavailable":
                         store.mark(fallback=e)
+                    if e["kind"] == "block_written":
+                        store.mark(last_progress_utc=utc())
                     if e["kind"] == "hardware":
                         store.mark(hardware=e, last_progress_utc=utc())
                     if e["kind"] == "smoke_verified":
                         store.mark(done_questions=4, dataset_counts=e["dataset_counts"], last_progress_utc=utc())
-                    complete = e["kind"] == "task_complete"
+                    complete = complete or e["kind"] == "task_complete"
             code = proc.wait()
     if code or not complete or store.partial:
         detail = (root / "run.log").read_text(errors="replace").splitlines()[-1:]
@@ -799,6 +882,16 @@ def run_all(base, owner, smoke_log, legacy):
 def main():
     if sys.argv[1] == "worker":
         worker(sys.argv[2], Path(sys.argv[3]), Path(sys.argv[4]))
+        return
+    if sys.argv[1] == "worker-process":
+        receipt = Path(sys.argv[5])
+        try:
+            worker_process(sys.argv[2], Path(sys.argv[3]), Path(sys.argv[4]))
+        except BaseException as error:
+            write(receipt, {"returncode": 1, "reason": str(error)})
+            raise
+        else:
+            write(receipt, {"returncode": 0})
         return
     if sys.argv[1] == "generate":
         generator(read(Path(sys.argv[2])), Path(sys.argv[3]))
