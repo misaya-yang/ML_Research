@@ -179,6 +179,7 @@ def main():
     ap.add_argument("--first_block_only", action="store_true",
                     help="use only each question's lowest block: a common 128-draw pool for coverage rates")
     ap.add_argument("--depth_out", type=Path, help="write {model: {dataset: [pid]}} of gated or borderline questions")
+    ap.add_argument("--markdown", type=Path, help="write the summary as a Markdown table")
     a = ap.parse_args()
     pools = load(a.pools)
     recs = []
@@ -204,6 +205,21 @@ def main():
             if f and (f["gate"] or (f["top1"] <= .40 and f["top2"] <= .50 and f["powered2"] >= .70)):
                 pick.setdefault(r["model"], {}).setdefault(r["dataset"], []).append(r["pid"])
         a.depth_out.write_text(json.dumps(pick, indent=1) + "\n")
+    if a.markdown:
+        pct = lambda x: f"{100 * x:.1f}%"
+        ci = lambda c: f"[{pct(c[0])}, {pct(c[1])}]" if c and c[0] is not None else "n/a"
+        lines = ["| model | dataset | questions | draws/question | in zone | 95% CI | both halves stable | 95% CI | "
+                 "Wald wins | median speedup | 95% CI | range |", "|" + "---|" * 12]
+        for r in summary:
+            sp = r["speedup_median"]
+            lines.append(f"| {r['model']} | {r['dataset']} | {r['questions']} | "
+                         f"{', '.join(f'{k}×{v}' for k, v in sorted(r['samples_per_question'].items()))} | "
+                         f"{r['gate']} ({pct(r['gate_rate'])}) | {ci(r['gate_wilson95'])} | "
+                         f"{r['stable']} ({pct(r['stable_rate'])}) | {ci(r['stable_wilson95'])} | "
+                         f"{r['wald_wins']}/{r['cost_tested']} | {'n/a' if sp is None else f'{sp:.2f}×'} | "
+                         f"{'n/a' if not r['speedup_median_boot95'] else '[%.2f, %.2f]' % tuple(r['speedup_median_boot95'])} | "
+                         f"{'n/a' if not r['speedup_minmax'] else '%.2f–%.2f' % tuple(r['speedup_minmax'])} |")
+        a.markdown.write_text("\n".join(lines) + "\n")
     for row in summary:
         print(json.dumps(row))
 
