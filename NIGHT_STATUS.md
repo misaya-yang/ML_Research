@@ -13,8 +13,8 @@ Data commit `4de7e21b4bdb37d7fc918750f275e1a6a1059372`
 - Current task `granite8b-hard-b1-7` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-04T00:32:33+00:00 · `4de7e21b4bdb37d7fc918750f275e1a6a1059372`
-- GPU heartbeat pending · unavailable
-- Retries 0 · No new verified shard during running
+- GPU heartbeat 2026-12-04T00:37:17+00:00 · 89% GPU
+- Retries 0 · No reported error
 - Next `granite8b-t0.7-hard-b0`
 
 ## G4 96GB
@@ -22,7 +22,7 @@ Data commit `4de7e21b4bdb37d7fc918750f275e1a6a1059372`
 - Current task `qwen1.5b-math500-depth` · running
 - Questions 0/137
 - Last checkpoint UTC 2026-12-04T00:32:33+00:00 · `4de7e21b4bdb37d7fc918750f275e1a6a1059372`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T00:37:17+00:00 · 82% GPU
 - Retries 0 · No reported error
 - Next `granite8b-math500-depth`
 
