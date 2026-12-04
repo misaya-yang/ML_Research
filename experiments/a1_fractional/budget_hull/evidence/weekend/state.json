@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "dev": 32,
+    "holdout": 256
+  },
+  "full_index_sha256": "615d6ae34fea7a1611501aa1e1872170c5c0a9345cdb4f49cddc17a821f1fa73",
+  "panel_sha256": "bb7c79f7067dca2d64619f7e03e14466ca4243225fa96a6cb59b41c691594b6c",
+  "sample_counts": [
+    32768
+  ],
+  "verified_npz": 288,
+  "vocab_sizes": [
+    151936
+  ],
+  "static_complete_receipt_sha256": "97c4c09feac6a8b7769e19f95a290a81223befc2881343ca075f3cd2fb049df2",
+  "picture": "nonmath next token; hidden probabilities used only for scorer",
+  "results_sha256": {
+    "exact_cost.json": "f61d16f0db2e4cf72cc2ad4adbb92697070c9e80407d6939c3387e349fabbe20",
+    "crossover.json": "832f2ba5ecd4c3d32da749afedfab22b133cfa4b0c6ea6b71180705c9a904ec8",
+    "ar_sequence_audit.json": "ed11a9adf43865a5c2c401bc95e85fdeed775b05600554b3a57eed4dded4d9ca"
+  },
+  "ar_previous_fixed_panel": {
+    "8": {
+      "mismatch_tv_upper_95_simultaneous_two_horizons": 0.05223357702102946
+    },
+    "32": {
+      "mismatch_tv_upper_95_simultaneous_two_horizons": 0.02954562552707239
+    }
+  },
+  "g4_verified_word_smoke": {
+    "archive_sha256": "1ef3afd80daf9e3a4a22662816eb6d33bedf6f108f8cb71878efe132e4595025",
+    "strict_patch_status": "queued behind existing GPU task as of 2026-12-04T11:58:56Z"
+  }
+}

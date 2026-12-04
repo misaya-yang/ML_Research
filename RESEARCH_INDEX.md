@@ -1,5 +1,7 @@
 # ICML 2027 · 证据与去留
 
+[周末实验与证据交接](experiments/a1_fractional/budget_hull/colab_pipeline/WEEKEND.md)
+
 依据：是否改变下一步研究决策、能否独立用作理论组件、或是否是核对关键结论不可缺的原始回执。计划、初稿、重复统计和无独立增量的细节移出当前 Git。全量历史不改写。
 
 ## 保留的研究组件

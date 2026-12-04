@@ -1,0 +1,13 @@
+{
+  "panel_sha256": "bb7c79f7067dca2d64619f7e03e14466ca4243225fa96a6cb59b41c691594b6c",
+  "correction": "The frozen receipt describes holdout as new-era text, but the frozen panel rows contain 253 era=old and 3 era=new.",
+  "observed_holdout_era_counts": {
+    "old": 253,
+    "new": 3
+  },
+  "dev_unique_source_documents": 13,
+  "holdout_unique_page_ids": 256,
+  "overlap_with_previous_50_static_and_123_ar_pages": 0,
+  "source_scope": "The holdout is page-disjoint within the cached Vietnamese Wikipedia template_passages family; it is not a new source-family replication.",
+  "receipt_policy": "The frozen source receipt was left unchanged; this sidecar records the correction from the frozen panel itself."
+}

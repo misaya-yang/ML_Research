@@ -2,6 +2,8 @@
 
 主线是同样精确的算法，代价为什么不同；不是非得打赢近似法才投稿。最先封住全 k 整数、固定非整数的均值与矩结论，以及真实模型上的精确成本规律。硬时限应用表是加分项。不同实例寿命用阶段回执和分块解决。本入口不向 Colab 申请实例、不安装软件、不启动虚假负载。
 
+[周末开跑：输入恢复、验证命令及已验结果](WEEKEND.md)。以下是队列设计，不代表实例当前在线。
+
 ## 实际执行顺序
 
 | 执行位置 | 阶段 | 下一棒 |
@@ -18,7 +20,7 @@
 
 ```sh
 P=experiments/a1_fractional/budget_hull/colab_pipeline/launch.py
-python -Bu "$P" g4 --panel "$PATCH_PANEL" --history "$PANEL_HISTORY" --out "$CALM_RUN"
+python -Bu "$P" g4 --panel "$CALM_FRESH_PANEL" --history "$PANEL_HISTORY" --out "$CALM_RUN"
 python -Bu "$P" a100 --panel "$QWEN_288_JSONL" --out "$QWEN_RUN" --micro 4
 python -Bu "$P" cpu --npz "$QWEN_RUN/npz" --out "$CPU_RUN" --reps 128
 ```
