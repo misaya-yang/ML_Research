@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T07:15:49+00:00",
-  "checkpoint_commit": "8090515f720ff6c1a5b5c229b60c11d212ef1313",
+  "checkpoint_utc": "2026-12-04T07:44:47+00:00",
+  "checkpoint_commit": "06fa3a3037766166bda3ea498aa24dcefc1fa5e9",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T07:15:49+00:00",
-      "checkpoint_commit": "8090515f720ff6c1a5b5c229b60c11d212ef1313"
+      "checkpoint_utc": "2026-12-04T07:44:47+00:00",
+      "checkpoint_commit": "06fa3a3037766166bda3ea498aa24dcefc1fa5e9"
     },
     "g4": {
       "card": "g4",
@@ -59,7 +59,8 @@
         "qwen1.5b-hard-1024": "2026-12-03T23:07:33+00:00",
         "qwen7b-t0.7-hard-depth": "2026-12-04T00:21:13+00:00",
         "qwen1.5b-math500-depth": "2026-12-04T01:40:49+00:00",
-        "granite8b-hard-b1-7": "2026-12-04T06:30:04+00:00"
+        "granite8b-hard-b1-7": "2026-12-04T06:30:04+00:00",
+        "granite8b-t0.7-hard-b0": "2026-12-04T07:44:25+00:00"
       },
       "started": {
         "g4-waiting-math-0": "2026-12-03T16:17:25+00:00",
@@ -75,19 +76,16 @@
         "granite8b-t0.7-hard-b0": "2026-12-04T06:30:20+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-04T07:32:13+00:00",
-      "phase": "running",
-      "current": "granite8b-t0.7-hard-b0",
-      "done_questions": 65,
-      "total_questions": 100,
+      "updated_utc": "2026-12-04T07:44:27+00:00",
+      "phase": "connecting",
+      "current": "granite8b-math500-depth",
+      "done_questions": 0,
+      "total_questions": 71,
       "error": null,
-      "last_progress_utc": "2026-12-04T07:32:13+00:00",
-      "next_task": "granite8b-math500-depth",
+      "last_progress_utc": "2026-12-04T07:44:27+00:00",
+      "next_task": "qwen7b-math500-depth",
       "dataset_counts": {
-        "aime2024": 30,
-        "aime2025-I": 15,
-        "aime2025-II": 15,
-        "amc23": 5
+        "math500": 0
       },
       "hardware": {
         "kind": "hardware",
@@ -97,7 +95,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 65,
+      "verified_new_blocks": 100,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -273,57 +271,86 @@
           "math500/test/precalculus/927.json",
           "math500/test/precalculus/96.json",
           "math500/test/precalculus/989.json"
+        ],
+        "granite8b-math500-depth": [
+          "math500/test/algebra/1072.json",
+          "math500/test/algebra/2427.json",
+          "math500/test/algebra/509.json",
+          "math500/test/algebra/975.json",
+          "math500/test/counting_and_probability/1003.json",
+          "math500/test/counting_and_probability/238.json",
+          "math500/test/counting_and_probability/25149.json",
+          "math500/test/counting_and_probability/282.json",
+          "math500/test/counting_and_probability/525.json",
+          "math500/test/geometry/172.json",
+          "math500/test/geometry/183.json",
+          "math500/test/geometry/547.json",
+          "math500/test/geometry/561.json",
+          "math500/test/geometry/686.json",
+          "math500/test/geometry/702.json",
+          "math500/test/geometry/711.json",
+          "math500/test/geometry/817.json",
+          "math500/test/geometry/846.json",
+          "math500/test/intermediate_algebra/1014.json",
+          "math500/test/intermediate_algebra/1111.json",
+          "math500/test/intermediate_algebra/1166.json",
+          "math500/test/intermediate_algebra/1197.json",
+          "math500/test/intermediate_algebra/121.json",
+          "math500/test/intermediate_algebra/1350.json",
+          "math500/test/intermediate_algebra/1365.json",
+          "math500/test/intermediate_algebra/1388.json",
+          "math500/test/intermediate_algebra/1408.json",
+          "math500/test/intermediate_algebra/1462.json",
+          "math500/test/intermediate_algebra/158.json",
+          "math500/test/intermediate_algebra/1779.json",
+          "math500/test/intermediate_algebra/183.json",
+          "math500/test/intermediate_algebra/1992.json",
+          "math500/test/intermediate_algebra/2015.json",
+          "math500/test/intermediate_algebra/2146.json",
+          "math500/test/intermediate_algebra/2196.json",
+          "math500/test/intermediate_algebra/232.json",
+          "math500/test/intermediate_algebra/428.json",
+          "math500/test/intermediate_algebra/558.json",
+          "math500/test/intermediate_algebra/582.json",
+          "math500/test/intermediate_algebra/662.json",
+          "math500/test/intermediate_algebra/90.json",
+          "math500/test/intermediate_algebra/955.json",
+          "math500/test/intermediate_algebra/960.json",
+          "math500/test/intermediate_algebra/966.json",
+          "math500/test/number_theory/1055.json",
+          "math500/test/number_theory/417.json",
+          "math500/test/number_theory/516.json",
+          "math500/test/number_theory/598.json",
+          "math500/test/number_theory/820.json",
+          "math500/test/prealgebra/1044.json",
+          "math500/test/prealgebra/1646.json",
+          "math500/test/prealgebra/378.json",
+          "math500/test/prealgebra/874.json",
+          "math500/test/prealgebra/914.json",
+          "math500/test/precalculus/1056.json",
+          "math500/test/precalculus/1082.json",
+          "math500/test/precalculus/1133.json",
+          "math500/test/precalculus/1146.json",
+          "math500/test/precalculus/1172.json",
+          "math500/test/precalculus/1199.json",
+          "math500/test/precalculus/1281.json",
+          "math500/test/precalculus/145.json",
+          "math500/test/precalculus/190.json",
+          "math500/test/precalculus/323.json",
+          "math500/test/precalculus/398.json",
+          "math500/test/precalculus/675.json",
+          "math500/test/precalculus/742.json",
+          "math500/test/precalculus/881.json",
+          "math500/test/precalculus/902.json",
+          "math500/test/precalculus/927.json",
+          "math500/test/precalculus/990.json"
         ]
       },
       "task_fails": {
         "granite8b-hard-b1-7": 0
       },
-      "checkpoint_utc": "2026-12-04T07:15:49+00:00",
-      "checkpoint_commit": "8090515f720ff6c1a5b5c229b60c11d212ef1313",
-      "last_heartbeat": "2026-12-04T07:36:13+00:00",
-      "gpu_utilization_pct": 100,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T07:35:45+00:00",
-        "gpu_utilization_pct": 100,
-        "memory_used_mib": 93203,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "granite8b-t0.7-hard-b0",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T07:15:43+00:00",
-            "gpu_utilization_pct": 93,
-            "memory_used_mib": 93203,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T07:25:44+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93203,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T07:35:45+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93203,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-04T07:44:47+00:00",
+      "checkpoint_commit": "06fa3a3037766166bda3ea498aa24dcefc1fa5e9"
     }
   },
   "pools": {
@@ -553,7 +580,42 @@
         0
       ],
       "task": "qwen7b-t0.7-hard-b0"
+    },
+    "granite8b-t0.7/aime2024": {
+      "model": "granite8b-t0.7",
+      "dataset": "aime2024",
+      "questions": 30,
+      "blocks": [
+        0
+      ],
+      "task": "granite8b-t0.7-hard-b0"
+    },
+    "granite8b-t0.7/aime2025-I": {
+      "model": "granite8b-t0.7",
+      "dataset": "aime2025-I",
+      "questions": 15,
+      "blocks": [
+        0
+      ],
+      "task": "granite8b-t0.7-hard-b0"
+    },
+    "granite8b-t0.7/aime2025-II": {
+      "model": "granite8b-t0.7",
+      "dataset": "aime2025-II",
+      "questions": 15,
+      "blocks": [
+        0
+      ],
+      "task": "granite8b-t0.7-hard-b0"
+    },
+    "granite8b-t0.7/amc23": {
+      "model": "granite8b-t0.7",
+      "dataset": "amc23",
+      "questions": 40,
+      "blocks": [
+        0
+      ],
+      "task": "granite8b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T07:36:13+00:00"
+  }
 }
