@@ -1,0 +1,13 @@
+{
+  "model": "qwen1.5b-t0.7",
+  "dataset": "aime2025-I",
+  "questions": 15,
+  "blocks": [
+    0
+  ],
+  "task": "qwen1.5b-t0.7-hard-b0",
+  "rows": 1920,
+  "rows_per_question": 128,
+  "dataset_size": 15,
+  "sha256": "54d0105a92df51ef8d44de06bd67b3002b62a385dd90f8b2e6cb83c14fb10b40"
+}
