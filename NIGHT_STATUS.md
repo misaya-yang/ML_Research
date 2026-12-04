@@ -20,10 +20,10 @@ Data commit `82334c9ea86cdc4f3c562623d656c4196bae09fe`
 
 ## G4 96GB
 
-- Current task `granite8b-t0.7-hard-b0` · connecting
+- Current task `granite8b-t0.7-hard-b0` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-04T06:30:20+00:00 · `82334c9ea86cdc4f3c562623d656c4196bae09fe`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T06:36:10+00:00 · 95% GPU
 - Retries 0 · No reported error
 - Next `granite8b-math500-depth`
 
