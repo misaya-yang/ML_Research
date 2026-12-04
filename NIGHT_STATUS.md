@@ -23,7 +23,7 @@ Data commit `f0c86e48ac09401c9149e19ad07ece616afa0dab`
 - Current task `qwen7b-math500-depth` · running
 - Questions 0/43
 - Last checkpoint UTC 2026-12-04T11:49:16+00:00 · `f0c86e48ac09401c9149e19ad07ece616afa0dab`
-- GPU heartbeat 2026-12-04T12:06:14+00:00 · 85% GPU
+- GPU heartbeat 2026-12-04T12:16:16+00:00 · 100% GPU
 - Retries 0 · No reported error
 - Next `qwen1.5b-t0.7-hard-b0`
 
