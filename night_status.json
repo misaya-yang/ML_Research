@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T06:28:53+00:00",
-  "checkpoint_commit": "46ad7e527af3495a4892a0fe7a9cad07b625d6f2",
+  "checkpoint_utc": "2026-12-04T06:30:20+00:00",
+  "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T06:28:53+00:00",
-      "checkpoint_commit": "46ad7e527af3495a4892a0fe7a9cad07b625d6f2"
+      "checkpoint_utc": "2026-12-04T06:30:20+00:00",
+      "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe"
     },
     "g4": {
       "card": "g4",
@@ -58,7 +58,8 @@
         "qwen7b-t0.7-hard-b0": "2026-12-03T21:55:34+00:00",
         "qwen1.5b-hard-1024": "2026-12-03T23:07:33+00:00",
         "qwen7b-t0.7-hard-depth": "2026-12-04T00:21:13+00:00",
-        "qwen1.5b-math500-depth": "2026-12-04T01:40:49+00:00"
+        "qwen1.5b-math500-depth": "2026-12-04T01:40:49+00:00",
+        "granite8b-hard-b1-7": "2026-12-04T06:30:04+00:00"
       },
       "started": {
         "g4-waiting-math-0": "2026-12-03T16:17:25+00:00",
@@ -72,20 +73,20 @@
         "qwen1.5b-math500-depth": "2026-12-04T00:21:38+00:00",
         "granite8b-hard-b1-7": "2026-12-04T01:41:08+00:00"
       },
-      "retry": 1,
-      "updated_utc": "2026-12-04T06:26:43+00:00",
-      "phase": "running",
-      "current": "granite8b-hard-b1-7",
-      "done_questions": 73,
+      "retry": 0,
+      "updated_utc": "2026-12-04T06:30:13+00:00",
+      "phase": "connecting",
+      "current": "granite8b-t0.7-hard-b0",
+      "done_questions": 0,
       "total_questions": 100,
       "error": null,
-      "last_progress_utc": "2026-12-04T06:26:43+00:00",
-      "next_task": "granite8b-t0.7-hard-b0",
+      "last_progress_utc": "2026-12-04T06:30:13+00:00",
+      "next_task": "granite8b-math500-depth",
       "dataset_counts": {
-        "aime2024": 30,
-        "aime2025-I": 15,
-        "aime2025-II": 15,
-        "amc23": 13
+        "aime2024": 0,
+        "aime2025-I": 0,
+        "aime2025-II": 0,
+        "amc23": 0
       },
       "hardware": {
         "kind": "hardware",
@@ -95,7 +96,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 161,
+      "verified_new_blocks": 188,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -276,8 +277,8 @@
       "task_fails": {
         "granite8b-hard-b1-7": 0
       },
-      "checkpoint_utc": "2026-12-04T06:28:53+00:00",
-      "checkpoint_commit": "46ad7e527af3495a4892a0fe7a9cad07b625d6f2"
+      "checkpoint_utc": "2026-12-04T06:30:20+00:00",
+      "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe"
     }
   },
   "pools": {
