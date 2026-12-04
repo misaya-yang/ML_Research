@@ -1,0 +1,8 @@
+{
+  "certified_nonempty_or_boundary_boxes": 511,
+  "boxes_discarded_as_empty": 18,
+  "max_dyadic_subdivision_depth": 14,
+  "root_grid": 65536,
+  "largest_proved_box_bound_below": "2039994397/100000000",
+  "strict_uniform_constant": "102/5"
+}

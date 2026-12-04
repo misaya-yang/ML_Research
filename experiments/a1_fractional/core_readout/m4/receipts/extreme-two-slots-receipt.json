@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-03T16:23:04+00:00",
+  "scheduler_pid": 42189,
+  "max_compute_workers": 2,
+  "priority_paused": false,
+  "running": {
+    "exp7_constant_gap": 42191,
+    "exp1_fractional_separation": 42192
+  },
+  "failures": {},
+  "experiments": {
+    "exp7_constant_gap": {
+      "recent_cells": 19,
+      "observation_window_s": 856.1,
+      "recent_cells_per_hour": 75.69,
+      "status": "recent_checkpoint_rate",
+      "linear_eta_hours": 1.55,
+      "progress": [
+        174,
+        291
+      ]
+    },
+    "exp1_fractional_separation": {
+      "recent_cells": 45,
+      "observation_window_s": 595.1,
+      "recent_cells_per_hour": 266.17,
+      "status": "recent_checkpoint_rate",
+      "linear_eta_hours": 4.78,
+      "progress": [
+        277,
+        1550
+      ]
+    },
+    "exp3_k_dependence": {
+      "recent_cells": 60,
+      "observation_window_s": 886.1,
+      "recent_cells_per_hour": 239.7,
+      "status": "queued_or_paused",
+      "linear_eta_hours": null,
+      "progress": [
+        462,
+        1367
+      ]
+    }
+  },
+  "exp2": "completed and excluded",
+  "eta_note": "linear recent saved-cell estimate; cells are heterogeneous",
+  "verified_processes": [
+    {
+      "pid": 42189,
+      "ppid": 1,
+      "pgid": 42189,
+      "cpu_percent": 1.1,
+      "state": "SN",
+      "role": "noncompute_scheduler"
+    },
+    {
+      "pid": 42191,
+      "ppid": 42189,
+      "pgid": 42191,
+      "cpu_percent": 0.0,
+      "state": "SNs",
+      "role": "noncompute_exp7_controller"
+    },
+    {
+      "pid": 42192,
+      "ppid": 42189,
+      "pgid": 42192,
+      "cpu_percent": 99.9,
+      "state": "RNs",
+      "role": "exp1_compute"
+    },
+    {
+      "pid": 42194,
+      "ppid": 42191,
+      "pgid": 42191,
+      "cpu_percent": 0.0,
+      "state": "SN",
+      "role": "noncompute_resource_tracker"
+    },
+    {
+      "pid": 42196,
+      "ppid": 42191,
+      "pgid": 42191,
+      "cpu_percent": 100.0,
+      "state": "RN",
+      "role": "exp7_pool_compute"
+    }
+  ],
+  "verified_compute_count": 2,
+  "receipt_utc": "2026-12-03T16:23:04+00:00"
+}

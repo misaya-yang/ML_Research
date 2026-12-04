@@ -1,0 +1,2 @@
+example: p= (Fraction(1, 2), Fraction(1, 3), Fraction(1, 6)) n=5 b=2; scale= 2653/3159 ; heads= (Fraction(2653, 6318), Fraction(2653, 9477), Fraction(2653, 18954))
+PASS 140 parameter cases; 140076 passed-prefilter probabilities checked as exact fractions.

@@ -1,0 +1,17 @@
+a=2, sqrt-weights=(3, 4), T=1250/337, score=241250/113569, excess=180000/113569
+a=2, sqrt-weights=(1, 2, 2), T=54/11, score=258/121, excess=336/121
+a=2, sqrt-weights=(1, 4, 8), T=4374/1451, score=4792338/2105401, excess=1554336/2105401
+a=3, sqrt-weights=(3, 4), T=1875/193, score=132915/37249, excess=228960/37249
+a=3, sqrt-weights=(1, 2, 2), T=729/43, score=6147/1849, excess=25200/1849
+a=3, sqrt-weights=(1, 4, 8), T=531441/88747, score=29019340827/7876030009, excess=18144453600/7876030009
+a=4, sqrt-weights=(3, 4), T=1562500/72097, score=27321842500/5197977409, excess=85329720000/5197977409
+a=4, sqrt-weights=(1, 2, 2), T=972/19, score=14564/3249, excess=151648/3249
+a=4, sqrt-weights=(1, 4, 8), T=19131876/1871417, score=17593259786244/3502201587889, excess=18210458202048/3502201587889
+a=3/2, sqrt-weights=(3, 4), T=300/91, score=20600/8281, excess=6700/8281
+a=3/2, sqrt-weights=(1, 2, 2), T=72/17, score=828/289, excess=396/289
+a=3/2, sqrt-weights=(1, 4, 8), T=1782/577, score=832680/332929, excess=195534/332929
+a=5/2, sqrt-weights=(3, 4), T=8525/1267, score=5947275/1605289, excess=4853900/1605289
+a=5/2, sqrt-weights=(1, 2, 2), T=639/65, score=3303/845, excess=5004/845
+a=5/2, sqrt-weights=(1, 4, 8), T=164835/33793, score=4200349203/1141966849, excess=1369919952/1141966849
+Bucket lift: success=2196/3125, additional draws per output=295/1098.
+All 15 laws/exponents and the bucket lift passed exactly.

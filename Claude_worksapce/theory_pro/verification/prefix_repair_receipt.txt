@@ -1,0 +1,5 @@
+root weights=(1,), horizon=5, prefix mass=3/4
+root weights=(1, 1), horizon=5, prefix mass=663/1024
+root weights=(1, 2), horizon=5, prefix mass=3459/5000
+root weights=(1, 2, 3), horizon=5, prefix mass=218175/351232
+20 full prefix tables passed capacity, witness, test-law dominance, forced-subset identity and exact residual restoration.

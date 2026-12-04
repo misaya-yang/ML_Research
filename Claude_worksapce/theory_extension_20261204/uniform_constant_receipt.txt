@@ -1,0 +1,1 @@
+certified upper for uniform gate coefficient: 0.29848065806855495 < 0.2985

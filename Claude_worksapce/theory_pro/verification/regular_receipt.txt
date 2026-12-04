@@ -1,0 +1,3 @@
+Gamma two-ticket finite batch identities and every residual-max position: cases= 54
+geometric (A) checks: 240 maxima: 1.9999 1.474532797 1.99890015
+bounded-ratio checks: 60 largest ratio / B: 1.000000000

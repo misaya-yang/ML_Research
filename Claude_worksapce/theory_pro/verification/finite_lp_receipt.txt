@@ -1,0 +1,13 @@
+weights sqrt(p) proportional to (1,), depth=2, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (1,), depth=4, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (1,), depth=6, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (1,), depth=9, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (1, 1), depth=2, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (1, 1), depth=4, certified LP in [2.51041667, 2.51041667]
+weights sqrt(p) proportional to (1, 1), depth=6, certified LP in [2.51665965, 2.51665965]
+weights sqrt(p) proportional to (1, 1), depth=9, certified LP in [2.52028001, 2.52028002]
+weights sqrt(p) proportional to (2, 1), depth=2, certified LP in [2.00000000, 2.00000000]
+weights sqrt(p) proportional to (2, 1), depth=4, certified LP in [2.33333333, 2.33333333]
+weights sqrt(p) proportional to (2, 1), depth=6, certified LP in [2.34836782, 2.34836782]
+weights sqrt(p) proportional to (2, 1), depth=9, certified LP in [2.36315993, 2.36315995]
+24 primal/dual brackets verified with exact rational arithmetic.

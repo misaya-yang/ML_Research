@@ -1,0 +1,19 @@
+Independent full-histogram enumeration {'cases': 36, 'histograms': 696, 'envelopes': 198, 'coordinates': 108}
+Maximum absolute single-attempt coordinate error 9.0557e-72
+The second rate assignment deliberately designates a smaller atom.
+
+h               d                 mFh/(h²/D)      (Fh+dR)/proved upper
+32              0.5               2.70532803        0.0346480482
+32              0.5371583         2.86297167        0.0356692899
+1000            0.5               5.02606537        0.0667703645
+1000            0.3804797         3.89100943        0.0566442002
+10^6            0.5               9.9672228         0.132752036
+10^6            0.2690398         5.39703387        0.0866209016
+2^1000          0.5               500.0             6.65946556
+2^1000          0.03798283        37.9828256        0.761767847
+2^16384         0.5               8192.0            109.108684
+2^16384         0.009383769       153.743668        3.17305829
+2^100000        0.5               50000.0           665.946556
+2^100000        0.003798283       379.828256        7.88308114
+
+Checks compare the exact-law algebra and analytic bounds, without sampling the unknown optimum.

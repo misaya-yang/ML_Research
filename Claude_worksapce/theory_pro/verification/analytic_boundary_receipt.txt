@@ -1,0 +1,6 @@
+210 right-endpoint comparisons passed; support 2..8, integer orders 2..6.
+h=4, exact-form acceptance Z_a/Z_k=0.719209247572
+h=6, exact-form acceptance Z_a/Z_k=0.747241744912
+h=16, exact-form acceptance Z_a/Z_k=0.841435048289
+h=64, exact-form acceptance Z_a/Z_k=0.937098462492
+h=256, exact-form acceptance Z_a/Z_k=0.978572384279

@@ -1,0 +1,4 @@
+support=1, depths 1..7: 7 histograms, 7 ordered words.
+support=2, depths 1..7: 35 histograms, 254 ordered words.
+support=3, depths 1..7: 119 histograms, 3279 ordered words.
+Every rational deletion identity, row capacity, tie symmetry and reconstruction passed.

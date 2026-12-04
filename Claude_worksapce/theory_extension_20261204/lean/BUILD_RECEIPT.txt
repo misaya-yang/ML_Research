@@ -1,0 +1,13 @@
+Lean (version 4.8.0, aarch64-apple-darwin, commit df668f00e6c0, Release)
+'FractionalPower.boundedWald' depends on axioms: [propext, Quot.sound, Classical.choice]
+'FractionalPower.winningTickets_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaldFinite: exit 0; no sorryAx in dependency report
+'FractionalPower.noFractionalCylinderRatio' depends on axioms: [Classical.choice, propext, Quot.sound]
+'FractionalPower.orderDivides' depends on axioms: [Classical.choice, propext, Quot.sound]
+'FractionalPower.noFractionalQuotient' depends on axioms: [Classical.choice, propext, Quot.sound]
+HardBudgetDegree: exit 0; no sorryAx in dependency report
+'FractionalPower.collisionDefectTensor' depends on axioms: [propext, Quot.sound, Classical.choice]
+MatchedLatencyBatch: exit 0; no sorryAx in dependency report
+ed6db49b1137d6d72d87550fc448df915e2bcb234bcdbe5ce5a17397f4cdde7b  WaldFinite.lean
+3ad2779083a17fb0011f370ed80ae9f2233a013eff66f1f9d27ad70ff7a805b8  HardBudgetDegree.lean
+c35d19be2cbf3a5a8eb2de80a833506024ca38159a28137ccbf726d1acc9a820  MatchedLatencyBatch.lean

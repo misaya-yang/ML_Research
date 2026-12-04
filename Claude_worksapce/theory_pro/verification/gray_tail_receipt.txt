@@ -1,0 +1,9 @@
+Checked 72 good/wrong assignments, 16288 residual histograms.
+Largest observed correct-class E[D]/analytic upper 0.183496439
+d        upper r^(d/3)/(dmR)   lower gray q_(a-1)    lower d log[1/(M_old u)]
+.125     1.494403499             0.98901305737          8.497731259
+.0625    0.7964310454            0.99979657302          16.499979037
+.03125   0.1107000672            0.99999993174          32.499999996
+.015625  0.001068908851          1.0                    64.5
+.0078125 4.983060902e-8          1.0                    128.5
+Bounds include the integer ceiling in the support size.

@@ -1,0 +1,530 @@
+{
+  "method": "Fresh pilot CFTP costs; bootstrap varies its mean only; \u03bc2 quadrature and p exactly specified; chosen test laws not real-model data.",
+  "n_CFTP_per_law": 8192,
+  "B": 2500,
+  "seed": 20261203,
+  "rows": [
+    {
+      "law": "binary_p90",
+      "alpha": "9/4",
+      "head": 0.9,
+      "F": 0.04978761991003767,
+      "F_ci95": [
+        0.049183828663023565,
+        0.050422458377423804
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.6573486328125,
+      "mu2": 2.179999999952819,
+      "eventual_cost_ratio": 1.363272640418475,
+      "eventual_cost_ratio_ci95": [
+        1.3544543741176376,
+        1.372544345980804
+      ],
+      "administrative_RMST_ratio": 1.3618856744510281,
+      "administrative_RMST_CI95": [
+        1.3362520264472062,
+        1.3879363213991298
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "binary_p90",
+      "alpha": "5/2",
+      "head": 0.9,
+      "F": 0.10378777776861198,
+      "F_ci95": [
+        0.10252910840709269,
+        0.10511116848082303
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.6573486328125,
+      "mu2": 2.179999999952819,
+      "eventual_cost_ratio": 1.3370601253137695,
+      "eventual_cost_ratio_ci95": [
+        1.3282880393679788,
+        1.3462832759062047
+      ],
+      "administrative_RMST_ratio": 1.3345546541045101,
+      "administrative_RMST_CI95": [
+        1.320877660836039,
+        1.349138018865467
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "binary_p90",
+      "alpha": "11/4",
+      "head": 0.9,
+      "F": 0.16056320301032553,
+      "F_ci95": [
+        0.15861599893137263,
+        0.16261053320811097
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.6573486328125,
+      "mu2": 2.179999999952819,
+      "eventual_cost_ratio": 1.313063952748904,
+      "eventual_cost_ratio_ci95": [
+        1.3043702603047187,
+        1.3222046788102477
+      ],
+      "administrative_RMST_ratio": 1.3142561627305638,
+      "administrative_RMST_CI95": [
+        1.3025569388584362,
+        1.3255110798367384
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "head_p55_64",
+      "alpha": "9/4",
+      "head": 0.55,
+      "F": 0.4215168601592755,
+      "F_ci95": [
+        0.4162219449584353,
+        0.42658794419323964
+      ],
+      "predict_win": false,
+      "E_CFTP": 6.1953125,
+      "mu2": 3.564638753308549,
+      "eventual_cost_ratio": 1.139955720678827,
+      "eventual_cost_ratio_ci95": [
+        1.1374750803102782,
+        1.1425946040654147
+      ],
+      "administrative_RMST_ratio": 1.1259995827828384,
+      "administrative_RMST_CI95": [
+        1.088818100185772,
+        1.165520495709284
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "head_p55_64",
+      "alpha": "5/2",
+      "head": 0.55,
+      "F": 1.0659015152916158,
+      "F_ci95": [
+        1.052512114607184,
+        1.0695138864421156
+      ],
+      "predict_win": true,
+      "E_CFTP": 6.1953125,
+      "mu2": 3.564638753308549,
+      "eventual_cost_ratio": 0.9874410183971338,
+      "eventual_cost_ratio_ci95": [
+        0.9851419253928059,
+        0.9898898661727085
+      ],
+      "administrative_RMST_ratio": 1.0068598277212215,
+      "administrative_RMST_CI95": [
+        0.9567009725087002,
+        1.0845015062030312
+      ],
+      "consistent": false,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "head_p55_64",
+      "alpha": "11/4",
+      "head": 0.55,
+      "F": 1.257738430188385,
+      "F_ci95": [
+        1.246162374507594,
+        1.2700572040645177
+      ],
+      "predict_win": true,
+      "E_CFTP": 6.1953125,
+      "mu2": 3.564638753308549,
+      "eventual_cost_ratio": 0.8653381589775658,
+      "eventual_cost_ratio_ci95": [
+        0.8631680462769666,
+        0.867651331496896
+      ],
+      "administrative_RMST_ratio": 0.8691462001526156,
+      "administrative_RMST_CI95": [
+        0.8525519235357332,
+        0.8865494874046693
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s1",
+      "alpha": "9/4",
+      "head": 0.1632827683729929,
+      "F": 0.7338944638401599,
+      "F_ci95": [
+        0.724410107628471,
+        0.7438899921540398
+      ],
+      "predict_win": false,
+      "E_CFTP": 21.9334716796875,
+      "mu2": 7.670267325436754,
+      "eventual_cost_ratio": 1.0745114275002192,
+      "eventual_cost_ratio_ci95": [
+        1.0710162105631773,
+        1.0778918748705857
+      ],
+      "administrative_RMST_ratio": 1.0820787580005546,
+      "administrative_RMST_CI95": [
+        1.0150537438469835,
+        1.1546920863271823
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 4,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s1",
+      "alpha": "5/2",
+      "head": 0.1632827683729929,
+      "F": 2.8613215730123422,
+      "F_ci95": [
+        2.8243437861891003,
+        2.900292327265626
+      ],
+      "predict_win": true,
+      "E_CFTP": 21.9334716796875,
+      "mu2": 7.670267325436754,
+      "eventual_cost_ratio": 0.7281550615742508,
+      "eventual_cost_ratio_ci95": [
+        0.7256542317159101,
+        0.7305823853893224
+      ],
+      "administrative_RMST_ratio": 0.7201237197972603,
+      "administrative_RMST_CI95": [
+        0.6915174741756489,
+        0.7480643532615685
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s1",
+      "alpha": "11/4",
+      "head": 0.1632827683729929,
+      "F": 4.633986953280786,
+      "F_ci95": [
+        4.583340419895337,
+        4.683089290487084
+      ],
+      "predict_win": true,
+      "E_CFTP": 21.9334716796875,
+      "mu2": 7.670267325436754,
+      "eventual_cost_ratio": 0.49278773020327143,
+      "eventual_cost_ratio_ci95": [
+        0.4912019718845858,
+        0.49432965119616007
+      ],
+      "administrative_RMST_ratio": 0.4824596282512114,
+      "administrative_RMST_CI95": [
+        0.4640605092862888,
+        0.5009354363641975
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 2
+      }
+    },
+    {
+      "law": "zipf_n256_s1p5",
+      "alpha": "9/4",
+      "head": 0.40201048663845307,
+      "F": 0.5086084687028851,
+      "F_ci95": [
+        0.5015258882546484,
+        0.5160724903057902
+      ],
+      "predict_win": false,
+      "E_CFTP": 9.1922607421875,
+      "mu2": 4.045234900625095,
+      "eventual_cost_ratio": 1.118408312353133,
+      "eventual_cost_ratio_ci95": [
+        1.1153251216924556,
+        1.121398130913907
+      ],
+      "administrative_RMST_ratio": 1.0793706842435657,
+      "administrative_RMST_CI95": [
+        1.0321660821066307,
+        1.1226497441353314
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s1p5",
+      "alpha": "5/2",
+      "head": 0.40201048663845307,
+      "F": 1.2287805448512528,
+      "F_ci95": [
+        1.215024889217291,
+        1.2421243554559407
+      ],
+      "predict_win": true,
+      "E_CFTP": 9.1922607421875,
+      "mu2": 4.045234900625095,
+      "eventual_cost_ratio": 0.9267221089722552,
+      "eventual_cost_ratio_ci95": [
+        0.924039242177893,
+        0.9293288315523818
+      ],
+      "administrative_RMST_ratio": 0.9180915939256247,
+      "administrative_RMST_CI95": [
+        0.8920374392032988,
+        0.9474759180498025
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s1p5",
+      "alpha": "11/4",
+      "head": 0.40201048663845307,
+      "F": 1.5195578574199449,
+      "F_ci95": [
+        1.5019255559113134,
+        1.5366761968418094
+      ],
+      "predict_win": true,
+      "E_CFTP": 9.1922607421875,
+      "mu2": 4.045234900625095,
+      "eventual_cost_ratio": 0.7708312323140823,
+      "eventual_cost_ratio_ci95": [
+        0.7685427276497638,
+        0.7730575783513376
+      ],
+      "administrative_RMST_ratio": 0.7665086977496522,
+      "administrative_RMST_CI95": [
+        0.7424190058511723,
+        0.7892881365755589
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s2p5",
+      "alpha": "9/4",
+      "head": 0.7455314858124622,
+      "F": 0.16265762827256158,
+      "F_ci95": [
+        0.16030005137681916,
+        0.1650862866176284
+      ],
+      "predict_win": false,
+      "E_CFTP": 3.9246826171875,
+      "mu2": 2.5479081748200785,
+      "eventual_cost_ratio": 1.335806381769544,
+      "eventual_cost_ratio_ci95": [
+        1.324850868776665,
+        1.347092205830127
+      ],
+      "administrative_RMST_ratio": 1.3608943391552086,
+      "administrative_RMST_CI95": [
+        1.3273303027960834,
+        1.3948364727287375
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s2p5",
+      "alpha": "5/2",
+      "head": 0.7455314858124622,
+      "F": 0.36364214109640847,
+      "F_ci95": [
+        0.35837147337997893,
+        0.36907172057553295
+      ],
+      "predict_win": false,
+      "E_CFTP": 3.9246826171875,
+      "mu2": 2.5479081748200785,
+      "eventual_cost_ratio": 1.2632819351374225,
+      "eventual_cost_ratio_ci95": [
+        1.2525605523428216,
+        1.2743265699240063
+      ],
+      "administrative_RMST_ratio": 1.2570011668611436,
+      "administrative_RMST_CI95": [
+        1.2360836875667154,
+        1.2779430089332735
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s2p5",
+      "alpha": "11/4",
+      "head": 0.7455314858124622,
+      "F": 0.5921458571437543,
+      "F_ci95": [
+        0.5835632323597977,
+        0.6009872499067123
+      ],
+      "predict_win": false,
+      "E_CFTP": 3.9246826171875,
+      "mu2": 2.5479081748200785,
+      "eventual_cost_ratio": 1.197650531431924,
+      "eventual_cost_ratio_ci95": [
+        1.187271918764463,
+        1.208342061498479
+      ],
+      "administrative_RMST_ratio": 1.1972155229116423,
+      "administrative_RMST_CI95": [
+        1.1758460628786642,
+        1.2189863880283105
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s4",
+      "alpha": "9/4",
+      "head": 0.9239384197832141,
+      "F": 0.04043547703685415,
+      "F_ci95": [
+        0.03998610558670029,
+        0.040893845857857346
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.482421875,
+      "mu2": 2.1494064760960527,
+      "eventual_cost_ratio": 1.3501195944222737,
+      "eventual_cost_ratio_ci95": [
+        1.3422181530943378,
+        1.3581792393874175
+      ],
+      "administrative_RMST_ratio": 1.347015275044513,
+      "administrative_RMST_CI95": [
+        1.3366214087433816,
+        1.3579597997446404
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s4",
+      "alpha": "5/2",
+      "head": 0.9239384197832141,
+      "F": 0.0833238680405737,
+      "F_ci95": [
+        0.08239786517977662,
+        0.0842684114453757
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.482421875,
+      "mu2": 2.1494064760960527,
+      "eventual_cost_ratio": 1.329261855783653,
+      "eventual_cost_ratio_ci95": [
+        1.3214058023824975,
+        1.3372752040593232
+      ],
+      "administrative_RMST_ratio": 1.3319502074688796,
+      "administrative_RMST_CI95": [
+        1.3212102287957077,
+        1.3432971372200055
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    },
+    {
+      "law": "zipf_n256_s4",
+      "alpha": "11/4",
+      "head": 0.9239384197832141,
+      "F": 0.12747488874196183,
+      "F_ci95": [
+        0.1260582224921741,
+        0.128919919658919
+      ],
+      "predict_win": false,
+      "E_CFTP": 2.482421875,
+      "mu2": 2.1494064760960527,
+      "eventual_cost_ratio": 1.3105830286736906,
+      "eventual_cost_ratio_ci95": [
+        1.3027987742130933,
+        1.3185231404415187
+      ],
+      "administrative_RMST_ratio": 1.3090892663534515,
+      "administrative_RMST_CI95": [
+        1.2987878822910681,
+        1.319580619499713
+      ],
+      "consistent": true,
+      "censored_by_arm": {
+        "wald": 0,
+        "two_stage": 0,
+        "rejection": 0
+      }
+    }
+  ]
+}

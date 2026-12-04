@@ -1,0 +1,8 @@
+Short slack: 62 full polytopes; 576 exact nonempty rows.
+Ordered inputs: k=2 M=1 n=3 delivery=7/18
+Ordered inputs: k=2 M=2 n=5 delivery=49/324
+Ordered inputs: k=3 M=1 n=5 delivery=23/72
+Ordered inputs: k=4 M=1 n=5 delivery=49/648
+Seven-draw frontier: point mass=0, uniform-three=196/243.
+Seven-draw frontier: point mass=1, uniform-three=65/81.
+All rational checks passed.

@@ -4,6 +4,8 @@
 
 ## 保留的研究组件
 
+[A1 当前入口：完整理论、Lean 与核心实验证据](experiments/a1_fractional/core_readout/README.md)。保留论文声称与实验口径的区分。
+
 | 路线 | 结论边界 |
 |---|---|
 | 精确整数幂采样 | [单源草稿](experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md)给统一于次数的点态复杂度；[异质多源](experiments/pro_screen/theory_review_20261130/exact_monomial_instance_optimality_full.md)的常数可随总次数变化。[差异与审查](experiments/pro_screen/theory_review_20261130/pro_theorem_audit_and_group_overlap.md)。这两个条件不能混讲；不是模型端推理提速。 |

@@ -1,0 +1,35 @@
+{
+  "provenance": "M4 Max original ZIPs; files are not stored in Git",
+  "verified": [
+    {
+      "stage": "stage1_ceiling",
+      "source": "results/local_runs/a1-a100hm-20261203/stage1_ceiling.zip",
+      "sha256": "31d3a6cb600962d75fdb4714ab9ff73bb45108f4e5c2740a14279c04e2104eeb",
+      "bytes": 22743
+    },
+    {
+      "stage": "stage2a_calm_l_a275",
+      "source": "results/local_runs/a1-a100hm-20261203/stage2a_calm_l_a275.zip",
+      "sha256": "8c92505d35061dc986fd250048a8be3d82f4d7459b3553fb615f030cb0e0c5e0",
+      "bytes": 542364
+    },
+    {
+      "stage": "stage2b_calm_l_a250",
+      "source": "results/local_runs/a1-a100hm-20261203/stage2b_calm_l_a250.zip",
+      "sha256": "c5f56768f593ffb4089a492cf62ca2574e61b9c67228c48214f0dfdd03381562",
+      "bytes": 542858
+    },
+    {
+      "stage": "stage2c_calm_l_a225",
+      "source": "results/local_runs/a1-a100hm-20261203/stage2c_calm_l_a225.zip",
+      "sha256": "a76432d0e76f82a20797c59003c73b8d3b5012c294c5a0ee87d39283c8c9abd4",
+      "bytes": 544569
+    },
+    {
+      "stage": "stage2d_calm_xl_a275",
+      "source": "results/local_runs/a1-a100hm-20261203/stage2d_calm_xl_a275.zip",
+      "sha256": "08cd108b50e0a8726b550e97493be26e8f20348cf81b77ada38818fcbb1b02a5",
+      "bytes": 544038
+    }
+  ]
+}
