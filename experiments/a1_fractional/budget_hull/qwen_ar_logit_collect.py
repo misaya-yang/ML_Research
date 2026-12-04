@@ -61,12 +61,13 @@ def fallback_35(labels, rng):
 
 class GPUFIFOOracle:
     """The candidate sees only draw_one; prefetch is charged as raw draws."""
-    def __init__(self, p, generator, torch, cap=CAP, prefetch=PREFETCH):
+    def __init__(self, p, generator, torch, cap=CAP, prefetch=PREFETCH, check_batch=None):
         self.__p = p
         self.__generator = generator
         self.__torch = torch
         self.cap = cap
         self.prefetch = prefetch
+        self._check_batch = check_batch
         self.committed = 0
         self.used = 0
         self.labels = []
@@ -74,6 +75,8 @@ class GPUFIFOOracle:
         self._pos = 0
     def draw_one(self):
         if self._pos >= len(self._buffer):
+            if self._check_batch is not None:
+                self._check_batch()
             left = self.cap - self.committed
             if left <= 0:
                 raise Cutoff
@@ -83,6 +86,8 @@ class GPUFIFOOracle:
             self._pos = 0
             self.committed += n
             self.labels.extend(self._buffer)
+            if self._check_batch is not None:
+                self._check_batch()
         y = self._buffer[self._pos]
         self._pos += 1
         self.used += 1

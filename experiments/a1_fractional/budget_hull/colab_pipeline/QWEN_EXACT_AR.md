@@ -12,3 +12,7 @@ Each request truly appends its own selected tokens. If any step hits the raw or 
 Phase success: 4 hashed per-arm/request records with actual full or aborted CUDA paths, unchanged source revision and same budgets; look at truncation and available headroom before any 16-context dev/independent holdout, and never claim smoke is a win. The script reuses same-source seeds where prefixes coincide, interleaves arm order per prompt, and keeps evaluation log p/log q separate from counted policy time. Selected-token likelihood is not answer quality, and entropy is not Distinct-n.
 
 Local status: CLI parses under the existing NumPy environment and the physical budget allocator passed 28,672 randomized transition checks. CUDA has not been tested for this new entry.
+
+Clock accounting: every new CUDA draw batch is checked before launch and after return. A batch already launched is charged in full even if it finishes past the deadline; in-flight CUDA is not cancelled. Wall and raw abstentions are separate. Logit computation is also charged; the evaluation-only scoring block is excluded from the online clock and exported separately. Do not infer a delivery guarantee for any real service from this offline measurement.
+
+Use a fresh output directory for this protocol when upgrading from an older script; resume the same directory only with matching script, oracle, panel, and options. The process ID is logged to stderr, not included in the immutable summary.
