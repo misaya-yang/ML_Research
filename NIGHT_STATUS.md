@@ -6,14 +6,14 @@
 > 计划：G4 依次跑 Granite-8B 难题 b0 → 补完 7B MATH500 b1 → 1.5B/Granite MATH500 b0 → Qwen7B T=0.7 难题 b0 → 1.5B 难题全 1024 → 各 `auto_depth`（从 b0 自动挑过门或临界题 top1≤.40、top2≤.50、幂后 top2≥.70，加到 1024，不封池）→ 1.5B T=0.7。A100：qwen7b-1024 不动（7B 难题不筛选的 1024 池）→ Granite 难题 b1–7（与 G4 的 b0 合成 1024，不封池）。
 > 代码改动只在 night_pipeline.py：`pids` 定向任务、`auto_depth`（首次展开后冻结在 status 里，重启可接回）、温度臂（`base_model`+`temperature`，池标签如 `qwen7b-t0.7`，种子与 T=1 相同，绝不与 T=1 池合并）、`superseded`、有进度的断线不计重试、计划项连续 3 次无进度失败则跳过、分片回传 28→2 分钟、新任务每次 vLLM 调用 2048 请求。请不要用旧版本覆盖 night_pipeline.py / night_plan.json；改顺序直接编辑 night_plan.json（写临时文件再 rename）。
 
-Checkpoint UTC 2026-12-04T14:38:43+00:00
-Data commit `a356beac29988606d60bc63796229c8dd9927ea1`
+Checkpoint UTC 2026-12-04T15:09:01+00:00
+Data commit `b92954e14af2f2b11c8ee927e1c35622b1c07b2a`
 
 ## A100 40GB
 
 - Current task `waiting` · retired
 - Questions 0/600
-- Last checkpoint UTC 2026-12-04T14:38:43+00:00 · `a356beac29988606d60bc63796229c8dd9927ea1`
+- Last checkpoint UTC 2026-12-04T15:09:01+00:00 · `b92954e14af2f2b11c8ee927e1c35622b1c07b2a`
 - GPU heartbeat pending · unavailable
 - Retries 1 · No reported error
 - Next `waiting`
@@ -22,8 +22,8 @@ Data commit `a356beac29988606d60bc63796229c8dd9927ea1`
 
 - Current task `qwen7b-t0.7-hard-1024` · running
 - Questions 33/100
-- Last checkpoint UTC 2026-12-04T14:38:43+00:00 · `a356beac29988606d60bc63796229c8dd9927ea1`
-- GPU heartbeat 2026-12-04T15:03:55+00:00 · 90% GPU
+- Last checkpoint UTC 2026-12-04T15:09:01+00:00 · `b92954e14af2f2b11c8ee927e1c35622b1c07b2a`
+- GPU heartbeat pending · unavailable
 - Retries 6 · No reported error
 - Next `plan exhausted: original Codex queue`
 
