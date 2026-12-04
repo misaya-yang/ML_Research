@@ -502,6 +502,10 @@ def expected_counts(task_spec):
 PLAN = REPO / "night_plan.json"
 
 
+def is_retired(card):
+    return card in (read(PLAN, {}) or {}).get("retired_cards", [])
+
+
 def plan_entries(card):
     plan = read(PLAN, {}) or {}
     skip = set(plan.get("superseded", {}).get(card, []))
@@ -710,6 +714,9 @@ def absorb_old_g4(store, legacy):
 def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
     store = Store(base, card)
     with locked(store.base / "queue.lock"):
+        if is_retired(card):
+            store.mark(phase="retired", current=None, next_task=None, error=None)
+            return
         if smoke_log and "a100-smoke" not in store.state["finished"]:
             smoke_started = store.state.get("last_progress_utc", utc())
             for _ in range(180):
@@ -726,7 +733,7 @@ def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
                 time.sleep(4)
         if legacy and "qwen7b-math500-existing-100x128" not in store.state["finished"]:
             absorb_old_g4(store, legacy)
-        while True:
+        while not is_retired(card):
             spec = next_task(store, base)
             store.mark(next_task=next_label(store, spec), error=None)
             try:
@@ -757,6 +764,7 @@ def gpu_queue(base, card, direct=False, smoke_log=None, legacy=None):
                 if spec["name"].startswith("g4-waiting-"):
                     store.state["waiting_round"] = store.state.get("waiting_round", 0) + 1
                 store.mark(retry=0)
+        store.mark(phase="retired", current=None, next_task=None, error=None)
 
 
 def next_label(store, current):
@@ -870,7 +878,7 @@ def card_status(base, card, previous):
     state = dict(state)
     stamp = state.get("last_progress_utc") or state.get("updated_utc")
     age = (datetime.now(timezone.utc) - datetime.fromisoformat(stamp)).total_seconds() if stamp else 0
-    if age >= 900 and state.get("phase") != "task_complete":
+    if age >= 900 and state.get("phase") not in {"task_complete", "retired"}:
         state["stalled_minutes"] = int(age // 60)
         state["stalled_reason"] = state.get("error") or f"No new verified shard during {state.get('phase')}"
     return state

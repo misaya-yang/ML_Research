@@ -155,9 +155,12 @@ def recover_if_idle(base, card, owner, state, telemetry):
 
 
 def watch(base, owner, deploy):
-    cards = list(q.SESSIONS) if owner == "air" else [owner]
-    with q.locked(base / "heartbeat.lock"), ThreadPoolExecutor(max_workers=len(cards)) as executor:
+    assigned = list(q.SESSIONS) if owner == "air" else [owner]
+    with q.locked(base / "heartbeat.lock"), ThreadPoolExecutor(max_workers=len(assigned)) as executor:
         while True:
+            cards = [card for card in assigned if not q.is_retired(card)]
+            if not cards:
+                return
             next_time = time.monotonic() + HEARTBEAT_SECONDS
             states = {card: q.card_status(base, card, None) for card in cards}
             samples = dict(zip(cards, executor.map(lambda card: measure(base, card, owner != "air"), cards)))
