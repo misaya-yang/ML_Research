@@ -23,7 +23,7 @@ Data commit `48a49034de864819f21e1a22d2f6d62fbecda2bf`
 - Current task `qwen7b-t0.7-hard-1024` · running
 - Questions 33/100
 - Last checkpoint UTC 2026-12-04T14:08:28+00:00 · `48a49034de864819f21e1a22d2f6d62fbecda2bf`
-- GPU heartbeat 2026-12-04T14:23:54+00:00 · 97% GPU
+- GPU heartbeat 2026-12-04T14:33:56+00:00 · 100% GPU
 - Retries 6 · No reported error
 - Next `plan exhausted: original Codex queue`
 
