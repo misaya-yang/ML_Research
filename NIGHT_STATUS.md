@@ -23,7 +23,7 @@ Data commit `e84f0ddafa326a753c79e4ce116efb8dfaf000f8`
 - Current task `granite8b-hard-b1-7` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-04T04:58:17+00:00 · `e84f0ddafa326a753c79e4ce116efb8dfaf000f8`
-- GPU heartbeat 2026-12-04T05:06:06+00:00 · 92% GPU
+- GPU heartbeat 2026-12-04T05:16:09+00:00 · 96% GPU
 - Retries 1 · No reported error
 - Next `granite8b-t0.7-hard-b0`
 
