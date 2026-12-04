@@ -1,7 +1,9 @@
+import random
 import unittest
 
 from calm_exact_shared import ARMS, HORIZON, MICRO, run_one
 from replay_early_wald import prove_finite_check
+from early_stopped_wald import prechecked_wald
 
 
 class Backend:
@@ -30,6 +32,19 @@ class Backend:
 class TestEarly(unittest.TestCase):
     def test_same_gate_event_and_fewer_draws(self):
         self.assertEqual(prove_finite_check(), 20393)
+
+    def test_prechecked_binary_marginal_smoke(self):
+        class Oracle:
+            def __init__(self):
+                self.rng = random.Random(185)
+            def draw_one(self):
+                return self.rng.randrange(10) < 3
+        oracle=Oracle()
+        coins=random.Random(22)
+        n=12000
+        obs=sum(prechecked_wald(oracle,coins,"2.75") for _ in range(n))/n
+        expected=.3**2.75/(.3**2.75+.7**2.75)
+        self.assertLess(abs(obs-expected),.012)
 
     def test_shared_budget_rescues_exact_continuation(self):
         def sampler(o, *_):
