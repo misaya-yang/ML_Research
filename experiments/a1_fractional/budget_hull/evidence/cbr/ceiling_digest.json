@@ -1,0 +1,195 @@
+{
+  "hashes": {
+    "boundary_ablation.json": "214a463fda859d6d1186f2d437b998e5e6a428b6f1f561406b3e2a1e4b206521",
+    "pool_component.json": "8244cf0fd4217783bf76b525e2b69a6ef0ef5fe0ca5fb0f548f35d186876286f",
+    "independent256_summary.json": "21a0b1bec87e8cea2b0c9852cbd6ababa202a203ad4aa36a65c7249f09a70a32"
+  },
+  "pool": {
+    "192": {
+      "cftp_exact": {
+        "physical_mean": 59.92708333333333,
+        "physical_p95": 110.0,
+        "deliver": 0.9664713541666666,
+        "timeout_proposal": 0.021809895833333336,
+        "timeout_gate": 0.01171875,
+        "bad_flag_upper_point": 0.033528645833333336,
+        "full_l2_u": -0.0005294548779705907,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_exact": {
+        "physical_mean": 70.03645833333334,
+        "physical_p95": 118.0,
+        "deliver": 0.9267578125,
+        "timeout_proposal": 0.05485026041666666,
+        "timeout_gate": 0.018391927083333336,
+        "bad_flag_upper_point": 0.0732421875,
+        "full_l2_u": 0.0006505533958245128,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "cftp_cap16": {
+        "physical_mean": 60.08854166666667,
+        "physical_p95": 109.0,
+        "deliver": 0.9679361979166666,
+        "timeout_proposal": 0.019856770833333332,
+        "timeout_gate": 0.01220703125,
+        "bad_flag_upper_point": 0.032552083333333336,
+        "full_l2_u": -0.0002409927536099546,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_cap16": {
+        "physical_mean": 69.265625,
+        "physical_p95": 118.0,
+        "deliver": 0.93212890625,
+        "timeout_proposal": 0.053059895833333336,
+        "timeout_gate": 0.014811197916666668,
+        "bad_flag_upper_point": 0.06852213541666666,
+        "full_l2_u": -0.0005681137684994423,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_cap16_mid": {
+        "physical_mean": 69.828125,
+        "physical_p95": 116.0,
+        "deliver": 0.9308268229166666,
+        "timeout_proposal": 0.05322265625,
+        "timeout_gate": 0.015950520833333336,
+        "bad_flag_upper_point": 0.06966145833333333,
+        "full_l2_u": 9.19857570097311e-05,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "jk32": {
+        "physical_mean": 44.53645833333333,
+        "physical_p95": 58.0,
+        "deliver": 1.0,
+        "timeout_proposal": 0.0,
+        "timeout_gate": 0.0,
+        "bad_flag_upper_point": null,
+        "full_l2_u": -0.00043942342389837775,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      }
+    },
+    "640": {
+      "cftp_exact": {
+        "physical_mean": 62.95833333333333,
+        "physical_p95": 125.0,
+        "deliver": 0.99951171875,
+        "timeout_proposal": 0.00016276041666666666,
+        "timeout_gate": 0.0003255208333333333,
+        "bad_flag_upper_point": 0.00048828125,
+        "full_l2_u": 0.00015954729219034257,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_exact": {
+        "physical_mean": 77.47395833333333,
+        "physical_p95": 170.0,
+        "deliver": 0.9977213541666666,
+        "timeout_proposal": 0.0016276041666666667,
+        "timeout_gate": 0.0006510416666666666,
+        "bad_flag_upper_point": 0.0022786458333333335,
+        "full_l2_u": 6.329923266720338e-05,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "cftp_cap16": {
+        "physical_mean": 62.55729166666666,
+        "physical_p95": 127.0,
+        "deliver": 0.9996744791666667,
+        "timeout_proposal": 0.0003255208333333333,
+        "timeout_gate": 0.0,
+        "bad_flag_upper_point": 0.00244140625,
+        "full_l2_u": -0.00012504068037175794,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_cap16": {
+        "physical_mean": 78.72395833333333,
+        "physical_p95": 175.0,
+        "deliver": 0.99755859375,
+        "timeout_proposal": 0.002278645833333333,
+        "timeout_gate": 0.00016276041666666666,
+        "bad_flag_upper_point": 0.004557291666666666,
+        "full_l2_u": 0.00020002008967646197,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "pool_cap16_mid": {
+        "physical_mean": 78.50520833333334,
+        "physical_p95": 170.0,
+        "deliver": 0.998046875,
+        "timeout_proposal": 0.0017903645833333333,
+        "timeout_gate": 0.00016276041666666666,
+        "bad_flag_upper_point": 0.004069010416666666,
+        "full_l2_u": -0.0002557543874764029,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      },
+      "jk32": {
+        "physical_mean": 44.36979166666667,
+        "physical_p95": 60.0,
+        "deliver": 1.0,
+        "timeout_proposal": 0.0,
+        "timeout_gate": 0.0,
+        "bad_flag_upper_point": null,
+        "full_l2_u": 0.00025566833218118937,
+        "head_mass_emp": 0.0,
+        "head_mass_target": 1.5944245717202743e-11
+      }
+    }
+  },
+  "boundary": {
+    "calm": {
+      "picked": "inf",
+      "n": 48,
+      "dev_l2": [
+        0.021445597071277474,
+        0.021276657561768754,
+        0.02114248080000594,
+        0.02096206545181326,
+        0.020679050776300348
+      ],
+      "mean_physical_draws": 148.67740885416666,
+      "plugin_tv": [
+        0.10639850581015531,
+        0.10341262626748204
+      ],
+      "u_l2": [
+        0.019398298128008366,
+        0.01877200881482623
+      ],
+      "paired_l2_delta_ci": [
+        -0.0010100434923287819,
+        -0.00036106137906648375
+      ]
+    },
+    "qwen": {
+      "picked": "2.0",
+      "n": 32,
+      "dev_l2": [
+        0.00012310011172401904,
+        0.00012299374439059263,
+        0.00012290801130051838,
+        0.00012278869536290916,
+        0.00012427337290928878
+      ],
+      "mean_physical_draws": 57.92333984375,
+      "plugin_tv": [
+        0.014735299776403239,
+        0.014758336987325248
+      ],
+      "u_l2": [
+        0.00010152199029908647,
+        0.00010060171487792169
+      ],
+      "paired_l2_delta_ci": [
+        -2.6404528835659347e-06,
+        4.3921997065479303e-07
+      ]
+    }
+  }
+}
