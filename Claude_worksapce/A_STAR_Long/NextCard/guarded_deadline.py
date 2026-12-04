@@ -14,7 +14,8 @@ from collision_power import sample_collision
 
 RULE = "guarded-deadline-20261204-v1"
 DEADLINE = .75
-ARMS = ("raw", "mode", "empirical", "factorial", "wald", "guarded")
+BASELINES = ("raw", "mode", "empirical", "factorial_small", "factorial_mid", "factorial")
+ARMS = BASELINES + ("wald", "guarded")
 CAPS = (512, 2048)
 
 def panel(cache):
@@ -54,7 +55,8 @@ def one(back, item, rep, cap, arm):
         elif arm == "raw":
             y, source = o.draw_one(), "raw"
         else:
-            y, source = choose(o, r, arm, cap), arm
+            n = {"mode":256, "factorial_small":min(256,cap//4), "factorial_mid":min(640,cap//2)}.get(arm,cap)
+            y, source = choose(o, r, "factorial" if arm.startswith("factorial") else arm, n), arm
     except Stop as e:
         reason = str(e)
     back.sync()
@@ -72,7 +74,7 @@ def mean_ci(a, tag, n=2400):
     b = sorted(statistics.mean(rng.choices(a,k=len(a))) for _ in range(n))
     return {"mean":statistics.mean(a),"ci95":[b[n//40],b[n-1-n//40]]}
 
-def summarize(blocks):
+def summarize(blocks, frozen=None):
     out = {}
     for cap in CAPS:
         v={}
@@ -95,9 +97,12 @@ def summarize(blocks):
                         for m in next(iter(x.values()))} for a,x in v.items()},
             "guarded_minus": {a:{m:mean_ci([v["guarded"][i][m]-v[a][i][m] for i in v[a]],(cap,a,"delta",m))
                          for m in ("gold","delivered","rmst","p95","physical")} for a in ARMS if a!="guarded"}}
+    frozen = frozen or {c: max(BASELINES,key=lambda a:(v["arms"][a]["gold"]["mean"], -v["arms"][a]["rmst"]["mean"],a))
+                        for c,v in out.items()}
     return {"protocol":RULE,"n_contexts":len(blocks),"deadline":DEADLINE,"by_physical_cap":out,
+            "chosen_baseline_by_cap":frozen,
             "bootstrap_unit":"context; paired; nominal intervals",
-            "primary":["2048","guarded_minus","factorial","gold"],
+            "primary":["2048","guarded_minus",frozen["2048"],"gold"],
             "tv_note":"mean non-exact indicator bounds TV in the ideal IID coupling; never inferred from pooled word histograms"}
 
 def main():
@@ -109,10 +114,14 @@ def main():
     a=p.parse_args()
     if a.max_new is not None and a.max_new<1:
         p.error("--max-new must be positive")
+    frozen = None
     if not a.mock and a.stage=="holdout":
         s=json.loads((a.out/"dev"/"summary.json").read_text())
         if s["mock"] or s["n_contexts"]!=16:
             raise ValueError("requires completed 16-context real dev first")
+        frozen = s["chosen_baseline_by_cap"]
+        if set(frozen)!=set(map(str,CAPS)) or any(m not in BASELINES for m in frozen.values()):
+            raise ValueError("bad frozen baseline")
     if a.mock:
         items=dataset.mock_public()[a.stage][:2]
     else:
@@ -124,7 +133,7 @@ def main():
     modules=(word_frontier,backend,samplers,collision_power,fractional_power,protocol,dataset)
     lock(root/"contract.json",{"protocol":RULE,"mock":a.mock,"stage":a.stage,"reps":reps,
          "items":[(x["id"],sha(x["prompt"].encode())) for x in items],"caps":CAPS,"arms":ARMS,
-         "code":{Path(z).name:sha(Path(z).read_bytes()) for z in [__file__]+[m.__file__ for m in modules]}})
+         "frozen":frozen,"code":{Path(z).name:sha(Path(z).read_bytes()) for z in [__file__]+[m.__file__ for m in modules]}})
     back=Mock("L") if a.mock else Real(a.out/"calm_meta","L")
     # Keep different hardware/software runs from silently sharing a timing table.
     lock(root/"hardware.json",back.hardware)
@@ -151,7 +160,7 @@ def main():
             break
         results.append(b)
     if len(results)==len(items):
-        s=summarize(results)
+        s=summarize(results, frozen)
         atomic_bytes(root/"summary.json",canonical(dict(s,mock=a.mock))+b"\n")
         print("STAGE_DONE",root/"summary.json",flush=True)
 
