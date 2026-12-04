@@ -23,7 +23,7 @@ Data commit `8d15b7d24f2cd96eb5f41857e925f74cedccd4c5`
 - Current task `qwen7b-t0.7-hard-1024` · waiting_for_replacement
 - Questions 33/100
 - Last checkpoint UTC 2026-12-04T13:38:18+00:00 · `8d15b7d24f2cd96eb5f41857e925f74cedccd4c5`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T13:43:54+00:00 · 0% GPU
 - Retries 6 · Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390582261642000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390582261642000/task.json'), PosixPath('/content/night-g4-1796390582261642000/out')]' returned non-zero exit status 1.
 - Next `plan exhausted: original Codex queue`
 

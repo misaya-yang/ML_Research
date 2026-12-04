@@ -457,10 +457,50 @@
         "qwen1.5b-t0.7-hard-depth": 3,
         "qwen7b-t0.7-hard-1024": 3
       },
-      "stalled_minutes": 15,
+      "stalled_minutes": 20,
       "stalled_reason": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390582261642000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390582261642000/task.json'), PosixPath('/content/night-g4-1796390582261642000/out')]' returned non-zero exit status 1.",
       "checkpoint_utc": "2026-12-04T13:38:18+00:00",
-      "checkpoint_commit": "8d15b7d24f2cd96eb5f41857e925f74cedccd4c5"
+      "checkpoint_commit": "8d15b7d24f2cd96eb5f41857e925f74cedccd4c5",
+      "last_heartbeat": "2026-12-04T13:43:54+00:00",
+      "gpu_utilization_pct": 0,
+      "gpu_telemetry": {
+        "observed_utc": "2026-12-04T13:43:45+00:00",
+        "gpu_utilization_pct": 0,
+        "memory_used_mib": 0,
+        "memory_total_mib": 97887,
+        "cuda_process": false,
+        "colab_exec_ok": true,
+        "task": "qwen7b-t0.7-hard-1024",
+        "samples": [
+          {
+            "observed_utc": "2026-12-04T13:26:09+00:00",
+            "gpu_utilization_pct": 86,
+            "memory_used_mib": 2409,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "observed_utc": "2026-12-04T13:33:46+00:00",
+            "gpu_utilization_pct": 86,
+            "memory_used_mib": 2409,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "observed_utc": "2026-12-04T13:43:45+00:00",
+            "gpu_utilization_pct": 0,
+            "memory_used_mib": 0,
+            "memory_total_mib": 97887,
+            "cuda_process": false,
+            "colab_exec_ok": true
+          }
+        ],
+        "idle_since": "2026-12-04T13:43:45+00:00",
+        "idle_seconds": 1,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -763,5 +803,6 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-04T13:43:54+00:00"
 }
