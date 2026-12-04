@@ -23,7 +23,7 @@ Data commit `3fb862066e93db969881a6e2389748b35763ac08`
 - Current task `granite8b-math500-depth` · running
 - Questions 39/71
 - Last checkpoint UTC 2026-12-04T11:46:12+00:00 · `3fb862066e93db969881a6e2389748b35763ac08`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T11:46:48+00:00 · 93% GPU
 - Retries 0 · No reported error
 - Next `qwen7b-math500-depth`
 
