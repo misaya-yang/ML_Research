@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T11:46:12+00:00",
-  "checkpoint_commit": "3fb862066e93db969881a6e2389748b35763ac08",
+  "checkpoint_utc": "2026-12-04T11:49:16+00:00",
+  "checkpoint_commit": "f0c86e48ac09401c9149e19ad07ece616afa0dab",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T11:46:12+00:00",
-      "checkpoint_commit": "3fb862066e93db969881a6e2389748b35763ac08"
+      "checkpoint_utc": "2026-12-04T11:49:16+00:00",
+      "checkpoint_commit": "f0c86e48ac09401c9149e19ad07ece616afa0dab"
     },
     "g4": {
       "card": "g4",
@@ -60,7 +60,8 @@
         "qwen7b-t0.7-hard-depth": "2026-12-04T00:21:13+00:00",
         "qwen1.5b-math500-depth": "2026-12-04T01:40:49+00:00",
         "granite8b-hard-b1-7": "2026-12-04T06:30:04+00:00",
-        "granite8b-t0.7-hard-b0": "2026-12-04T07:44:25+00:00"
+        "granite8b-t0.7-hard-b0": "2026-12-04T07:44:25+00:00",
+        "granite8b-math500-depth": "2026-12-04T11:49:03+00:00"
       },
       "started": {
         "g4-waiting-math-0": "2026-12-03T16:17:25+00:00",
@@ -77,16 +78,16 @@
         "granite8b-math500-depth": "2026-12-04T07:44:54+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-04T11:38:49+00:00",
-      "phase": "running",
-      "current": "granite8b-math500-depth",
-      "done_questions": 39,
-      "total_questions": 71,
+      "updated_utc": "2026-12-04T11:49:05+00:00",
+      "phase": "connecting",
+      "current": "qwen7b-math500-depth",
+      "done_questions": 0,
+      "total_questions": 43,
       "error": null,
-      "last_progress_utc": "2026-12-04T11:38:49+00:00",
-      "next_task": "qwen7b-math500-depth",
+      "last_progress_utc": "2026-12-04T11:49:05+00:00",
+      "next_task": "qwen1.5b-t0.7-hard-b0",
       "dataset_counts": {
-        "math500": 39
+        "math500": 0
       },
       "hardware": {
         "kind": "hardware",
@@ -96,7 +97,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 465,
+      "verified_new_blocks": 497,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -345,57 +346,58 @@
           "math500/test/precalculus/902.json",
           "math500/test/precalculus/927.json",
           "math500/test/precalculus/990.json"
+        ],
+        "qwen7b-math500-depth": [
+          "math500/test/algebra/1072.json",
+          "math500/test/counting_and_probability/188.json",
+          "math500/test/counting_and_probability/282.json",
+          "math500/test/counting_and_probability/731.json",
+          "math500/test/geometry/1140.json",
+          "math500/test/geometry/172.json",
+          "math500/test/geometry/229.json",
+          "math500/test/geometry/561.json",
+          "math500/test/geometry/711.json",
+          "math500/test/geometry/817.json",
+          "math500/test/geometry/826.json",
+          "math500/test/geometry/846.json",
+          "math500/test/geometry/880.json",
+          "math500/test/intermediate_algebra/1063.json",
+          "math500/test/intermediate_algebra/1166.json",
+          "math500/test/intermediate_algebra/117.json",
+          "math500/test/intermediate_algebra/1350.json",
+          "math500/test/intermediate_algebra/1388.json",
+          "math500/test/intermediate_algebra/1408.json",
+          "math500/test/intermediate_algebra/1411.json",
+          "math500/test/intermediate_algebra/1454.json",
+          "math500/test/intermediate_algebra/158.json",
+          "math500/test/intermediate_algebra/2015.json",
+          "math500/test/intermediate_algebra/2146.json",
+          "math500/test/intermediate_algebra/345.json",
+          "math500/test/intermediate_algebra/582.json",
+          "math500/test/intermediate_algebra/607.json",
+          "math500/test/intermediate_algebra/960.json",
+          "math500/test/number_theory/516.json",
+          "math500/test/number_theory/820.json",
+          "math500/test/prealgebra/1646.json",
+          "math500/test/prealgebra/465.json",
+          "math500/test/prealgebra/874.json",
+          "math500/test/precalculus/1146.json",
+          "math500/test/precalculus/1201.json",
+          "math500/test/precalculus/1281.json",
+          "math500/test/precalculus/190.json",
+          "math500/test/precalculus/675.json",
+          "math500/test/precalculus/697.json",
+          "math500/test/precalculus/703.json",
+          "math500/test/precalculus/801.json",
+          "math500/test/precalculus/920.json",
+          "math500/test/precalculus/990.json"
         ]
       },
       "task_fails": {
         "granite8b-hard-b1-7": 0
       },
-      "checkpoint_utc": "2026-12-04T11:46:12+00:00",
-      "checkpoint_commit": "3fb862066e93db969881a6e2389748b35763ac08",
-      "last_heartbeat": "2026-12-04T11:46:48+00:00",
-      "gpu_utilization_pct": 93,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T11:45:36+00:00",
-        "gpu_utilization_pct": 93,
-        "memory_used_mib": 93363,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "granite8b-math500-depth",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T11:25:34+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93363,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T11:35:35+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93363,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T11:45:36+00:00",
-            "gpu_utilization_pct": 93,
-            "memory_used_mib": 93363,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-04T11:49:16+00:00",
+      "checkpoint_commit": "f0c86e48ac09401c9149e19ad07ece616afa0dab"
     }
   },
   "pools": {
@@ -662,6 +664,5 @@
       ],
       "task": "granite8b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T11:46:48+00:00"
+  }
 }
