@@ -20,10 +20,10 @@ Data commit `73a3c2a7cbcfb0f7f8dd742fb20e6190fa81ad01`
 
 ## G4 96GB
 
-- Current task `granite8b-hard-b1-7` · retry_wait
+- Current task `granite8b-hard-b1-7` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-04T03:45:45+00:00 · `73a3c2a7cbcfb0f7f8dd742fb20e6190fa81ad01`
-- GPU heartbeat pending · unavailable
-- Retries 2 · [Errno 32] Broken pipe
+- GPU heartbeat 2026-12-04T04:21:24+00:00 · 84% GPU
+- Retries 3 · No reported error
 - Next `granite8b-t0.7-hard-b0`
 
