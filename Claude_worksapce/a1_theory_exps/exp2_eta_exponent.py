@@ -16,9 +16,12 @@ are closer to the formula than global fits over R <= 1e6. Read the local slope c
 import math
 
 import numpy as np
+from common import mu as historical_grid_mu
 
-from common import (Clock, Store, base_args, cell_seed, functionals, md_table, measure, mu, split_alpha,
-                    summarize_costs, try_plt, wald_identity, write_text, Z, Tiered, git_rev, fit_slope)
+from exp2_tier_event import sample_costs as event_sample_costs
+
+from common import (Clock, Store, base_args, cell_seed, functionals, md_table, measure, log_cdf_lt, split_alpha,
+                    summarize_costs, try_plt, write_text, Z, Tiered, git_rev, fit_slope)
 
 EXP = "exp2_eta_exponent"
 
@@ -29,23 +32,43 @@ def eta_formula(alpha, r):
     return b * (a - 1 - r) / (r * (a - 2)) if r < k else 0.0
 
 
-def proxy_ratio(alpha, r, masses, counts):
+def mu(r, masses, counts, grid=8000):
+    """Poissonised occupancy integral on the actual r-collision scale."""
+    if r == 1:
+        return 1.
+    lam = Z(r,masses,counts)**(1/r)
+    lo = 1.e-4 / lam
+    u = np.linspace(math.log(lo),math.log(400*r/lam),grid)
+    t = np.exp(u)
+    lp = sum(c*log_cdf_lt(r,p*t) for p,c in zip(masses,counts))
+    integrate = getattr(np,"trapezoid",getattr(np,"trapz",None))
+    return lo + float(integrate(np.exp(lp+u),u))
+
+
+def wald_identity(alpha, r, masses, counts, expected_integer):
+    a,k,b=split_alpha(alpha)
+    za=Z(float(a),masses,counts)
+    R=Z(float(a-1),masses,counts)/za
+    return r*R+(r/mu(r,masses,counts))**float(b)*Z(k,masses,counts)/za*expected_integer
+
+
+def proxy_ratio(alpha, r, masses, counts, candidate_mu=historical_grid_mu):
     a, k, b = split_alpha(alpha)
     af, bf = float(a), float(b)
     R = Z(af - 1, masses, counts) / Z(af, masses, counts)
     lam = Z(k, masses, counts) ** (1.0 / k)
-    sec = (r / mu(r, masses, counts, grid=3000)) ** bf * Z(k, masses, counts) / Z(af, masses, counts) / lam
+    sec = (r / candidate_mu(r, masses, counts, grid=3000)) ** bf * Z(k, masses, counts) / Z(af, masses, counts) / lam
     return R, (r * R + sec) / R
 
 
-def worst_configs(alpha, r, Rmax, nbins):
+def worst_configs(alpha, r, Rmax, nbins, *, candidate_mu=historical_grid_mu):
     best = {}
     edges = np.logspace(1, math.log10(Rmax), nbins + 1)
     for a in np.logspace(-6, math.log10(0.9), 36):
         for logN in np.linspace(1, 14, 36):
             N = int(10 ** logN)
             masses, counts = [a, (1 - a) / N], [1, N]
-            R, q = proxy_ratio(alpha, r, masses, counts)
+            R, q = proxy_ratio(alpha, r, masses, counts, candidate_mu)
             j = np.searchsorted(edges, R) - 1
             if 0 <= j < nbins and (j not in best or q > best[j][0]):
                 best[j] = (q, float(a), N, R)
@@ -73,17 +96,25 @@ def run(args):
                 masses, counts = [a, (1 - a) / N], [1, N]
                 fac = lambda s, a=a, N=N: Tiered([a, (1 - a) / N], [1, N], s)
                 fx = functionals(alpha, masses, counts)
-                ek = measure("cftp", fac, str(k), reps, cell_seed(key, "ETk"), cap=int(min(1e9, 1e3 / fx["lam"])))
+                # First-collision blocks admit an event-driven cost simulator on
+                # this benchmark family, preserving the CFTP cost law.
+                ek = event_sample_costs(a, N, k, reps, cell_seed(key, "ETk_events"))
                 ETk = summarize_costs(ek["costs"], ek["censored"])
                 ident = wald_identity(alpha, r, masses, counts, ETk["mean"])
                 rec = {"alpha": alpha, "r": r, "a": a, "N": N, "R": fx["R"], "proxy_ratio": q,
-                       "identity": ident, "identity_ratio": ident / fx["R"], "ETk": ETk,
+                       "identity": ident, "identity_ratio": ident / fx["R"], "ETk": ETk, "ETk_backend": "two_tier_events_v2",
                        "eta_formula": eta_formula(alpha, r), "git": git_rev()}
-                if ident * reps <= args.budget:
+                if ident * reps <= min(5e6, args.budget):
                     cap = int(max(1e4, 50 * ident))
                     m = measure(f"wald_r{r}", fac, alpha, reps, cell_seed(key), cap=cap)
                     rec["mc"] = summarize_costs(m["costs"], m["censored"])
                     rec["mc_ratio"] = rec["mc"]["mean"] / fx["R"]
+                else:
+                    rec["mc_skip"] = "direct_mc_resource_gate_5e6_predicted_draws"
+                half = 1.96 * ETk["se"]
+                rec["identity_ratio_mc_ci95"] = [
+                    wald_identity(alpha, r, masses, counts, max(0., ETk["mean"]-half)) / fx["R"],
+                    wald_identity(alpha, r, masses, counts, ETk["mean"]+half) / fx["R"]]
                 store.put(key, rec)
                 print(key, f"R={fx['R']:.3g} identity/R={rec['identity_ratio']:.3g} mc/R={rec.get('mc_ratio')}",
                       flush=True)

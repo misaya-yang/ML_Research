@@ -2,7 +2,7 @@
 
 **目前没有已经通过投稿门槛的主线。** 当前版本不是运行日志备份，只保存两条可复用的研究线、能改变决策的负结果和最小证据。这次整理不启动实验，不恢复定时任务。
 
-1. **精确采样：旧子后验应用停止；单源分数幂理论与实证已分线。** [目前统一入口](experiments/a1_fractional/core_readout/README.md)。 [单源整数幂定理](experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md) · [异质多源定理](experiments/pro_screen/theory_review_20261130/exact_monomial_instance_optimality_full.md) · [A2 展平边界](theory/proofs/a2_power_flattening.md)。[60 题终稿裁决](archive/a1_rescue_evaluation/DECISION.md)和[逐题强基线对照](archive/a1_rescue_hybrid/receipts/a1-recursive-control-20261202/audit.json)只回答各自的访问条件和成本口径，不证明实际提速。
+1. **精确采样：旧子后验应用停止；单源分数幂理论与实证已分线。** [目前统一入口](experiments/a1_fractional/budget_hull/README.md)。 [单源整数幂定理](experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md) · [异质多源定理](experiments/pro_screen/theory_review_20261130/exact_monomial_instance_optimality_full.md) · [A2 展平边界](theory/proofs/a2_power_flattening.md)。[60 题终稿裁决](archive/a1_rescue_evaluation/DECISION.md)和[逐题强基线对照](archive/a1_rescue_hybrid/receipts/a1-recursive-control-20261202/audit.json)只回答各自的访问条件和成本口径，不证明实际提速。
 2. **Agent 正确率：保能改变实验设计的证据，不宣称已经赢。** [四题作者评分](results/shared_assumption/official-score-receipt.json)与 [Astropy 格式对照原始运行](experiments/agent_correctness/paired_ceiling/format-tests-13453/runs.json.gz)说明何时根本没有候选可挑，何时自测没触发契约。没有未见、同预算的胜出结果。
 
 其他旧方向只保 [关键结果及去留](RESEARCH_INDEX.md)。可运行的仓内小检查：

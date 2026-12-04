@@ -1,5 +1,7 @@
 # Claude research handoff
 
+**当前入口（2026-12-04）：** [A1 统一索引：理论、实验、取舍与下一步](../experiments/a1_fractional/budget_hull/README.md)。下方交接是历史。
+
 **Latest (2026-12-03):** [A100 evidence and claim boundaries](A_STAR_Long/A100_RESULTS_20261203.md), [Wald-stopped theory](A_STAR_Long/core/WALD_STOPPED.md), and [word-frontier replication](A_STAR_Long/NextCard/START_WORD_FRONTIER.md). CALM held-out timing supports the sampler; its next-word accuracy gate failed. The handoff below is the earlier snapshot.
 
 1. [Theory and claim boundaries](THEORY.md): exact lower bound for all universal algorithms, exact optimum for match-only thinning, and the optimal full-label counterexample to the broad conjecture.

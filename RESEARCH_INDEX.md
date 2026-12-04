@@ -4,7 +4,7 @@
 
 ## 保留的研究组件
 
-[A1 当前入口：完整理论、Lean 与核心实验证据](experiments/a1_fractional/core_readout/README.md)。保留论文声称与实验口径的区分。
+[A1 当前入口：2026-12-04 已核验证据与下一步](experiments/a1_fractional/budget_hull/README.md) · [基础理论、Lean 与历史快照](experiments/a1_fractional/core_readout/README.md)。
 
 | 路线 | 结论边界 |
 |---|---|
