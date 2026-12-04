@@ -26,7 +26,15 @@ By Minkowski over reached blocks and the primitive block norm, ||gate_i||_s≤C_
 
 For the last step, μ≍1/λ and Z_(α−s)≥λ^(α−s) by monotonicity of positive power norms when the exponent is positive, and by p_max≤λ when it is nonpositive. Here R=Z_(α−1)/Z_α=E_q[1/p_i], so R^s≤Z_(α−s)/Z_α. The established Wald mean gives E[C]/A=O_α(R).
 
-**All retries counted.** For the first n rounds truncate the recursive cost after each round; write T_n=C+1_fail T'_(n−1) with independent future copy. Set M_n=E[T_n^s]. For s>1, (x+y)^s≤x^s+C_s(x^(s−1)y+y^s) on x,y≥0. This gives A M_n≤C_s(E C^s+E C·M_n^(1−1/s)). If the mixed term exceeds half of A M_n, rearrange it; otherwise use the pure moment term. Let n→∞ monotonically. For s=1 use the renewal mean directly. Thus E T^s≤C_s[E C^s/A+(E C/A)^s], which proves the claim. We do not assert the matching upper for 0<s<1.
+**All retries counted.** Let C be the cost of one round, A its success probability, and F its failure indicator. For the cost truncated to n rounds, write T_n=C+F T'_(n−1), where T'_(n−1) is independent of (C,F), not merely of C conditional on failure. For s>1 set M_n=E[T_n^s]; it suffices to consider the case E C^s<∞. For x,y≥0,
+
+    (x+y)^s ≤ y^s + c_s (x^s + x y^(s−1)),   c_s=s·2^max(s−2,0).
+
+Indeed, integrate s(y+t)^(s−1) from 0 to x and use (y+t)^(s−1)≤2^max(s−2,0)(y^(s−1)+t^(s−1)). Set x=C and y=F T'_(n−1). Keeping coefficient one on the future cost and applying Lyapunov's inequality,
+
+    M_n ≤ (1−A)M_(n−1) + c_s [E C^s + E(CF) M_(n−1)^(1−1/s)].
+
+On a common sequence of rounds T_(n−1)≤T_n, so A M_n≤c_s [E C^s + E C·M_n^(1−1/s)]. If the mixed term on the right exceeds A M_n/2, divide by M_n^(1−1/s); otherwise A M_n≤2c_s E C^s. This yields M_n≤2c_s E C^s/A+(2c_s E C/A)^s uniformly in n. Monotone convergence gives the same bound for E T^s. For s=1 use the renewal mean in place of the inequality. We do not assert the matching upper for 0<s<1.
 
 ## 2. Exponential moments: an exact support/exponent classification
 
