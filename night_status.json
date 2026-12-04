@@ -73,16 +73,17 @@
         "qwen7b-t0.7-hard-depth": "2026-12-03T23:07:51+00:00",
         "qwen1.5b-math500-depth": "2026-12-04T00:21:38+00:00",
         "granite8b-hard-b1-7": "2026-12-04T01:41:08+00:00",
-        "granite8b-t0.7-hard-b0": "2026-12-04T06:30:20+00:00"
+        "granite8b-t0.7-hard-b0": "2026-12-04T06:30:20+00:00",
+        "granite8b-math500-depth": "2026-12-04T07:44:54+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-04T07:44:27+00:00",
-      "phase": "connecting",
+      "updated_utc": "2026-12-04T07:44:54+00:00",
+      "phase": "running",
       "current": "granite8b-math500-depth",
       "done_questions": 0,
       "total_questions": 71,
       "error": null,
-      "last_progress_utc": "2026-12-04T07:44:27+00:00",
+      "last_progress_utc": "2026-12-04T07:44:54+00:00",
       "next_task": "qwen7b-math500-depth",
       "dataset_counts": {
         "math500": 0
@@ -350,7 +351,33 @@
         "granite8b-hard-b1-7": 0
       },
       "checkpoint_utc": "2026-12-04T07:44:47+00:00",
-      "checkpoint_commit": "06fa3a3037766166bda3ea498aa24dcefc1fa5e9"
+      "checkpoint_commit": "06fa3a3037766166bda3ea498aa24dcefc1fa5e9",
+      "last_heartbeat": "2026-12-04T07:46:11+00:00",
+      "gpu_utilization_pct": 97,
+      "gpu_telemetry": {
+        "kind": "gpu_telemetry",
+        "observed_utc": "2026-12-04T07:45:43+00:00",
+        "gpu_utilization_pct": 97,
+        "memory_used_mib": 91775,
+        "memory_total_mib": 97887,
+        "cuda_process": true,
+        "colab_exec_ok": true,
+        "task": "granite8b-math500-depth",
+        "samples": [
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-04T07:45:43+00:00",
+            "gpu_utilization_pct": 97,
+            "memory_used_mib": 91775,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -617,5 +644,6 @@
       ],
       "task": "granite8b-t0.7-hard-b0"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-04T07:46:11+00:00"
 }
