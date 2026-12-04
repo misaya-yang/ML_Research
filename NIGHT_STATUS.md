@@ -20,10 +20,10 @@ Data commit `ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486`
 
 ## G4 96GB
 
-- Current task `qwen1.5b-t0.7-hard-depth` · retry_wait
-- Questions 0/49
+- Current task `qwen7b-t0.7-hard-1024` · waiting_for_replacement
+- Questions 33/100
 - Last checkpoint UTC 2026-12-04T13:19:09+00:00 · `ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486`
-- GPU heartbeat pending · unavailable
-- Retries 3 · skipped qwen1.5b-t0.7-hard-depth after 3 failures: Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390312188493000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390312188493000/task.json'), PosixPath('/content/night-g4-1796390312188493000/out')]' returned non-zero exit status 1.
-- Next `qwen7b-t0.7-hard-1024`
+- GPU heartbeat 2026-12-04T13:26:17+00:00 · 86% GPU
+- Retries 6 · Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390582261642000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390582261642000/task.json'), PosixPath('/content/night-g4-1796390582261642000/out')]' returned non-zero exit status 1.
+- Next `plan exhausted: original Codex queue`
 

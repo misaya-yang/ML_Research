@@ -82,20 +82,20 @@
         "qwen7b-math500-depth": "2026-12-04T11:49:27+00:00",
         "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:02:36+00:00"
       },
-      "retry": 3,
-      "updated_utc": "2026-12-04T13:18:57+00:00",
-      "phase": "retry_wait",
-      "current": "qwen1.5b-t0.7-hard-depth",
-      "done_questions": 0,
-      "total_questions": 49,
-      "error": "skipped qwen1.5b-t0.7-hard-depth after 3 failures: Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390312188493000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390312188493000/task.json'), PosixPath('/content/night-g4-1796390312188493000/out')]' returned non-zero exit status 1.",
-      "last_progress_utc": "2026-12-04T13:18:32+00:00",
-      "next_task": "qwen7b-t0.7-hard-1024",
+      "retry": 6,
+      "updated_utc": "2026-12-04T13:23:15+00:00",
+      "phase": "waiting_for_replacement",
+      "current": "qwen7b-t0.7-hard-1024",
+      "done_questions": 33,
+      "total_questions": 100,
+      "error": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390582261642000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390582261642000/task.json'), PosixPath('/content/night-g4-1796390582261642000/out')]' returned non-zero exit status 1.",
+      "last_progress_utc": "2026-12-04T13:23:02+00:00",
+      "next_task": "plan exhausted: original Codex queue",
       "dataset_counts": {
-        "aime2024": 0,
-        "aime2025-I": 0,
-        "aime2025-II": 0,
-        "amc23": 0
+        "aime2024": 11,
+        "aime2025-I": 9,
+        "aime2025-II": 5,
+        "amc23": 8
       },
       "hardware": {
         "kind": "hardware",
@@ -454,10 +454,35 @@
       },
       "task_fails": {
         "granite8b-hard-b1-7": 0,
-        "qwen1.5b-t0.7-hard-depth": 3
+        "qwen1.5b-t0.7-hard-depth": 3,
+        "qwen7b-t0.7-hard-1024": 3
       },
       "checkpoint_utc": "2026-12-04T13:19:09+00:00",
-      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486"
+      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486",
+      "last_heartbeat": "2026-12-04T13:26:17+00:00",
+      "gpu_utilization_pct": 86,
+      "gpu_telemetry": {
+        "observed_utc": "2026-12-04T13:26:09+00:00",
+        "gpu_utilization_pct": 86,
+        "memory_used_mib": 2409,
+        "memory_total_mib": 97887,
+        "cuda_process": true,
+        "colab_exec_ok": true,
+        "task": "qwen7b-t0.7-hard-1024",
+        "samples": [
+          {
+            "observed_utc": "2026-12-04T13:26:09+00:00",
+            "gpu_utilization_pct": 86,
+            "memory_used_mib": 2409,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -760,5 +785,6 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-04T13:26:17+00:00"
 }
