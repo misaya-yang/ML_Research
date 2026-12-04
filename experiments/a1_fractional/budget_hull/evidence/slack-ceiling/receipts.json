@@ -1,0 +1,22 @@
+{
+  "hashes": {
+    "analytical.json": "dbfd49ce48a4dcb77cfff545d3490033c9a58b515d99a50cb2d2a44119c79080",
+    "mc_r16384_locked.json": "2e196f247f9467f082103fda911d750a5ec689dac5d18aed885b7eba530cc8fd",
+    "low192_gain_boundary.json": "98f45843a4aa41d267e816a49ae0908e10961d1840bbeacd4ad62c8afb580e47",
+    "low192_devlock.json": "a0e3790beb3273e34d7b3239417413b8911d2b53b055b4ac27baea2a71db58cd",
+    "REPORT.md": "eb6206246cfb65972943e774d58415068746715894d10abad6d0a5f84d3a0d6a"
+  },
+  "local_source": "results/local_runs/a1-slack-ceiling-20261204",
+  "qwen_fixed32": {
+    "jk_mean_draws": 82.37,
+    "jk_TV_upper_99": 0.010814
+  },
+  "calm_empirical_fixed48": {
+    "cap": 192,
+    "jk_mean_draws": 147.21,
+    "slack_mean_draws": 149.39,
+    "jk_TV_plugin": 0.1043,
+    "slack_TV_plugin": 0.1091,
+    "improvement_upper_9975": 0.00956
+  }
+}

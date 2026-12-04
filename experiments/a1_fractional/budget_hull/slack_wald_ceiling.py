@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Stage B, no GPU: oracle ceilings for delta-regularized Wald, Qwen exact-logit and CALM empirical-law diagnostics. 2026-12-04."""
-import argparse, gzip, hashlib, json, os, sys, time, zipfile, subprocess, tempfile, shutil
+import argparse, gzip, hashlib, json, time, zipfile, subprocess, tempfile, shutil
 from collections import Counter
 from pathlib import Path
 import numpy as np
 from scipy.integrate import quad
 from scipy.optimize import brentq
-from scipy.stats import beta as beta_dist
 ROOT=Path(__file__).resolve().parents[3]
 RUN=ROOT/'results/local_runs'
 OUTPUT=RUN/'a1-slack-ceiling-20261204'
@@ -124,6 +123,10 @@ int main(int argc,char** argv){int n=stoi(argv[1]),reps=stoi(argv[2]);double val
  Alias alias(p);for(int rep=0;rep<reps;rep++){int g=rep%2;uint64_t rseed=seed+uint64_t(rep)*0x3333333333333391ULL;Tape t(alias,valid,rseed);Map count;int pos=0,mx=0,adap[2]={0,0};W tail;
  for(int j=0;j<nf;j++){int B=fixed[j];while(pos<B){int y=t.at(pos++);if(y>=0)mx=max(mx,++count[y]);}W w=jk(count,n);stats[6+j].add(g,B,w);if(B==64||B==128||B==256||B==384||B==640){for(int i=0;i<2;i++)if(!adap[i]&&(mx>=(i?12:6)||B==640)){stats[6+nf+i].add(g,B,w);adap[i]=B;}}if(B==640)tail=std::move(w);}
  for(int a=0;a<3;a++){int cost=0;Rng r(rseed^0x1fdde25b1543abcdULL);int y=sample(t,r,d[a],cost);stats[2*a].add(g,cost,{},-1,cost>640);if(cost<=640)stats[2*a+1].add(g,cost,{});else stats[2*a+1].add(g,640,tail,y,true);}}
+ // Mixture marginal, NOT a weighted average of endpoint TVs: exact conditional averaging across routing draws. P95 uses the corresponding cost-mixture CDF.
+ if(argc==12){
+ auto mix=[&](string label,string aa,string bb,double weight){int a=find(names.begin(),names.end(),aa)-names.begin(),b=find(names.begin(),names.end(),bb)-names.begin(); const Stat&A=stats[a],&B=stats[b];Stat M(A.shift);M.n[0]=A.n[0];M.n[1]=A.n[1];for(int h:{0,1})for(int j=0;j<=n;j++)M.sum[h][j]=(1-weight)*A.sum[h][j]+weight*B.sum[h][j];Rng router(seed^0x8810abc72873ULL);for(int i=0;i<reps;i++)M.cost.push_back(router.u()<weight?B.cost[i]:A.cost[i]);names.push_back(label);stats.push_back(std::move(M));};
+ mix("matched_fixed_jk",string("jk")+argv[8],string("jk")+argv[9],stod(argv[10]));mix("matched_adaptive_jk","adaptive_jk6","adaptive_jk12",stod(argv[11]));}
  cout<<setprecision(12)<<"{";for(int j=0;j<(int)names.size();j++){if(j)cout<<",";cout<<"\""<<names[j]<<"\":";stats[j].emit(cout);}cout<<"}"<<endl;}
 """
 def ci_mean(a,seed=33471):
@@ -159,18 +162,19 @@ def summarize_mc(records,init):
                 'adaptive_jk_mean':match('adaptive_jk6','adaptive_jk12',wa,'mean'),
                 }.items()}
             fixed.update({'oracle_mean_speedup':ratio(met(base,'mean'),met(a,'mean')),'oracle_p95_speedup':ratio(met(base,'p95'),met(a,'p95')),
-                    'wald_p95_reduction_fraction_devfixed_jk640':[1-x for x in ratio(met(fix,'p95'),met(base,'p95'))], 'fixed_jk_mixture':[lo,hi,wh], 'adaptive_jk_mixture12':wa,'n':len(z)})
+                    'wald_p95_reduction_fraction_devfixed_jk640':(lambda r:[1-r[0],1-r[2],1-r[1]])(ratio(met(fix,'p95'),met(base,'p95'))), 'fixed_jk_mixture':[lo,hi,wh], 'adaptive_jk_mixture12':wa,'n':len(z)})
             # Single nearby fixed JK and adaptive endpoints: signed and plug-in TV are distinct noise-aware diagnostics, full-pair U-statistic squared L2 is unbiased.
             for method in [f'jk{lo}',f'jk{hi}','adaptive_jk6','adaptive_jk12']:
                 for field in ['mean','p95','tv_plugin','proj_signed_witness','l2_cross']:
                     fixed[f'{method}_{field}']=ci_mean(met(method,field))
             out[name+'/'+split]=fixed
     return out
-def simulate(reps):
+def simulate(reps,lockpath=None):
     start=time.monotonic(); init=json.loads((OUTPUT/'analytical.json').read_text())['rows']; mapping={(r['panel'],r['split'],r['id']):r for r in init}
     # Freeze a single feasible dev-tuned maximum delta per panel. No claim of holdout certification.
     freeze={m:min(r['frontier']['tv']['delta'] for r in init if r['panel']==m and r['split']=='dev') for m in ['qwen','calm']}
-    rows=[]; nn=OUTPUT/f'context_r{reps}.jsonl'; completed={}
+    lock=json.loads(Path(lockpath).read_text())['summary'] if lockpath else None
+    suffix='_locked' if lock else ''; rows=[]; nn=OUTPUT/f'context_r{reps}{suffix}.jsonl'; completed={}
     if nn.exists():
         for li in nn.read_text().splitlines():
             if li:
@@ -182,13 +186,92 @@ def simulate(reps):
                 k=(model,s,i);ini=mapping[k]
                 if k in completed: rows.append(completed[k]);continue
                 P=np.sort(p)[::-1].astype(np.float64); seed=int.from_bytes(hashlib.sha256(f'slacklaw-1204-v1|{model}|{i}|{reps}'.encode()).digest()[:8],'big')
-                delta=ini['frontier']['tv']['delta']; sm=subprocess.run([str(exe),str(len(P)),str(reps),str(v),str(delta),str(freeze[model]),str(ini['mu']),str(seed)],input=P.tobytes(),capture_output=True,check=True)
+                delta=ini['frontier']['tv']['delta']; extra=[]
+                if lock:
+                    dev=lock[model+'/dev']; ll,hh,w=dev['fixed_jk_mixture']; extra=[str(int(ll)),str(int(hh)),str(w),str(dev['adaptive_jk_mixture12'])]
+                sm=subprocess.run([str(exe),str(len(P)),str(reps),str(v),str(delta),str(freeze[model]),str(ini['mu']),str(seed),*extra],input=P.tobytes(),capture_output=True,check=True)
                 row=dict(panel=model,split=s,id=i,devfixed_delta=freeze[model],arms=json.loads(sm.stdout),init=ini);rows.append(row);fo.write(json.dumps(row)+'\n');fo.flush()
                 if len(rows)%16==0:print('replays',len(rows),'elapsed',round(time.monotonic()-start,1),flush=True)
-    summary=summarize_mc(rows,init);(OUTPUT/f'mc_r{reps}.json').write_text(json.dumps(dict(summary=summary,reps_per_context=reps,ncontexts=len(rows),elapsed_this_invocation=time.monotonic()-start,frozen_delta=freeze,cpp_sha256=hashlib.sha256(CPP.encode()).hexdigest()),indent=1))
+    summary=summarize_mc(rows,init)
+    if lock:
+        for dataset in ('qwen','calm'):
+            for split in ('dev','holdout'):
+                zs=[r for r in rows if r['panel']==dataset and r['split']==split]
+                S=summary[dataset+'/'+split]
+                S['previous_dev_frozen_mix']=[lock[dataset+'/dev']['fixed_jk_mixture'],lock[dataset+'/dev']['adaptive_jk_mixture12']]
+                S['n_holdout_above_dev_allowed_tv']=sum(r['arms']['devfixed_uncapped']['tv_plugin']>.01 for r in zs)
+                for arm in ('matched_fixed_jk','matched_adaptive_jk','wald_jk640','devfixed_jk640','oracle_jk640'):
+                    for key in ('mean','p95','tv_plugin','l2_cross','proj_signed_witness'): S[arm+'__'+key]=ci_mean([r['arms'][arm][key] for r in zs])
+                for arm in ('matched_fixed_jk','matched_adaptive_jk'):
+                    # For a fixed panel with independent simulator repetitions, Jensen + McDiarmid yields a finite-MC upper bound on true TV.
+                    # One replacement changes each empirical probability vector's TV by <=1/n, even Rao-Blackwellized.
+                    t=S[arm+'__tv_plugin'][0];S[arm+'__mean_true_tv_upper_mc99']= t+np.sqrt(np.log(100)/(2*len(zs)*reps))
+                    for alt in ('wald_jk640','devfixed_jk640'):
+                        for key in ('mean','p95','l2_cross','tv_plugin','proj_signed_witness'):
+                            S[arm+'__minus__'+alt+'__'+key]=ci_mean([r['arms'][arm][key]-r['arms'][alt][key] for r in zs])
+                S['p95_reduction_due_to_slack_at_equal_cap']=ci_mean([r['arms']['wald_jk640']['p95']-r['arms']['devfixed_jk640']['p95'] for r in zs])
+    (OUTPUT/f'mc_r{reps}{suffix}.json').write_text(json.dumps(dict(summary=summary,reps_per_context=reps,ncontexts=len(rows),elapsed_this_invocation=time.monotonic()-start,frozen_delta=freeze,cpp_sha256=hashlib.sha256(CPP.encode()).hexdigest()),indent=1))
     for nm,fields in summary.items():print(nm,'uncap mean/p95 improvement',fields['oracle_mean_speedup'],fields['oracle_p95_speedup'],'pilot32 multiplier',fields['pilot32_oracle_delta_cost_relative_to_one_slack_output'][0],flush=True)
+def smoke():
+    """Independent end-to-end check: direct output counts and direct CFTP/gate measurements; NO analytic control variates."""
+    code=CPP[:CPP.index('int main(int argc')]+r"""
+int main(int argc,char**argv){int k=stoi(argv[1]),m=stoi(argv[2]);double d=stod(argv[3]);vector<double> p(k);cin.read((char*)p.data(),k*8);Alias z(p);vector<int> counts(k);double tot=0,pro=0;for(int i=0;i<m;i++){uint64_t seed=81734189ULL+uint64_t(i)*0x3333333333333391ULL;Tape t(z,1,seed);Rng r(seed^0x0ffeecbbdad70ULL);int n=0;int y=sample(t,r,d,n);counts[y]++;tot+=n;n=0;cftp(t,n);pro+=n;}cout<<setprecision(14)<<tot/m<<" "<<pro/m<<" ";for(auto n:counts)cout<<double(n)/m<<" ";}
+"""
+    out=[]
+    with tempfile.TemporaryDirectory() as td:
+        src=Path(td)/'smoke.cpp';exe=src.with_suffix('');src.write_text(code);subprocess.run([shutil.which('clang++') or 'c++','-std=c++17','-O3',str(src),'-o',str(exe)],check=True)
+        for p in [np.array([.45,.32,.22,.01]),np.array([.97,.02,.01]),np.array([.2]*5)]:
+            mu,e=fine_arrays(p); zero=e(0)
+            for d in [0,.02,.4]:
+                obj=e(d); reps=100000
+                vals=np.fromstring(subprocess.run([str(exe),str(len(p)),str(reps),str(d)],capture_output=True,input=p.tobytes(),check=True).stdout.decode(),sep=' ')
+                observed,proposal=vals[:2]; outp=vals[2:]; weights=p*p*(d+(1-d)*mu*p/2)**BETA;true=weights/weights.sum();tv=float(np.abs(true-outp).sum()/2);pred=(proposal+mu*obj['h'])/obj['A']
+                assert tv<.01 and abs(observed/pred-1)<.025,(p,d,tv,observed,pred)
+                out.append(dict(p=p.tolist(),delta=d,reps=reps,draws_measured=observed,draws_predicted=pred,output_tv_sampling_error=tv,unadjusted_empirical_output=outp.tolist(),analytic_output=true.tolist()))
+    (OUTPUT/'SMOKE.json').write_text(json.dumps(out,indent=1));print('9/9 smoke tests passed: empirical output vs analytic law, measured raw cost vs model; max TV',max(r['output_tv_sampling_error'] for r in out))
+def lowbudget(reps):
+    """Exploratory CALM matched-mean experiment with all arms now capped at 192 RAW calls, not 640."""
+    from collections import defaultdict
+    t=time.monotonic();ini={(r['split'],r['id']):r for r in json.loads((OUTPUT/'analytical.json').read_text())['rows'] if r['panel']=='calm'}
+    delta=min(r['frontier']['tv']['delta'] for (s,i),r in ini.items() if s=='dev')
+    code=CPP
+    for old,new in [('||B==640)){stats[6+nf+i]', '||B==192)){stats[6+nf+i]'),('if(B==64||B==128||B==256||B==384||B==640)', 'if(B==32||B==64||B==96||B==128||B==160||B==192)'),('if(B==640)tail=', 'if(B==192)tail='),('cost>640','cost>192'),('cost<=640','cost<=192'),('.add(g,640,tail','.add(g,192,tail')]:
+        if old not in code:raise ValueError(old)
+        code=code.replace(old,new)
+    # Add a third genuinely stronger shorter-budget control: JK threshold 3 (vs 6), mixture tuned on dev.
+    code=code.replace('for(int k:{6,12})','for(int k:{3,6})').replace('mx>=(i?12:6)', 'mx>=(i?6:3)').replace('mix("matched_adaptive_jk","adaptive_jk6","adaptive_jk12"', 'mix("matched_adaptive_jk","adaptive_jk3","adaptive_jk6"')
+    bysplit=defaultdict(list);extra=[];devlock=None
+    with tempfile.TemporaryDirectory() as td:
+        src=Path(td)/'low.cpp';exe=src.with_suffix('');src.write_text(code);subprocess.run([shutil.which('clang++') or 'c++','-std=c++17','-O3',str(src),'-o',str(exe)],check=True)
+        for stage in ('dev','holdout'):
+            for m,s,i,p,valid in panels():
+                if m!='calm' or s!=stage:continue
+                P=np.sort(p)[::-1].astype(np.float64);e=ini[s,i];seed=int.from_bytes(hashlib.sha256(f'calm-low192-v1-{i}-{reps}'.encode()).digest()[:8],'big')
+                proc=subprocess.run([str(exe),str(len(p)),str(reps),str(valid),str(e['frontier']['tv']['delta']),str(delta),str(e['mu']),str(seed),*extra],capture_output=True,input=P.tobytes(),check=True)
+                arms=json.loads(proc.stdout);arms={k.replace('jk640','jk192cap') if '_jk640' in k else k:v for k,v in arms.items()}
+                bysplit[stage].append(dict(id=i,arms=arms))
+            if stage=='dev':
+                rows=bysplit[stage];av=lambda ar:np.mean([r['arms'][ar]['mean'] for r in rows]); cost=av('devfixed_jk192cap');x,y=av('adaptive_jk3'),av('adaptive_jk6');w=min(1,max(0,(cost-x)/(y-x))); bs=[32,64,96,128,160,192];lo=max(b for b in bs if b<=cost);hi=min(b for b in bs if b>=cost);u=(cost-lo)/max(hi-lo,1)
+                devlock=dict(mean=cost,adaptive3=x,adaptive6=y,weight6=w,fixedlow=lo,fixedhigh=hi,weightupper=u,delta=delta);extra=[str(lo),str(hi),str(u),str(w)]
+                (OUTPUT/'low192_devlock.json').write_text(json.dumps(devlock,indent=1))
+    rows=bysplit['holdout'];report={}
+    for arm in ('wald_uncapped','oracle_uncapped','wald_jk192cap','devfixed_jk192cap','oracle_jk192cap','matched_fixed_jk','matched_adaptive_jk'):
+        report[arm]={k:ci_mean([r['arms'][arm][k] for r in rows]) for k in ('mean','p95','l2_cross','tv_plugin','proj_signed_witness')};report[arm]['mean_tv_mc99_upper']=report[arm]['tv_plugin'][0]+np.sqrt(np.log(100)/(2*len(rows)*reps))*(2 if '192cap' in arm else 1)
+    for alt in ('wald_jk192cap','devfixed_jk192cap'):
+        report['adaptive_minus_'+alt]={k:ci_mean([r['arms']['matched_adaptive_jk'][k]-r['arms'][alt][k] for r in rows]) for k in ('mean','p95','l2_cross','tv_plugin')}
+    # 0.25% total error for this single directional test. JK plugin is upward biased in expectation.
+    # Each learned half witness is evaluated on the independent other half; validate with the larger 2-RANGE tail
+    # for oracle-mean plus timeout*(JK - onehot continuation), even though deployed algorithms use no logits.
+    M=len(rows); significance=.0025; pval=significance/3
+    U=float(report['matched_adaptive_jk']['tv_plugin'][0]+np.sqrt(np.log(1/pval)/(2*M*reps)))
+    L=float(report['devfixed_jk192cap']['proj_signed_witness'][0]-2*np.sqrt(np.log(1/pval)/(2*M*(reps//2))))
+    (OUTPUT/'low192_gain_boundary.json').write_text(json.dumps(dict(contexts=M,reps=reps,composite_alpha=significance,per_component_alpha=pval,adaptive_jk_tv_mc_upper=U,slack_jk_tv_mc_lower=L,max_possible_true_mean_gain_vs_adaptive=U-L,reused_calm_laws_only=True),indent=1))
+    (OUTPUT/f'calm_low192_r{reps}.json').write_text(json.dumps(dict(frozen=devlock,rows=bysplit,report=report,wall_sec=time.monotonic()-t,reps=reps),indent=1))
+    print('CALM-192',devlock,[(a,report[a]['mean'][0],report[a]['p95'][0],report[a]['tv_plugin'][0]) for a in ('wald_jk192cap','devfixed_jk192cap','matched_fixed_jk','matched_adaptive_jk')],flush=True)
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--stage',choices=('analytic','mc','all'),default='all');parser.add_argument('--reps',type=int,default=2048);cli=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--stage',choices=('analytic','mc','all','smoke','lowbudget'),default='all');parser.add_argument('--reps',type=int,default=2048);parser.add_argument('--lock',type=Path,help='Use fixed/adaptive comparator mixtures chosen solely on an earlier dev split.');cli=parser.parse_args()
     OUTPUT.mkdir(exist_ok=True)
+    if cli.stage=='lowbudget':lowbudget(cli.reps)
+    if cli.stage=='smoke':smoke()
     if cli.stage in ('analytic','all'):analytical()
-    if cli.stage in ('mc','all'):simulate(cli.reps)
+    if cli.stage in ('mc','all'):simulate(cli.reps,cli.lock)
