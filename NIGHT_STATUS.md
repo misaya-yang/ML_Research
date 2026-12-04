@@ -21,9 +21,9 @@ Data commit `9cc8fe0c82ba7e9cc38c89e07a5cbad1bb3d6b00`
 ## G4 96GB
 
 - Current task `granite8b-math500-depth` · running
-- Questions 0/71
+- Questions 1/71
 - Last checkpoint UTC 2026-12-04T11:16:01+00:00 · `9cc8fe0c82ba7e9cc38c89e07a5cbad1bb3d6b00`
-- GPU heartbeat 2026-12-04T11:16:37+00:00 · 100% GPU
+- GPU heartbeat 2026-12-04T11:26:20+00:00 · 100% GPU
 - Retries 0 · No reported error
 - Next `qwen7b-math500-depth`
 
