@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T06:30:20+00:00",
-  "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe",
+  "checkpoint_utc": "2026-12-04T06:45:31+00:00",
+  "checkpoint_commit": "7fafb095cbe681ca21ecc25519653805e848ef26",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T06:30:20+00:00",
-      "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe"
+      "checkpoint_utc": "2026-12-04T06:45:31+00:00",
+      "checkpoint_commit": "7fafb095cbe681ca21ecc25519653805e848ef26"
     },
     "g4": {
       "card": "g4",
@@ -278,34 +278,10 @@
       "task_fails": {
         "granite8b-hard-b1-7": 0
       },
-      "checkpoint_utc": "2026-12-04T06:30:20+00:00",
-      "checkpoint_commit": "82334c9ea86cdc4f3c562623d656c4196bae09fe",
-      "last_heartbeat": "2026-12-04T06:36:10+00:00",
-      "gpu_utilization_pct": 95,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T06:35:39+00:00",
-        "gpu_utilization_pct": 95,
-        "memory_used_mib": 91773,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "granite8b-t0.7-hard-b0",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T06:35:39+00:00",
-            "gpu_utilization_pct": 95,
-            "memory_used_mib": 91773,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "stalled_minutes": 15,
+      "stalled_reason": "No new verified shard during running",
+      "checkpoint_utc": "2026-12-04T06:45:31+00:00",
+      "checkpoint_commit": "7fafb095cbe681ca21ecc25519653805e848ef26"
     }
   },
   "pools": {
@@ -536,6 +512,5 @@
       ],
       "task": "qwen7b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T06:36:10+00:00"
+  }
 }
