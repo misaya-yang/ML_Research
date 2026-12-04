@@ -165,8 +165,9 @@ def watch(base, owner, deploy):
             states = {card: q.card_status(base, card, None) for card in cards}
             samples = dict(zip(cards, executor.map(lambda card: measure(base, card, owner != "air"), cards)))
             result = {card: rolling(base, card, samples[card], states[card]) for card in cards}
-            for card in cards:
-                recover_if_idle(base, card, owner, states[card], result[card])
+            if owner != "air":
+                for card in cards:
+                    recover_if_idle(base, card, owner, states[card], result[card])
             for _ in range(4):
                 try:
                     publish(base, result, deploy)
