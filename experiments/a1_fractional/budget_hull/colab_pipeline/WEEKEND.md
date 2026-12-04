@@ -55,3 +55,5 @@ python3 -Bu "$B/high_k_architectures.py" "$QWEN_NPZ" "$RUN/high_k.json" --n 96 -
 ```
 
 旧 32 留出上的停时消融：`python3 -B "$B/stop_time_ablation.py" "$B/paired_replay_controls.py" "$RUN/stop_time.json" --npz "$QWEN_OLD_NPZ"`。不要把旧面板复算当 256 留出的独立结果。脚本保留所有截尾，按论文协议区分逻辑抽数、物理批量与真机时间。完整任务排列和输入冻结见 [双卡入口](README.md)。
+
+后续 A100 的精确续写对照：[同预算脚本与启动条件](QWEN_EXACT_AR.md)。
