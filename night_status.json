@@ -77,13 +77,13 @@
         "granite8b-math500-depth": "2026-12-04T07:44:54+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-04T10:14:48+00:00",
+      "updated_utc": "2026-12-04T10:22:48+00:00",
       "phase": "running",
       "current": "granite8b-math500-depth",
       "done_questions": 0,
       "total_questions": 71,
       "error": null,
-      "last_progress_utc": "2026-12-04T10:14:48+00:00",
+      "last_progress_utc": "2026-12-04T10:22:48+00:00",
       "next_task": "qwen7b-math500-depth",
       "dataset_counts": {
         "math500": 0
@@ -96,7 +96,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 289,
+      "verified_new_blocks": 305,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -352,11 +352,11 @@
       },
       "checkpoint_utc": "2026-12-04T10:15:38+00:00",
       "checkpoint_commit": "6da3528ed6047828c271443d3f2bb892cbb69f76",
-      "last_heartbeat": "2026-12-04T10:16:13+00:00",
+      "last_heartbeat": "2026-12-04T10:26:18+00:00",
       "gpu_utilization_pct": 100,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T10:15:27+00:00",
+        "observed_utc": "2026-12-04T10:25:28+00:00",
         "gpu_utilization_pct": 100,
         "memory_used_mib": 93363,
         "memory_total_mib": 97887,
@@ -364,15 +364,6 @@
         "colab_exec_ok": true,
         "task": "granite8b-math500-depth",
         "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T09:55:25+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93363,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
           {
             "kind": "gpu_telemetry",
             "observed_utc": "2026-12-04T10:05:26+00:00",
@@ -385,6 +376,15 @@
           {
             "kind": "gpu_telemetry",
             "observed_utc": "2026-12-04T10:15:27+00:00",
+            "gpu_utilization_pct": 100,
+            "memory_used_mib": 93363,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-04T10:25:28+00:00",
             "gpu_utilization_pct": 100,
             "memory_used_mib": 93363,
             "memory_total_mib": 97887,
@@ -663,5 +663,5 @@
       "task": "granite8b-t0.7-hard-b0"
     }
   },
-  "last_heartbeat": "2026-12-04T10:16:13+00:00"
+  "last_heartbeat": "2026-12-04T10:26:18+00:00"
 }
