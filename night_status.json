@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T15:09:01+00:00",
-  "checkpoint_commit": "b92954e14af2f2b11c8ee927e1c35622b1c07b2a",
+  "checkpoint_utc": "2026-12-04T15:21:24+00:00",
+  "checkpoint_commit": "41167211c9e6ff0d79c7b4a3ad88b6eb3745882a",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T15:09:01+00:00",
-      "checkpoint_commit": "b92954e14af2f2b11c8ee927e1c35622b1c07b2a"
+      "checkpoint_utc": "2026-12-04T15:21:24+00:00",
+      "checkpoint_commit": "41167211c9e6ff0d79c7b4a3ad88b6eb3745882a"
     },
     "g4": {
       "card": "g4",
@@ -64,7 +64,8 @@
         "granite8b-math500-depth": "2026-12-04T11:49:03+00:00",
         "qwen7b-math500-depth": "2026-12-04T13:02:19+00:00",
         "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:16:15+00:00",
-        "qwen1.5b-t0.7-hard-depth": "skipped-after-3-failures 2026-12-04T13:18:57+00:00"
+        "qwen1.5b-t0.7-hard-depth": "skipped-after-3-failures 2026-12-04T13:18:57+00:00",
+        "qwen7b-t0.7-hard-1024": "skipped-after-3-failures 2026-12-04T15:21:08+00:00"
       },
       "started": {
         "g4-waiting-math-0": "2026-12-03T16:17:25+00:00",
@@ -83,14 +84,14 @@
         "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:02:36+00:00",
         "qwen7b-t0.7-hard-1024": "2026-12-04T13:51:30+00:00"
       },
-      "retry": 6,
-      "updated_utc": "2026-12-04T15:13:42+00:00",
-      "phase": "running",
+      "retry": 4,
+      "updated_utc": "2026-12-04T15:21:08+00:00",
+      "phase": "retry_wait",
       "current": "qwen7b-t0.7-hard-1024",
       "done_questions": 33,
       "total_questions": 100,
-      "error": null,
-      "last_progress_utc": "2026-12-04T15:13:42+00:00",
+      "error": "skipped qwen7b-t0.7-hard-1024 after 3 failures: [Errno 32] Broken pipe",
+      "last_progress_utc": "2026-12-04T15:21:06+00:00",
       "next_task": "plan exhausted: original Codex queue",
       "dataset_counts": {
         "aime2024": 11,
@@ -106,7 +107,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 257,
+      "verified_new_blocks": 273,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -458,52 +459,8 @@
         "qwen1.5b-t0.7-hard-depth": 3,
         "qwen7b-t0.7-hard-1024": 3
       },
-      "checkpoint_utc": "2026-12-04T15:09:01+00:00",
-      "checkpoint_commit": "b92954e14af2f2b11c8ee927e1c35622b1c07b2a",
-      "last_heartbeat": "2026-12-04T15:14:14+00:00",
-      "gpu_utilization_pct": 97,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T15:13:27+00:00",
-        "gpu_utilization_pct": 97,
-        "memory_used_mib": 91725,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "qwen7b-t0.7-hard-1024",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T14:53:25+00:00",
-            "gpu_utilization_pct": 91,
-            "memory_used_mib": 91725,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T15:03:26+00:00",
-            "gpu_utilization_pct": 90,
-            "memory_used_mib": 91725,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T15:13:27+00:00",
-            "gpu_utilization_pct": 97,
-            "memory_used_mib": 91725,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-04T15:21:24+00:00",
+      "checkpoint_commit": "41167211c9e6ff0d79c7b4a3ad88b6eb3745882a"
     }
   },
   "pools": {
@@ -806,6 +763,5 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T15:14:14+00:00"
+  }
 }
