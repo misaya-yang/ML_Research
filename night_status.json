@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T13:19:09+00:00",
-  "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486",
+  "checkpoint_utc": "2026-12-04T13:38:18+00:00",
+  "checkpoint_commit": "8d15b7d24f2cd96eb5f41857e925f74cedccd4c5",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T13:19:09+00:00",
-      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486"
+      "checkpoint_utc": "2026-12-04T13:38:18+00:00",
+      "checkpoint_commit": "8d15b7d24f2cd96eb5f41857e925f74cedccd4c5"
     },
     "g4": {
       "card": "g4",
@@ -457,40 +457,10 @@
         "qwen1.5b-t0.7-hard-depth": 3,
         "qwen7b-t0.7-hard-1024": 3
       },
-      "checkpoint_utc": "2026-12-04T13:19:09+00:00",
-      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486",
-      "last_heartbeat": "2026-12-04T13:33:56+00:00",
-      "gpu_utilization_pct": 86,
-      "gpu_telemetry": {
-        "observed_utc": "2026-12-04T13:33:46+00:00",
-        "gpu_utilization_pct": 86,
-        "memory_used_mib": 2409,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "qwen7b-t0.7-hard-1024",
-        "samples": [
-          {
-            "observed_utc": "2026-12-04T13:26:09+00:00",
-            "gpu_utilization_pct": 86,
-            "memory_used_mib": 2409,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "observed_utc": "2026-12-04T13:33:46+00:00",
-            "gpu_utilization_pct": 86,
-            "memory_used_mib": 2409,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "stalled_minutes": 15,
+      "stalled_reason": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390582261642000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390582261642000/task.json'), PosixPath('/content/night-g4-1796390582261642000/out')]' returned non-zero exit status 1.",
+      "checkpoint_utc": "2026-12-04T13:38:18+00:00",
+      "checkpoint_commit": "8d15b7d24f2cd96eb5f41857e925f74cedccd4c5"
     }
   },
   "pools": {
@@ -793,6 +763,5 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T13:33:56+00:00"
+  }
 }
