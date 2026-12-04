@@ -21,9 +21,9 @@ Data commit `22b06d485692039289fbf0bf15d9f72a7e7c19e2`
 ## G4 96GB
 
 - Current task `qwen7b-math500-depth` · running
-- Questions 0/43
+- Questions 1/43
 - Last checkpoint UTC 2026-12-04T12:49:46+00:00 · `22b06d485692039289fbf0bf15d9f72a7e7c19e2`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T12:56:16+00:00 · 91% GPU
 - Retries 0 · No reported error
 - Next `qwen1.5b-t0.7-hard-b0`
 
