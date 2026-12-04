@@ -15,6 +15,7 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--panel",type=Path,required=True,help="JSONL rows {id,prompt,split}; split dev, holdout, or smoke")
     ap.add_argument("--model",default="Qwen/Qwen2.5-1.5B-Instruct")
+    ap.add_argument("--revision",default="989aa7980e4cf806f80c7fef2b1adb7bc71aa306",help="reuse the already cached model revision")
     ap.add_argument("--out",type=Path,required=True)
     ap.add_argument("--micro",type=int,default=4)
     ap.add_argument("--limit",type=int,default=0)
@@ -38,7 +39,7 @@ def main():
         if x["split"] not in ("smoke","dev","holdout"):raise ValueError("bad split")
         ids.add(str(x["id"]));seen.add(d)
     args.out.mkdir(parents=True,exist_ok=True)
-    manifest=dict(protocol="sample-only-next-token-fidelity",model=args.model,panel_sha256=sha(panel),
+    manifest=dict(protocol="sample-only-next-token-fidelity",model=args.model,revision=args.revision,panel_sha256=sha(panel),
         counts={k:sum(x["split"]==k for x in parts) for k in ("smoke","dev","holdout")},alphas=[1.5,2.25,2.75,3.25],
         setup="Cached model only, BF16 Qwen logits then float64 evaluation, full natural paragraph without template or prompt truncation, untruncated softmax",
         gpu=torch.cuda.get_device_name(0),torch=torch.__version__,seed="qwen-fidelity-20261204")
@@ -46,9 +47,9 @@ def main():
     if m.exists():
         if json.loads(m.read_text())!=manifest:raise ValueError("frozen protocol changed")
     else:atomic_json(m,manifest)
-    tok=AutoTokenizer.from_pretrained(args.model,local_files_only=True,padding_side="left")
+    tok=AutoTokenizer.from_pretrained(args.model,revision=args.revision,local_files_only=True,padding_side="left")
     if tok.pad_token_id is None:tok.pad_token=tok.eos_token
-    net=AutoModelForCausalLM.from_pretrained(args.model,local_files_only=True,torch_dtype=torch.bfloat16).cuda().eval()
+    net=AutoModelForCausalLM.from_pretrained(args.model,revision=args.revision,local_files_only=True,torch_dtype=torch.bfloat16).cuda().eval()
     rows=[x for x in parts if (not args.split or x["split"]==args.split)]
     if args.limit:rows=rows[:args.limit]
     def outpath(x):return args.out/f"{sha(str(x['id']).encode())[:24]}.npz"
