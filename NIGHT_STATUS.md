@@ -23,7 +23,7 @@ Data commit `745bf27d1d78f3bfa7b1de2de756de9ea6371424`
 - Current task `qwen1.5b-math500-depth` · running
 - Questions 1/137
 - Last checkpoint UTC 2026-12-04T01:33:04+00:00 · `745bf27d1d78f3bfa7b1de2de756de9ea6371424`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T01:34:04+00:00 · 80% GPU
 - Retries 0 · No reported error
 - Next `granite8b-hard-b1-7`
 
