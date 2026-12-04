@@ -23,7 +23,7 @@ Data commit `7fafb095cbe681ca21ecc25519653805e848ef26`
 - Current task `granite8b-t0.7-hard-b0` · running
 - Questions 0/100
 - Last checkpoint UTC 2026-12-04T06:45:31+00:00 · `7fafb095cbe681ca21ecc25519653805e848ef26`
-- GPU heartbeat pending · unavailable
+- GPU heartbeat 2026-12-04T06:46:10+00:00 · 98% GPU
 - Retries 0 · No new verified shard during running
 - Next `granite8b-math500-depth`
 
