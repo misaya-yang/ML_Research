@@ -1,0 +1,13 @@
+{
+  "model": "granite8b",
+  "dataset": "math500",
+  "questions": 500,
+  "blocks": [
+    0
+  ],
+  "task": "granite8b-math500-b0",
+  "rows": 64000,
+  "rows_per_question": 128,
+  "dataset_size": 500,
+  "sha256": "36b407894be84a837653b18f0407ef707a335b73ee856af1526fb445d30687de"
+}

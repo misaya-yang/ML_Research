@@ -1,0 +1,13 @@
+{
+  "model": "qwen7b",
+  "dataset": "math500",
+  "questions": 500,
+  "blocks": [
+    1
+  ],
+  "task": "g4-waiting-math-0",
+  "rows": 64000,
+  "rows_per_question": 128,
+  "dataset_size": 500,
+  "sha256": "ece6711ca0cab4b50c45678e2815975c43ef4cd89fffb2020df3c85ddd179fe7"
+}

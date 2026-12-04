@@ -1,0 +1,20 @@
+{
+  "model": "qwen7b",
+  "dataset": "aime2024",
+  "questions": 30,
+  "blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "task": "qwen7b-1024",
+  "rows": 30720,
+  "rows_per_question": 1024,
+  "dataset_size": 30,
+  "sha256": "bd7feffe7e3e597ddb709bbbff78b57539db6eae0dcb05895fc5ce966c4ec76c"
+}
