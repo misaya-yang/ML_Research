@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T03:11:34+00:00",
-  "checkpoint_commit": "5933188306832d2f8caae705b5167d441938d48e",
+  "checkpoint_utc": "2026-12-04T03:45:45+00:00",
+  "checkpoint_commit": "73a3c2a7cbcfb0f7f8dd742fb20e6190fa81ad01",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T03:11:34+00:00",
-      "checkpoint_commit": "5933188306832d2f8caae705b5167d441938d48e"
+      "checkpoint_utc": "2026-12-04T03:45:45+00:00",
+      "checkpoint_commit": "73a3c2a7cbcfb0f7f8dd742fb20e6190fa81ad01"
     },
     "g4": {
       "card": "g4",
@@ -72,14 +72,14 @@
         "qwen1.5b-math500-depth": "2026-12-04T00:21:38+00:00",
         "granite8b-hard-b1-7": "2026-12-04T01:41:08+00:00"
       },
-      "retry": 1,
-      "updated_utc": "2026-12-04T03:18:55+00:00",
-      "phase": "running",
+      "retry": 2,
+      "updated_utc": "2026-12-04T03:45:19+00:00",
+      "phase": "retry_wait",
       "current": "granite8b-hard-b1-7",
       "done_questions": 0,
       "total_questions": 100,
-      "error": null,
-      "last_progress_utc": "2026-12-04T03:18:55+00:00",
+      "error": "[Errno 32] Broken pipe",
+      "last_progress_utc": "2026-12-04T03:29:21+00:00",
       "next_task": "granite8b-t0.7-hard-b0",
       "dataset_counts": {
         "aime2024": 0,
@@ -274,54 +274,12 @@
         ]
       },
       "task_fails": {
-        "granite8b-hard-b1-7": 0
+        "granite8b-hard-b1-7": 1
       },
-      "checkpoint_utc": "2026-12-04T03:11:34+00:00",
-      "checkpoint_commit": "5933188306832d2f8caae705b5167d441938d48e",
-      "last_heartbeat": "2026-12-04T03:24:06+00:00",
-      "gpu_utilization_pct": 95,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T03:23:37+00:00",
-        "gpu_utilization_pct": 95,
-        "memory_used_mib": 93291,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "granite8b-hard-b1-7",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T03:03:35+00:00",
-            "gpu_utilization_pct": 96,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T03:13:36+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T03:23:37+00:00",
-            "gpu_utilization_pct": 95,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "stalled_minutes": 16,
+      "stalled_reason": "[Errno 32] Broken pipe",
+      "checkpoint_utc": "2026-12-04T03:45:45+00:00",
+      "checkpoint_commit": "73a3c2a7cbcfb0f7f8dd742fb20e6190fa81ad01"
     }
   },
   "pools": {
@@ -552,6 +510,5 @@
       ],
       "task": "qwen7b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T03:24:06+00:00"
+  }
 }
