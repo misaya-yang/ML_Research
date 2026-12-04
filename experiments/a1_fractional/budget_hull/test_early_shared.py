@@ -3,7 +3,7 @@ import unittest
 
 from calm_exact_shared import ARMS, HORIZON, MICRO, run_one
 from replay_early_wald import prove_finite_check
-from early_stopped_wald import prechecked_wald
+from early_stopped_wald import interleaved_image_wald, lazy_image_wald, prechecked_wald
 
 
 class Backend:
@@ -39,12 +39,13 @@ class TestEarly(unittest.TestCase):
                 self.rng = random.Random(185)
             def draw_one(self):
                 return self.rng.randrange(10) < 3
-        oracle=Oracle()
-        coins=random.Random(22)
-        n=12000
-        obs=sum(prechecked_wald(oracle,coins,"2.75") for _ in range(n))/n
-        expected=.3**2.75/(.3**2.75+.7**2.75)
-        self.assertLess(abs(obs-expected),.012)
+        for method in (prechecked_wald, lazy_image_wald, interleaved_image_wald):
+            oracle=Oracle()
+            coins=random.Random(22)
+            n=12000
+            obs=sum(method(oracle,coins,"2.75") for _ in range(n))/n
+            expected=.3**2.75/(.3**2.75+.7**2.75)
+            self.assertLess(abs(obs-expected),.012,method.__name__)
 
     def test_shared_budget_rescues_exact_continuation(self):
         def sampler(o, *_):

@@ -12,9 +12,9 @@ import numpy as np
 
 import calm_chunk_rollover  # locate canonical sampler dependencies
 from fractional_power import sample_old
-from early_stopped_wald import early_wald, full_wald, prechecked_wald, stop_gate
+from early_stopped_wald import early_wald, full_wald, interleaved_image_wald, lazy_image_wald, prechecked_wald, stop_gate
 
-ARMS = {"early_wald": early_wald, "full_wald": full_wald, "cftp_mendo": sample_old, "prechecked_wald": prechecked_wald}
+ARMS = {"early_wald": early_wald, "full_wald": full_wald, "cftp_mendo": sample_old, "prechecked_wald": prechecked_wald, "lazy_image_wald": lazy_image_wald, "interleaved_image_wald": interleaved_image_wald}
 CAPS = (64, 128, 256, 512, 4096)
 ALPHA = "2.75"
 
@@ -113,7 +113,7 @@ def main():
             measured[arm] = rounded
             res[arm][str(batch)] = dict(restricted_paid=float(np.minimum(rounded,4096).mean()),
                 delivery={str(k):float((rounded<=k).mean()) for k in CAPS if k%batch==0})
-        for lhs,other in (("early_wald","full_wald"),("early_wald","cftp_mendo"),("prechecked_wald","full_wald"),("prechecked_wald","early_wald")):
+        for lhs,other in (("early_wald","full_wald"),("early_wald","cftp_mendo"),("prechecked_wald","full_wald"),("prechecked_wald","early_wald"),("lazy_image_wald","full_wald"),("lazy_image_wald","prechecked_wald"),("interleaved_image_wald","early_wald"),("interleaved_image_wald","prechecked_wald")):
             e=measured[lhs]; b=measured[other]
             paired[f"{batch}:{lhs}:{other}"]=dict(paid_delta_ci95=ci((np.minimum(e,4096)-np.minimum(b,4096)).mean(1)),
                 delivery_delta_ci95={str(k):ci(((e<=k).astype(int)-(b<=k)).mean(1)) for k in CAPS if k%batch==0})

@@ -9,11 +9,11 @@ from calm_chunk_rollover import Mock, Native, OutOfBudget
 from calm_confirmation import canonical, digest, fixed_seed, locked, native_preflight
 from calm_tuned_exact import MICRO, ROOT, Oracle, paired_intervals, stats
 from collision_power import sample_collision
-from early_stopped_wald import prechecked_wald
+from early_stopped_wald import interleaved_image_wald
 from fractional_power import sample_old
 
 ARMS = {"wald_fixed": (sample_collision, False), "wald_pool": (sample_collision, True),
-        "prechecked_pool": (prechecked_wald, True), "cftp_pool": (sample_old, True)}
+        "image_pool": (interleaved_image_wald, True), "cftp_pool": (sample_old, True)}
 HORIZON, SLA = 8, 3.0
 BUDGETS = (32768, 262144)
 
@@ -124,19 +124,19 @@ def main():
     for b in BUDGETS:
         summary[str(b)]["paired"] = {f"{lhs}_vs_{rhs}":paired_intervals(rows[b,lhs],rows[b,rhs])
                                  for lhs,rhs in (("wald_pool","wald_fixed"),
-                                                 ("prechecked_pool","wald_pool"),
-                                                 ("prechecked_pool","cftp_pool"))}
+                                                 ("image_pool","wald_pool"),
+                                                 ("image_pool","cftp_pool"))}
     if a.split == "dev":
         # No card time on confirm if pooling and short-circuit gave no useful signal.
         budget = BUDGETS[-1]
         paired = summary[str(budget)]["paired"]
         delta_pool = paired["wald_pool_vs_wald_fixed"]["delivered"]["delta"]
-        early = paired["prechecked_pool_vs_wald_pool"]
+        early = paired["image_pool_vs_wald_pool"]
         delta_early = early["delivered"]["delta"]
         relative_paid = early["paid"]["delta"]/max(1,summary[str(budget)]["wald_pool"]["paid_mean"])
         promote = delta_pool >= .05 or delta_early >= .05 or (delta_early >= 0 and relative_paid <= -.05)
-        locked(gate,dict(promote=promote,pool_delivery_delta=delta_pool,prechecked_delivery_delta=delta_early,
-                         prechecked_paid_relative_delta=relative_paid,primary_budget=budget))
+        locked(gate,dict(promote=promote,pool_delivery_delta=delta_pool,image_delivery_delta=delta_early,
+                         image_paid_relative_delta=relative_paid,primary_budget=budget))
     locked(a.out/f"{a.split}.summary.json",summary)
     print(json.dumps(summary))
 
