@@ -73,13 +73,13 @@
         "granite8b-hard-b1-7": "2026-12-04T01:41:08+00:00"
       },
       "retry": 0,
-      "updated_utc": "2026-12-04T01:41:08+00:00",
+      "updated_utc": "2026-12-04T01:51:00+00:00",
       "phase": "running",
       "current": "granite8b-hard-b1-7",
       "done_questions": 0,
       "total_questions": 100,
       "error": null,
-      "last_progress_utc": "2026-12-04T01:41:08+00:00",
+      "last_progress_utc": "2026-12-04T01:51:00+00:00",
       "next_task": "granite8b-t0.7-hard-b0",
       "dataset_counts": {
         "aime2024": 0,
@@ -95,7 +95,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 575,
+      "verified_new_blocks": 1,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -275,13 +275,13 @@
       },
       "checkpoint_utc": "2026-12-04T01:40:59+00:00",
       "checkpoint_commit": "aad795a3fd54faead6e1417d0041d6292d5cc45d",
-      "last_heartbeat": "2026-12-04T01:44:04+00:00",
+      "last_heartbeat": "2026-12-04T01:54:05+00:00",
       "gpu_utilization_pct": 100,
       "gpu_telemetry": {
         "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T01:43:27+00:00",
+        "observed_utc": "2026-12-04T01:53:28+00:00",
         "gpu_utilization_pct": 100,
-        "memory_used_mib": 91775,
+        "memory_used_mib": 91777,
         "memory_total_mib": 97887,
         "cuda_process": true,
         "colab_exec_ok": true,
@@ -292,6 +292,15 @@
             "observed_utc": "2026-12-04T01:43:27+00:00",
             "gpu_utilization_pct": 100,
             "memory_used_mib": 91775,
+            "memory_total_mib": 97887,
+            "cuda_process": true,
+            "colab_exec_ok": true
+          },
+          {
+            "kind": "gpu_telemetry",
+            "observed_utc": "2026-12-04T01:53:28+00:00",
+            "gpu_utilization_pct": 100,
+            "memory_used_mib": 91777,
             "memory_total_mib": 97887,
             "cuda_process": true,
             "colab_exec_ok": true
@@ -532,5 +541,5 @@
       "task": "qwen7b-t0.7-hard-b0"
     }
   },
-  "last_heartbeat": "2026-12-04T01:44:04+00:00"
+  "last_heartbeat": "2026-12-04T01:54:05+00:00"
 }
