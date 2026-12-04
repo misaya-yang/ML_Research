@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T13:18:15+00:00",
-  "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86",
+  "checkpoint_utc": "2026-12-04T13:19:09+00:00",
+  "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T13:18:15+00:00",
-      "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86"
+      "checkpoint_utc": "2026-12-04T13:19:09+00:00",
+      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486"
     },
     "g4": {
       "card": "g4",
@@ -63,7 +63,8 @@
         "granite8b-t0.7-hard-b0": "2026-12-04T07:44:25+00:00",
         "granite8b-math500-depth": "2026-12-04T11:49:03+00:00",
         "qwen7b-math500-depth": "2026-12-04T13:02:19+00:00",
-        "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:16:15+00:00"
+        "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:16:15+00:00",
+        "qwen1.5b-t0.7-hard-depth": "skipped-after-3-failures 2026-12-04T13:18:57+00:00"
       },
       "started": {
         "g4-waiting-math-0": "2026-12-03T16:17:25+00:00",
@@ -81,14 +82,14 @@
         "qwen7b-math500-depth": "2026-12-04T11:49:27+00:00",
         "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:02:36+00:00"
       },
-      "retry": 2,
-      "updated_utc": "2026-12-04T13:17:52+00:00",
+      "retry": 3,
+      "updated_utc": "2026-12-04T13:18:57+00:00",
       "phase": "retry_wait",
       "current": "qwen1.5b-t0.7-hard-depth",
       "done_questions": 0,
       "total_questions": 49,
-      "error": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390242175236000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390242175236000/task.json'), PosixPath('/content/night-g4-1796390242175236000/out')]' returned non-zero exit status 1.",
-      "last_progress_utc": "2026-12-04T13:17:22+00:00",
+      "error": "skipped qwen1.5b-t0.7-hard-depth after 3 failures: Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390312188493000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390312188493000/task.json'), PosixPath('/content/night-g4-1796390312188493000/out')]' returned non-zero exit status 1.",
+      "last_progress_utc": "2026-12-04T13:18:32+00:00",
       "next_task": "qwen7b-t0.7-hard-1024",
       "dataset_counts": {
         "aime2024": 0,
@@ -453,10 +454,10 @@
       },
       "task_fails": {
         "granite8b-hard-b1-7": 0,
-        "qwen1.5b-t0.7-hard-depth": 2
+        "qwen1.5b-t0.7-hard-depth": 3
       },
-      "checkpoint_utc": "2026-12-04T13:18:15+00:00",
-      "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86"
+      "checkpoint_utc": "2026-12-04T13:19:09+00:00",
+      "checkpoint_commit": "ec9fd5d3d6d27cd9aee35c41ef677d0a4e7f4486"
     }
   },
   "pools": {
