@@ -10,6 +10,7 @@ from pathlib import Path
 from types import SimpleNamespace
 import subprocess
 import sys
+from time import monotonic, sleep
 from zipfile import ZipFile
 BASE=Path(__file__).resolve().parents[1]
 REPO=BASE.parents[2]
@@ -50,6 +51,15 @@ def gpu(role):
     if role=='a100' and min(int(x.rsplit(',',1)[-1]) for x in p.stdout.splitlines() if x.strip())<6144:
         raise RuntimeError('A100 does not have the agreed 6144 MiB free.')
     return {'device':p.stdout.strip(),'existing_compute_pids':apps.stdout.strip()}
+def wait_g4_release(seconds=30):
+    # A clean child exit can precede CUDA context/NVML teardown by a few seconds.
+    # Wait only after one of our own stages exits, never for an unrelated live job.
+    stop=monotonic()+seconds
+    while True:
+        try:return gpu('g4')
+        except RuntimeError:
+            if monotonic()>=stop:raise
+            sleep(2)
 def verify_zip(path):
     with ZipFile(path) as z:
         if z.testzip():raise ValueError('bad zip CRC')
@@ -57,14 +67,13 @@ def verify_zip(path):
         if not table or any(sha256(z.read(n)).hexdigest()!=h for n,h in table.items()):
             raise ValueError('bad content digest')
 def g4(args):
-    from calm_pro_handoff import freeze,word_holdout,package
-    from calm_strict_patch import strict_patch
-    from calm_confirmation import canonical
+    from calm_pro_handoff import freeze,word_holdout
     a=SimpleNamespace(source=REPO,out=args.out/'calm',panel=args.panel,history=args.history)
     a.out.mkdir(exist_ok=True)
     if not complete(args.out,'g4_exact_patch'):
-        strict_patch(a,lambda event,**fields:emit(args.out,event,**fields),
-            lambda n,files:package(a,n,{k:canonical(v) for k,v in files.items()}))
+        command(args.out,'g4_patch1024',Path(__file__).resolve(),'g4-patch-child',
+                '--panel',args.panel,'--history',args.history,'--out',args.out)
+        wait_g4_release()
         blocks=list((args.out/'readback').glob('patch1024-holdout.*.zip'))
         final=args.out/'readback'/'patch1024-holdout.zip'
         if len(blocks)!=6:raise ValueError('need all six independent exact holdout blocks')
@@ -75,6 +84,7 @@ def g4(args):
     if not complete(args.out,'g4_word_dev'):
         for stage in ('smoke','dev'):
             command(args.out,'g4_word_'+stage,BASE/'calm_pro_deadline_base.py',*extra,'--stage',stage)
+            wait_g4_release()
         decision=freeze(a)
         artifact(args.out,'g4_word_dev',[a.out/'postdev_decision.json',a.out/'dev_short'/'summary.json'])
     else: decision=json.loads((a.out/'postdev_decision.json').read_text())
@@ -119,12 +129,12 @@ def cpu(args):
         command(args.out,name,*cmd);artifact(args.out,name,[path])
 def main():
     ap=ArgumentParser(description=__doc__)
-    ap.add_argument('role',choices=['g4','a100','cpu'])
+    ap.add_argument('role',choices=['g4','a100','cpu','g4-patch-child'])
     ap.add_argument('--panel',type=Path); ap.add_argument('--history',type=Path); ap.add_argument('--npz',type=Path)
     ap.add_argument('--out',type=Path,required=True);ap.add_argument('--micro',type=int,default=4);ap.add_argument('--reps',type=int,default=128)
     ap.add_argument('--exact-only',action='store_true');ap.add_argument('--plan',action='store_true')
     a=ap.parse_args()
-    required={'g4':['panel','history'],'a100':['panel'],'cpu':['npz']}
+    required={'g4':['panel','history'],'a100':['panel'],'cpu':['npz'],'g4-patch-child':['panel','history']}
     if any(not getattr(a,k) for k in required[a.role]):ap.error('needs '+','.join(required[a.role]))
     if a.plan:
         print(json.dumps({'role':a.role,'required':required[a.role],'output':str(a.out),'runs_cuda':a.role!='cpu'}));return
@@ -133,6 +143,16 @@ def main():
         if p is not None:setattr(a,k,p.resolve())
     a.out.mkdir(parents=True,exist_ok=True)
     os.environ.update(HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',VECLIB_MAXIMUM_THREADS='1')
+    if a.role=='g4-patch-child':
+        # Only the locked parent calls this private phase. A separate process
+        # lets its native CUDA state go before subsequent word profiling.
+        from calm_pro_handoff import package
+        from calm_strict_patch import strict_patch
+        from calm_confirmation import canonical
+        x=SimpleNamespace(source=REPO,out=a.out/'calm',panel=a.panel,history=a.history)
+        strict_patch(x,lambda event,**kw:emit(a.out,event,**kw),
+            lambda n,files:package(x,n,{k:canonical(v) for k,v in files.items()}))
+        return
     with (a.out/'owner.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         fp={'role':a.role,'panel_sha256':sha(a.panel) if a.panel else None,'history_sha256':sha(a.history) if a.history else None,
