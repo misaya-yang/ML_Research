@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T13:02:28+00:00",
-  "checkpoint_commit": "a6e0d3ce1434e239b01b8f6553dfb5fb2b9d1735",
+  "checkpoint_utc": "2026-12-04T13:18:15+00:00",
+  "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T13:02:28+00:00",
-      "checkpoint_commit": "a6e0d3ce1434e239b01b8f6553dfb5fb2b9d1735"
+      "checkpoint_utc": "2026-12-04T13:18:15+00:00",
+      "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86"
     },
     "g4": {
       "card": "g4",
@@ -81,14 +81,14 @@
         "qwen7b-math500-depth": "2026-12-04T11:49:27+00:00",
         "qwen1.5b-t0.7-hard-b0": "2026-12-04T13:02:36+00:00"
       },
-      "retry": 0,
-      "updated_utc": "2026-12-04T13:16:19+00:00",
-      "phase": "connecting",
+      "retry": 2,
+      "updated_utc": "2026-12-04T13:17:52+00:00",
+      "phase": "retry_wait",
       "current": "qwen1.5b-t0.7-hard-depth",
       "done_questions": 0,
       "total_questions": 49,
-      "error": null,
-      "last_progress_utc": "2026-12-04T13:16:19+00:00",
+      "error": "Colab exit 1. subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/content/night-g4-1796390242175236000/night_pipeline.py'), 'worker', 'g4', PosixPath('/content/night-g4-1796390242175236000/task.json'), PosixPath('/content/night-g4-1796390242175236000/out')]' returned non-zero exit status 1.",
+      "last_progress_utc": "2026-12-04T13:17:22+00:00",
       "next_task": "qwen7b-t0.7-hard-1024",
       "dataset_counts": {
         "aime2024": 0,
@@ -452,47 +452,11 @@
         ]
       },
       "task_fails": {
-        "granite8b-hard-b1-7": 0
+        "granite8b-hard-b1-7": 0,
+        "qwen1.5b-t0.7-hard-depth": 2
       },
-      "checkpoint_utc": "2026-12-04T13:02:28+00:00",
-      "checkpoint_commit": "a6e0d3ce1434e239b01b8f6553dfb5fb2b9d1735",
-      "last_heartbeat": "2026-12-04T13:16:43+00:00",
-      "gpu_utilization_pct": 88,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T13:15:56+00:00",
-        "gpu_utilization_pct": 88,
-        "memory_used_mib": 91637,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": false,
-        "colab_exec_error": "TimeoutExpired",
-        "task": "qwen1.5b-t0.7-hard-b0",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T13:05:55+00:00",
-            "gpu_utilization_pct": 84,
-            "memory_used_mib": 91637,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T13:15:56+00:00",
-            "gpu_utilization_pct": 88,
-            "memory_used_mib": 91637,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": false,
-            "colab_exec_error": "TimeoutExpired"
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-04T13:18:15+00:00",
+      "checkpoint_commit": "78d9db7fef063339ed181dd7f535627083532b86"
     }
   },
   "pools": {
@@ -758,7 +722,42 @@
         0
       ],
       "task": "granite8b-t0.7-hard-b0"
+    },
+    "qwen1.5b-t0.7/aime2024": {
+      "model": "qwen1.5b-t0.7",
+      "dataset": "aime2024",
+      "questions": 30,
+      "blocks": [
+        0
+      ],
+      "task": "qwen1.5b-t0.7-hard-b0"
+    },
+    "qwen1.5b-t0.7/aime2025-I": {
+      "model": "qwen1.5b-t0.7",
+      "dataset": "aime2025-I",
+      "questions": 15,
+      "blocks": [
+        0
+      ],
+      "task": "qwen1.5b-t0.7-hard-b0"
+    },
+    "qwen1.5b-t0.7/aime2025-II": {
+      "model": "qwen1.5b-t0.7",
+      "dataset": "aime2025-II",
+      "questions": 15,
+      "blocks": [
+        0
+      ],
+      "task": "qwen1.5b-t0.7-hard-b0"
+    },
+    "qwen1.5b-t0.7/amc23": {
+      "model": "qwen1.5b-t0.7",
+      "dataset": "amc23",
+      "questions": 40,
+      "blocks": [
+        0
+      ],
+      "task": "qwen1.5b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T13:16:43+00:00"
+  }
 }
