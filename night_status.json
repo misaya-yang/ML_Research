@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-04T04:28:07+00:00",
-  "checkpoint_commit": "e3d30a7478ae9be95ff79538c2f0d3f686b5291e",
+  "checkpoint_utc": "2026-12-04T04:58:17+00:00",
+  "checkpoint_commit": "e84f0ddafa326a753c79e4ce116efb8dfaf000f8",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-04T04:28:07+00:00",
-      "checkpoint_commit": "e3d30a7478ae9be95ff79538c2f0d3f686b5291e"
+      "checkpoint_utc": "2026-12-04T04:58:17+00:00",
+      "checkpoint_commit": "e84f0ddafa326a753c79e4ce116efb8dfaf000f8"
     },
     "g4": {
       "card": "g4",
@@ -73,13 +73,13 @@
         "granite8b-hard-b1-7": "2026-12-04T01:41:08+00:00"
       },
       "retry": 1,
-      "updated_utc": "2026-12-04T04:46:42+00:00",
+      "updated_utc": "2026-12-04T04:56:42+00:00",
       "phase": "running",
       "current": "granite8b-hard-b1-7",
       "done_questions": 0,
       "total_questions": 100,
       "error": null,
-      "last_progress_utc": "2026-12-04T04:46:42+00:00",
+      "last_progress_utc": "2026-12-04T04:56:42+00:00",
       "next_task": "granite8b-t0.7-hard-b0",
       "dataset_counts": {
         "aime2024": 0,
@@ -95,7 +95,7 @@
         "total_mib": 97887,
         "busy": false
       },
-      "verified_new_blocks": 1,
+      "verified_new_blocks": 17,
       "waiting_round": 1,
       "auto_depth": {
         "qwen7b-t0.7-hard-depth": [
@@ -276,52 +276,8 @@
       "task_fails": {
         "granite8b-hard-b1-7": 0
       },
-      "checkpoint_utc": "2026-12-04T04:28:07+00:00",
-      "checkpoint_commit": "e3d30a7478ae9be95ff79538c2f0d3f686b5291e",
-      "last_heartbeat": "2026-12-04T04:56:08+00:00",
-      "gpu_utilization_pct": 98,
-      "gpu_telemetry": {
-        "kind": "gpu_telemetry",
-        "observed_utc": "2026-12-04T04:55:46+00:00",
-        "gpu_utilization_pct": 98,
-        "memory_used_mib": 93291,
-        "memory_total_mib": 97887,
-        "cuda_process": true,
-        "colab_exec_ok": true,
-        "task": "granite8b-hard-b1-7",
-        "samples": [
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T04:35:44+00:00",
-            "gpu_utilization_pct": 100,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T04:45:45+00:00",
-            "gpu_utilization_pct": 98,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          },
-          {
-            "kind": "gpu_telemetry",
-            "observed_utc": "2026-12-04T04:55:46+00:00",
-            "gpu_utilization_pct": 98,
-            "memory_used_mib": 93291,
-            "memory_total_mib": 97887,
-            "cuda_process": true,
-            "colab_exec_ok": true
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-04T04:58:17+00:00",
+      "checkpoint_commit": "e84f0ddafa326a753c79e4ce116efb8dfaf000f8"
     }
   },
   "pools": {
@@ -552,6 +508,5 @@
       ],
       "task": "qwen7b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-04T04:56:08+00:00"
+  }
 }
