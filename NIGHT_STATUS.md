@@ -20,10 +20,10 @@ Data commit `a6e0d3ce1434e239b01b8f6553dfb5fb2b9d1735`
 
 ## G4 96GB
 
-- Current task `qwen1.5b-t0.7-hard-b0` · running
-- Questions 0/100
+- Current task `qwen1.5b-t0.7-hard-depth` · connecting
+- Questions 0/49
 - Last checkpoint UTC 2026-12-04T13:02:28+00:00 · `a6e0d3ce1434e239b01b8f6553dfb5fb2b9d1735`
-- GPU heartbeat 2026-12-04T13:06:18+00:00 · 84% GPU
+- GPU heartbeat 2026-12-04T13:16:43+00:00 · 88% GPU
 - Retries 0 · No reported error
-- Next `qwen1.5b-t0.7-hard-depth`
+- Next `qwen7b-t0.7-hard-1024`
 
