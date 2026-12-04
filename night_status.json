@@ -459,10 +459,10 @@
       },
       "checkpoint_utc": "2026-12-04T15:21:24+00:00",
       "checkpoint_commit": "41167211c9e6ff0d79c7b4a3ad88b6eb3745882a",
-      "last_heartbeat": "2026-12-04T15:23:50+00:00",
+      "last_heartbeat": "2026-12-04T15:33:49+00:00",
       "gpu_utilization_pct": null,
       "gpu_telemetry": {
-        "observed_utc": "2026-12-04T15:23:41+00:00",
+        "observed_utc": "2026-12-04T15:33:41+00:00",
         "gpu_utilization_pct": null,
         "memory_used_mib": null,
         "memory_total_mib": null,
@@ -473,6 +473,15 @@
         "samples": [
           {
             "observed_utc": "2026-12-04T15:23:41+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+            "colab_exec_ok": false,
+            "colab_exec_error": "CalledProcessError"
+          },
+          {
+            "observed_utc": "2026-12-04T15:33:41+00:00",
             "gpu_utilization_pct": null,
             "memory_used_mib": null,
             "memory_total_mib": null,
@@ -788,5 +797,5 @@
       "task": "qwen1.5b-t0.7-hard-b0"
     }
   },
-  "last_heartbeat": "2026-12-04T15:23:50+00:00"
+  "last_heartbeat": "2026-12-04T15:33:49+00:00"
 }
