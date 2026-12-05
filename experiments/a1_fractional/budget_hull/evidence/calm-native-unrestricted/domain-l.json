@@ -1,0 +1,153 @@
+{
+  "all_censored": false,
+  "arms": {
+    "simple_prefix": {
+      "attempts": 288,
+      "delivered": 185,
+      "delivery": 0.6423611111111112,
+      "delivery_p50_s": 0.9112294499991549,
+      "delivery_p95_s": null,
+      "raw_penalty_rows": 36853.333333333336,
+      "restricted_s": 1.7803768585208546,
+      "spent_rows": 36853.333333333336,
+      "terminations": {
+        "complete": 185,
+        "draw_cutoff": 103
+      }
+    },
+    "vector_mendo_c": {
+      "attempts": 288,
+      "delivered": 139,
+      "delivery": 0.4826388888888889,
+      "delivery_p50_s": null,
+      "delivery_p95_s": null,
+      "raw_penalty_rows": 44167.11111111111,
+      "restricted_s": 2.3384865573576437,
+      "spent_rows": 44167.11111111111,
+      "terminations": {
+        "complete": 139,
+        "draw_cutoff": 149
+      }
+    },
+    "weighted_prefix": {
+      "attempts": 288,
+      "delivered": 175,
+      "delivery": 0.6076388888888888,
+      "delivery_p50_s": 0.8964022540003498,
+      "delivery_p95_s": null,
+      "raw_penalty_rows": 38645.333333333336,
+      "restricted_s": 1.9091510123958528,
+      "spent_rows": 38645.333333333336,
+      "terminations": {
+        "complete": 175,
+        "draw_cutoff": 113
+      }
+    }
+  },
+  "article_clusters": 48,
+  "inference_scope": "paired article-cluster percentile CI and bounded one-sided delivery LCB; whole comparison-family correction; assumes independent article clusters",
+  "inputs_scope": "same dedicated L runtime, one article each",
+  "lead_minus": {
+    "vector_mendo_c": {
+      "delivery": {
+        "bounded_joint_lcb": 0.04086185028403422,
+        "delta": 0.1597222222222222,
+        "paired_article_ci": [
+          0.0763888888888889,
+          0.25
+        ]
+      },
+      "raw_penalty_rows": {
+        "delta": -7313.777777777777,
+        "paired_article_ci": [
+          -11206.666666666666,
+          -3664.444444444444
+        ]
+      },
+      "restricted_s": {
+        "delta": -0.5581096988367891,
+        "paired_article_ci": [
+          -0.8600817816522827,
+          -0.28163194667189534
+        ]
+      },
+      "spent_rows": {
+        "delta": -7313.777777777777,
+        "paired_article_ci": [
+          -11206.666666666666,
+          -3664.444444444444
+        ]
+      }
+    },
+    "weighted_prefix": {
+      "delivery": {
+        "bounded_joint_lcb": -0.07715158196580489,
+        "delta": 0.034722222222222224,
+        "paired_article_ci": [
+          -0.04513888888888889,
+          0.11458333333333333
+        ]
+      },
+      "raw_penalty_rows": {
+        "delta": -1792.0,
+        "paired_article_ci": [
+          -5594.222222222222,
+          1939.1111111111109
+        ]
+      },
+      "restricted_s": {
+        "delta": -0.12877415387499824,
+        "paired_article_ci": [
+          -0.3969625797690644,
+          0.13829699291274028
+        ]
+      },
+      "spent_rows": {
+        "delta": -1792.0,
+        "paired_article_ci": [
+          -5594.222222222222,
+          1939.1111111111109
+        ]
+      }
+    },
+    "weighted_prefix_minus_vector_mendo_c": {
+      "delivery": {
+        "bounded_joint_lcb": -0.002688665402558637,
+        "delta": 0.125,
+        "paired_article_ci": [
+          0.02777777777777778,
+          0.22916666666666666
+        ]
+      },
+      "raw_penalty_rows": {
+        "delta": -5521.777777777777,
+        "paired_article_ci": [
+          -10103.111111111111,
+          -1293.7777777777774
+        ]
+      },
+      "restricted_s": {
+        "delta": -0.4293355449617908,
+        "paired_article_ci": [
+          -0.7774137067669942,
+          -0.10737115009061107
+        ]
+      },
+      "spent_rows": {
+        "delta": -5521.777777777777,
+        "paired_article_ci": [
+          -10103.111111111111,
+          -1293.7777777777774
+        ]
+      }
+    }
+  },
+  "manifest_sha": "257b25939b7a01874a97782ae8d58520059364ad06f780c4f82ebc2f1d3c9521",
+  "metric_scope": "all attempts; completion-conditioned exactness and uncapped speed not claimed",
+  "mode": "native",
+  "per_article_reps": 6,
+  "plan_sha": "e532679024dd3d5f3ed4f060d28ec0548a7002edf671ddfa88dce78afa31e369",
+  "schema": "calm-l-wikitext103-domain-v1",
+  "stage": "holdout",
+  "verdict": "TRANSFER_NOT_ESTABLISHED"
+}

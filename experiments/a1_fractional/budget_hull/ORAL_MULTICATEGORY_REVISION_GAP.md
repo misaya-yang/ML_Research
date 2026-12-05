@@ -14,9 +14,7 @@ or that the tail of the stopping time has a second moment.
 Let beta=alpha−gamma and b0=beta²(K−1)/(2K). The information
 bound is Cr≥b0. For every K≥3 there is a constant δ_K>0 such
 that any exact family with r→0 has liminf Cr≥b0(1+δ_K).
-In particular for K=3 one may take
-
-    δ_3 = [(sqrt(617)−5)/296]^2 > .0044.
+For K=3 the certified unconditional increment is log(25/9)/32 = 3.19266%. If the provisional cost is o(C), the stronger increment is 7.1797%. The earlier elementary witness below gives δ_3 = [(sqrt(617)−5)/296]^2 > .0044.
 
 This is a strict obstruction for every causal algorithm, not just a
 pairwise construction. It does not give the sharp K≥3 optimum.
@@ -166,8 +164,8 @@ expected total cost there. In this class,
 
     liminf Cr ≥ beta² (K−1)^3 / [K+(K−2)sqrt(K)]².
 
-For K=3 the constant is (8eta^2/(3+sqrt3)^2), 7.18%
-above the Fisher constant (rather than the general 1.444%
+For K=3 the constant is 8β²/(3+√3)², 7.18%
+above the Fisher constant (rather than the general 3.193%
 bound). This is a conditional lower bound, not an achievable
 constant. It applies to any final exact algorithm, without a
 fixed pair or a separately drawn proposal.
@@ -212,7 +210,7 @@ For the unconditional ternary result, keeping the Taylor
 remainder gives (1 le (48/log 2)(Cr/b0-1)+O(Cr^2)).
 Since the explicit pair strategy is feasible with r=O(1/C),
 the same analysis gives a lower bound on optimal ternary risk
-(b0(1+log 2/48)/C-O_eta(C^{-2})), not just a subsequential
+(b0(1+log 2/48)/C-O_β(C^{-2})), not just a subsequential
 strictness statement.
 
 ### A continuous startup-vs-revision lower frontier
@@ -251,8 +249,8 @@ subharmonic obstruction already proved.
 
 The simpler sixth-power witness can be strengthened without changing
 the stochastic argument. Use the same scaled tangent coordinate z,
-let (P(z)=(1-z^6)(1-z^6/8)^3), (arepsilon=3/4), and set
-(f(x)=log[(arepsilon^2+|P(z)|^2)/(arepsilon^2+1)]/
+let (P(z)=(1-z^6)(1-z^6/8)^3), (ε=3/4), and set
+(f(x)=log[(ε^2+|P(z)|^2)/(ε^2+1)]/
 log(25/9)). Again f is smooth and subharmonic, equals zero at 0
 and −1 at all six roots, and has bounded second and third
 derivatives. For both types of contact points D the polynomial
@@ -261,13 +259,13 @@ certificate gives the uniform quadratic envelope
     f(x) ≤ f(D) + [32/(2 log(25/9))] ||x−D||².
 
 At a unit root, rotational invariance reduces to z=1+w. Bound
-(|P(1+w)|/arepsilon) by the nonnegative polynomial of absolute
+(|P(1+w)|/ε) by the nonnegative polynomial of absolute
 Taylor coefficients evaluated at (|w|). Let (c_j) be the
 coefficients of its square. To majorize this by
 (exp(32|w|^2)-1), at each even power (2j) use
-(ell=lfloor 1024sfloor/1024) of the remaining slack (s)
+ℓ = floor(1024s)/1024 of the remaining slack (s)
 to absorb (c_{2j+1}|w|^{2j+1}) by AM–GM and charge
-(c_{2j+1}^2/(4ell)) to the next degree. All 24 residual
+c_(2j+1)²/(4ℓ) to the next degree. All 24 residual
 even slacks are strictly positive by exact rational arithmetic.
 At 0, bound (|P(z)|) by ((1+|z|^6)(1+|z|^6/8)^3)
 and compare its normalized square with the same exponential;
@@ -276,7 +274,7 @@ all eight positive coefficients pass directly. Run
 claims, without models, floating-point tolerances or GPU work.
 
 The stopped test therefore gives
-(liminf Cr ge (eta^2/3)[1+log(25/9)/32]) for K=3.
+liminf Cr ≥ (β²/3)[1+log(25/9)/32] for K=3.
 The 3.19266% is a certified increment over Fisher for general
 causal samplers at uniform, not an assertion that this bound is
 attained. Stronger fast-preview bounds have an extra premise and

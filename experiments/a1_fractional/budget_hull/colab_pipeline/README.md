@@ -26,7 +26,7 @@ python -Bu "$P" cpu --npz "$QWEN_RUN/npz" --out "$CPU_RUN" --reps 128
 ```
 
 - G4 的 CALM 缓存和兼容 overlay（若该机需要）沿用已验证环境；无缓存记阻塞，不偷偷换模型或装环境。
-- G4 回传 readback/patch1024-holdout.00.zip 至 .05.zip 及总表；A100 回传 npz/manifest.json 与两个独立阶段回执。M4 本机当前输入见 PIPELINE_STATE_20261204.md，原始文本、模型、输出不提交。
+- G4 回传 readback/patch1024-holdout.00.zip 至 .05.zip 及总表；A100 回传 npz/manifest.json 与两个独立阶段回执。原始文本、模型、输出不提交。
 - pipeline.jsonl 区分 started、verified、failed。再次传同版本/同输入自动跳过 SHA 已验阶段；保留部分 npz 和逐语境结果。更换运行时配置、面板或重复数需开新目录，不能混为同一实测。
 - 现有 monitor 负责回传和同步，不新增重复定时任务。通知已验真机首批、阶段切换、决策相关结果。
 

@@ -59,7 +59,7 @@ The negative log of the probability all group-source counts reach u on a fixed l
 
 This support-overlap separation is a derived corollary, not an assumption of the hard general theorem. An open next theoretical target is degree-uniform competitiveness on heterogeneous inputs, but it is not necessary to finish the fixed-degree paper. If chasing sharper leading constants separately, the earlier high-degree uniform lower and upper coefficients are 2 and 3/2+sqrt(2), not equal. The abbreviated Pro answer supplies no replacement theorem with identical leading constants. No simulation, new experiment, commit or push performed here.
 
-**Strengthening:** [Approximation-robust proof](monomial_approximation_robustness.md)
+**Strengthening:** [Approximation-robust proof](https://github.com/misaya-yang/ML_Research/blob/2cf0b00/experiments/pro_screen/theory_review_20261130/monomial_approximation_robustness.md)
 extends the fixed-degree lower bound and the grouped separation to
 algorithms allowed any fixed universal TV error strictly below 1/2.
 It also gives a constant-confidence lower bound on every input.

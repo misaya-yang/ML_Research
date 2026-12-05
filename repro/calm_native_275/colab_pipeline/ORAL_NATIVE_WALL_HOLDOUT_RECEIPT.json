@@ -1,0 +1,71 @@
+{
+  "approximate_table_sha256": "c8e2700172eb1f68a35062f036fd159e76bb2c051c0ce7be3a7e0053d2ffebab",
+  "arms": {
+    "broad_approx320": {
+      "capped_p95_ms": 5.152889,
+      "full_completion_physical_mean": 320,
+      "ontime": 288,
+      "physical_mean_at_cap": 320,
+      "requests": 288,
+      "restricted_mean_ms": 5.066298034722222,
+      "source_failures": 0
+    },
+    "edge_exact": {
+      "capped_p95_ms": 13.233026,
+      "full_completion_physical_mean": 362.6666666666667,
+      "ontime": 288,
+      "physical_mean_at_cap": 362.6666666666667,
+      "requests": 288,
+      "restricted_mean_ms": 5.915602743055556,
+      "source_failures": 0
+    },
+    "global_exact": {
+      "capped_p95_ms": 5.252419,
+      "full_completion_physical_mean": 325.55555555555554,
+      "ontime": 288,
+      "physical_mean_at_cap": 325.55555555555554,
+      "requests": 288,
+      "restricted_mean_ms": 5.259039118055555,
+      "source_failures": 0
+    },
+    "mendo_exact": {
+      "capped_p95_ms": 8.132058,
+      "full_completion_physical_mean": 454.6666666666667,
+      "ontime": 288,
+      "physical_mean_at_cap": 454.6666666666667,
+      "requests": 288,
+      "restricted_mean_ms": 7.2113791875,
+      "source_failures": 0
+    }
+  },
+  "contexts": 24,
+  "exact_comparisons": {
+    "edge_exact": {
+      "cluster_percentile_95": [
+        0.8390333106596528,
+        0.9433744678565191
+      ],
+      "restricted_time_ratio": 0.8890115422691706
+    },
+    "mendo_exact": {
+      "cluster_percentile_95": [
+        0.71419919876596,
+        0.7473558852731977
+      ],
+      "restricted_time_ratio": 0.7292695310172324
+    }
+  },
+  "exact_table_sha256": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+  "mock": false,
+  "native_preflight_pass": null,
+  "protocol": {
+    "deadline_ms": 1000,
+    "global_table_sha256": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+    "hard_physical_cap": 2048,
+    "profile_state": "authorized-queue-slot",
+    "reps": 12,
+    "scenario": "fresh-holdout"
+  },
+  "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+  "scope": "single request, warm prefix, same micro64 FIFO"
+}

@@ -1,0 +1,8 @@
+{
+  "deadline_ms": 1000,
+  "global_table_sha256": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+  "hard_physical_cap": 2048,
+  "profile_state": "authorized-queue-slot",
+  "reps": 12,
+  "scenario": "fresh-holdout"
+}

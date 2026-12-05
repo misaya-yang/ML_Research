@@ -1,0 +1,230 @@
+{
+  "dev": 4,
+  "holdout": 32,
+  "preflight_source": "8b80357ed6b8bfd4ded2d218f20c72404e73951886f8499f922ad21f65c538fa",
+  "prompts": [
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1836",
+      "prompt_sha256": "0e445d93d1c315d83d7bc0183ca10f41af3752281169723c4f32f08103088d15",
+      "split": "alpha275-unscored-dev"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3086",
+      "prompt_sha256": "c83006dd13f8d38510b975ca7ed2f7ba659f8e1a122a2aa3e311d758230c9445",
+      "split": "alpha275-unscored-dev"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1882",
+      "prompt_sha256": "04706b2a8c8e501453671755a36115ebb2a59398cd42c36e4c4d498a801c5623",
+      "split": "alpha275-unscored-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-21",
+      "prompt_sha256": "f502d65f8e79ac87c98f6a664d705f6436c4f2f2e6e068785502be47e4f034e2",
+      "split": "alpha275-unscored-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3017",
+      "prompt_sha256": "4f0ec426a524597538c9ba9f09d9edf8a647432e3a0a60f11a08d483e3556ba0",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3031",
+      "prompt_sha256": "f7b2a67c0017b4ef5b2fbd77e115537168216a6c0ddd55b7db21bef13a80b06d",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1200",
+      "prompt_sha256": "63c862a8c28edfe5c52fcaf89dbabe214f97bcb782695e40d21122b4a01bd186",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-654",
+      "prompt_sha256": "9207e6e895e3c9aa540b552b8d49653976c589bb007898497a223a3bce84074c",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2442",
+      "prompt_sha256": "703c27ad2ef24161ddef3521b4bb6923053eb95faeed7a27ad34e35c751d3aaf",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3037",
+      "prompt_sha256": "6bdecbf710929af3d7dfaefd2c8ff37976730e3ac2004056ef066a8f8e2fef30",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2415",
+      "prompt_sha256": "e7718c2b7c52996c2c7f7cd19f29a090ce3755a01406b73d5c44fab8f55c3df6",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1816",
+      "prompt_sha256": "f0df9b6ab859a44394a90975fd3ac800eafed888f99729f0599ebaa59a151c10",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1236",
+      "prompt_sha256": "5d4170175256504bc0adbea1582ebbca4c5b28525ad92ca4a3b3b0a4ea14edb6",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1201",
+      "prompt_sha256": "985777e52eb8f086a2b6e050de53baa2e90dc67fac20005f4e4f1eebc5520c50",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1881",
+      "prompt_sha256": "3093d74ace81933a055e62f9385c389adcbd136e67b01fe91f9f364084963c3c",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1243",
+      "prompt_sha256": "211de1629ca70b16fa912ba228751303126bdd9248d9a5ba6a323b3adc25e5b3",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1897",
+      "prompt_sha256": "866e2627b871bad42c6e30d5b596dd03c8dd025bb4ac98499b0966f1127c6523",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-670",
+      "prompt_sha256": "b9c924700822d819767d8ffea8dd8e90fa3ae5bfeafc150ddc6bd51d467389a8",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3004",
+      "prompt_sha256": "4bedaaf12fc695db92886545ce8c84f8ba74f39651173ed9ce7a8b7f66b82a29",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2476",
+      "prompt_sha256": "7b4b91edccd7f226ce816acd3248190f1484657e5cfbb14ed670677538debb2c",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-2455",
+      "prompt_sha256": "63a5f4964cc63053813b16990b05cc2e8ad3850753696f0a44dae2ddb89a5d15",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1287",
+      "prompt_sha256": "f53eb82aa90e1ef20bacc2d61a49165f5dd33e600ec96f105d7677a18e6e68cb",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1285",
+      "prompt_sha256": "2fa5a5a8aa49ad7e13eb41cc0e171b529f6d32c8d9c05ad5ceff9ce0016d7f11",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1267",
+      "prompt_sha256": "016385499ce5e555386d059f40ffe2b70cdee740fdf053df05c0856ec027e5ee",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1283",
+      "prompt_sha256": "032a2ac4942ea609715f3698494456bbddea00fe17d03fe557228312be328190",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3027",
+      "prompt_sha256": "efbcc57f57654b80afbefd74578ce858112d5c41ea14e57b637c6a141d521e4f",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-16",
+      "prompt_sha256": "6f1d0828ea2c85951549f3b29aba643300712fcc8132979f3821b99f6bd4c252",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1297",
+      "prompt_sha256": "1ee71888131e2f4d651d33fa0f8b213364a279a221ac43bd23478d7b204fb382",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-696",
+      "prompt_sha256": "e338e8cf22a123614f9f5364745ae7da7af780af44fcbbec5e579c9ae5e54b20",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2446",
+      "prompt_sha256": "b2aa64aa3210be7bea166da106106b49dd0a7134d5c3a1b034371b0861a1e44b",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1846",
+      "prompt_sha256": "258ee21e569baacb147fac3277997766552189359ce44f7332d840dadc96796d",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3021",
+      "prompt_sha256": "5841987b07c415c2e5095bf39dad0aab252fab546b9a41bd048df65921dc191a",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2484",
+      "prompt_sha256": "27d30e66835a939dfb5fe9adff22e156984d8ba305cca832a47d28ed25395203",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3033",
+      "prompt_sha256": "913cff651b9d9c0296ebee955448cc203c9b6211d80715f0040b26249a904d96",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3044",
+      "prompt_sha256": "b385faef2d5837d61bf0bb2956dd14d59e5ab624627f7646f3f343078cc8657c",
+      "split": "alpha275-fresh-holdout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3042",
+      "prompt_sha256": "f655496cae513ccec3f11022c403d61ed124159a767ee55939ab46faa203d3d8",
+      "split": "alpha275-fresh-holdout"
+    }
+  ],
+  "seed_scope": "new32-alpha275-timing-predictive-bands-v1",
+  "source_panels": [
+    "55aab88a687ce55865d865d1cd4835587a68db5eeac1f1e1859d07138b682b60",
+    "2317ce85a21d74b0c24cb3eee47bf7e6f50aff6527626ce7770a3b969e2f1200",
+    "6386e09cabee9964b9e407002355c579403b0d705a59195fe7233ef54631b1bc"
+  ],
+  "stage": "input_freeze_only_no_dispatch"
+}

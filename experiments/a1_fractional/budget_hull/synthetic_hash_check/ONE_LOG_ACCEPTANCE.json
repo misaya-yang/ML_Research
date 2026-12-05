@@ -1,0 +1,188 @@
+{
+  "source_sha256": "28f1b8a517452e346aaf51360b8f6e8191e35e19d44edb8c7661b791b7a5ee41",
+  "scope": "IEEE reference regression only; no p or label ordering available to production sample_group; no conditional-on-cap exactness; CPU only",
+  "retry_billing": {
+    "single_seed": 1,
+    "single_attempts": 2,
+    "packet_seed": 0,
+    "packet_draws": 92,
+    "packet_cycles": 1,
+    "cuts": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      11,
+      12,
+      91
+    ],
+    "stage_counts": {
+      "cycle_collision": 2,
+      "wald_integer_collision": 4,
+      "wald_integer_batch": 4,
+      "wald_power_coin": 2,
+      "phase1_marks": 74,
+      "phase2_marks": 6
+    },
+    "external_failure_checks": 4
+  },
+  "calendars": {
+    "no_lookahead_calls": 0,
+    "inside_checkpoint_billed": 2,
+    "extension_billed": 6
+  },
+  "aliases_order": {
+    "aliased_integer_mismatch_rows_dropped": 1,
+    "aliased_fractional_failure_rows_dropped": 1,
+    "phase2_ordered_outputs_with_sentinels": 3,
+    "physical_marks_cases": [
+      12,
+      4
+    ]
+  },
+  "bulk_numeric": {
+    "bulk_zero_pass_checks": 18,
+    "integer_clock_all_one_cases": 3,
+    "virtual_log_width": 589.1751034759535,
+    "virtual_max_tail": 1.4576454504368462e-256,
+    "max_relative_lgamma_diagnostic": 0.000566921000231222
+  },
+  "limits_rare": {
+    "width_abort_paid": [
+      3,
+      8
+    ],
+    "rows_abort_paid": 0,
+    "countably_infinite_infinite_mean_R": {
+      "complete": 23,
+      "raw_cap": 1
+    },
+    "concentrated_near_one": {
+      "complete": 12
+    }
+  },
+  "analytic_negative_controls": {
+    "alias_repeat_tv": "459/8968",
+    "fastest_first_bias": "1/4",
+    "fastest_sorted_ordered_pair_TV": "1/4"
+  },
+  "unguarded_product": [
+    {
+      "alpha": 1.5,
+      "m": 2,
+      "trials": 768,
+      "p_value": 0.49178820777577614,
+      "raw_mean": 57.09375,
+      "phase2_groups": 661,
+      "raw_max": 287,
+      "counts": [
+        [
+          60,
+          54,
+          95
+        ],
+        [
+          50,
+          64,
+          88
+        ],
+        [
+          95,
+          93,
+          169
+        ]
+      ],
+      "q": [
+        0.28251774132606694,
+        0.28251774132606694,
+        0.4349645173478661
+      ],
+      "stages": {
+        "cycle_collision": 1030,
+        "wald_integer_batch": 1715,
+        "wald_power_coin": 2944,
+        "phase1_marks": 33510,
+        "phase2_marks": 4649
+      }
+    },
+    {
+      "alpha": 2.75,
+      "m": 2,
+      "trials": 768,
+      "p_value": 0.1395188281382532,
+      "raw_mean": 313.34375,
+      "phase2_groups": 615,
+      "raw_max": 1258,
+      "counts": [
+        [
+          283,
+          125,
+          42
+        ],
+        [
+          146,
+          66,
+          15
+        ],
+        [
+          47,
+          33,
+          11
+        ]
+      ],
+      "q": [
+        0.6167837289472868,
+        0.27960915216013144,
+        0.10360711889258162
+      ],
+      "stages": {
+        "cycle_collision": 3212,
+        "wald_integer_collision": 12996,
+        "wald_integer_batch": 12996,
+        "wald_power_coin": 6154,
+        "phase1_marks": 199618,
+        "phase2_marks": 5672
+      }
+    },
+    {
+      "alpha": 3.25,
+      "m": 2,
+      "trials": 768,
+      "p_value": 0.4878638248069438,
+      "raw_mean": 790.3177083333334,
+      "phase2_groups": 254,
+      "raw_max": 1767,
+      "counts": [
+        [
+          133,
+          120,
+          74
+        ],
+        [
+          119,
+          95,
+          57
+        ],
+        [
+          58,
+          61,
+          51
+        ]
+      ],
+      "q": [
+        0.41957094664204286,
+        0.34844060614296724,
+        0.23198844721499007
+      ],
+      "stages": {
+        "cycle_collision": 7076,
+        "wald_integer_collision": 37461,
+        "wald_integer_batch": 37461,
+        "wald_power_coin": 12495,
+        "phase1_marks": 509240,
+        "phase2_marks": 3231
+      }
+    }
+  ]
+}

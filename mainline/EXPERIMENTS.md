@@ -1,6 +1,6 @@
 # 核心实验报告：Wald-Stopped 精确幂采样
 
-截至 2026-12-04 21:50 EST。每个数字后面给出来源文件。
+更新于 2026-12-05 UTC。以下区分原生实机、旧数据回放和 CPU 证书。
 
 - `evidence/…` 是 Git 内的精简回执。
 - `results/local_runs/…` 只在本机，不入 Git，其 SHA-256 记录在 Git 内回执里。
@@ -9,6 +9,17 @@
 简称：
 - `S` = [evidence/20261204_summary.json](../experiments/a1_fractional/budget_hull/evidence/20261204_summary.json)
 - `G4` = [box_g4_20261204/G4_RESULTS.md](box_g4_20261204/G4_RESULTS.md)
+
+## 当前核心实验：有序整组交付
+
+- **α=2.75 三阶段 vs 串行精确，原生 G4。** 32 个新 CALM-L 二选一语境、每臂 384 次。192 抽前交付 142/384 vs 44/384（+25.52 pp，95% 区间 [13.80, 36.46]）；256 抽时 +26.82 pp [10.42,42.45]。全体平均 4.477 vs 4.465 ms，没有墙钟优势。[回执与分析](../experiments/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_NATIVE_RESULT.md)
+- **可修订预览 vs 固定近似，独立原生 G4。** 24 个语境、每臂 288 次。平均首答 3.618 vs 4.072 ms，p95 4.164 vs 4.142 ms；288/288 最终有序标签与精确对照相同，18 个真正预览全修订，没有可复用的整组提前量。[原生回执](../experiments/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_HYBRID_HOLDOUT_RECEIPT.json)
+- **不能外推的部分。** 这些实验限制在固定前缀的二元标签，并不证明整段自由生成更好。Joint90 对强自适应近似的原生试验未封存；目前只有 [CPU 证书](../experiments/a1_fractional/budget_hull/adaptive_approx_275/README.md)。完整决策与复跑入口见 [CORE](../experiments/a1_fractional/budget_hull/CORE_20261205.md)。
+
+## 整组服务外推：强基线没有被击败
+
+- **H1，CALM 原生 48 个语境，4 秒且 65,536 物理抽上限。** Simple 73/192、加权前缀 81/192、CFTP-Mendo 对照 40/192。Simple 对最强对照为 −4.17 pp [−11.46,+3.13]（逐比较配对 95% 区间），不能用打赢 Mendo 代替打赢调好的对照。[封存回执](../experiments/a1_fractional/budget_hull/evidence/calm-native-unrestricted/h1.json)
+- **Domain-L，WikiText 的 48 篇文章、每篇 6 次。** Simple 185/288、加权前缀 175/288、Mendo 139/288；预注册判定未建立跨域迁移。这不是整段语义质量评估。[封存回执](../experiments/a1_fractional/budget_hull/evidence/calm-native-unrestricted/domain-l.json)
 
 ## 1 同等逻辑抽数下，Wald-Stopped 对 CFTP+Mendo：PASS
 
@@ -53,13 +64,10 @@ CALM 原生四 token，旧 A100 归档按 32,768 次逻辑抽样重切，每臂 
 | N7 中期（嵌套抽稀 2^20→2^24） | ratio 一直在涨，预注册的 $a-bN^{-c}$ 拟合不收敛 | KILL（中期）；2^25 和 2^26 终判为 UNFINISHED |
 | S11：Qwen 精确 logits，α=1.5 | 对 floor 为 1.80 / 1.59 / 1.42（M=8/128/256）；对精确 CFTP-Mendo 为 0.90 → 0.71 | 对 floor KILL，对 Mendo PASS |
 
-**解释。** 这与 [THEORY.md §2](THEORY.md#2-联合批采样与尾部深度g4-新增box-快照) 的 D1/D2 一致：CALM 尾部 θ≈0.72–0.86，大于 b，所以“打败 floor”主要来自直方图截断；在真实分布上，任何精确算法的期望成本都是无穷。原始 JSON 留在 box 和 G4 上，路径见 `G4` 各节。预注册文件在 [prereg/](box_g4_20261204/prereg/)。
+**解释。** 有限直方图上观察到的成本优势随深度缩小；这与 D1/D2 的条件性预测一致。若源确为满足 θ>b 的无限支持谱，任何精确算法的期望成本无穷。CALM 拟合本身不证明此条件。原始 JSON 留在 box 和 G4 上，路径见 `G4` 各节。预注册文件在 [prereg/](box_g4_20261204/prereg/)。
 
-## 6 尚未进入本报告
+## 6 仍需完成
 
-以下内容在进行中或尚未合并，本报告没有引用其中任何数字：
-
-- `experiments/a1_fractional/budget_hull/REPORT_20261204_AIR.md`：另一个 agent 21:31 仍在写，未提交。
-- Dots 分支 `dots/a1-integer-crossover-20261204` 和 `dots/a1-moment-proof-20261204`：仍在活跃提交，未合并。
+N7 深层阶段、Joint90 对强自适应近似的原生验证都不列为已完成结果。
 
 更细的逐项索引：[EXPERIMENT_INDEX_20261204](../experiments/a1_fractional/budget_hull/EXPERIMENT_INDEX_20261204.md) · [INTEGRATED_EMPIRICAL](../experiments/a1_fractional/budget_hull/INTEGRATED_EMPIRICAL_20261204.md)。

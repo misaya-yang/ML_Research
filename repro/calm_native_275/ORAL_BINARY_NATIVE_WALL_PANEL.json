@@ -1,0 +1,179 @@
+{
+  "approach": "unused public BoolQ IDs outside both older panels; gold and outputs excluded",
+  "cold_start_rounds_per_arm": 0,
+  "phase": "frozen_inputs_only_no_authority_to_launch",
+  "prompts": [
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1250",
+      "prompt_sha256": "84af16e3e8d17b4f495f0c3a531944f08f3089ed2084ffa329320626e735c531",
+      "split": "timing-unscored-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-620",
+      "prompt_sha256": "327f9544ebd7fa2fa94c4fa1b6e8e52595f17ff2f0a31e0c371a9ad631f5cab1",
+      "split": "timing-unscored-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1867",
+      "prompt_sha256": "460437050299f27ff64c63d02abb01b39b85e00ddc5589364bd615cee29faff7",
+      "split": "timing-unscored-dev"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3020",
+      "prompt_sha256": "0192ec353c8b274669e1729b9ac7823f4d66782cff9cd5cefc78161ca6301f45",
+      "split": "timing-unscored-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-75",
+      "prompt_sha256": "51417b906bed045bc2ad8784755bd9cdc4ed92d08bb8cb4fcd9b26a28f5f378e",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1829",
+      "prompt_sha256": "7ad30c684ac6d7db0ad0bf4ce4f37baad051091897308bab6b285a16b4885ce4",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1826",
+      "prompt_sha256": "56f85391c7df717a9039fe5383b1165b4ae4de4519eb61f4aa53c37aa396f2a9",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-639",
+      "prompt_sha256": "c6556176e268d10fba30ae134293dd286dc79eedd7672042214778f8f75800cc",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-0",
+      "prompt_sha256": "ffb17ef772fab2429835fb28a34e9c526b9f1d740190b688f90054b43d855b5a",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3097",
+      "prompt_sha256": "db6a1fcaf459f71e0ee52b32d34f22a7ab45eb6c8144afd707ab638d1935b344",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1806",
+      "prompt_sha256": "4c347db892136146fbb715edc20de58690057def954666d56f1d736ad5fa5eba",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1873",
+      "prompt_sha256": "28fde50eadfc1e67633d54167a6c4708f63997b8eb2041ac461bc5cb68ac04ea",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-694",
+      "prompt_sha256": "9b005a986e5caff1137489aa65ea680f3bfdb689992d821497ac70ebfe696aa4",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1264",
+      "prompt_sha256": "32bf833a1cf896ff6e2545b6326fbb30b0518ae76ea63834ef55373a411d51e5",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1852",
+      "prompt_sha256": "a76fb15bc717bd437f6e6d7dccdff311badbc0a3fa6e4d39ddd124e83be75a63",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2430",
+      "prompt_sha256": "6a6ac788c991986c3a9b96d22251034960a063c099dfe2a67eeeb3675c34f700",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1269",
+      "prompt_sha256": "f4b6d6166439318cd9773da874a535c39ae216c1e6b30e4cd20082a97c430796",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1847",
+      "prompt_sha256": "f5fb0c6acce178d4e7f0230de446713165b8e0dabfd0e719196bc871d9f69a50",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-87",
+      "prompt_sha256": "f7ec12cb83daf7c745a402b623a73b5a1455676bc5763b176f2177d465d28258",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1259",
+      "prompt_sha256": "fbe96694d3fd1d402a25dc5adcbef2f25d12d21f8ef2bb32aab1262e4dea10cb",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-681",
+      "prompt_sha256": "21e621f0050b851d37eea7b6e8af3255e6d48a5a76bcf6457feac313506da0cb",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-629",
+      "prompt_sha256": "9826258be3d95cf7dff125d83179b23c23506e78a0dcedfdf247ac226be6b5ba",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-83",
+      "prompt_sha256": "bce0db42205c139bcfe390deef6d3e986222f06afd4017187700e3dfbde15f18",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1286",
+      "prompt_sha256": "6805006b8f4e4d842d77c4489b0c4d840e61f54ccf7d9a98f76a9ab8b8c03f41",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-621",
+      "prompt_sha256": "ba0727a0579f0e8ee1915a65d08b1d0d6fbbab784a4b48652cd183a5f026bad6",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-637",
+      "prompt_sha256": "3459c059393e15cb99a2f8aea465756210695f6ead68c11a6e2831ac60c5a506",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-2413",
+      "prompt_sha256": "7573447e0ed46b35b4d150acc3257921343e5878335a7b62e5a48ca7b14e47ee",
+      "split": "timing-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-2467",
+      "prompt_sha256": "6a18f9fec9a0cd79cbb293a240704e851a1ba181f909ec9d3f248d7244a1cbcd",
+      "split": "timing-heldout"
+    }
+  ],
+  "seed": "native-calm-binary-wall-independent-v1",
+  "source_original_manifest_sha256": "55aab88a687ce55865d865d1cd4835587a68db5eeac1f1e1859d07138b682b60",
+  "unopened_late_timing": 24,
+  "unscored_dev": 4
+}
