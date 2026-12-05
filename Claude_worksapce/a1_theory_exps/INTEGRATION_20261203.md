@@ -24,7 +24,7 @@ Branch: `integration/20261203`.
 The integration changes also preserve complete JSONL records across a torn
 last line, forward smoke limits through the manifest runner, make GPQA
 opt-in, validate complete Table 3 grids/index coverage, keep separate exp7
-argmaxes, and add the [GPU runbook](RUNBOOK_GPU.md).
+argmaxes, and add the [GPU runbook](../../archive/runbooks/a1_theory_exps_RUNBOOK_GPU.md).
 No PDFs, model outputs, or new GPQA samples are tracked.
 
 ## Data and operation

@@ -1,6 +1,6 @@
 # G4 next run: can an exact attempt plus a fallback improve answers before a deadline?
 
-> 历史试验协议；保留其 panel/runner 作为对照，不是当前队列。现役入口：[有限预算与 CALM 确认](../../../experiments/a1_fractional/budget_hull/README.md)。
+> 历史试验协议；保留其 panel/runner 作为对照，不是当前队列。现役入口：[有限预算与 CALM 确认](../../experiments/a1_fractional/budget_hull/README.md)。
 
 Prior frozen 512-draw math replays did not beat voting. Prior CALM word runs show distribution fidelity and mean latency, not a correctness gain. This run asks a different question: can a capped exact attempt, with a reserved raw answer instead of abstention, improve **correct words delivered by 750 ms** against a tuned-class approximation? It also tests whether the apparent win is just recovering abstentions while worsening the output law.
 

@@ -47,7 +47,7 @@ k=2、m=2、n=8，均匀 8 标签的共同交付为 12.96% vs 最强固定独立
 
 补充三层结构结论：已知三档权重、标签随机置换时，罕见交付也不总能买回精确。给定任意 transcript 和拟输出标签（计数 j），揭示其余已观察标签的类型，剩余类型后验正比于 `(m_t−s_t)w_t^j`。因此对所有 transcript，中档后验至多 `max_j Q_j(mid)/(1−n/m_min)`，在任何仅依赖 transcript 的交付事件条件下仍成立。例 α=1.5，权重 (1,4,16)，数量 L×(64,8,1)：目标中档 1/3，任意整数 j 的中档 ≤2/7。n=o(L) 时，即使允许趋零的正交付率，最坏条件 TV 仍 ≥1/21−o(1)。这是对已有三层无弃权论证的有弃权加强，不是未知全域之外的普适应用声明。条件下所有输入均需有正交付，否则用最坏输入的服务下界判负。
 
-下一轮的可分流安排见 [PIPELINE.md](PIPELINE.md)。近邻中的 [Goyal–Sigman fixed-number factory](https://doi.org/10.1145/2133390.2133396) 和 [Mossel–Peres block simulation](https://arxiv.org/abs/math/0304143) 已有 Bernstein/多项式及有理表示，不能把分数幂不可在有界抽数精确交付这条代数推论当主要新颖性。
+下一轮的可分流安排见 [PIPELINE.md](../../../archive/runbooks/nextcard_PIPELINE.md)。近邻中的 [Goyal–Sigman fixed-number factory](https://doi.org/10.1145/2133390.2133396) 和 [Mossel–Peres block simulation](https://arxiv.org/abs/math/0304143) 已有 Bernstein/多项式及有理表示，不能把分数幂不可在有界抽数精确交付这条代数推论当主要新颖性。
 
 **实打实剪掉一条 GPU 支线：二元问题在 0.1% TV 容差下不需要分数精确。** 三次 IID 抽样，全相同就交付；2:1 时以 11/250 交付多数，否则弃权。其对单标签的未归一化概率是 `p³+3(11/250)p²(1−p)`。对 α=2.75，`binary_baseline.py` 用 Bernstein 系数和有理数验证对整个二元族 TV<.001。每块最低交付 28.3%；固定 30 抽按预定块顺序返回，第一个成功块的条件分布不变，最少交付 96.41%。因此后续实机不跑这类易分布来“证明精确不可或缺”；这是强近似负对照，不外推到多类。
 

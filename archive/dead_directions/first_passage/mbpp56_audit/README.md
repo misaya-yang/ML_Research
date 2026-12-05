@@ -13,4 +13,4 @@ python3 "$p/audit_reader_independent_certificates.py" \
   --compare-audit "$p/reference.json" --output "$run_dir/recomputed.json"
 ```
 
-`raw/` 是一份冻结计数回执；`code/` 是供 SHA-256 核验的六份原始源文件，不是独立可运行的模型包。`reference.json` 只保存审计能复核的总量和逐题字段。不重跑任何生成程序。更广的研究结论见[证据索引](../../../RESEARCH_INDEX.md)。
+`raw/` 是一份冻结计数回执；`code/` 是供 SHA-256 核验的六份原始源文件，不是独立可运行的模型包。`reference.json` 只保存审计能复核的总量和逐题字段。不重跑任何生成程序。更广的研究结论见[证据索引](../../../../RESEARCH_INDEX.md)。

@@ -22,7 +22,7 @@ Adjacent q2/q3 oracle fit (full-label TV) also gave .00924 in-sample. The full e
 
 Replay pulls multinomial batches from one archived raw half (counts include invalid draws); it then scores the outcome law against the powered reference in the other half. The fixed factorial mixtures use empirical factorial counts, not exact integer samplers. The head-tail arm pays for its 160-draw pilot within the same physical budget. Across contexts the trial-integrated TV values were about .176 for the empirical power plug-in, .073 for the .25/.75 factorial order-2/3 mixture, and .080 for the simple head-tail arm. Head-tail minus factorial mix: +.0071 [-.0005,+.0177]. This is not a deployed latency or p95 comparison. Held-out truth is approximated by the finite reference. Analytically averaging many replay outcomes cannot be compared directly with TV of only 96 observed hardware draws.
 
-Keep the [budget-dependent theorem](THEOREM.md), including the arbitrary-head version. Do not cite CALM as a real-world universal separation at tolerance .03. If further CALM application work is approved, compare the very strongest inexpensive order-2/3 baseline at a matched latency and output count, rather than sweeping more Wald variants. At present the stated positive-gap gate failed.
+Keep the [budget-dependent theorem](../../../experiments/a1_fractional/budget_hull/THEOREM.md), including the arbitrary-head version. Do not cite CALM as a real-world universal separation at tolerance .03. If further CALM application work is approved, compare the very strongest inexpensive order-2/3 baseline at a matched latency and output count, rather than sweeping more Wald variants. At present the stated positive-gap gate failed.
 
 ## Reproduce on the M4 checkout
 

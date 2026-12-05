@@ -18,6 +18,6 @@
 
 ## 历史、归档和边界
 
-- [旧 CPU 简报](STUDY.md)、[旧扩展计划](FOLLOWUP_STUDY.md)、[最初 48 语境结果](REPORT.md)是历史和复跑入口，不重新触发旧队列。现在只认上面的现役协议。
+- [旧 CPU 简报](../../../archive/superseded/budget_hull/STUDY.md)、[旧扩展计划](../../../archive/superseded/budget_hull/FOLLOWUP_STUDY.md)、[最初 48 语境结果](../../../archive/superseded/budget_hull/REPORT_48ctx_hull.md)是历史和复跑入口，不重新触发旧队列。现在只认上面的现役协议。
 - 原始 ZIP、答卷池、模型缓存、进程记录和运行时数据留各自的本机/卡上，不入 Git。文档里的 results/local_runs 链接指向本机证据；仓库中可独立查看的是上面的精简回执和源码。
 - 早期 Gemini 交接快照已移到 M4 同级归档，不再与本页争当前入口；M4 夜分支的原件仍在 Git 历史，不把重复的旧目录和状态快照重新合并到 main。

@@ -43,7 +43,7 @@
 
 ## 去重、保留和导航
 
-- **先看** [目前 G4 总报告](FOLLOWUP_REPORT.md) 和 [统一施工门槛](INTEGRATED_PLAN_20261204.md)，再下钻原始回执。无随机重来的条线并没有新增证据。早期 [凸包报告](REPORT.md) 与新报告用的是同一批 CALM 旧语境，前者保留回归锚点，不作为独立第二个研究样本。
+- **先看** [目前 G4 总报告](FOLLOWUP_REPORT.md) 和 [统一施工门槛](INTEGRATED_PLAN_20261204.md)，再下钻原始回执。无随机重来的条线并没有新增证据。早期 [凸包报告](../../../archive/superseded/budget_hull/REPORT_48ctx_hull.md) 与新报告用的是同一批 CALM 旧语境，前者保留回归锚点，不作为独立第二个研究样本。
 - `a1-critical-frontier-20261204` 无后缀目录主要是 Codex 启动/会话日志；真正科学主回执在带 `-y4ag2myo` 的根。不要把两目录各统计一次。硬件申请根 `a1-g4-safe-ccmBPs`、`a1-g4-guarded-request-8Vybbo` 是运营日志，不是实验。
 - **替代版，不计结果：** `prefix_stress/` 首稿被 `prefix_stress_fixed/` 代替；`wald640_reconcile/`、`wald640_reconcile_fixed/` 各有非零退出，由 `wald640_reconcile_receipt/` 代替；整数臂 `unit-test-failure-before-fix.log` 不是最终实现。可以后续做归档路径清理，保留失败证据；本次未移动、删除或覆盖。
 - **不同计量对象不可直接相减：** 旧 A100 96 次实际输出的经验全 TV .0888，G4 同/跨半的带控制变元估计 .0592 等，既不同臂又不同估计口径。词 law、patch law、数学答案 law 各自报，不把抽数比写成墙钟或精度收益。

@@ -17,7 +17,7 @@ def read(path):
         return json.load(f)
 
 
-agent = read("results/shared_assumption/official-score-receipt.json")
+agent = read("archive/dead_directions/shared_assumption/official-score-receipt.json")
 pools, counts, passes = Counter(), Counter(), 0
 for case in agent["cases"]:
     labels = case["patch_to_grade_by_alias"]
@@ -31,7 +31,7 @@ assert len(agent["cases"]) == 4 and passes == 9 and pools == {"all_right": 1, "a
 assert dict(counts) == agent["summary"]["correct_counts"]
 print("Agent: 4 tasks, 9/20 passing candidates, 2 tasks with no passing candidate:", dict(counts))
 
-ast = "experiments/agent_correctness/paired_ceiling/format-tests-13453"
+ast = "archive/dead_directions/agent_correctness/paired_ceiling/format-tests-13453"
 observations = read(ast + "/runs.json.gz")["observations"]
 forms = {arm: [sum(t["exit"] == 0 for t in observations[str(i)][arm]) for i in range(5)] for arm in ("callable", "string")}
 score = read(ast + "/scores.json")
@@ -58,7 +58,7 @@ assert aime["N"] == 60 and aime["gate"]["verdict"] == "PASS"
 assert all(concentration["by_k"][k]["pr_v2"]["acc"] < concentration["by_k"][k]["topmass_rule"]["acc"] for k in ("4", "5"))
 print(f"A1: {len(ratios)} development distributions; {median(ratios):.5f} median call ratio, 20/24 >1.5; 60 AIME; top-mass rule better")
 
-e6 = read("results/diffusion_audit/e6_summary.json")
+e6 = read("archive/dead_directions/diffusion_audit/e6_summary.json")
 delta, low, high = e6["paired"]["mdg_win+bank vs reweight_bank+iid_N"]["dTV"]
 assert e6["units"] == 128 and 0 < delta and low < 0 < high
 print(f"E6: 128 units, paired TV delta {delta:+.5f} [{low:+.5f}, {high:+.5f}]")

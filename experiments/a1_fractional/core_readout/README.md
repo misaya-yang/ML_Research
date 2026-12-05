@@ -33,4 +33,4 @@
 
 ## 有限预算凸包 · 2026-12-04
 
-[最新版实验与回执索引](../budget_hull/EXPERIMENT_INDEX_20261204.md)。最初的 48 语境回放保留为 [旧诊断](../budget_hull/REPORT.md)，不是新盲测。
+[最新版实验与回执索引](../budget_hull/EXPERIMENT_INDEX_20261204.md)。最初的 48 语境回放保留为 [旧诊断](../../../archive/superseded/budget_hull/REPORT_48ctx_hull.md)，不是新盲测。
