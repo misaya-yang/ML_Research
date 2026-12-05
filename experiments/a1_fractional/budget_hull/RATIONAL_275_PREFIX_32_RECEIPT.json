@@ -1,0 +1,18 @@
+{
+  "band_by_256_lower": 0.9744191034097374,
+  "band_rounded_paid_upper": 266.35800724647544,
+  "checked_nonnegative_coefficients": 34749,
+  "deterministic_raw_optimum": 88,
+  "deterministic_rounded_optimum": 128,
+  "fair_by_256": 0.9858162871664861,
+  "fair_rounded_paid_upper": 261.6489399673678,
+  "fair_scalar_by_256_upper": 0.28400812100092454,
+  "fair_scalar_rounded_paid_lower": 301.5887483935357,
+  "paths": {
+    "certain-unanimous-prefix": 31,
+    "exact-repair": 160,
+    "late-fast": 65
+  },
+  "pending_fast_rows": 912,
+  "table_sha256": "b311720abdf7f4c0d13131e400cecd520a345d750d842660d5f536e9ff0d7151"
+}

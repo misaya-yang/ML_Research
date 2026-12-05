@@ -1,0 +1,28 @@
+{
+  "alpha": "11/4",
+  "certified_all_labels_marked": true,
+  "coefficient_tests": 45705,
+  "fair_complete_joint_paid_mean_upper": 265.93398807019867,
+  "fair_direct_exact_logical_mean_lower": 279.26948230455935,
+  "fair_direct_serial_first256_delivery_upper": 0.28400812100092454,
+  "fair_direct_serial_paid_mean_lower": 301.5887483935357,
+  "fair_first256_delivery_lower": 0.9704063670384554,
+  "fair_joint_over_direct_paid_ratio_upper": 0.8817768881854571,
+  "near_direct_logical_lower": 272.70846123923843,
+  "near_interval": [
+    0.45,
+    0.55
+  ],
+  "near_joint_four_burst_delivery_lower": 0.9566513809114783,
+  "near_joint_paid_mean_upper": 271.3209449518565,
+  "outputs": 32,
+  "paid_support_pilot_at_most": 8,
+  "raw_fast": 248,
+  "runtime_routes": {
+    "exact-residual": 11,
+    "fast": 63,
+    "support-safe-serial": 8
+  },
+  "table_sha256": "dec49e3757e59fa33bb57f422797b7d525f3f7ed5ac2c44fbee38283271c46b5",
+  "uniformly_finite_global_expectation": true
+}

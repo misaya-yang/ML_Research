@@ -1,0 +1,15 @@
+{
+  "deterministic_raw_optimum": 88,
+  "fair_direct_serial_paid_lower": 301.5887483935357,
+  "fair_paid_upper": 252.20438456542817,
+  "nonnegative_coefficients": 35409,
+  "p_fair_at_192": 0.16324615022538347,
+  "p_fair_at_256": 0.9848218083886073,
+  "path_smoke": {
+    "certain-unanimous-prefix": 23,
+    "checkpoint-192": 81,
+    "checkpoint-256": 86,
+    "exact-repair": 194
+  },
+  "table_sha256": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+}

@@ -1,0 +1,125 @@
+{
+  "calibration_radius": "0.0152 per independently estimated p; inherited simultaneous 95% source confidence",
+  "certifying_grid_denominator": 10000,
+  "couplings": "independent=count/order original; opt=online common diagonal/monotone-residual counts, common rank order; no change in marginal marked laws",
+  "fixed_equal_weight_dev_contexts": 48,
+  "fixed_p_hat_certified": {
+    "change_reduction": [
+      0.045924073082,
+      0.045924073484
+    ],
+    "diagonal_independent_residual_hamming": [
+      0.067629476421,
+      0.067629477224
+    ],
+    "diagonal_independent_residual_hamming_reduction": [
+      0.003380693981,
+      0.003380694027
+    ],
+    "hamming_reduction": [
+      0.376371254102,
+      0.376371258344
+    ],
+    "independent_change": [
+      0.069408384787,
+      0.069408385458
+    ],
+    "independent_hamming": [
+      0.440620036542,
+      0.440620041541
+    ],
+    "monotone_change": [
+      0.037793220382,
+      0.037793220786
+    ],
+    "monotone_change_reduction": [
+      0.014308908677,
+      0.014308908812
+    ],
+    "opt_change": [
+      0.023484311704,
+      0.023484311977
+    ],
+    "opt_hamming": [
+      0.064248782438,
+      0.064248783199
+    ],
+    "repair": [
+      0.071099447922,
+      0.071099448606
+    ],
+    "shared_ranks_change": [
+      0.05559490902,
+      0.055594909567
+    ],
+    "shared_ranks_hamming": [
+      0.113116987575,
+      0.113116988773
+    ],
+    "shared_ranks_hamming_reduction": [
+      0.048868205135,
+      0.048868205577
+    ]
+  },
+  "numeric": "directed-integer polynomial Horner intervals at rational fourth-root odds; all digits outward to 1e-12, floating JSON display only",
+  "scope": "population expectations within this fixed panel; no new GPU, no latency or 6j path claim",
+  "simultaneous_source_95pct_enclosure": {
+    "change_reduction": [
+      0.030155882299,
+      0.066622148276
+    ],
+    "diagonal_independent_residual_hamming": [
+      0.054957313523,
+      0.083725324369
+    ],
+    "diagonal_independent_residual_hamming_reduction": [
+      0.002717002252,
+      0.00401576716
+    ],
+    "hamming_reduction": [
+      0.313974672006,
+      0.457293721067
+    ],
+    "independent_change": [
+      0.049877689815,
+      0.094908804273
+    ],
+    "independent_hamming": [
+      0.367347870377,
+      0.536602410029
+    ],
+    "monotone_change": [
+      0.029706587676,
+      0.047700142075
+    ],
+    "monotone_change_reduction": [
+      0.01024201259,
+      0.019107481042
+    ],
+    "opt_change": [
+      0.019415685982,
+      0.02863940082
+    ],
+    "opt_hamming": [
+      0.051920865295,
+      0.080058975065
+    ],
+    "repair": [
+      0.050539153062,
+      0.098675093288
+    ],
+    "shared_ranks_change": [
+      0.040376678546,
+      0.07561567494
+    ],
+    "shared_ranks_hamming": [
+      0.086173726884,
+      0.148143585018
+    ],
+    "shared_ranks_hamming_reduction": [
+      0.032619526022,
+      0.069767949314
+    ]
+  },
+  "source": "8b80357ed6b8bfd4ded2d218f20c72404e73951886f8499f922ad21f65c538fa"
+}

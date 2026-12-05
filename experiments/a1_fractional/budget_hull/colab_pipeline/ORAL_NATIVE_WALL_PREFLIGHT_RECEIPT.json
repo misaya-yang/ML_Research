@@ -1,0 +1,71 @@
+{
+  "approximate_table_sha256": "c8e2700172eb1f68a35062f036fd159e76bb2c051c0ce7be3a7e0053d2ffebab",
+  "arms": {
+    "broad_approx320": {
+      "capped_p95_ms": 6.510668,
+      "full_completion_physical_mean": 320,
+      "ontime": 16,
+      "physical_mean_at_cap": 320,
+      "requests": 16,
+      "restricted_mean_ms": 5.1999938125,
+      "source_failures": 0
+    },
+    "edge_exact": {
+      "capped_p95_ms": 13.204166,
+      "full_completion_physical_mean": 400,
+      "ontime": 16,
+      "physical_mean_at_cap": 400,
+      "requests": 16,
+      "restricted_mean_ms": 6.6239216875,
+      "source_failures": 0
+    },
+    "global_exact": {
+      "capped_p95_ms": 5.272328,
+      "full_completion_physical_mean": 320,
+      "ontime": 16,
+      "physical_mean_at_cap": 320,
+      "requests": 16,
+      "restricted_mean_ms": 5.19625275,
+      "source_failures": 0
+    },
+    "mendo_exact": {
+      "capped_p95_ms": 8.168947,
+      "full_completion_physical_mean": 452,
+      "ontime": 16,
+      "physical_mean_at_cap": 452,
+      "requests": 16,
+      "restricted_mean_ms": 7.2205676875,
+      "source_failures": 0
+    }
+  },
+  "contexts": 4,
+  "exact_comparisons": {
+    "edge_exact": {
+      "cluster_percentile_95": [
+        0.550640719160059,
+        1.0007908102381484
+      ],
+      "restricted_time_ratio": 0.7844677209583933
+    },
+    "mendo_exact": {
+      "cluster_percentile_95": [
+        0.6883401606523674,
+        0.7614326333537299
+      ],
+      "restricted_time_ratio": 0.7196460132900042
+    }
+  },
+  "exact_table_sha256": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+  "mock": false,
+  "native_preflight_pass": true,
+  "protocol": {
+    "deadline_ms": 1000,
+    "global_table_sha256": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+    "hard_physical_cap": 2048,
+    "profile_state": "authorized-queue-slot",
+    "reps": 4,
+    "scenario": "development-unscored"
+  },
+  "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+  "scope": "single request, warm prefix, same micro64 FIFO"
+}

@@ -1,0 +1,231 @@
+{
+  "dev": 4,
+  "earlier_panels": [
+    "55aab88a687ce55865d865d1cd4835587a68db5eeac1f1e1859d07138b682b60",
+    "2317ce85a21d74b0c24cb3eee47bf7e6f50aff6527626ce7770a3b969e2f1200",
+    "6386e09cabee9964b9e407002355c579403b0d705a59195fe7233ef54631b1bc",
+    "e8bd4e5dbcb8cb5aa1d41a592163bf69db174fd7ee92999b85b7370184bc7187"
+  ],
+  "holdout": 32,
+  "preflight_source": "8b80357ed6b8bfd4ded2d218f20c72404e73951886f8499f922ad21f65c538fa",
+  "prompts": [
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1854",
+      "prompt_sha256": "c49f161e427dca0f3733c6310d8e0555ede256311b8c133dd84a1d6ad0224def",
+      "split": "alpha275-three-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-687",
+      "prompt_sha256": "a0510f0c4fde5af172d97ee51bc04d4a455aeb204fc3747f4e84654d067cf12a",
+      "split": "alpha275-three-dev"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2471",
+      "prompt_sha256": "b74e30143e4678942f9b71cec2c0b488f2aa18e00eb9d6e7458aa4dc1def00b0",
+      "split": "alpha275-three-dev"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1251",
+      "prompt_sha256": "45ae82ef30abe24103a5507d670766859a17ae742bfc1e5d2f381f8e44419019",
+      "split": "alpha275-three-dev"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1872",
+      "prompt_sha256": "54649b334e0b08f4c7bf096f0b5539669001048e5c1c5dbd037aa2ef050eda37",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1810",
+      "prompt_sha256": "1fff7188ec55b78cf3680494acd0f02ab33b14064ff5fed866913f5b4b4b3c8c",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-18",
+      "prompt_sha256": "5d0a0f15e7b0db7469eec476e0a1935d0ddf6f4e485baad9006d6cd068411623",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3082",
+      "prompt_sha256": "0921cdafea101a1c303654ca6586cf7ad829601c2fd2cc2becc3bd275e877e5d",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-33",
+      "prompt_sha256": "808a734c991727527c14a1b6c3fa853fd9021a70c6e29882ea2ac041c3cae982",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3029",
+      "prompt_sha256": "d3323d4df8fe06a4bad6478d32e207704fe8bce7e79771c35ee9bb694dcef5e9",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1211",
+      "prompt_sha256": "7c040f66d2c19003be3cb2fc1f834d4b3baf911620196dd60272864c1f275a18",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-37",
+      "prompt_sha256": "d97a234b964900dca9af802cfa3f1276595f89e8575ef3454bf3dafcd1175e89",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1817",
+      "prompt_sha256": "7d412ed57090b32a315da90151b81983d8e9e56e060de997ec163ef34b678ed2",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1279",
+      "prompt_sha256": "cb7b4e4eaabc0dbea5887a55e384a1661aba3718bf85077517ae45e013e1c4c4",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3062",
+      "prompt_sha256": "52cf1bfb1743503157e715c32aeb508959192a938530017fac75703bbce94f56",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-63",
+      "prompt_sha256": "5ebabd7cb544e7eeb8c0ddcf5850d7fed98a4a40c665450ef88a3362c97ad0d6",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-619",
+      "prompt_sha256": "843edf71602e5cd837609637587b95f947806498d712a24ed8362800c215a355",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-9",
+      "prompt_sha256": "786bdc925fe8c3640e95ff09a8a55b403d08f9327ff2c1dafabbcf269e5af294",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3002",
+      "prompt_sha256": "b3ce1767bfd7cafe636b95a6cabadd66b9712babbef21848b58c61a6b522d878",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3071",
+      "prompt_sha256": "8b268ed27ddccdcc4c7e74b1566942e24ba4b14413a940d9bf951c445b4a7774",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1216",
+      "prompt_sha256": "474660f73d9e0f65efae5ebba6fea061a24440d20272ca22b2a68912decce7b4",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1213",
+      "prompt_sha256": "cd37f8c90af4ae4bcf15c09801261b28e5e22b47c9d009aaef0ee4c84b301fef",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-2447",
+      "prompt_sha256": "61efac33c8928f9f7cfcca2dc1c648b27fa17ad028a1d9aa8942249ca6852100",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-611",
+      "prompt_sha256": "3abc4144e948abcf0dd3f434c127197d2a1e3b08f5c7caf06954013aa2b10830",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-613",
+      "prompt_sha256": "6d1d227485f58c0aa31e7d54965df79596efc9df12e9e085934e461a3f45d32e",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-630",
+      "prompt_sha256": "61665e66765310acbd1de5805bc29a0fc9bfaa8fc513a3bec9fad09f254fc901",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1880",
+      "prompt_sha256": "548a7babd2e6e6cc41be66068c319e3d51511512ac12d2f622255e09c8996856",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-684",
+      "prompt_sha256": "8ba9f5343b49292d17b885a7d09cce54d7838f0d239f7fb283afecde486ebc67",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-69",
+      "prompt_sha256": "d3f86642a507c774a26e655ff66bbf8f09928e8ac94064ebb14cc31a85681706",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-1890",
+      "prompt_sha256": "639b144f9ee17921df6868c7752682945f8c2872685d22baa32d1873efbbddad",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1848",
+      "prompt_sha256": "6d4350b0ce6530817fc8849a661ca1e13f0fc8e9598f9936340796be29833599",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-3008",
+      "prompt_sha256": "c08d5a91e7bd37ce8236d87095e6700f1bb70730fb2106c17b62f5f5058abb0e",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-1215",
+      "prompt_sha256": "f794c66486da4a5e2c11da0a0162a97be078cc54bd29455c71b05e44fc449eaf",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "yes-no",
+      "id": "boolq-validation-603",
+      "prompt_sha256": "9f6cad5adce4b7af4278f5c75890d7db68f72227f67573f2a89eb6472b315ab4",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3006",
+      "prompt_sha256": "e0af862547cd0b7e2c7ae8ae46a5d30e490a079dd39d11c884d96a0a49d4d450",
+      "split": "alpha275-three-heldout"
+    },
+    {
+      "choice_order": "no-yes",
+      "id": "boolq-validation-3064",
+      "prompt_sha256": "5777a0eb16c5670f3be4053217d215e275d9c6004897c73a2bc6b848b595e1e4",
+      "split": "alpha275-three-heldout"
+    }
+  ],
+  "seed_scope": "distinct-alpha275-three-stage-wide-v1",
+  "stage": "prompt-freeze-only"
+}

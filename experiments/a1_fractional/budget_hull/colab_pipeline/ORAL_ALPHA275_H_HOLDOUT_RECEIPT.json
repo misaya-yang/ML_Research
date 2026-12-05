@@ -1,0 +1,321 @@
+{
+  "compiler_table_sha256": "b311720abdf7f4c0d13131e400cecd520a345d750d842660d5f536e9ff0d7151",
+  "inputs": {
+    "alpha275_manifest_sha256": "e8bd4e5dbcb8cb5aa1d41a592163bf69db174fd7ee92999b85b7370184bc7187",
+    "alpha275_panel_sha256": "af44cf23f7f61375279378bc396108c592bd1ec441bab46427a957464440ad04",
+    "six_e_holdout_receipt_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7"
+  },
+  "min_band_n": 8,
+  "mock": false,
+  "preflight_pass": null,
+  "runtime": {
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-binary-alpha275-ordered32-v1",
+  "scope_reports": {
+    "all": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            -0.01822916666666663,
+            0.390625
+          ],
+          "value": 0.19270833333333337
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            1.0279680365296804,
+            1.3504273504273505
+          ],
+          "value": 1.1781946072684644
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            1.0374534790131154,
+            1.359230572853229
+          ],
+          "value": 1.187777515885611
+        }
+      },
+      "contexts": 32,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 283,
+          "completed_exact": 384,
+          "mean_actual_paid_including_censors": 335,
+          "mean_paid_to_final": 335,
+          "mean_wall_to_final_ms": 5.3823382161458335,
+          "on_time_exact": 384,
+          "p95_ms": 9.283368,
+          "requests": 384,
+          "restricted_mean_ms": 5.3823382161458335,
+          "routes": {
+            "exact-repair": 101,
+            "late-fast": 283
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 209,
+          "completed_exact": 384,
+          "mean_actual_paid_including_censors": 284.3333333333333,
+          "mean_paid_to_final": 284.3333333333333,
+          "mean_wall_to_final_ms": 4.531436354166667,
+          "on_time_exact": 384,
+          "p95_ms": 6.040068,
+          "requests": 384,
+          "restricted_mean_ms": 4.531436354166667,
+          "routes": {
+            "serial": 384
+          }
+        }
+      }
+    },
+    "in-band": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            0.5320512820512819,
+            0.6666666666666667
+          ],
+          "value": 0.5961538461538461
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            0.852,
+            0.9208731241473398
+          ],
+          "value": 0.8839406207827261
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            0.8626345930387966,
+            0.9288332639798227
+          ],
+          "value": 0.8935124372513124
+        }
+      },
+      "contexts": 13,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 150,
+          "completed_exact": 156,
+          "mean_actual_paid_including_censors": 268.71794871794873,
+          "mean_paid_to_final": 268.71794871794873,
+          "mean_wall_to_final_ms": 4.329712358974359,
+          "on_time_exact": 156,
+          "p95_ms": 4.363339,
+          "requests": 156,
+          "restricted_mean_ms": 4.329712358974359,
+          "routes": {
+            "exact-repair": 6,
+            "late-fast": 150
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 57,
+          "completed_exact": 156,
+          "mean_actual_paid_including_censors": 304,
+          "mean_paid_to_final": 304,
+          "mean_wall_to_final_ms": 4.845721423076923,
+          "on_time_exact": 156,
+          "p95_ms": 6.162028,
+          "requests": 156,
+          "restricted_mean_ms": 4.845721423076923,
+          "routes": {
+            "serial": 156
+          }
+        }
+      }
+    },
+    "inner": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            0.5,
+            0.6666666666666665
+          ],
+          "value": 0.574074074074074
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            0.8579654510556622,
+            0.9486166007905139
+          ],
+          "value": 0.9007782101167316
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            0.8695939332263865,
+            0.9561218482318578
+          ],
+          "value": 0.9104511942640364
+        }
+      },
+      "contexts": 9,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 102,
+          "completed_exact": 108,
+          "mean_actual_paid_including_censors": 274.3703703703704,
+          "mean_paid_to_final": 274.3703703703704,
+          "mean_wall_to_final_ms": 4.42202075,
+          "on_time_exact": 108,
+          "p95_ms": 9.139567,
+          "requests": 108,
+          "restricted_mean_ms": 4.42202075,
+          "routes": {
+            "exact-repair": 6,
+            "late-fast": 102
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 40,
+          "completed_exact": 108,
+          "mean_actual_paid_including_censors": 304.5925925925926,
+          "mean_paid_to_final": 304.5925925925926,
+          "mean_wall_to_final_ms": 4.856955296296296,
+          "on_time_exact": 108,
+          "p95_ms": 6.123078,
+          "requests": 108,
+          "restricted_mean_ms": 4.856955296296296,
+          "routes": {
+            "serial": 108
+          }
+        }
+      }
+    },
+    "out-of-band": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            -0.6794871794871794,
+            -0.11538461538461539
+          ],
+          "value": -0.39743589743589747
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            1.426829268292683,
+            1.9803600654664484
+          ],
+          "value": 1.6884984025559104
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            1.4370129328313799,
+            1.9907534509110685
+          ],
+          "value": 1.6977643233625028
+        }
+      },
+      "contexts": 13,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 63,
+          "completed_exact": 156,
+          "mean_actual_paid_including_censors": 433.64102564102564,
+          "mean_paid_to_final": 433.64102564102564,
+          "mean_wall_to_final_ms": 6.955322858974359,
+          "on_time_exact": 156,
+          "p95_ms": 9.480837,
+          "requests": 156,
+          "restricted_mean_ms": 6.955322858974359,
+          "routes": {
+            "exact-repair": 93,
+            "late-fast": 63
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 125,
+          "completed_exact": 156,
+          "mean_actual_paid_including_censors": 256.8205128205128,
+          "mean_paid_to_final": 256.8205128205128,
+          "mean_wall_to_final_ms": 4.096754044871795,
+          "on_time_exact": 156,
+          "p95_ms": 5.127128,
+          "requests": 156,
+          "restricted_mean_ms": 4.096754044871795,
+          "routes": {
+            "serial": 156
+          }
+        }
+      }
+    },
+    "unresolved": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            0.486111111111111,
+            0.7083333333333334
+          ],
+          "value": 0.5972222222222222
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            0.829971181556196,
+            0.9333333333333333
+          ],
+          "value": 0.8790560471976402
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            0.8390766308771201,
+            0.9418269299724683
+          ],
+          "value": 0.8878611120223439
+        }
+      },
+      "contexts": 6,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 70,
+          "completed_exact": 72,
+          "mean_actual_paid_including_censors": 264.8888888888889,
+          "mean_paid_to_final": 264.8888888888889,
+          "mean_wall_to_final_ms": 4.254894180555556,
+          "on_time_exact": 72,
+          "p95_ms": 4.284509,
+          "requests": 72,
+          "restricted_mean_ms": 4.254894180555556,
+          "routes": {
+            "exact-repair": 2,
+            "late-fast": 70
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 27,
+          "completed_exact": 72,
+          "mean_actual_paid_including_censors": 301.3333333333333,
+          "mean_paid_to_final": 301.3333333333333,
+          "mean_wall_to_final_ms": 4.792297041666667,
+          "on_time_exact": 72,
+          "p95_ms": 6.040068,
+          "requests": 72,
+          "restricted_mean_ms": 4.792297041666667,
+          "routes": {
+            "serial": 72
+          }
+        }
+      }
+    }
+  },
+  "scored_paid_confirmed_in_band": true,
+  "scored_wall_confirmed_in_band": true,
+  "source_uncertainty": "separate simultaneous 95% Hoeffding, not joint with trial intervals",
+  "stage": "holdout"
+}

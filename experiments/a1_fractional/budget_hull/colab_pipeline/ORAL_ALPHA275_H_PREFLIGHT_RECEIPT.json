@@ -1,0 +1,92 @@
+{
+  "compiler_table_sha256": "b311720abdf7f4c0d13131e400cecd520a345d750d842660d5f536e9ff0d7151",
+  "inputs": {
+    "alpha275_manifest_sha256": "e8bd4e5dbcb8cb5aa1d41a592163bf69db174fd7ee92999b85b7370184bc7187",
+    "alpha275_panel_sha256": "af44cf23f7f61375279378bc396108c592bd1ec441bab46427a957464440ad04",
+    "six_e_holdout_receipt_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7"
+  },
+  "min_band_n": 8,
+  "mock": false,
+  "preflight_pass": true,
+  "runtime": {
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-binary-alpha275-ordered32-v1",
+  "scope_reports": {
+    "all": {
+      "comparisons_prefix_vs_scalar": {
+        "early_delivery_difference": {
+          "paired_prompt_percentile_95": [
+            0.625,
+            0.9375
+          ],
+          "value": 0.78125
+        },
+        "paid_ratio": {
+          "paired_prompt_percentile_95": [
+            0.7710843373493976,
+            0.8
+          ],
+          "value": 0.7852760736196319
+        },
+        "restricted_wall_ratio": {
+          "paired_prompt_percentile_95": [
+            0.788158511238122,
+            0.8042090301648391
+          ],
+          "value": 0.7960381288142752
+        }
+      },
+      "contexts": 4,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_256_paid": 32,
+          "completed_exact": 32,
+          "mean_actual_paid_including_censors": 256,
+          "mean_paid_to_final": 256,
+          "mean_wall_to_final_ms": 4.14846521875,
+          "on_time_exact": 32,
+          "p95_ms": 4.262208,
+          "requests": 32,
+          "restricted_mean_ms": 4.14846521875,
+          "routes": {
+            "late-fast": 32
+          }
+        },
+        "scalar_exact_275": {
+          "by_256_paid": 7,
+          "completed_exact": 32,
+          "mean_actual_paid_including_censors": 326,
+          "mean_paid_to_final": 326,
+          "mean_wall_to_final_ms": 5.21139009375,
+          "on_time_exact": 32,
+          "p95_ms": 6.182289,
+          "requests": 32,
+          "restricted_mean_ms": 5.21139009375,
+          "routes": {
+            "serial": 32
+          }
+        }
+      }
+    }
+  },
+  "scored_paid_confirmed_in_band": null,
+  "scored_wall_confirmed_in_band": null,
+  "source_uncertainty": "separate simultaneous 95% Hoeffding, not joint with trial intervals",
+  "stage": "preflight"
+}

@@ -1,0 +1,14 @@
+{
+  "approx_table": "9c88e46b6942238457f407f9330445d5e370bcbbf8f85b091e006b0ca7ae046c",
+  "certified_provisional_uniform_ordered_tv_upper": 0.013818013486377144,
+  "deadline_paid_upper": 256,
+  "exact_final_path_equivalence_checks": 384,
+  "fixed_point_grid_tv_upper": 0.012018013486377144,
+  "interval": [
+    0.33,
+    0.67
+  ],
+  "max_grid_p": "4003/10000",
+  "tested_provisional_routes": 197,
+  "three_table": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+}

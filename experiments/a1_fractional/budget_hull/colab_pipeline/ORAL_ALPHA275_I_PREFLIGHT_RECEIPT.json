@@ -1,0 +1,157 @@
+{
+  "each_exact_win_in_band": null,
+  "inputs": {
+    "anchor_6e_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7",
+    "three_manifest_sha256": "c43528ebb0b5ef2dd45437e0803a5342fb713dcbd54ebdbb4433aee413ac95fd",
+    "three_panel_sha256": "a863388dc812f94d00535753ea4b21469789921b9e914b2805fe31ad32f8d7bb"
+  },
+  "joint_paid_wall_win_vs_both_in_band": null,
+  "min_fully_in_band": 12,
+  "mock": false,
+  "paid_beats_both_in_band": null,
+  "pins": {
+    "prefix_source": "081076b8bb95b1a873a456f34fe7a4c137894a41087dc99cb711354e7b8ac248",
+    "prefix_table": "b311720abdf7f4c0d13131e400cecd520a345d750d842660d5f536e9ff0d7151",
+    "scalar_source": "8d3c4b660ef3fbb6a497b69063bc972a9a3c9349e814c030e776a0ed29296691",
+    "six_h_runner": "9d064aeb9f5a5ca2048693fd4f1d9093cdad5464838e464b95a5e9351213a5a8",
+    "three_source": "344718eafb2799cc7e37713c9dcff856f974a1ea33fef0b8aee66090be697846",
+    "three_table": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+  },
+  "preflight_pass": true,
+  "runtime": {
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-binary-alpha275-three-checkpoint-ordered32-v1",
+  "scope_reports": {
+    "all": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.25,
+              0.625
+            ],
+            "value": 0.4375
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              -0.0625,
+              0.5625
+            ],
+            "value": 0.21875
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.5192307692307693,
+              1.046875
+            ],
+            "value": 0.7202380952380952
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.5271338239425164,
+              1.060432414208034
+            ],
+            "value": 0.7310540932459527
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.25,
+              0.625
+            ],
+            "value": 0.375
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.25,
+              0.75
+            ],
+            "value": 0.5
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7567567567567568,
+              0.8783783783783784
+            ],
+            "value": 0.8175675675675675
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7722689603899604,
+              0.8782154264268967
+            ],
+            "value": 0.8254491878387671
+          }
+        }
+      },
+      "contexts": 4,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 24,
+          "completed_exact": 32,
+          "engineering_slo_restricted_ms": 5.394885625000001,
+          "full_mean_paid": 336,
+          "full_mean_wall_ms": 5.394885625000001,
+          "on_time_exact": 32,
+          "raw_physical_total_with_censors": 10752,
+          "requests": 32,
+          "routes": {
+            "exact-repair": 8,
+            "late-fast": 24
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 2,
+          "by_256_paid": 15,
+          "completed_exact": 32,
+          "engineering_slo_restricted_ms": 4.77794790625,
+          "full_mean_paid": 296,
+          "full_mean_wall_ms": 4.77794790625,
+          "on_time_exact": 32,
+          "raw_physical_total_with_censors": 9472,
+          "requests": 32,
+          "routes": {
+            "serial": 32
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 14,
+          "by_256_paid": 31,
+          "completed_exact": 32,
+          "engineering_slo_restricted_ms": 3.94395321875,
+          "full_mean_paid": 242,
+          "full_mean_wall_ms": 3.94395321875,
+          "on_time_exact": 32,
+          "raw_physical_total_with_censors": 7744,
+          "requests": 32,
+          "routes": {
+            "checkpoint-192": 14,
+            "checkpoint-256": 17,
+            "exact-repair": 1
+          }
+        }
+      }
+    }
+  },
+  "source_interval_scope": "Simultaneous Hoeffding over 32 independently measured sources; trial intervals separate.",
+  "stage": "preflight",
+  "wall_beats_both_in_band": null
+}

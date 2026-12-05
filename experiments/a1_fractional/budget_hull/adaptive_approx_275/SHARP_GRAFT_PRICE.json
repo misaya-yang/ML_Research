@@ -1,0 +1,26 @@
+{
+  "scope": "minimum across all couplings preserving both frozen raw-tape-conditional stopping laws. A shared cumulative-quantile uniform attains all checkpoint optima simultaneously. Exact output/cost law, not original RNG path",
+  "exact_bernstein_sha256": "be93f0ebcba6ccd17f7afdbacfa5c81072c94e5940504aae9ec4b6791e471782",
+  "uniform_minimum_price_bounds": [
+    0.011784853419605988,
+    4.41743134797598
+  ],
+  "extra_paid_at": {
+    "0.33": 0.01178485341960613,
+    "0.35": 0.07160747012214783,
+    "0.4": 1.3942284711312414,
+    "0.425": 2.9661715005671523,
+    "0.45": 4.187548611243626,
+    "0.475": 4.390490567547168,
+    "0.5": 4.239254340782803
+  },
+  "mean_price_39_development_point_estimates": 3.1635527220666826,
+  "witness": {
+    "counts_at_64_128_192": [
+      32,
+      64,
+      85
+    ],
+    "prob_extra64_conditioned_on_tape_lower": 0.5282095726024636
+  }
+}

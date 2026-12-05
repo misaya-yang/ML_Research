@@ -1,0 +1,15 @@
+{
+  "grid_argmax": "1/2",
+  "highest_certified_grid_tv": 0.014565276430047243,
+  "interval": [
+    0.33,
+    0.67
+  ],
+  "outputs": 32,
+  "raw": 256,
+  "rows_sha256": "9c88e46b6942238457f407f9330445d5e370bcbbf8f85b091e006b0ca7ae046c",
+  "scope": "whole ordered group, always-return, unknown binary p",
+  "three_burst_error_universal_lower": 0.025804907181165675,
+  "two_point_p_for_192": 0.46649350836282094,
+  "uniform_error_upper": 0.016365276430047242
+}

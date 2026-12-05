@@ -1,0 +1,15 @@
+{
+  "word_law_proved_equal_for_every_p": true,
+  "final_word_and_paid_path_preserved": true,
+  "head_time_not_required_to_equal_pure": true,
+  "allp_first_paid_saving_vs_original_6j_in_band": 0.831008880982854,
+  "gain_at_p": {
+    "0.33": 1.047172264703758,
+    "0.4": 1.1598722079392854,
+    "0.45": 1.015725179549772,
+    "0.5": 0.8310088809828533
+  },
+  "rows_checked": 193,
+  "marked_columns_checked": 8481,
+  "sha256": "e97421fcb75870caa04a9526a6309087424e6f428a310be6b910b924b69ad227"
+}

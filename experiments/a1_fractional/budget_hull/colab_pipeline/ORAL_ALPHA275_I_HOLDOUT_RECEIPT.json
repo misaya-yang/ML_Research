@@ -1,0 +1,706 @@
+{
+  "each_exact_win_in_band": {
+    "prefix_exact_275": {
+      "paid_ratio": true,
+      "wall_ratio": true
+    },
+    "scalar_exact_275": {
+      "paid_ratio": true,
+      "wall_ratio": true
+    }
+  },
+  "inputs": {
+    "anchor_6e_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7",
+    "three_manifest_sha256": "c43528ebb0b5ef2dd45437e0803a5342fb713dcbd54ebdbb4433aee413ac95fd",
+    "three_panel_sha256": "a863388dc812f94d00535753ea4b21469789921b9e914b2805fe31ad32f8d7bb"
+  },
+  "joint_paid_wall_win_vs_both_in_band": true,
+  "min_fully_in_band": 12,
+  "mock": false,
+  "paid_beats_both_in_band": true,
+  "pins": {
+    "prefix_source": "081076b8bb95b1a873a456f34fe7a4c137894a41087dc99cb711354e7b8ac248",
+    "prefix_table": "b311720abdf7f4c0d13131e400cecd520a345d750d842660d5f536e9ff0d7151",
+    "scalar_source": "8d3c4b660ef3fbb6a497b69063bc972a9a3c9349e814c030e776a0ed29296691",
+    "six_h_runner": "9d064aeb9f5a5ca2048693fd4f1d9093cdad5464838e464b95a5e9351213a5a8",
+    "three_source": "344718eafb2799cc7e37713c9dcff856f974a1ea33fef0b8aee66090be697846",
+    "three_table": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+  },
+  "preflight_pass": null,
+  "runtime": {
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-binary-alpha275-three-checkpoint-ordered32-v1",
+  "scope_reports": {
+    "all": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.28125,
+              0.4609375
+            ],
+            "value": 0.3697916666666667
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.15885416666666674,
+              0.3671874999999999
+            ],
+            "value": 0.26041666666666663
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.6594734570565386,
+              0.8222656250000001
+            ],
+            "value": 0.7369127516778522
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.6649810851524369,
+              0.8271027841382028
+            ],
+            "value": 0.7422902605099239
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.13802083333333331,
+              0.36458333333333337
+            ],
+            "value": 0.25520833333333337
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.10416666666666663,
+              0.42447916666666674
+            ],
+            "value": 0.26822916666666663
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.878148799062683,
+              1.1318749999999997
+            ],
+            "value": 0.992766726943942
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.8893832737043241,
+              1.1403436992890994
+            ],
+            "value": 1.0026089445932824
+          }
+        }
+      },
+      "contexts": 32,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 237,
+          "completed_exact": 384,
+          "full_mean_paid": 372.5,
+          "full_mean_wall_ms": 6.031423901041666,
+          "on_time_exact": 384,
+          "raw_physical_total_with_censors": 143040,
+          "requests": 384,
+          "routes": {
+            "exact-repair": 147,
+            "late-fast": 237
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 44,
+          "by_256_paid": 234,
+          "completed_exact": 384,
+          "full_mean_paid": 276.5,
+          "full_mean_wall_ms": 4.465417192708333,
+          "on_time_exact": 384,
+          "raw_physical_total_with_censors": 106176,
+          "requests": 384,
+          "routes": {
+            "serial": 384
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 142,
+          "by_256_paid": 337,
+          "completed_exact": 384,
+          "full_mean_paid": 274.5,
+          "full_mean_wall_ms": 4.47706721875,
+          "on_time_exact": 384,
+          "raw_physical_total_with_censors": 105408,
+          "requests": 384,
+          "routes": {
+            "checkpoint-192": 142,
+            "checkpoint-256": 195,
+            "exact-repair": 47
+          }
+        }
+      }
+    },
+    "in-new": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.19696969696969696,
+              0.3901515151515152
+            ],
+            "value": 0.2916666666666667
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.04166666666666672,
+              0.2196969696969698
+            ],
+            "value": 0.125
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7192082111436952,
+              0.9108391608391607
+            ],
+            "value": 0.8114558472553698
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7269548769123969,
+              0.9171233844671832
+            ],
+            "value": 0.8187003798060408
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.18560606060606058,
+              0.37878787878787884
+            ],
+            "value": 0.28030303030303033
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.42045454545454547,
+              0.6174242424242425
+            ],
+            "value": 0.5189393939393939
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.8075684380032205,
+              0.8765743073047859
+            ],
+            "value": 0.8408903544929924
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.8198113159888816,
+              0.8876847936546569
+            ],
+            "value": 0.852515874760267
+          }
+        }
+      },
+      "contexts": 22,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 225,
+          "completed_exact": 264,
+          "full_mean_paid": 304.72727272727275,
+          "full_mean_wall_ms": 4.9416491060606065,
+          "on_time_exact": 264,
+          "raw_physical_total_with_censors": 80448,
+          "requests": 264,
+          "routes": {
+            "exact-repair": 39,
+            "late-fast": 225
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 3,
+          "by_256_paid": 121,
+          "completed_exact": 264,
+          "full_mean_paid": 294.06060606060606,
+          "full_mean_wall_ms": 4.74563596969697,
+          "on_time_exact": 264,
+          "raw_physical_total_with_censors": 77632,
+          "requests": 264,
+          "routes": {
+            "serial": 264
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 77,
+          "by_256_paid": 258,
+          "completed_exact": 264,
+          "full_mean_paid": 247.27272727272728,
+          "full_mean_wall_ms": 4.04573,
+          "on_time_exact": 264,
+          "raw_physical_total_with_censors": 65280,
+          "requests": 264,
+          "routes": {
+            "checkpoint-192": 77,
+            "checkpoint-256": 181,
+            "exact-repair": 6
+          }
+        }
+      }
+    },
+    "out-of-new": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.18333333333333332,
+              0.5333333333333333
+            ],
+            "value": 0.36666666666666664
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.2,
+              0.55
+            ],
+            "value": 0.38333333333333336
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.6666666666666667,
+              0.9424603174603173
+            ],
+            "value": 0.8055555555555556
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.6680513439695779,
+              0.9450587690539538
+            ],
+            "value": 0.8077107084662989
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              -0.5166666666666667,
+              0.08333333333333322
+            ],
+            "value": -0.20000000000000004
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              -0.8,
+              -0.45
+            ],
+            "value": -0.6166666666666666
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              1.5971563981042656,
+              2.398989898989899
+            ],
+            "value": 1.9708737864077674
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              1.5942970311558002,
+              2.394655025955672
+            ],
+            "value": 1.967780939975114
+          }
+        }
+      },
+      "contexts": 5,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 0,
+          "completed_exact": 60,
+          "full_mean_paid": 537.6,
+          "full_mean_wall_ms": 8.64696765,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 32256,
+          "requests": 60,
+          "routes": {
+            "exact-repair": 60
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 34,
+          "by_256_paid": 60,
+          "completed_exact": 60,
+          "full_mean_paid": 219.73333333333332,
+          "full_mean_wall_ms": 3.5493017666666664,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 13184,
+          "requests": 60,
+          "routes": {
+            "serial": 60
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 22,
+          "by_256_paid": 23,
+          "completed_exact": 60,
+          "full_mean_paid": 433.06666666666666,
+          "full_mean_wall_ms": 6.984248366666667,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 25984,
+          "requests": 60,
+          "routes": {
+            "checkpoint-192": 22,
+            "checkpoint-256": 1,
+            "exact-repair": 37
+          }
+        }
+      }
+    },
+    "unresolved-new": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.6166666666666667,
+              0.8166666666666668
+            ],
+            "value": 0.7166666666666667
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.6500000000000001,
+              0.8
+            ],
+            "value": 0.7333333333333334
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.41201716738197425,
+              0.5296610169491526
+            ],
+            "value": 0.46624472573839654
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.4173788277411432,
+              0.5326878356732846
+            ],
+            "value": 0.47105370874821306
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.4166666666666667,
+              0.7666666666666667
+            ],
+            "value": 0.6
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              -0.11666666666666643,
+              0.2166666666666667
+            ],
+            "value": 0.05
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7732793522267206,
+              1.0960698689956334
+            ],
+            "value": 0.9208333333333332
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7852992764116662,
+              1.1046666143993025
+            ],
+            "value": 0.9323139861044489
+          }
+        }
+      },
+      "contexts": 5,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 12,
+          "completed_exact": 60,
+          "full_mean_paid": 505.6,
+          "full_mean_wall_ms": 8.21088925,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 30336,
+          "requests": 60,
+          "routes": {
+            "exact-repair": 48,
+            "late-fast": 12
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 7,
+          "by_256_paid": 53,
+          "completed_exact": 60,
+          "full_mean_paid": 256,
+          "full_mean_wall_ms": 4.14857,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 15360,
+          "requests": 60,
+          "routes": {
+            "serial": 60
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 43,
+          "by_256_paid": 56,
+          "completed_exact": 60,
+          "full_mean_paid": 235.73333333333332,
+          "full_mean_wall_ms": 3.8677698333333335,
+          "on_time_exact": 60,
+          "raw_physical_total_with_censors": 14144,
+          "requests": 60,
+          "routes": {
+            "checkpoint-192": 43,
+            "checkpoint-256": 13,
+            "exact-repair": 4
+          }
+        }
+      }
+    },
+    "wider_only": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.4047619047619047,
+              0.6904761904761905
+            ],
+            "value": 0.5595238095238095
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.16666666666666657,
+              0.5476190476190477
+            ],
+            "value": 0.35714285714285715
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.49912434325744315,
+              0.7840909090909092
+            ],
+            "value": 0.6138613861386139
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.5053853396577856,
+              0.7891287290279213
+            ],
+            "value": 0.6216036505689472
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.38095238095238093,
+              0.6904761904761905
+            ],
+            "value": 0.5476190476190476
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.14285714285714285,
+              0.4166666666666667
+            ],
+            "value": 0.2857142857142857
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7735849056603774,
+              0.9436619718309859
+            ],
+            "value": 0.8539944903581268
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7850761837442372,
+              0.9528822003247754
+            ],
+            "value": 0.8652047718882291
+          }
+        }
+      },
+      "contexts": 7,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 51,
+          "completed_exact": 84,
+          "full_mean_paid": 384.76190476190476,
+          "full_mean_wall_ms": 6.224438761904762,
+          "on_time_exact": 84,
+          "raw_physical_total_with_censors": 32320,
+          "requests": 84,
+          "routes": {
+            "exact-repair": 33,
+            "late-fast": 51
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 1,
+          "by_256_paid": 57,
+          "completed_exact": 84,
+          "full_mean_paid": 276.57142857142856,
+          "full_mean_wall_ms": 4.4719284761904765,
+          "on_time_exact": 84,
+          "raw_physical_total_with_censors": 23232,
+          "requests": 84,
+          "routes": {
+            "serial": 84
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 47,
+          "by_256_paid": 81,
+          "completed_exact": 84,
+          "full_mean_paid": 236.1904761904762,
+          "full_mean_wall_ms": 3.8691338571428573,
+          "on_time_exact": 84,
+          "raw_physical_total_with_censors": 19840,
+          "requests": 84,
+          "routes": {
+            "checkpoint-192": 47,
+            "checkpoint-256": 34,
+            "exact-repair": 3
+          }
+        }
+      }
+    },
+    "within_old": {
+      "candidate_vs_each_control": {
+        "prefix_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.06481481481481481,
+              0.16666666666666666
+            ],
+            "value": 0.1111111111111111
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.0,
+              0.027777777777777776
+            ],
+            "value": 0.009259259259259127
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.9424778761061946,
+              0.9768518518518517
+            ],
+            "value": 0.9610983981693363
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.9507178084713775,
+              0.9832663835877515
+            ],
+            "value": 0.9679280987614054
+          }
+        },
+        "scalar_exact_275": {
+          "delivery_192_difference": {
+            "paired_prompt_percentile_95": [
+              0.05555555555555555,
+              0.15740740740740738
+            ],
+            "value": 0.10185185185185185
+          },
+          "delivery_256_difference": {
+            "paired_prompt_percentile_95": [
+              0.6296296296296295,
+              0.7962962962962963
+            ],
+            "value": 0.7129629629629629
+          },
+          "paid_ratio": {
+            "paired_prompt_percentile_95": [
+              0.7908745247148289,
+              0.8313725490196079
+            ],
+            "value": 0.8123791102514506
+          },
+          "wall_ratio": {
+            "paired_prompt_percentile_95": [
+              0.8028451834142296,
+              0.8437615972525737
+            ],
+            "value": 0.8247177723110337
+          }
+        }
+      },
+      "contexts": 9,
+      "per_arm": {
+        "prefix_exact_275": {
+          "by_192_paid": 0,
+          "by_256_paid": 107,
+          "completed_exact": 108,
+          "full_mean_paid": 258.962962962963,
+          "full_mean_wall_ms": 4.207833555555555,
+          "on_time_exact": 108,
+          "raw_physical_total_with_censors": 27968,
+          "requests": 108,
+          "routes": {
+            "exact-repair": 1,
+            "late-fast": 107
+          }
+        },
+        "scalar_exact_275": {
+          "by_192_paid": 1,
+          "by_256_paid": 31,
+          "completed_exact": 108,
+          "full_mean_paid": 306.3703703703704,
+          "full_mean_wall_ms": 4.938514083333334,
+          "on_time_exact": 108,
+          "raw_physical_total_with_censors": 33088,
+          "requests": 108,
+          "routes": {
+            "serial": 108
+          }
+        },
+        "three_checkpoint_exact_275": {
+          "by_192_paid": 12,
+          "by_256_paid": 108,
+          "completed_exact": 108,
+          "full_mean_paid": 248.88888888888889,
+          "full_mean_wall_ms": 4.072880333333333,
+          "on_time_exact": 108,
+          "raw_physical_total_with_censors": 26880,
+          "requests": 108,
+          "routes": {
+            "checkpoint-192": 12,
+            "checkpoint-256": 96
+          }
+        }
+      }
+    }
+  },
+  "source_interval_scope": "Simultaneous Hoeffding over 32 independently measured sources; trial intervals separate.",
+  "stage": "holdout",
+  "wall_beats_both_in_band": true
+}

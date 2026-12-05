@@ -1,0 +1,8 @@
+{
+  "checked_bound_float_for_display": 0.23006588401212175,
+  "dual_positive_terms": 63,
+  "dual_sha256": "aed70e1fb883417f0b1f15d02f799e8b6868d1f978a57f9c0eee2a0f3fc5e3f6",
+  "integer_certificate_edges": 3441,
+  "rigorous_upper_rounded_up": 0.230066,
+  "source": "fair binary p=.5, target alpha=2.75 m=32, raw deadline=192"
+}

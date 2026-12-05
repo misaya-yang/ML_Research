@@ -1,0 +1,173 @@
+{
+  "evaluator_only_physical_rows": 0,
+  "fresh_band_counts_95pct_simultaneous": null,
+  "heldout_service_confirmation_pass": null,
+  "inputs": {
+    "anchor_6e_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7",
+    "holdout_reference_rows_per_context": 8192,
+    "hybrid_manifest_sha256": "fa7565e8f2d4bd390afdc1fc73a0949664f6ecd8756a62ffa3baad2c91c41913",
+    "hybrid_panel_sha256": "9187ca5564c63f9bb13af96713680fd5e62c2f2bd41b09eac1a9917c0ad5c846"
+  },
+  "matched_final_mark_and_physical_path": true,
+  "mock": false,
+  "paired_requests_checked": 32,
+  "paired_timing": {
+    "hybrid_final_vs_exact_only_final": {
+      "contexts": 4,
+      "paired_prompt_percentile_95": [
+        0.9955227826709496,
+        1.0007958700295894
+      ],
+      "ratio": 0.9981587394503383,
+      "requests": 32
+    },
+    "hybrid_first_vs_exact_only_first": {
+      "contexts": 4,
+      "paired_prompt_percentile_95": [
+        0.9955227826709496,
+        1.0007958700295894
+      ],
+      "ratio": 0.9981587394503383,
+      "requests": 32
+    },
+    "hybrid_first_vs_pure_approx_first": {
+      "contexts": 4,
+      "paired_prompt_percentile_95": [
+        0.8470263862954523,
+        0.9520855620934829
+      ],
+      "ratio": 0.8990347967171994,
+      "requests": 32
+    },
+    "repair_latency_hybrid_first_vs_exact_only_final": {
+      "contexts": 0,
+      "paired_prompt_percentile_95": null,
+      "ratio": null,
+      "requests": 0
+    }
+  },
+  "per_arm": {
+    "hybrid_first_final": {
+      "already_final_at_first": 32,
+      "any_terminal_paid_total": 7296,
+      "completed_with_label_revision": 0,
+      "completed_with_marked_revision": 0,
+      "final": {
+        "by_192": 14,
+        "by_256": 32,
+        "full_mean_ms": 3.68572915625,
+        "full_mean_paid": 228,
+        "p95_ms": 4.202959,
+        "returned": 32,
+        "within_1s": 32
+      },
+      "first": {
+        "by_192": 14,
+        "by_256": 32,
+        "full_mean_ms": 3.68572915625,
+        "full_mean_paid": 228,
+        "p95_ms": 4.202959,
+        "returned": 32,
+        "within_1s": 32
+      },
+      "provisional_firsts": 0,
+      "requests": 32,
+      "routes": {
+        "checkpoint-192": 14,
+        "checkpoint-256": 18
+      },
+      "terminals": {
+        "completed-exact": 32
+      }
+    },
+    "pure_approx256": {
+      "any_terminal_paid_total": 8192,
+      "final": null,
+      "first": {
+        "by_192": 0,
+        "by_256": 32,
+        "full_mean_ms": 4.09965128125,
+        "full_mean_paid": 256,
+        "p95_ms": 4.225859,
+        "returned": 32,
+        "within_1s": 32
+      },
+      "requests": 32,
+      "routes": {
+        "always-approximate": 32
+      },
+      "terminals": {
+        "approximate-only": 32
+      }
+    },
+    "three_checkpoint_exact_only": {
+      "any_terminal_paid_total": 7296,
+      "final": {
+        "by_192": 14,
+        "by_256": 32,
+        "full_mean_ms": 3.6925280625,
+        "full_mean_paid": 228,
+        "p95_ms": 4.181538,
+        "returned": 32,
+        "within_1s": 32
+      },
+      "first": {
+        "by_192": 14,
+        "by_256": 32,
+        "full_mean_ms": 3.6925280625,
+        "full_mean_paid": 228,
+        "p95_ms": 4.181538,
+        "returned": 32,
+        "within_1s": 32
+      },
+      "requests": 32,
+      "routes": {
+        "checkpoint-192": 14,
+        "checkpoint-256": 18
+      },
+      "terminals": {
+        "completed-exact": 32
+      }
+    }
+  },
+  "pins": {
+    "approx_source": "354d0fe89e1cf1738a1df01d678755b110caefae22b01712fb8c256811e5debf",
+    "approx_table": "9c88e46b6942238457f407f9330445d5e370bcbbf8f85b091e006b0ca7ae046c",
+    "hybrid_source": "4758b14f32f8b3c5ec73f52988f2970458e36b84e749ddb49be6ca57d367afa1",
+    "three_source": "344718eafb2799cc7e37713c9dcff856f974a1ea33fef0b8aee66090be697846",
+    "three_table": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de",
+    "wall_source": "9d064aeb9f5a5ca2048693fd4f1d9093cdad5464838e464b95a5e9351213a5a8"
+  },
+  "preflight_pass": true,
+  "repair_subset_note": "timing only, no conditional target-law claim",
+  "runtime": {
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-binary-alpha275-first-then-final-ordered32-v1",
+  "slo_ms_descriptive": 1000,
+  "source_contract": {
+    "hybrid_first_ordered_group_TV_upper": 0.013818013486378,
+    "pure_first_ordered_group_TV_upper": 0.016365276430048,
+    "scope": "Proved for the full first-word law on the band, not conditional on later exact completion.",
+    "source_band": [
+      0.33,
+      0.67
+    ]
+  },
+  "stage": "preflight"
+}

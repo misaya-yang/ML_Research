@@ -1,0 +1,172 @@
+{
+  "campaigns": 1,
+  "charged_cap": 2048,
+  "final_exact_throughput_comparisons": {
+    "global_c4_over_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 2.274129394389787
+    },
+    "multi_c4_over_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 2.26507360807709
+    },
+    "multi_over_global_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 1.0523993128455675
+    },
+    "multi_over_global_c4": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 1.0482085648097392
+    }
+  },
+  "inputs": {
+    "service_manifest_sha256": "6386e09cabee9964b9e407002355c579403b0d705a59195fe7233ef54631b1bc",
+    "service_panel_sha256": "617722b675ccf0aaf89e4f46e8cd378256886e54fc480b7aeebc71049386a5dc",
+    "six_e_holdout_receipt_sha256": "bdee1b1a0582bc5ad54f49ae4f767153af42ed68dc2980bde9dcd9b23923ecf7"
+  },
+  "mock": false,
+  "native_preflight_pass": true,
+  "native_throughput_confirmation_pass": null,
+  "on_time_goodput_comparisons": {
+    "global_c4_over_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 2.274129394389787
+    },
+    "multi_c4_over_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 2.26507360807709
+    },
+    "multi_over_global_c1": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 1.0523993128455675
+    },
+    "multi_over_global_c4": {
+      "paired_campaign_percentile_95": null,
+      "ratio": 1.0482085648097392
+    }
+  },
+  "on_time_slo_ms": 1000,
+  "per_cell": {
+    "global_exact@1": {
+      "actual_peak_inflight_over_campaigns": [
+        1
+      ],
+      "admitted_final_p95_ms": 10.888756,
+      "admitted_slo_restricted_p95_ms": 10.888756,
+      "campaign_seconds": 0.345393649,
+      "charged_rows_mean_with_censors": 320,
+      "complete_groups_per_s": 92.6479108479496,
+      "final_exact": 32,
+      "full_paid_mean": 320,
+      "late_or_missing_rate": 0.0,
+      "on_time_exact": 32,
+      "on_time_goodput_per_s": 92.6479108479496,
+      "paid_cap_censors": 0,
+      "requests": 32,
+      "routes": {
+        "fast": 32
+      }
+    },
+    "global_exact@4": {
+      "actual_peak_inflight_over_campaigns": [
+        4
+      ],
+      "admitted_final_p95_ms": 19.858844,
+      "admitted_slo_restricted_p95_ms": 19.858844,
+      "campaign_seconds": 0.151879506,
+      "charged_rows_mean_with_censors": 320,
+      "complete_groups_per_s": 210.69333738812662,
+      "final_exact": 32,
+      "full_paid_mean": 320,
+      "late_or_missing_rate": 0.0,
+      "on_time_exact": 32,
+      "on_time_goodput_per_s": 210.69333738812662,
+      "paid_cap_censors": 0,
+      "requests": 32,
+      "routes": {
+        "fast": 32
+      }
+    },
+    "multi_checkpoint_exact@1": {
+      "actual_peak_inflight_over_campaigns": [
+        1
+      ],
+      "admitted_final_p95_ms": 10.901717,
+      "admitted_slo_restricted_p95_ms": 10.901717,
+      "campaign_seconds": 0.328196384,
+      "charged_rows_mean_with_censors": 302,
+      "complete_groups_per_s": 97.50259771295957,
+      "final_exact": 32,
+      "full_paid_mean": 302,
+      "late_or_missing_rate": 0.0,
+      "on_time_exact": 32,
+      "on_time_goodput_per_s": 97.50259771295957,
+      "paid_cap_censors": 0,
+      "requests": 32,
+      "routes": {
+        "early": 9,
+        "late": 23
+      }
+    },
+    "multi_checkpoint_exact@4": {
+      "actual_peak_inflight_over_campaigns": [
+        4
+      ],
+      "admitted_final_p95_ms": 19.331624,
+      "admitted_slo_restricted_p95_ms": 19.331624,
+      "campaign_seconds": 0.144894357,
+      "charged_rows_mean_with_censors": 302,
+      "complete_groups_per_s": 220.85056079858236,
+      "final_exact": 32,
+      "full_paid_mean": 302,
+      "late_or_missing_rate": 0.0,
+      "on_time_exact": 32,
+      "on_time_goodput_per_s": 220.85056079858236,
+      "paid_cap_censors": 0,
+      "requests": 32,
+      "routes": {
+        "early": 9,
+        "late": 23
+      }
+    }
+  },
+  "pins": {
+    "global_exact": "2ded71657d3c8569f7f303dde8b946ec81732401299a81b658bdef9bcc74b077",
+    "multi_checkpoint_exact": "35d0fee0c11b58d9653faa737a0e39a40c8778257a771e68ace2c4c68ae3dc4b"
+  },
+  "runtime": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda": "12.8",
+    "gpu_uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "runtime_id": "c9e07fa0e2aa0c22c40bfe3ba2697fd07b028a3db079a3bf68c71014576d36d8",
+    "semantic_action_ids": [
+      32,
+      33
+    ],
+    "source_vendor_rev": "0249935517df77466a0ef76e33e5a8f18e3fd90a",
+    "torch_deterministic_algorithms": true,
+    "version": {
+      "driver": "580.82.07",
+      "pytorch": "2.9.0+cu128",
+      "transformers": "4.43.0"
+    },
+    "warm_checkpoint_revisions": {
+      "cccczshao/CALM-Autoencoder": "615a8d00f37f3aebb34e43271d7b61f171bd0c56",
+      "cccczshao/CALM-L": "95a52d74ee413e353bb2431a0bcdd07330a60726"
+    }
+  },
+  "schema": "calm-native-micro64-multicheckpoint-service-v1",
+  "scope": "single leased GPU, one evaluator-free binary provider, warm admitted requests",
+  "source_bridge": {
+    "epochs_per_layout": 8,
+    "layouts": [
+      1,
+      4
+    ],
+    "manifest_sha256": "664865994ad68d311c9c4e34993d2bdbbedf1070e5f898b18bad0d4d36022cb7",
+    "reproduced_native_rows": 5120,
+    "seal_sha256": "00852d7ee38cbab6e6ecf5c692b81d09198d3deaf1ae084fb63cd1abea344841"
+  },
+  "stage": "preflight",
+  "warm_prefills_ns": 29627441
+}

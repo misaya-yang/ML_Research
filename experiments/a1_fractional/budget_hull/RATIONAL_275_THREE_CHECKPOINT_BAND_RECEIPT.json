@@ -1,0 +1,374 @@
+{
+  "cells": [
+    {
+      "cell_over_200": [
+        85,
+        86
+      ],
+      "checkpoint192_lower": 0.27284132859922366,
+      "checkpoint256_lower": 0.9778639262000222,
+      "complete_paid_upper": 248.01796531698062,
+      "direct_verified_paid_lower_conservative": 285.38755153540814,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1309432945388687
+    },
+    {
+      "cell_over_200": [
+        86,
+        87
+      ],
+      "checkpoint192_lower": 0.2570555150319834,
+      "checkpoint256_lower": 0.979277917132753,
+      "complete_paid_upper": 248.45038970126183,
+      "direct_verified_paid_lower_conservative": 286.55689686530184,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13298059680605856
+    },
+    {
+      "cell_over_200": [
+        87,
+        88
+      ],
+      "checkpoint192_lower": 0.24261455460586978,
+      "checkpoint256_lower": 0.9804718204764782,
+      "complete_paid_upper": 248.88620409906625,
+      "direct_verified_paid_lower_conservative": 287.6287648806446,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13469640561734186
+    },
+    {
+      "cell_over_200": [
+        88,
+        89
+      ],
+      "checkpoint192_lower": 0.2294881945562918,
+      "checkpoint256_lower": 0.9814531644083729,
+      "complete_paid_upper": 249.32513958089982,
+      "direct_verified_paid_lower_conservative": 288.60505458394505,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1361026578681077
+    },
+    {
+      "cell_over_200": [
+        89,
+        90
+      ],
+      "checkpoint192_lower": 0.2176437683360223,
+      "checkpoint256_lower": 0.9822413201799159,
+      "complete_paid_upper": 249.76182786410226,
+      "direct_verified_paid_lower_conservative": 289.4879989781811,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13722907773138127
+    },
+    {
+      "cell_over_200": [
+        90,
+        91
+      ],
+      "checkpoint192_lower": 0.20704784506231863,
+      "checkpoint256_lower": 0.9828629646872155,
+      "complete_paid_upper": 250.18760501655464,
+      "direct_verified_paid_lower_conservative": 290.28004322632086,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1381164125654604
+    },
+    {
+      "cell_over_200": [
+        91,
+        92
+      ],
+      "checkpoint192_lower": 0.19766754716711413,
+      "checkpoint256_lower": 0.98334766287143,
+      "complete_paid_upper": 250.59232679059534,
+      "direct_verified_paid_lower_conservative": 290.98373310931197,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13880984303525673
+    },
+    {
+      "cell_over_200": [
+        92,
+        93
+      ],
+      "checkpoint192_lower": 0.18947157501188955,
+      "checkpoint256_lower": 0.9837241327929579,
+      "complete_paid_upper": 250.96593895136795,
+      "direct_verified_paid_lower_conservative": 291.6016153763517,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1393533995774949
+    },
+    {
+      "cell_over_200": [
+        93,
+        94
+      ],
+      "checkpoint192_lower": 0.18243098435571817,
+      "checkpoint256_lower": 0.9840175452224154,
+      "complete_paid_upper": 251.29963390314262,
+      "direct_verified_paid_lower_conservative": 292.13615067044924,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13978590692588808
+    },
+    {
+      "cell_over_200": [
+        94,
+        95
+      ],
+      "checkpoint192_lower": 0.176519766935631,
+      "checkpoint256_lower": 0.9842479820957413,
+      "complete_paid_upper": 251.58652364827793,
+      "direct_verified_paid_lower_conservative": 292.5896390270185,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14013864440003027
+    },
+    {
+      "cell_over_200": [
+        95,
+        96
+      ],
+      "checkpoint192_lower": 0.17171528333956984,
+      "checkpoint256_lower": 0.9844299776633939,
+      "complete_paid_upper": 251.82184900549865,
+      "direct_verified_paid_lower_conservative": 292.9641574662716,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1404346143111708
+    },
+    {
+      "cell_over_200": [
+        96,
+        97
+      ],
+      "checkpoint192_lower": 0.16799859021710212,
+      "checkpoint256_lower": 0.9845729227384064,
+      "complete_paid_upper": 252.00281174871174,
+      "direct_verified_paid_lower_conservative": 293.26150890604066,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14068909797005774
+    },
+    {
+      "cell_over_200": [
+        97,
+        98
+      ],
+      "checkpoint192_lower": 0.1653546922033841,
+      "checkpoint256_lower": 0.984682038026278,
+      "complete_paid_upper": 252.12815340839242,
+      "direct_verified_paid_lower_conservative": 293.48318148135974,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14091106639987797
+    },
+    {
+      "cell_over_200": [
+        98,
+        99
+      ],
+      "checkpoint192_lower": 0.16377273570458117,
+      "checkpoint256_lower": 0.9847596117446856,
+      "complete_paid_upper": 252.19761315160451,
+      "direct_verified_paid_lower_conservative": 293.63031734140816,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1411049940787594
+    },
+    {
+      "cell_over_200": [
+        99,
+        100
+      ],
+      "checkpoint192_lower": 0.16324615022538347,
+      "checkpoint256_lower": 0.984806232419927,
+      "complete_paid_upper": 252.2113842560898,
+      "direct_verified_paid_lower_conservative": 293.70369007576926,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14127267454139011
+    },
+    {
+      "cell_over_200": [
+        100,
+        101
+      ],
+      "checkpoint192_lower": 0.16324615022538347,
+      "checkpoint256_lower": 0.984806232419927,
+      "complete_paid_upper": 252.2113842560898,
+      "direct_verified_paid_lower_conservative": 293.70369007576926,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14127267454139011
+    },
+    {
+      "cell_over_200": [
+        101,
+        102
+      ],
+      "checkpoint192_lower": 0.16377273570458117,
+      "checkpoint256_lower": 0.9847596117446856,
+      "complete_paid_upper": 252.19761315160451,
+      "direct_verified_paid_lower_conservative": 293.63031734140816,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1411049940787594
+    },
+    {
+      "cell_over_200": [
+        102,
+        103
+      ],
+      "checkpoint192_lower": 0.1653546922033841,
+      "checkpoint256_lower": 0.984682038026278,
+      "complete_paid_upper": 252.12815340839242,
+      "direct_verified_paid_lower_conservative": 293.48318148135974,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14091106639987797
+    },
+    {
+      "cell_over_200": [
+        103,
+        104
+      ],
+      "checkpoint192_lower": 0.16799859021710212,
+      "checkpoint256_lower": 0.9845729227384064,
+      "complete_paid_upper": 252.00281174871174,
+      "direct_verified_paid_lower_conservative": 293.26150890604066,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14068909797005774
+    },
+    {
+      "cell_over_200": [
+        104,
+        105
+      ],
+      "checkpoint192_lower": 0.17171528333956984,
+      "checkpoint256_lower": 0.9844299776633939,
+      "complete_paid_upper": 251.82184900549865,
+      "direct_verified_paid_lower_conservative": 292.9641574662716,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1404346143111708
+    },
+    {
+      "cell_over_200": [
+        105,
+        106
+      ],
+      "checkpoint192_lower": 0.176519766935631,
+      "checkpoint256_lower": 0.9842479820957413,
+      "complete_paid_upper": 251.58652364827793,
+      "direct_verified_paid_lower_conservative": 292.5896390270185,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.14013864440003027
+    },
+    {
+      "cell_over_200": [
+        106,
+        107
+      ],
+      "checkpoint192_lower": 0.18243098435571817,
+      "checkpoint256_lower": 0.9840175452224154,
+      "complete_paid_upper": 251.29963390314262,
+      "direct_verified_paid_lower_conservative": 292.13615067044924,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13978590692588808
+    },
+    {
+      "cell_over_200": [
+        107,
+        108
+      ],
+      "checkpoint192_lower": 0.18947157501188955,
+      "checkpoint256_lower": 0.9837241327929579,
+      "complete_paid_upper": 250.96593895136795,
+      "direct_verified_paid_lower_conservative": 291.6016153763517,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1393533995774949
+    },
+    {
+      "cell_over_200": [
+        108,
+        109
+      ],
+      "checkpoint192_lower": 0.19766754716711413,
+      "checkpoint256_lower": 0.98334766287143,
+      "complete_paid_upper": 250.59232679059534,
+      "direct_verified_paid_lower_conservative": 290.98373310931197,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13880984303525673
+    },
+    {
+      "cell_over_200": [
+        109,
+        110
+      ],
+      "checkpoint192_lower": 0.20704784506231863,
+      "checkpoint256_lower": 0.9828629646872155,
+      "complete_paid_upper": 250.18760501655464,
+      "direct_verified_paid_lower_conservative": 290.28004322632086,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1381164125654604
+    },
+    {
+      "cell_over_200": [
+        110,
+        111
+      ],
+      "checkpoint192_lower": 0.2176437683360223,
+      "checkpoint256_lower": 0.9822413201799159,
+      "complete_paid_upper": 249.76182786410226,
+      "direct_verified_paid_lower_conservative": 289.4879989781811,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13722907773138127
+    },
+    {
+      "cell_over_200": [
+        111,
+        112
+      ],
+      "checkpoint192_lower": 0.2294881945562918,
+      "checkpoint256_lower": 0.9814531644083729,
+      "complete_paid_upper": 249.32513958089982,
+      "direct_verified_paid_lower_conservative": 288.60505458394505,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1361026578681077
+    },
+    {
+      "cell_over_200": [
+        112,
+        113
+      ],
+      "checkpoint192_lower": 0.24261455460586978,
+      "checkpoint256_lower": 0.9804718204764782,
+      "complete_paid_upper": 248.88620409906625,
+      "direct_verified_paid_lower_conservative": 287.6287648806446,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13469640561734186
+    },
+    {
+      "cell_over_200": [
+        113,
+        114
+      ],
+      "checkpoint192_lower": 0.2570555150319834,
+      "checkpoint256_lower": 0.979277917132753,
+      "complete_paid_upper": 248.45038970126183,
+      "direct_verified_paid_lower_conservative": 286.55689686530184,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.13298059680605856
+    },
+    {
+      "cell_over_200": [
+        114,
+        115
+      ],
+      "checkpoint192_lower": 0.27284132859922366,
+      "checkpoint256_lower": 0.9778639262000222,
+      "complete_paid_upper": 248.01796531698062,
+      "direct_verified_paid_lower_conservative": 285.38755153540814,
+      "old_first_possible_paid_lower": 256.0,
+      "paid_gain_vs_direct_lower": 0.1309432945388687
+    }
+  ],
+  "interval": [
+    0.425,
+    0.575
+  ],
+  "max_complete_paid": 252.2113842560898,
+  "min_delivery_192": 0.16324615022538347,
+  "min_delivery_256": 0.9778639262000222,
+  "min_paid_gain_vs_direct": 0.1309432945388687,
+  "prior_paid_bound_sha256": "41e35993223b9589123ae399b72249aa5d44785a4dc0d8250b47fe01957b09b1",
+  "table_sha256": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+}

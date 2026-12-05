@@ -1,0 +1,828 @@
+{
+  "cells": [
+    {
+      "cell_over_200": [
+        66,
+        67
+      ],
+      "direct_paid_at_least": 247.40088233551703,
+      "four_bursts_at_least": 0.9205901066383985,
+      "old_prefix_paid_at_least": 255.99999999999994,
+      "paid_at_most": 240.24795338820806,
+      "saving_vs_direct_at_least": 0.02891230168536101,
+      "three_bursts_at_least": 0.7343887579898439
+    },
+    {
+      "cell_over_200": [
+        67,
+        68
+      ],
+      "direct_paid_at_least": 249.86944902456136,
+      "four_bursts_at_least": 0.9329043443603244,
+      "old_prefix_paid_at_least": 255.99999999999997,
+      "paid_at_most": 236.60597394021138,
+      "saving_vs_direct_at_least": 0.053081619766353366,
+      "three_bursts_at_least": 0.7176685394751069
+    },
+    {
+      "cell_over_200": [
+        68,
+        69
+      ],
+      "direct_paid_at_least": 252.30886386505463,
+      "four_bursts_at_least": 0.9419139125933514,
+      "old_prefix_paid_at_least": 255.99999999999997,
+      "paid_at_most": 234.4732413927543,
+      "saving_vs_direct_at_least": 0.07068963887784618,
+      "three_bursts_at_least": 0.6971323811686512
+    },
+    {
+      "cell_over_200": [
+        69,
+        70
+      ],
+      "direct_paid_at_least": 254.7199889085662,
+      "four_bursts_at_least": 0.9482604278589828,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 233.56368503958086,
+      "saving_vs_direct_at_least": 0.08305710109220976,
+      "three_bursts_at_least": 0.6735475829778323
+    },
+    {
+      "cell_over_200": [
+        70,
+        71
+      ],
+      "direct_paid_at_least": 257.1015250002165,
+      "four_bursts_at_least": 0.9525633430840273,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 233.59769556307245,
+      "saving_vs_direct_at_least": 0.09141847539459073,
+      "three_bursts_at_least": 0.6476424444451256
+    },
+    {
+      "cell_over_200": [
+        71,
+        72
+      ],
+      "direct_paid_at_least": 259.45018384405853,
+      "four_bursts_at_least": 0.9553907058009243,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 234.31526761585823,
+      "saving_vs_direct_at_least": 0.09687761964858542,
+      "three_bursts_at_least": 0.6200869023869973
+    },
+    {
+      "cell_over_200": [
+        72,
+        73
+      ],
+      "direct_paid_at_least": 261.7609916409072,
+      "four_bursts_at_least": 0.9572382237903679,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 235.4857104321993,
+      "saving_vs_direct_at_least": 0.10037890307488313,
+      "three_bursts_at_least": 0.5914804613857346
+    },
+    {
+      "cell_over_200": [
+        73,
+        74
+      ],
+      "direct_paid_at_least": 264.02767858229527,
+      "four_bursts_at_least": 0.9585166385191297,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 236.91386756290422,
+      "saving_vs_direct_at_least": 0.10269306295832127,
+      "three_bursts_at_least": 0.5623463686792665
+    },
+    {
+      "cell_over_200": [
+        74,
+        75
+      ],
+      "direct_paid_at_least": 266.24311020640545,
+      "four_bursts_at_least": 0.9595467236178941,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 238.44307546792726,
+      "saving_vs_direct_at_least": 0.1044159780019327,
+      "three_bursts_at_least": 0.5331307866878436
+    },
+    {
+      "cell_over_200": [
+        75,
+        76
+      ],
+      "direct_paid_at_least": 268.3997217801892,
+      "four_bursts_at_least": 0.9605607625357787,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 239.95529324969147,
+      "saving_vs_direct_at_least": 0.1059778614591592,
+      "three_bursts_at_least": 0.5042056852925217
+    },
+    {
+      "cell_over_200": [
+        76,
+        77
+      ],
+      "direct_paid_at_least": 270.48992424563664,
+      "four_bursts_at_least": 0.9617091281953983,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 241.368945508277,
+      "saving_vs_direct_at_least": 0.10766012382374125,
+      "three_bursts_at_least": 0.4758742642450948
+    },
+    {
+      "cell_over_200": [
+        77,
+        78
+      ],
+      "direct_paid_at_least": 272.5064586882626,
+      "four_bursts_at_least": 0.9630705537492364,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 242.63504888046793,
+      "saving_vs_direct_at_least": 0.10961725440044161,
+      "three_bursts_at_least": 0.44837787900640463
+    },
+    {
+      "cell_over_200": [
+        78,
+        79
+      ],
+      "direct_paid_at_least": 274.44268475138097,
+      "four_bursts_at_least": 0.9646647822191844,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 243.73216522690848,
+      "saving_vs_direct_at_least": 0.11190139592277087,
+      "three_bursts_at_least": 0.42190364353083104
+    },
+    {
+      "cell_over_200": [
+        79,
+        80
+      ],
+      "direct_paid_at_least": 276.29279616530766,
+      "four_bursts_at_least": 0.966466440831944,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 244.66066986352152,
+      "saving_vs_direct_at_least": 0.11448769834324765,
+      "three_bursts_at_least": 0.3965920923010342
+    },
+    {
+      "cell_over_200": [
+        80,
+        81
+      ],
+      "direct_paid_at_least": 278.05196307935466,
+      "four_bursts_at_least": 0.9684191452802963,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 245.4367657387076,
+      "saving_vs_direct_at_least": 0.11729892851480722,
+      "three_bursts_at_least": 0.37254448052014827
+    },
+    {
+      "cell_over_200": [
+        81,
+        82
+      ],
+      "direct_paid_at_least": 279.7164059145636,
+      "four_bursts_at_least": 0.9704489719861834,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 246.08662627873736,
+      "saving_vs_direct_at_least": 0.12022812722003186,
+      "three_bursts_at_least": 0.349829471766317
+    },
+    {
+      "cell_over_200": [
+        82,
+        83
+      ],
+      "direct_paid_at_least": 281.2834089423393,
+      "four_bursts_at_least": 0.9724765470831926,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 246.64100957054595,
+      "saving_vs_direct_at_least": 0.12315834589054896,
+      "three_bursts_at_least": 0.3284890981999508
+    },
+    {
+      "cell_over_200": [
+        83,
+        84
+      ],
+      "direct_paid_at_least": 282.75128384101464,
+      "four_bursts_at_least": 0.9744271160298705,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 247.13064354578603,
+      "saving_vs_direct_at_least": 0.12597870400920042,
+      "three_bursts_at_least": 0.308543976108378
+    },
+    {
+      "cell_over_200": [
+        84,
+        85
+      ],
+      "direct_paid_at_least": 284.11929429464794,
+      "four_bursts_at_least": 0.976238109266268,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 247.58262197775832,
+      "saving_vs_direct_at_least": 0.12859623774441384,
+      "three_bursts_at_least": 0.2899978201983836
+    },
+    {
+      "cell_over_200": [
+        85,
+        86
+      ],
+      "direct_paid_at_least": 285.38755253540813,
+      "four_bursts_at_least": 0.9778639262000222,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.01796531698062,
+      "saving_vs_direct_at_least": 0.13094329758404955,
+      "three_bursts_at_least": 0.27284132859922366
+    },
+    {
+      "cell_over_200": [
+        86,
+        87
+      ],
+      "direct_paid_at_least": 286.55689786530183,
+      "four_bursts_at_least": 0.979277917132753,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.45038970126183,
+      "saving_vs_direct_at_least": 0.1329805998317034,
+      "three_bursts_at_least": 0.2570555150319834
+    },
+    {
+      "cell_over_200": [
+        87,
+        88
+      ],
+      "direct_paid_at_least": 287.6287658806446,
+      "four_bursts_at_least": 0.9804718204764782,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.88620409906625,
+      "saving_vs_direct_at_least": 0.1346964086257461,
+      "three_bursts_at_least": 0.24261455460586978
+    },
+    {
+      "cell_over_200": [
+        88,
+        89
+      ],
+      "direct_paid_at_least": 288.60505558394505,
+      "four_bursts_at_least": 0.9814531644083729,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 249.32513958089982,
+      "saving_vs_direct_at_least": 0.13610266086146253,
+      "three_bursts_at_least": 0.2294881945562918
+    },
+    {
+      "cell_over_200": [
+        89,
+        90
+      ],
+      "direct_paid_at_least": 289.4879999781811,
+      "four_bursts_at_least": 0.9822413201799159,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 249.76182786410226,
+      "saving_vs_direct_at_least": 0.1372290807117153,
+      "three_bursts_at_least": 0.2176437683360223
+    },
+    {
+      "cell_over_200": [
+        90,
+        91
+      ],
+      "direct_paid_at_least": 290.28004422632085,
+      "four_bursts_at_least": 0.9828629646872155,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.18760501655464,
+      "saving_vs_direct_at_least": 0.13811641553460552,
+      "three_bursts_at_least": 0.20704784506231863
+    },
+    {
+      "cell_over_200": [
+        91,
+        92
+      ],
+      "direct_paid_at_least": 290.98373410931197,
+      "four_bursts_at_least": 0.98334766287143,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.59232679059534,
+      "saving_vs_direct_at_least": 0.13880984599483845,
+      "three_bursts_at_least": 0.19766754716711413
+    },
+    {
+      "cell_over_200": [
+        92,
+        93
+      ],
+      "direct_paid_at_least": 291.60161637635167,
+      "four_bursts_at_least": 0.9837241327929579,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.96593895136795,
+      "saving_vs_direct_at_least": 0.13935340252894157,
+      "three_bursts_at_least": 0.18947157501188955
+    },
+    {
+      "cell_over_200": [
+        93,
+        94
+      ],
+      "direct_paid_at_least": 292.13615167044924,
+      "four_bursts_at_least": 0.9840175452224154,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.29963390314262,
+      "saving_vs_direct_at_least": 0.1397859098704538,
+      "three_bursts_at_least": 0.18243098435571817
+    },
+    {
+      "cell_over_200": [
+        94,
+        95
+      ],
+      "direct_paid_at_least": 292.5896400270185,
+      "four_bursts_at_least": 0.9842479820957413,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.58652364827793,
+      "saving_vs_direct_at_least": 0.14013864733882667,
+      "three_bursts_at_least": 0.176519766935631
+    },
+    {
+      "cell_over_200": [
+        95,
+        96
+      ],
+      "direct_paid_at_least": 292.9641584662716,
+      "four_bursts_at_least": 0.9844299776633939,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.82184900549865,
+      "saving_vs_direct_at_least": 0.14043461724520004,
+      "three_bursts_at_least": 0.17171528333956984
+    },
+    {
+      "cell_over_200": [
+        96,
+        97
+      ],
+      "direct_paid_at_least": 293.26150990604066,
+      "four_bursts_at_least": 0.9845729227384064,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.00281174871174,
+      "saving_vs_direct_at_least": 0.14068910090024417,
+      "three_bursts_at_least": 0.16799859021710212
+    },
+    {
+      "cell_over_200": [
+        97,
+        98
+      ],
+      "direct_paid_at_least": 293.48318248135973,
+      "four_bursts_at_least": 0.984682038026278,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.12815340839242,
+      "saving_vs_direct_at_least": 0.14091106932709485,
+      "three_bursts_at_least": 0.1653546922033841
+    },
+    {
+      "cell_over_200": [
+        98,
+        99
+      ],
+      "direct_paid_at_least": 293.63031834140816,
+      "four_bursts_at_least": 0.9847596117446856,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.19761315160451,
+      "saving_vs_direct_at_least": 0.14110499700384901,
+      "three_bursts_at_least": 0.16377273570458117
+    },
+    {
+      "cell_over_200": [
+        99,
+        100
+      ],
+      "direct_paid_at_least": 293.70369107576926,
+      "four_bursts_at_least": 0.984806232419927,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.2113842560898,
+      "saving_vs_direct_at_least": 0.14127267746517816,
+      "three_bursts_at_least": 0.16324615022538347
+    },
+    {
+      "cell_over_200": [
+        100,
+        101
+      ],
+      "direct_paid_at_least": 293.70369107576926,
+      "four_bursts_at_least": 0.984806232419927,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.2113842560898,
+      "saving_vs_direct_at_least": 0.14127267746517816,
+      "three_bursts_at_least": 0.16324615022538347
+    },
+    {
+      "cell_over_200": [
+        101,
+        102
+      ],
+      "direct_paid_at_least": 293.63031834140816,
+      "four_bursts_at_least": 0.9847596117446856,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.19761315160451,
+      "saving_vs_direct_at_least": 0.14110499700384901,
+      "three_bursts_at_least": 0.16377273570458117
+    },
+    {
+      "cell_over_200": [
+        102,
+        103
+      ],
+      "direct_paid_at_least": 293.48318248135973,
+      "four_bursts_at_least": 0.984682038026278,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.12815340839242,
+      "saving_vs_direct_at_least": 0.14091106932709485,
+      "three_bursts_at_least": 0.1653546922033841
+    },
+    {
+      "cell_over_200": [
+        103,
+        104
+      ],
+      "direct_paid_at_least": 293.26150990604066,
+      "four_bursts_at_least": 0.9845729227384064,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 252.00281174871174,
+      "saving_vs_direct_at_least": 0.14068910090024417,
+      "three_bursts_at_least": 0.16799859021710212
+    },
+    {
+      "cell_over_200": [
+        104,
+        105
+      ],
+      "direct_paid_at_least": 292.9641584662716,
+      "four_bursts_at_least": 0.9844299776633939,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.82184900549865,
+      "saving_vs_direct_at_least": 0.14043461724520004,
+      "three_bursts_at_least": 0.17171528333956984
+    },
+    {
+      "cell_over_200": [
+        105,
+        106
+      ],
+      "direct_paid_at_least": 292.5896400270185,
+      "four_bursts_at_least": 0.9842479820957413,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.58652364827793,
+      "saving_vs_direct_at_least": 0.14013864733882667,
+      "three_bursts_at_least": 0.176519766935631
+    },
+    {
+      "cell_over_200": [
+        106,
+        107
+      ],
+      "direct_paid_at_least": 292.13615167044924,
+      "four_bursts_at_least": 0.9840175452224154,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 251.29963390314262,
+      "saving_vs_direct_at_least": 0.1397859098704538,
+      "three_bursts_at_least": 0.18243098435571817
+    },
+    {
+      "cell_over_200": [
+        107,
+        108
+      ],
+      "direct_paid_at_least": 291.60161637635167,
+      "four_bursts_at_least": 0.9837241327929579,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.96593895136795,
+      "saving_vs_direct_at_least": 0.13935340252894157,
+      "three_bursts_at_least": 0.18947157501188955
+    },
+    {
+      "cell_over_200": [
+        108,
+        109
+      ],
+      "direct_paid_at_least": 290.98373410931197,
+      "four_bursts_at_least": 0.98334766287143,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.59232679059534,
+      "saving_vs_direct_at_least": 0.13880984599483845,
+      "three_bursts_at_least": 0.19766754716711413
+    },
+    {
+      "cell_over_200": [
+        109,
+        110
+      ],
+      "direct_paid_at_least": 290.28004422632085,
+      "four_bursts_at_least": 0.9828629646872155,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 250.18760501655464,
+      "saving_vs_direct_at_least": 0.13811641553460552,
+      "three_bursts_at_least": 0.20704784506231863
+    },
+    {
+      "cell_over_200": [
+        110,
+        111
+      ],
+      "direct_paid_at_least": 289.4879999781811,
+      "four_bursts_at_least": 0.9822413201799159,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 249.76182786410226,
+      "saving_vs_direct_at_least": 0.1372290807117153,
+      "three_bursts_at_least": 0.2176437683360223
+    },
+    {
+      "cell_over_200": [
+        111,
+        112
+      ],
+      "direct_paid_at_least": 288.60505558394505,
+      "four_bursts_at_least": 0.9814531644083729,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 249.32513958089982,
+      "saving_vs_direct_at_least": 0.13610266086146253,
+      "three_bursts_at_least": 0.2294881945562918
+    },
+    {
+      "cell_over_200": [
+        112,
+        113
+      ],
+      "direct_paid_at_least": 287.6287658806446,
+      "four_bursts_at_least": 0.9804718204764782,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.88620409906625,
+      "saving_vs_direct_at_least": 0.1346964086257461,
+      "three_bursts_at_least": 0.24261455460586978
+    },
+    {
+      "cell_over_200": [
+        113,
+        114
+      ],
+      "direct_paid_at_least": 286.55689786530183,
+      "four_bursts_at_least": 0.979277917132753,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.45038970126183,
+      "saving_vs_direct_at_least": 0.1329805998317034,
+      "three_bursts_at_least": 0.2570555150319834
+    },
+    {
+      "cell_over_200": [
+        114,
+        115
+      ],
+      "direct_paid_at_least": 285.38755253540813,
+      "four_bursts_at_least": 0.9778639262000222,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 248.01796531698062,
+      "saving_vs_direct_at_least": 0.13094329758404955,
+      "three_bursts_at_least": 0.27284132859922366
+    },
+    {
+      "cell_over_200": [
+        115,
+        116
+      ],
+      "direct_paid_at_least": 284.11929429464794,
+      "four_bursts_at_least": 0.976238109266268,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 247.58262197775832,
+      "saving_vs_direct_at_least": 0.12859623774441384,
+      "three_bursts_at_least": 0.2899978201983836
+    },
+    {
+      "cell_over_200": [
+        116,
+        117
+      ],
+      "direct_paid_at_least": 282.75128384101464,
+      "four_bursts_at_least": 0.9744271160298705,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 247.13064354578603,
+      "saving_vs_direct_at_least": 0.12597870400920042,
+      "three_bursts_at_least": 0.308543976108378
+    },
+    {
+      "cell_over_200": [
+        117,
+        118
+      ],
+      "direct_paid_at_least": 281.2834089423393,
+      "four_bursts_at_least": 0.9724765470831926,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 246.64100957054595,
+      "saving_vs_direct_at_least": 0.12315834589054896,
+      "three_bursts_at_least": 0.3284890981999508
+    },
+    {
+      "cell_over_200": [
+        118,
+        119
+      ],
+      "direct_paid_at_least": 279.7164059145636,
+      "four_bursts_at_least": 0.9704489719861834,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 246.08662627873736,
+      "saving_vs_direct_at_least": 0.12022812722003186,
+      "three_bursts_at_least": 0.349829471766317
+    },
+    {
+      "cell_over_200": [
+        119,
+        120
+      ],
+      "direct_paid_at_least": 278.05196307935466,
+      "four_bursts_at_least": 0.9684191452802963,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 245.4367657387076,
+      "saving_vs_direct_at_least": 0.11729892851480722,
+      "three_bursts_at_least": 0.37254448052014827
+    },
+    {
+      "cell_over_200": [
+        120,
+        121
+      ],
+      "direct_paid_at_least": 276.29279616530766,
+      "four_bursts_at_least": 0.966466440831944,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 244.66066986352152,
+      "saving_vs_direct_at_least": 0.11448769834324765,
+      "three_bursts_at_least": 0.3965920923010342
+    },
+    {
+      "cell_over_200": [
+        121,
+        122
+      ],
+      "direct_paid_at_least": 274.44268475138097,
+      "four_bursts_at_least": 0.9646647822191844,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 243.73216522690848,
+      "saving_vs_direct_at_least": 0.11190139592277087,
+      "three_bursts_at_least": 0.42190364353083104
+    },
+    {
+      "cell_over_200": [
+        122,
+        123
+      ],
+      "direct_paid_at_least": 272.5064586882626,
+      "four_bursts_at_least": 0.9630705537492364,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 242.63504888046793,
+      "saving_vs_direct_at_least": 0.10961725440044161,
+      "three_bursts_at_least": 0.44837787900640463
+    },
+    {
+      "cell_over_200": [
+        123,
+        124
+      ],
+      "direct_paid_at_least": 270.48992424563664,
+      "four_bursts_at_least": 0.9617091281953983,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 241.368945508277,
+      "saving_vs_direct_at_least": 0.10766012382374125,
+      "three_bursts_at_least": 0.4758742642450948
+    },
+    {
+      "cell_over_200": [
+        124,
+        125
+      ],
+      "direct_paid_at_least": 268.3997217801892,
+      "four_bursts_at_least": 0.9605607625357787,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 239.95529324969147,
+      "saving_vs_direct_at_least": 0.1059778614591592,
+      "three_bursts_at_least": 0.5042056852925217
+    },
+    {
+      "cell_over_200": [
+        125,
+        126
+      ],
+      "direct_paid_at_least": 266.24311020640545,
+      "four_bursts_at_least": 0.9595467236178941,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 238.44307546792726,
+      "saving_vs_direct_at_least": 0.1044159780019327,
+      "three_bursts_at_least": 0.5331307866878436
+    },
+    {
+      "cell_over_200": [
+        126,
+        127
+      ],
+      "direct_paid_at_least": 264.02767858229527,
+      "four_bursts_at_least": 0.9585166385191297,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 236.91386756290422,
+      "saving_vs_direct_at_least": 0.10269306295832127,
+      "three_bursts_at_least": 0.5623463686792665
+    },
+    {
+      "cell_over_200": [
+        127,
+        128
+      ],
+      "direct_paid_at_least": 261.7609916409072,
+      "four_bursts_at_least": 0.9572382237903679,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 235.4857104321993,
+      "saving_vs_direct_at_least": 0.10037890307488313,
+      "three_bursts_at_least": 0.5914804613857346
+    },
+    {
+      "cell_over_200": [
+        128,
+        129
+      ],
+      "direct_paid_at_least": 259.45018384405853,
+      "four_bursts_at_least": 0.9553907058009243,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 234.31526761585823,
+      "saving_vs_direct_at_least": 0.09687761964858542,
+      "three_bursts_at_least": 0.6200869023869973
+    },
+    {
+      "cell_over_200": [
+        129,
+        130
+      ],
+      "direct_paid_at_least": 257.1015250002165,
+      "four_bursts_at_least": 0.9525633430840273,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 233.59769556307245,
+      "saving_vs_direct_at_least": 0.09141847539459073,
+      "three_bursts_at_least": 0.6476424444451256
+    },
+    {
+      "cell_over_200": [
+        130,
+        131
+      ],
+      "direct_paid_at_least": 254.7199889085662,
+      "four_bursts_at_least": 0.9482604278589828,
+      "old_prefix_paid_at_least": 256.0,
+      "paid_at_most": 233.56368503958086,
+      "saving_vs_direct_at_least": 0.08305710109220976,
+      "three_bursts_at_least": 0.6735475829778323
+    },
+    {
+      "cell_over_200": [
+        131,
+        132
+      ],
+      "direct_paid_at_least": 252.30886386505463,
+      "four_bursts_at_least": 0.9419139125933514,
+      "old_prefix_paid_at_least": 255.99999999999997,
+      "paid_at_most": 234.4732413927543,
+      "saving_vs_direct_at_least": 0.07068963887784618,
+      "three_bursts_at_least": 0.6971323811686512
+    },
+    {
+      "cell_over_200": [
+        132,
+        133
+      ],
+      "direct_paid_at_least": 249.86944902456136,
+      "four_bursts_at_least": 0.9329043443603244,
+      "old_prefix_paid_at_least": 255.99999999999997,
+      "paid_at_most": 236.60597394021138,
+      "saving_vs_direct_at_least": 0.053081619766353366,
+      "three_bursts_at_least": 0.7176685394751069
+    },
+    {
+      "cell_over_200": [
+        133,
+        134
+      ],
+      "direct_paid_at_least": 247.40088233551703,
+      "four_bursts_at_least": 0.9205901066383985,
+      "old_prefix_paid_at_least": 255.99999999999994,
+      "paid_at_most": 240.24795338820806,
+      "saving_vs_direct_at_least": 0.02891230168536101,
+      "three_bursts_at_least": 0.7343887579898439
+    }
+  ],
+  "interval": [
+    0.33,
+    0.67
+  ],
+  "max_paid": 252.2113842560898,
+  "min_four_bursts": 0.9205901066383985,
+  "min_paid_saving_vs_direct": 0.02891230168536101,
+  "table_sha256": "736d15dc479e73d12f43151ff66e75a55747a603988237951503ec87c631d7de"
+}
