@@ -23,7 +23,7 @@ Data commit `4d20d5fd6d2e319e8359068d3f0543e71d4c38f4`
 - Current task `g4-waiting-math-1` · waiting_for_replacement
 - Questions 187/500
 - Last checkpoint UTC 2026-12-05T05:45:19+00:00 · `4d20d5fd6d2e319e8359068d3f0543e71d4c38f4`
-- GPU heartbeat 2026-12-05T05:53:58+00:00 · unavailable
+- GPU heartbeat 2026-12-05T06:03:59+00:00 · unavailable
 - Retries 6 · [Errno 32] Broken pipe
 - Next `granite8b-1024 after A100 Qwen 1.5B starts`
 
