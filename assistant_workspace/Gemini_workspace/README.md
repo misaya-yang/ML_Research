@@ -3,7 +3,7 @@
 > **定位**：多 AI 协作中 Gemini 负责的独立工作区（与 [theory/THEORY.md](../../theory/THEORY.md)、[results/EXPERIMENTS.md](../../results/EXPERIMENTS.md)、[results/FINDINGS.md](../../results/FINDINGS.md) 互为参照，不覆盖其他协作方文件与已有封存回执）。
 > **目录与数据原则**：
 > - `theory/`：纯理论证明、逐行数学审计与反例分析；
-> - `results/`：**仅放实验摘要、正式判定、实验报告与精简汇总证书（建议单文件 `< 200 KB`）**；**原始数据不跟 Git 走，统一上传 Google Drive**，在 [results/README.md](results/README.md) 中登记原件路径、字节数与 SHA-256；
+> - `results/`：**放完整的 Markdown 实验报告（`.md` 不限制大小，完整涵盖核心实验结果）、实验摘要、正式判定与精简 JSON 汇总证书（仅 JSON 建议单文件 `< 200 KB`）**；**原始数据不跟 Git 走，统一上传 Google Drive**，在 [results/README.md](results/README.md) 中登记原件路径、字节数与 SHA-256；
 > - `plan/`：论文蓝图、阶段排期与操作手册；
 > - `script/`：纯可复现实验源码（`.cpp`/`.py`，不含 `.so` 二进制或大文件）。
 > - **证据标注约定**：`[证明]` 解析证明 · `[数值证书]` 精确算术或 CPU 蒙特卡洛认证回执 · `[实测]` 真机 GPU 实测 · `[计划]` 排期与手册。
@@ -47,7 +47,7 @@ assistant_workspace/Gemini_workspace/
 
 | 文件 | 标签 | 核心内容 |
 |---|---|---|
-| [results/README.md](results/README.md) | `[规范]` `[总表]` | **实验结果整理原则**（只存摘要/结论/报告/精简证书，原始池、日志与权重不入 Git、统一传 Google Drive 并登记 SHA-256）+ R1–R6 结论总表 + Google Drive 原件清单。 |
+| [results/README.md](results/README.md) | `[规范]` `[总表]` | **实验结果整理原则**（存完整的 Markdown 实验报告——`.md` 不限制大小、完整涵盖核心实验结果——以及摘要/判定/精简 JSON 证书；原始池、日志、权重与超大明细账本不入 Git，统一传 Google Drive 并登记 SHA-256）+ R1–R6 结论总表 + Google Drive 原件清单。 |
 | [results/CPU_SPRINT_20261205_REPORT.md](results/CPU_SPRINT_20261205_REPORT.md) | `[证明]` `[数值证书]` | 12-05 旧 G4 48 核零 GPU 突击 4 项定案：(1) `hybrid_bound` (E7) 抢救结案 **H2 `KILL`**（6/6 格）；(2) Theorem I 36 $\chi^2$ 全过 + 36 对抗族（快 ICLR §8 至 **59.6×**）+ 832 全词表真实 LLM 谱验证；(3) 局部 Fisher vs 全局 KL 有限预算桥 **Gate 1 `PASS`**（精度达 $10^{-936}$）；(4) `RC-batch` X1 768 语境（主判据 `α=1.50` `0.849` 未过 `≤0.5`，`F=0` 消融在 `α=2.25` 胜 ICLR §8 与 Image-Wald **19–25%**）。 |
 | `results/receipts/*.json` | `[数值证书]` | 8 份精简 JSON 汇总证书（均 `<160 KB`；1.55 MB 完整回执已精简为 `joint_tv_zipf_audit_summary.json` 并登记原件 SHA-256）。 |
 
@@ -89,7 +89,7 @@ assistant_workspace/Gemini_workspace/
 | `plan/MASTER_PLAN_ICML2027.md` | 23,228 | `6189248e2330dcd1d2ca869cc1265b7a6962bdf7dfa7e1f749c8c3108e587f8c` |
 | `plan/TOMORROW_NEW_CARD_RUNBOOK.md` | 13,809 | `a8b48484fad5e25ba831a374b43264dc66f72d9c60001d88dda1aaa4c0aff22a` |
 | `results/CPU_SPRINT_20261205_REPORT.md` | 10,707 | `5b776b04613ff9be4b22cecef7d2f63b00101242b89394c0c820b18b51485257` |
-| `results/README.md` | 7,197 | `40f81394b0008249ed296dafaa4ec0c620db94286f7f00607f0a70f741d56d69` |
+| `results/README.md` | 7,512 | `7dcc2cbd6d550664121b5d15e675cef2cdf0d6590ac8a12408f7e92ee3521b8e` |
 | `results/receipts/adaptive_gate_receipt.json` | 152,663 | `45cc30a077d3b7ff0752611e8257afa6bbad56a945abc733788541ef4833f023` |
 | `results/receipts/cert_audit_receipt.json` | 14,448 | `372fa7d776b9302bcb344801290a5d3256f15a93fbe010a6acbf7620275c4264` |
 | `results/receipts/cross_model_transfer_receipt.json` | 22,293 | `3cfbb7491ad39afd468f717c200e60351ab9941946ea7acf281aa5bc995a494b` |
