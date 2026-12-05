@@ -457,10 +457,54 @@
         "qwen7b-t0.7-hard-1024": 3,
         "g4-waiting-math-1": 2
       },
-      "stalled_minutes": 1254,
+      "stalled_minutes": 1260,
       "stalled_reason": "[Errno 32] Broken pipe",
       "checkpoint_utc": "2026-12-05T12:18:04+00:00",
-      "checkpoint_commit": "bf8546f7c1d3cf81c75e65a3d92b801b78375f40"
+      "checkpoint_commit": "bf8546f7c1d3cf81c75e65a3d92b801b78375f40",
+      "last_heartbeat": "2026-12-05T12:24:02+00:00",
+      "gpu_utilization_pct": null,
+      "gpu_telemetry": {
+        "observed_utc": "2026-12-05T12:23:56+00:00",
+        "gpu_utilization_pct": null,
+        "memory_used_mib": null,
+        "memory_total_mib": null,
+        "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+        "colab_exec_ok": false,
+        "colab_exec_error": "CalledProcessError",
+        "task": "g4-waiting-math-1",
+        "samples": [
+          {
+            "observed_utc": "2026-12-05T12:03:56+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+            "colab_exec_ok": false,
+            "colab_exec_error": "CalledProcessError"
+          },
+          {
+            "observed_utc": "2026-12-05T12:13:56+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+            "colab_exec_ok": false,
+            "colab_exec_error": "CalledProcessError"
+          },
+          {
+            "observed_utc": "2026-12-05T12:23:56+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+            "colab_exec_ok": false,
+            "colab_exec_error": "CalledProcessError"
+          }
+        ],
+        "idle_since": null,
+        "idle_seconds": 0,
+        "tuning": null
+      }
     }
   },
   "pools": {
@@ -763,5 +807,6 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  }
+  },
+  "last_heartbeat": "2026-12-05T12:24:02+00:00"
 }
