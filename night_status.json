@@ -457,14 +457,14 @@
         "qwen7b-t0.7-hard-1024": 3,
         "g4-waiting-math-1": 2
       },
-      "stalled_minutes": 630,
+      "stalled_minutes": 640,
       "stalled_reason": "[Errno 32] Broken pipe",
       "checkpoint_utc": "2026-12-05T01:42:50+00:00",
       "checkpoint_commit": "c63b1817b0b2598a426ea465da33c9c10e66373b",
-      "last_heartbeat": "2026-12-05T01:53:59+00:00",
+      "last_heartbeat": "2026-12-05T02:03:57+00:00",
       "gpu_utilization_pct": null,
       "gpu_telemetry": {
-        "observed_utc": "2026-12-05T01:53:49+00:00",
+        "observed_utc": "2026-12-05T02:03:49+00:00",
         "gpu_utilization_pct": null,
         "memory_used_mib": null,
         "memory_total_mib": null,
@@ -473,15 +473,6 @@
         "colab_exec_error": "CalledProcessError",
         "task": "g4-waiting-math-1",
         "samples": [
-          {
-            "observed_utc": "2026-12-05T01:33:49+00:00",
-            "gpu_utilization_pct": null,
-            "memory_used_mib": null,
-            "memory_total_mib": null,
-            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
-            "colab_exec_ok": false,
-            "colab_exec_error": "CalledProcessError"
-          },
           {
             "observed_utc": "2026-12-05T01:43:49+00:00",
             "gpu_utilization_pct": null,
@@ -493,6 +484,15 @@
           },
           {
             "observed_utc": "2026-12-05T01:53:49+00:00",
+            "gpu_utilization_pct": null,
+            "memory_used_mib": null,
+            "memory_total_mib": null,
+            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
+            "colab_exec_ok": false,
+            "colab_exec_error": "CalledProcessError"
+          },
+          {
+            "observed_utc": "2026-12-05T02:03:49+00:00",
             "gpu_utilization_pct": null,
             "memory_used_mib": null,
             "memory_total_mib": null,
@@ -808,5 +808,5 @@
       "task": "qwen1.5b-t0.7-hard-b0"
     }
   },
-  "last_heartbeat": "2026-12-05T01:53:59+00:00"
+  "last_heartbeat": "2026-12-05T02:03:57+00:00"
 }
