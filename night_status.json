@@ -1,7 +1,7 @@
 {
   "colab_night_protocol": 1,
-  "checkpoint_utc": "2026-12-05T14:49:02+00:00",
-  "checkpoint_commit": "5558e3e7c8cda3ece0a83da13c12b442690164aa",
+  "checkpoint_utc": "2026-12-05T15:19:15+00:00",
+  "checkpoint_commit": "cdef4f751dc1fb63cc5e95e190a0d9ec36a207a1",
   "source_commit": "a67a4e85e7da480d46c4dbbc82f05c4084ca7ca0",
   "cards": {
     "a100": {
@@ -43,8 +43,8 @@
       "task_fails": {
         "qwen1.5b-1024": 1
       },
-      "checkpoint_utc": "2026-12-05T14:49:02+00:00",
-      "checkpoint_commit": "5558e3e7c8cda3ece0a83da13c12b442690164aa"
+      "checkpoint_utc": "2026-12-05T15:19:15+00:00",
+      "checkpoint_commit": "cdef4f751dc1fb63cc5e95e190a0d9ec36a207a1"
     },
     "g4": {
       "card": "g4",
@@ -457,54 +457,10 @@
         "qwen7b-t0.7-hard-1024": 3,
         "g4-waiting-math-1": 2
       },
-      "stalled_minutes": 1430,
+      "stalled_minutes": 1436,
       "stalled_reason": "[Errno 32] Broken pipe",
-      "checkpoint_utc": "2026-12-05T14:49:02+00:00",
-      "checkpoint_commit": "5558e3e7c8cda3ece0a83da13c12b442690164aa",
-      "last_heartbeat": "2026-12-05T15:14:05+00:00",
-      "gpu_utilization_pct": null,
-      "gpu_telemetry": {
-        "observed_utc": "2026-12-05T15:13:58+00:00",
-        "gpu_utilization_pct": null,
-        "memory_used_mib": null,
-        "memory_total_mib": null,
-        "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
-        "colab_exec_ok": false,
-        "colab_exec_error": "CalledProcessError",
-        "task": "g4-waiting-math-1",
-        "samples": [
-          {
-            "observed_utc": "2026-12-05T14:53:58+00:00",
-            "gpu_utilization_pct": null,
-            "memory_used_mib": null,
-            "memory_total_mib": null,
-            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
-            "colab_exec_ok": false,
-            "colab_exec_error": "CalledProcessError"
-          },
-          {
-            "observed_utc": "2026-12-05T15:03:58+00:00",
-            "gpu_utilization_pct": null,
-            "memory_used_mib": null,
-            "memory_total_mib": null,
-            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
-            "colab_exec_ok": false,
-            "colab_exec_error": "CalledProcessError"
-          },
-          {
-            "observed_utc": "2026-12-05T15:13:58+00:00",
-            "gpu_utilization_pct": null,
-            "memory_used_mib": null,
-            "memory_total_mib": null,
-            "sample_error": "nvidia-smi sample unavailable: CalledProcessError",
-            "colab_exec_ok": false,
-            "colab_exec_error": "CalledProcessError"
-          }
-        ],
-        "idle_since": null,
-        "idle_seconds": 0,
-        "tuning": null
-      }
+      "checkpoint_utc": "2026-12-05T15:19:15+00:00",
+      "checkpoint_commit": "cdef4f751dc1fb63cc5e95e190a0d9ec36a207a1"
     }
   },
   "pools": {
@@ -807,6 +763,5 @@
       ],
       "task": "qwen1.5b-t0.7-hard-b0"
     }
-  },
-  "last_heartbeat": "2026-12-05T15:14:05+00:00"
+  }
 }
