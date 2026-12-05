@@ -1,7 +1,7 @@
 # Theorem I: Universal General-Input Instance Optimality of `interleaved_image_wald(r = ⌊α⌋)`
 
 > **Status**: `[证明]` (Complete, self-contained proof; solves open problem #3 in `mainline/NEXT.md` §4 and upgrades `mainline/FINDINGS.md` §A.1 from "uniform inputs only" to **every countable distribution $p$ and every non-integer $\alpha > 1$**.)
-> **Empirical Verification**: `[数值证书]` [adaptive_gate_receipt.json](../script/receipts/adaptive_gate_receipt.json) (36/36 $\chi^2$ exactness checks pass, min $p = 0.01085$; 36 adversarial non-uniform & scaling cases + 832 full-vocab real-LLM spectra across 4 families).
+> **Empirical Verification**: `[数值证书]` [adaptive_gate_receipt.json](../results/receipts/adaptive_gate_receipt.json) (36/36 $\chi^2$ exactness checks pass, min $p = 0.01085$; 36 adversarial non-uniform & scaling cases + 832 full-vocab real-LLM spectra across 4 families).
 
 ---
 

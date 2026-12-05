@@ -30,5 +30,5 @@
 
 ### 顺位 3（条件触发的新 G4 后续，严格过闸门才上卡）
 1. **原生 `M=128` 整批保真（对应新 G4 队列顺位 1）**：先在 12 个新 DEV 前缀验真机吞吐与强非整数近似差距，不达显著分离就不盲开 32+ 留出。
-2. **双阈值有限预算桥原生迁移（对应新 G4 队列顺位 2）**：CPU 第一关已 `PASS`（见 `script/receipts/local_global_bridge_receipt.json`），下一步只在选定公开冻结二元/三元语义投影事件上验证原生 CALM 等概率词类，不混 hidden logits。
+2. **双阈值有限预算桥原生迁移（对应新 G4 队列顺位 2）**：CPU 第一关已 `PASS`（见 `../results/receipts/local_global_bridge_receipt.json`），下一步只在选定公开冻结二元/三元语义投影事件上验证原生 CALM 等概率词类，不混 hidden logits。
 3. **不做的事（永久剪枝）**：不再跑泛校准/UQ benchmark（P0/P3 已 KILL）、不再追 `hybrid_bound` H2/H3（已 KILL）、不再追 CALM 截断击穿 floor（N7 已 KILL）、不再追单输出路由（X1 KILL）或有限尺寸 $U_N$ 顺序反转（KILL）。

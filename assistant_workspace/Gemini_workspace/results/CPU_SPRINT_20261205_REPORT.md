@@ -8,7 +8,7 @@
 ## 1. Salvage & Final PREREG Verdict of `hybrid_bound` (E7) — `[数值证书]` **KILL**
 
 - **Source**: 384 completed `.npz` files (192 H2 + 192 H3) salvaged from `a1-calm-g4:/content/jointtv_equal/hybrid_bound/out/` prior to VM expiry.
-- **Receipt**: [hybrid_bound_salvage_receipt.json](../script/receipts/hybrid_bound_salvage_receipt.json) (`SHA-256: a0c6a2b86fa3fbb352e31414796bb335e873077e16c7c2e42159bb9f6de4f909`).
+- **Receipt**: [hybrid_bound_salvage_receipt.json](receipts/hybrid_bound_salvage_receipt.json) (`SHA-256: a0c6a2b86fa3fbb352e31414796bb335e873077e16c7c2e42159bb9f6de4f909`).
 - **PREREG Verdict (`mainline/box_20261205/data/jointtv_equal/hybrid_bound/PREREG.md`)**: **H2 `KILL` (6/6 cells)**; **H3 `KILL / MARGINAL` (0/6 cells reach `>1.2×` over pure Wald)**.
 
 | Family (`M`) | $\varepsilon$ | Pure Wald Cert UB ($n/E[T_M]$) | H2 Primary Cert UB | H2 Tuned Cert UB | H3 Tuned Cert UB | Best Approx Cert LB |
@@ -32,10 +32,10 @@
 
 ## 2. Theorem I: General-Input Instance Optimality of `interleaved_image_wald(r = ⌊α⌋)` & 832-Context X1 Verification — `[证明]` `[数值证书]`
 
-- **Proof**: [THEOREM_I_INSTANCE_OPTIMALITY.md](THEOREM_I_INSTANCE_OPTIMALITY.md) (closes open problem #3 in `mainline/NEXT.md` §4).
+- **Proof**: [THEOREM_I_INSTANCE_OPTIMALITY.md](../theory/THEOREM_I_INSTANCE_OPTIMALITY.md) (closes open problem #3 in `mainline/NEXT.md` §4).
   - Proves $\mathbb{E}_p[T_{\mathrm{img}}(p;\,\alpha, k)] \le \frac{M_\alpha}{1-\beta}\,\mathrm{OPT}_\alpha(p)$ for **every countable distribution $p$** and **every non-integer $\alpha = k + \beta > 1$**, via Poissonization ($\mu_k(p) \le C'_k Z_k^{-1/k}$), exact cancellation $\mu_k/\mu_k^\beta = \mu_k^{1-\beta}$ at $r=k$, and $Z_k^{(\alpha-1)/k} \le Z_{\alpha-1}$.
   - Proves necessity of $r=k$: fixed $r<k$ scales as $\Theta(N^{1-1/k+\beta/r}+N)$ on $U_N$, blowing up whenever $\beta > r/k$ (e.g. $N^{25/24}$ for $\alpha=3.75, r=2$).
-- **Receipt**: [adaptive_gate_receipt.json](../script/receipts/adaptive_gate_receipt.json) (`SHA-256: 45cc30a077d3b7ff0752611e8257afa6bbad56a945abc733788541ef4833f023`, 31.7s on 48 cores).
+- **Receipt**: [adaptive_gate_receipt.json](receipts/adaptive_gate_receipt.json) (`SHA-256: 45cc30a077d3b7ff0752611e8257afa6bbad56a945abc733788541ef4833f023`, 31.7s on 48 cores).
 - **Study 2.1 (Exactness $\chi^2$)**: 36/36 tests pass (`min p = 0.01085`, 50k–200k draws/cell across 6 distributions × $\alpha \in \{2.75, 3.75\}$ × `lazy_r1`, `image_rk`, `adapt_B`).
 - **Study 2.2 (36 Adversarial Non-Uniform & Scaling Cases, ratio to `LB = max(LW, μ_{⌈α⌉})`)**:
   - `unif_50000` ($\alpha=2.75$): `ICLR §8` `213.9× LB` vs `lazy_r1` `80.8×` vs **`image_rk` `10.85×`** (**19.7×** faster than ICLR §8).
@@ -50,7 +50,7 @@
 
 ## 3. Local-Fisher vs Global-KL Finite-Budget Bridge (CPU Gate 1) — `[数值证书]`
 
-- **Receipt**: [local_global_bridge_receipt.json](../script/receipts/local_global_bridge_receipt.json) (`SHA-256: 50f5eb1bb6817dcd1813a87cab25044cf2c6e32aeabb8bdca1f9664fae260589`, 100% underflow-free log-space exact ROC + zero-MC exact whole-batch binary TV).
+- **Receipt**: [local_global_bridge_receipt.json](receipts/local_global_bridge_receipt.json) (`SHA-256: 50f5eb1bb6817dcd1813a87cab25044cf2c6e32aeabb8bdca1f9664fae260589`, 100% underflow-free log-space exact ROC + zero-MC exact whole-batch binary TV).
 - **Controls verified**: `p=0.5, r=0.75, n=64, M=32` matches `binary_escort_deadline_roc.py` (`0.1475049...`); Fair coin `p=0.5` (`Fisher = KL = 7.5625`) gives `ExactUB = 1.000000` for `n/M = 8.0, 10.0` and `BinomTr = 0.0007` at `n=4096` (while below Fisher at `n/M = 4.0`, both `ExactUB -> 0.00037` and `BinomTr -> 0.155` fail).
 - **Flagship Asymmetric Gap (`p=0.8, α=2.75`, `Fisher = 1.000`, `Global KL = 4.385`)**:
 
@@ -71,7 +71,7 @@
 
 ## 4. `RC-batch` X1 Full-Vocab Scale (`768` Contexts, 3 Models × 256) — `[数值证书]`
 
-- **Receipt**: [rc_batch_x1_receipt.json](../script/receipts/rc_batch_x1_receipt.json) (`SHA-256: 67d9ac3359db939a7223fc404d79b2129edc02c47a654c541d61a6140b8667c1`, 124.7s on 48 cores, literal real-label C++17 with exact 100k-entry OOM safety cap).
+- **Receipt**: [rc_batch_x1_receipt.json](receipts/rc_batch_x1_receipt.json) (`SHA-256: 67d9ac3359db939a7223fc404d79b2129edc02c47a654c541d61a6140b8667c1`, 124.7s on 48 cores, literal real-label C++17 with exact 100k-entry OOM safety cap).
 - **Exactness Gate (`PREREG.md`)**: **PASS** — all 18 joint $M$-tuple (`3letter_M3`, `4letter_M2`, 500k batches each) and all-pair (`3letter_M8`, 28 pairs × 250k batches) $\chi^2$ tests across $\alpha \in \{1.25, 1.50, 2.50\}$ and $F \in \{4, 0\}$ pass cleanly (`min p = 0.00468`).
 - **PREREG Primary Verdict (`α=1.50, M=1024, F=4`, `PASS <= 0.50·UB`)**: **NOT-PASS / MODEST GAIN** (`CV_med = 0.8493 [0.8434, 0.8554]`; `F=0` ablation `0.8019 [0.7948, 0.8086]`). Confirms real 15–20% exact cross-output savings while exposing severe heavy-tail undershoot in naive MC (`raw_med = 0.4220`, `em_med = 0.5966`).
 
@@ -97,13 +97,13 @@
 
 ---
 
-## 5. Sealed Receipts Index (`../script/receipts/`)
+## 5. Sealed Receipts Index (`receipts/`)
 
 | File | Role | SHA-256 |
 |---|---|---|
-| [THEOREM_I_INSTANCE_OPTIMALITY.md](THEOREM_I_INSTANCE_OPTIMALITY.md) | `[证明]` General-input instance optimality of `Image-Wald(r=⌊α⌋)` | — |
-| [hybrid_bound_salvage_receipt.json](../script/receipts/hybrid_bound_salvage_receipt.json) | `[数值证书]` Salvaged E7 H2/H3 PREREG verdict (`KILL`) | `a0c6a2b86fa3...` |
-| [adaptive_gate_receipt.json](../script/receipts/adaptive_gate_receipt.json) | `[数值证书]` 36 $\chi^2$ + 36 adversarial + 832 real-LLM spectra | `45cc30a077d3...` |
-| [local_global_bridge_receipt.json](../script/receipts/local_global_bridge_receipt.json) | `[数值证书]` Exact log-space ROC + exact binary/ternary whole-batch TV | `50f5eb1bb681...` |
-| [rc_batch_x1_receipt.json](../script/receipts/rc_batch_x1_receipt.json) | `[数值证书]` Exact real-label `RC-batch` across 768 LLM contexts × 5 $\alpha$ | `67d9ac3359db...` |
+| [THEOREM_I_INSTANCE_OPTIMALITY.md](../theory/THEOREM_I_INSTANCE_OPTIMALITY.md) | `[证明]` General-input instance optimality of `Image-Wald(r=⌊α⌋)` | — |
+| [hybrid_bound_salvage_receipt.json](receipts/hybrid_bound_salvage_receipt.json) | `[数值证书]` Salvaged E7 H2/H3 PREREG verdict (`KILL`) | `a0c6a2b86fa3...` |
+| [adaptive_gate_receipt.json](receipts/adaptive_gate_receipt.json) | `[数值证书]` 36 $\chi^2$ + 36 adversarial + 832 real-LLM spectra | `45cc30a077d3...` |
+| [local_global_bridge_receipt.json](receipts/local_global_bridge_receipt.json) | `[数值证书]` Exact log-space ROC + exact binary/ternary whole-batch TV | `50f5eb1bb681...` |
+| [rc_batch_x1_receipt.json](receipts/rc_batch_x1_receipt.json) | `[数值证书]` Exact real-label `RC-batch` across 768 LLM contexts × 5 $\alpha$ | `67d9ac3359db...` |
 
