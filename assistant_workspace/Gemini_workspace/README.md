@@ -1,6 +1,6 @@
 # Gemini Workspace (`assistant_workspace/Gemini_workspace/`)
 
-> **定位**：多 AI 协作中 Gemini 负责的独立工作区（与 [mainline/THEORY.md](../../mainline/THEORY.md)、[mainline/EXPERIMENTS.md](../../mainline/EXPERIMENTS.md)、[mainline/FINDINGS.md](../../mainline/FINDINGS.md) 互为参照，不覆盖其他协作方文件与已有封存回执）。
+> **定位**：多 AI 协作中 Gemini 负责的独立工作区（与 [theory/THEORY.md](../../theory/THEORY.md)、[results/EXPERIMENTS.md](../../results/EXPERIMENTS.md)、[results/FINDINGS.md](../../results/FINDINGS.md) 互为参照，不覆盖其他协作方文件与已有封存回执）。
 > **目录与数据原则**：
 > - `theory/`：纯理论证明、逐行数学审计与反例分析；
 > - `results/`：**仅放实验摘要、正式判定、实验报告与精简汇总证书（建议单文件 `< 200 KB`）**；**原始数据不跟 Git 走，统一上传 Google Drive**，在 [results/README.md](results/README.md) 中登记原件路径、字节数与 SHA-256；
@@ -85,7 +85,7 @@ assistant_workspace/Gemini_workspace/
 
 | 相对路径 | 字节 | SHA-256 |
 |---|---:|---|
-| `plan/CURRENT_PRIORITY_PLAN_20261205.md` | 4,852 | `f2c4203de72b6b74bfc1a51b95836e8c61ac147b7b5b9e9246b7dd357edb11e4` |
+| `plan/CURRENT_PRIORITY_PLAN_20261205.md` | 4,844 | `ab6c2881eee91e612794a31de7d2ece1acc70720aa5d115fa711b9ed448da216` |
 | `plan/MASTER_PLAN_ICML2027.md` | 23,228 | `6189248e2330dcd1d2ca869cc1265b7a6962bdf7dfa7e1f749c8c3108e587f8c` |
 | `plan/TOMORROW_NEW_CARD_RUNBOOK.md` | 13,809 | `a8b48484fad5e25ba831a374b43264dc66f72d9c60001d88dda1aaa4c0aff22a` |
 | `results/CPU_SPRINT_20261205_REPORT.md` | 10,707 | `5b776b04613ff9be4b22cecef7d2f63b00101242b89394c0c820b18b51485257` |

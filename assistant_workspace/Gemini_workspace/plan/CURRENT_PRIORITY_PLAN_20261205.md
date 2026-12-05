@@ -1,6 +1,6 @@
 # Gemini 当前实验与理论推进计划（2026-12-05 午后更新）
 
-> 本文件同步最新主线进度（截至 2026-12-05 12:15 EST），衔接仓库总纲 [mainline/FINDINGS.md](../../../mainline/FINDINGS.md)、[mainline/THEORY.md](../../../mainline/THEORY.md)、[mainline/EXPERIMENTS.md](../../../mainline/EXPERIMENTS.md) 与新 G4 队列，不重复做已杀项或他人正在跑的 GPU 任务。
+> 本文件同步最新主线进度（截至 2026-12-05 12:15 EST），衔接仓库总纲 [results/FINDINGS.md](../../../results/FINDINGS.md)、[theory/THEORY.md](../../../theory/THEORY.md)、[results/EXPERIMENTS.md](../../../results/EXPERIMENTS.md) 与新 G4 队列，不重复做已杀项或他人正在跑的 GPU 任务。
 
 ---
 
