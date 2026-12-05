@@ -1,0 +1,9 @@
+{"alpha": 1.25, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.1, "minimax": 1.0084433558014914, "status": 0, "sec": 2.6, "cftp_max_ratio": 1.1597116781828076, "cftp_ratio_at_uniform": 1.1597116781828076, "lw_over_ub_min": 0.8622832888661901}
+{"alpha": 1.25, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.02, "minimax": 1.0150534111065292, "status": 0, "sec": 2.1, "cftp_max_ratio": 1.1597116781828076, "cftp_ratio_at_uniform": 1.1597116781828076, "lw_over_ub_min": 0.8622832888661901}
+{"alpha": 1.25, "K": 2, "H": 80, "ng": 300, "opt": 2.7499973154578186, "status": 0, "sec": 6.3, "LW": 2.75, "UB": 3.189207115002721}
+{"alpha": 1.5, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.1, "minimax": null, "status": 4, "sec": 10.0, "cftp_max_ratio": 1.3656854249492378, "cftp_ratio_at_uniform": 1.3656854249492378, "lw_over_ub_min": 0.7322330470336313}
+{"alpha": 1.5, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.02, "minimax": null, "status": 4, "sec": 5.9, "cftp_max_ratio": 1.3656854249492378, "cftp_ratio_at_uniform": 1.3656854249492378, "lw_over_ub_min": 0.7322330470336313}
+{"alpha": 1.5, "K": 2, "H": 80, "ng": 300, "opt": 2.5361787834397207, "status": 0, "sec": 6.8, "LW": 2.5, "UB": 3.4142135623730945}
+{"alpha": 1.75, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.1, "minimax": 1.4455691750048032, "status": 0, "sec": 3.6, "cftp_max_ratio": 1.6363523691144128, "cftp_ratio_at_uniform": 1.6363523691144128, "lw_over_ub_min": 0.6111153189708131}
+{"alpha": 1.75, "K": 2, "H": 80, "ng": 200, "nref": 60, "ref": "LW", "pmin": 0.02, "minimax": 1.4455699753251652, "status": 0, "sec": 4.1, "cftp_max_ratio": 1.6363523691144128, "cftp_ratio_at_uniform": 1.6363523691144128, "lw_over_ub_min": 0.6111153189708131}
+{"alpha": 1.75, "K": 2, "H": 80, "ng": 300, "opt": 3.252796135742865, "status": 0, "sec": 7.6, "LW": 2.25, "UB": 3.681792830507429}

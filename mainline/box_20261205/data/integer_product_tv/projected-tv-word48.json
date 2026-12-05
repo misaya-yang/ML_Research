@@ -1,0 +1,1805 @@
+{
+  "scope": "95% simultaneous one-sided MC lower bounds conditional on archive, not model-law confidence; coarsening + exact adjacent TV projection",
+  "sha": "df1a835b34e8e7cd2b3dc42e1c06acdca39bec4826f1d873c8bac708d8650427",
+  "n": 16384,
+  "grid": 129,
+  "M": [
+    32,
+    128
+  ],
+  "hoeffding_slack": 0.020004455108310323,
+  "stable_gt_05": [
+    38,
+    44
+  ],
+  "stable_gt_10": [
+    14,
+    41
+  ],
+  "median_lower": [
+    0.08431116735969149,
+    0.22460644376788186
+  ],
+  "median_projected_estimate": [
+    0.13206294091774964,
+    0.2967678575454826
+  ],
+  "rows": [
+    {
+      "id": "02f08b55cbea6f05798e7208179ca10f7631ca14066bef182d4b2cb69cec4654",
+      "halves": [
+        [
+          {
+            "estimate": 0.047617599454916296,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.023276165735781847,
+            "lower": 0.004336978610824126
+          },
+          {
+            "estimate": 0.12939373552148414,
+            "w": 0.9140625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.04655233147156369,
+            "lower": 0.06283694894161013
+          }
+        ],
+        [
+          {
+            "estimate": 0.05257143469014775,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.021111054286798984,
+            "lower": 0.011455925295038444
+          },
+          {
+            "estimate": 0.14006173055598956,
+            "w": 0.9140625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.04222210857359797,
+            "lower": 0.07783516687408126
+          }
+        ]
+      ]
+    },
+    {
+      "id": "089e39482fba19f265594c68d96de92ce3fddcf70cbc00d91d7c9b6008bcd877",
+      "halves": [
+        [
+          {
+            "estimate": 0.16120808764123518,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.030414882025610778,
+            "lower": 0.11078875050731406
+          },
+          {
+            "estimate": 0.35188224768327026,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.060829764051221556,
+            "lower": 0.2710480285237384
+          }
+        ],
+        [
+          {
+            "estimate": 0.15734265138664702,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.026554069110630345,
+            "lower": 0.11078412716770636
+          },
+          {
+            "estimate": 0.3321515493349889,
+            "w": 0.90625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.05310813822126069,
+            "lower": 0.2590389560054179
+          }
+        ]
+      ]
+    },
+    {
+      "id": "19053b86eb8f46b09d214b432b39ba6b5cdc23b6d7872d05a657941b0266bd2e",
+      "halves": [
+        [
+          {
+            "estimate": 0.1634157011290514,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03501691361004168,
+            "lower": 0.10839433241069939
+          },
+          {
+            "estimate": 0.36037347647734597,
+            "w": 0.9140625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.07003382722008336,
+            "lower": 0.27033519414895224
+          }
+        ],
+        [
+          {
+            "estimate": 0.15343198675112277,
+            "w": 0.8828125,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.03125146238229923,
+            "lower": 0.10217606926051323
+          },
+          {
+            "estimate": 0.3461676166724254,
+            "w": 0.90625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.06250292476459846,
+            "lower": 0.2636602367995166
+          }
+        ]
+      ]
+    },
+    {
+      "id": "19f28c606b2b9da7e0ae9d2ea8ffad14f2eba526a552eba57de5984cb0fb6f45",
+      "halves": [
+        [
+          {
+            "estimate": 0.21730070927030637,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.024011933641912883,
+            "lower": 0.17328432052008313
+          },
+          {
+            "estimate": 0.43908363488618185,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.048023867283825766,
+            "lower": 0.3710553124940458
+          }
+        ],
+        [
+          {
+            "estimate": 0.21594677899377077,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.021862600777498766,
+            "lower": 0.1740797231079617
+          },
+          {
+            "estimate": 0.4226461685726033,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04372520155499753,
+            "lower": 0.3589165119092954
+          }
+        ]
+      ]
+    },
+    {
+      "id": "1bf30fbf92d3d8792ec45c0b83aa48931888533b5958eb342eb0c5b96a73ae75",
+      "halves": [
+        [
+          {
+            "estimate": 0.12983186337149555,
+            "w": 0.9140625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03362058685596168,
+            "lower": 0.07620682140722354
+          },
+          {
+            "estimate": 0.2876913960937094,
+            "w": 0.9296875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06724117371192335,
+            "lower": 0.20044576727347574
+          }
+        ],
+        [
+          {
+            "estimate": 0.13876147129032212,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.029839822623859584,
+            "lower": 0.08891719355815222
+          },
+          {
+            "estimate": 0.3034518786248854,
+            "w": 0.9296875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05967964524771917,
+            "lower": 0.22376777826885585
+          }
+        ]
+      ]
+    },
+    {
+      "id": "2030c883e9573bc1c95be564f1e4e1a54fec66b8015a3ebf6f8564d2f4f1704d",
+      "halves": [
+        [
+          {
+            "estimate": 0.11838840047612223,
+            "w": 0.84375,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.0171437695445254,
+            "lower": 0.0812401758232865
+          },
+          {
+            "estimate": 0.26213857210530456,
+            "w": 0.8515625,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.0342875390890508,
+            "lower": 0.20784657790794342
+          }
+        ],
+        [
+          {
+            "estimate": 0.11713146686164148,
+            "w": 0.84375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.015321552739045815,
+            "lower": 0.08180545901428535
+          },
+          {
+            "estimate": 0.25700474295536574,
+            "w": 0.859375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03064310547809163,
+            "lower": 0.20635718236896378
+          }
+        ]
+      ]
+    },
+    {
+      "id": "22a2fcd114aed81ff4f20525e81f8dbfa98abcc57b67956271e6e5a9665825e9",
+      "halves": [
+        [
+          {
+            "estimate": 0.01886253548670319,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.010318766585023809,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.05283280187773371,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.020637533170047618,
+            "lower": 0.01219081359937577
+          }
+        ],
+        [
+          {
+            "estimate": 0.018578358741794868,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.009634257090132893,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.055928217361864235,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.019268514180265785,
+            "lower": 0.016655248073288127
+          }
+        ]
+      ]
+    },
+    {
+      "id": "279508702c07fff8ecce65e3debba396148c5459ad20a160150d622728670f9a",
+      "halves": [
+        [
+          {
+            "estimate": 0.0035950383363107736,
+            "w": 0.9296875,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.008643796769657788,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.013698375801996999,
+            "w": 0.9296875,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.017287593539315575,
+            "lower": 0.0
+          }
+        ],
+        [
+          {
+            "estimate": 0.0031332147729068423,
+            "w": 0.9296875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.007966478931475486,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.01314541545698551,
+            "w": 0.9296875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.015932957862950972,
+            "lower": 0.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "28d6ba7737615566506930806fb2403641ff61de443069ac992d63f5ab42fb41",
+      "halves": [
+        [
+          {
+            "estimate": 0.1528650606462051,
+            "w": 0.8828125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.023679901052344528,
+            "lower": 0.10918070448555023
+          },
+          {
+            "estimate": 0.3321025975283768,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.047359802104689055,
+            "lower": 0.2647383403153774
+          }
+        ],
+        [
+          {
+            "estimate": 0.16167806269903268,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02133348216061644,
+            "lower": 0.1203401254301059
+          },
+          {
+            "estimate": 0.34156244516155077,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04266696432123288,
+            "lower": 0.2788910257320075
+          }
+        ]
+      ]
+    },
+    {
+      "id": "3294e25e81602d9b9c3754c434f240ee8021231d3316eb0c183420967068ab6b",
+      "halves": [
+        [
+          {
+            "estimate": 0.09202080132171019,
+            "w": 0.8671875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.016218904565103828,
+            "lower": 0.05579744164829603
+          },
+          {
+            "estimate": 0.2025998579010515,
+            "w": 0.875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.032437809130207655,
+            "lower": 0.1501575936625335
+          }
+        ],
+        [
+          {
+            "estimate": 0.09047636899557687,
+            "w": 0.8671875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.015007395664449944,
+            "lower": 0.0554645182228166
+          },
+          {
+            "estimate": 0.20057916140492169,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03001479132889989,
+            "lower": 0.15055991496771148
+          }
+        ]
+      ]
+    },
+    {
+      "id": "3349e3b7399f42a0a577e2913fc64f0302fdf9bd201fc51d468ed6612b70ad22",
+      "halves": [
+        [
+          {
+            "estimate": 0.08521944679907,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.021321787251895444,
+            "lower": 0.04389320443886423
+          },
+          {
+            "estimate": 0.19886590947246596,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.04264357450379089,
+            "lower": 0.13621787986036474
+          }
+        ],
+        [
+          {
+            "estimate": 0.08593406843913616,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.019464260590598508,
+            "lower": 0.046465352740227325
+          },
+          {
+            "estimate": 0.20128390539540542,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.038928521181197016,
+            "lower": 0.14235092910589806
+          }
+        ]
+      ]
+    },
+    {
+      "id": "403d84f3449b9b650243b8fd1f07066e91e25a402c7961c373ac554697dd4975",
+      "halves": [
+        [
+          {
+            "estimate": 0.1414042659444297,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02768967035767246,
+            "lower": 0.09371014047844692
+          },
+          {
+            "estimate": 0.3211770034477022,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05537934071534492,
+            "lower": 0.24579320762404697
+          }
+        ],
+        [
+          {
+            "estimate": 0.143264220518963,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02521851928857642,
+            "lower": 0.09804124612207626
+          },
+          {
+            "estimate": 0.3171210706905679,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05043703857715284,
+            "lower": 0.2466795770051047
+          }
+        ]
+      ]
+    },
+    {
+      "id": "4088508161c116111bbcf835b5c3f9ebba4608dd27b3ca1e38ad9dd48e38d6f8",
+      "halves": [
+        [
+          {
+            "estimate": 0.11097026210765491,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.023562743024732616,
+            "lower": 0.06740306397461197
+          },
+          {
+            "estimate": 0.23931574884445572,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04712548604946523,
+            "lower": 0.17218580768668015
+          }
+        ],
+        [
+          {
+            "estimate": 0.10991674442306922,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.021494178503725415,
+            "lower": 0.06841811081103348
+          },
+          {
+            "estimate": 0.23474950441647618,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04298835700745083,
+            "lower": 0.17175669230071502
+          }
+        ]
+      ]
+    },
+    {
+      "id": "41fda579caee9863f05b0657b2f583c457490f0642fd2f864d1df3fcf5293f12",
+      "halves": [
+        [
+          {
+            "estimate": 0.1305140023727327,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02698236726350817,
+            "lower": 0.0835271800009142
+          },
+          {
+            "estimate": 0.29361609581523956,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05396473452701634,
+            "lower": 0.2196469061799129
+          }
+        ],
+        [
+          {
+            "estimate": 0.13852462041770314,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.023312826123123603,
+            "lower": 0.09520733918626921
+          },
+          {
+            "estimate": 0.3092426719185487,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04662565224624721,
+            "lower": 0.24261256456399116
+          }
+        ]
+      ]
+    },
+    {
+      "id": "430bc81212402dbff6e8e534a008fa189abc6f1229134c19ad5a745e4f13493f",
+      "halves": [
+        [
+          {
+            "estimate": 0.0986519631102703,
+            "w": 0.8828125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.018268431986561567,
+            "lower": 0.06037907601539841
+          },
+          {
+            "estimate": 0.21417072266295417,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03653686397312313,
+            "lower": 0.1576294035815207
+          }
+        ],
+        [
+          {
+            "estimate": 0.09620293391072712,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.016763481786607016,
+            "lower": 0.05943499701580979
+          },
+          {
+            "estimate": 0.2137304703833835,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03352696357321403,
+            "lower": 0.16019905170185914
+          }
+        ]
+      ]
+    },
+    {
+      "id": "43121576aa22533b1ce44012cfd609a2664b66a9aea02dfb8f4218fb60b24750",
+      "halves": [
+        [
+          {
+            "estimate": 0.1490112887228105,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.025950542495766053,
+            "lower": 0.1030562911187341
+          },
+          {
+            "estimate": 0.33586984167011735,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.051901084991532107,
+            "lower": 0.2639643015702749
+          }
+        ],
+        [
+          {
+            "estimate": 0.14375761559098488,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02281377635103613,
+            "lower": 0.10093938413163842
+          },
+          {
+            "estimate": 0.32061931590221876,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04562755270207226,
+            "lower": 0.2549873080918362
+          }
+        ]
+      ]
+    },
+    {
+      "id": "4ce62d4c4d0123611054c731b35f4e40df8ec96759f8c87b8c9ff60c7b0dae46",
+      "halves": [
+        [
+          {
+            "estimate": 0.15530560051036818,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03015162257027206,
+            "lower": 0.10514952283178577
+          },
+          {
+            "estimate": 0.3422464474866594,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06030324514054412,
+            "lower": 0.2619387472378049
+          }
+        ],
+        [
+          {
+            "estimate": 0.15770387357247342,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.027461033976607846,
+            "lower": 0.11023838448755527
+          },
+          {
+            "estimate": 0.34029131358364206,
+            "w": 0.9140625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.05492206795321569,
+            "lower": 0.26536479052211603
+          }
+        ]
+      ]
+    },
+    {
+      "id": "51a64be8b04919359f37cbfaa28eee55f82ea26c4393765055872203cd7688a6",
+      "halves": [
+        [
+          {
+            "estimate": 0.19379360504565174,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.029811685858871177,
+            "lower": 0.14397746407847023
+          },
+          {
+            "estimate": 0.39911575237186553,
+            "w": 0.9140625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.05962337171774235,
+            "lower": 0.31948792554581285
+          }
+        ],
+        [
+          {
+            "estimate": 0.19926071597908565,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.026551779520899002,
+            "lower": 0.15270448134987635
+          },
+          {
+            "estimate": 0.40304386632910366,
+            "w": 0.9140625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.053103559041798004,
+            "lower": 0.32993585217899535
+          }
+        ]
+      ]
+    },
+    {
+      "id": "533747d37ebf9e5d81e05574e9b4aa62d58973c42bb42a68c8b46f41db31032d",
+      "halves": [
+        [
+          {
+            "estimate": 0.08833450499470331,
+            "w": 0.8515625,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.01516999752396388,
+            "lower": 0.053160052362429114
+          },
+          {
+            "estimate": 0.19552139972877783,
+            "w": 0.859375,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.03033999504792776,
+            "lower": 0.14517694957253977
+          }
+        ],
+        [
+          {
+            "estimate": 0.0905839525271827,
+            "w": 0.8515625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.013923600584354042,
+            "lower": 0.05665589683451833
+          },
+          {
+            "estimate": 0.20155084323133549,
+            "w": 0.859375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.027847201168708084,
+            "lower": 0.15369918695431706
+          }
+        ]
+      ]
+    },
+    {
+      "id": "592fe1208e66690af2276ec9da42138d3982464ea874a95e0fb4d9439f6e29ef",
+      "halves": [
+        [
+          {
+            "estimate": 0.029924175386991672,
+            "w": 0.828125,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.008163105185307055,
+            "lower": 0.001756615093374294
+          },
+          {
+            "estimate": 0.07672542396951793,
+            "w": 0.8359375,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.01632621037061411,
+            "lower": 0.04039475849059349
+          }
+        ],
+        [
+          {
+            "estimate": 0.029864762422724622,
+            "w": 0.828125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.007736163492980606,
+            "lower": 0.002124143821433693
+          },
+          {
+            "estimate": 0.07650104295685786,
+            "w": 0.8359375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.015472326985961212,
+            "lower": 0.04102426086258633
+          }
+        ]
+      ]
+    },
+    {
+      "id": "62339cdd7b9f1af9962bce04118b590e9e469803a1e457cbdb11b53c8f4cacb8",
+      "halves": [
+        [
+          {
+            "estimate": 0.13699583572364932,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03230287949760372,
+            "lower": 0.08468850111773527
+          },
+          {
+            "estimate": 0.30944313213017816,
+            "w": 0.921875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06460575899520744,
+            "lower": 0.2248329180266604
+          }
+        ],
+        [
+          {
+            "estimate": 0.15215923865308872,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02793519766525899,
+            "lower": 0.1042195858795194
+          },
+          {
+            "estimate": 0.33061012586257704,
+            "w": 0.921875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.05587039533051798,
+            "lower": 0.25473527542374874
+          }
+        ]
+      ]
+    },
+    {
+      "id": "63b2b37c8a0bca070e6e5c0d5d940a6fa45a0990310b9dcee62ebd95925b52cc",
+      "halves": [
+        [
+          {
+            "estimate": 0.1414943684350241,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.025253450155161044,
+            "lower": 0.09623646317155274
+          },
+          {
+            "estimate": 0.31248378658128106,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05050690031032209,
+            "lower": 0.24197243116264863
+          }
+        ],
+        [
+          {
+            "estimate": 0.13862281111488575,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02240021522408184,
+            "lower": 0.09621814078249359
+          },
+          {
+            "estimate": 0.3060784722633716,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04480043044816368,
+            "lower": 0.24127358670689758
+          }
+        ]
+      ]
+    },
+    {
+      "id": "63b701ee21242f7c11a70c3f2ab758f40bdd0b0ddc431cb883561cdbd9120bba",
+      "halves": [
+        [
+          {
+            "estimate": 0.11502133722654911,
+            "w": 0.859375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.02304230373218802,
+            "lower": 0.07197457838605077
+          },
+          {
+            "estimate": 0.26712897988712764,
+            "w": 0.875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.04608460746437604,
+            "lower": 0.20103991731444126
+          }
+        ],
+        [
+          {
+            "estimate": 0.11590093199028603,
+            "w": 0.8515625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.020353081232772744,
+            "lower": 0.07554339564920297
+          },
+          {
+            "estimate": 0.27049943215603456,
+            "w": 0.8671875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04070616246554549,
+            "lower": 0.20978881458217874
+          }
+        ]
+      ]
+    },
+    {
+      "id": "68f46fbb1a1af07998fcd026b0ca806a5a447143bfb7a9a22b20325ca6ba6c30",
+      "halves": [
+        [
+          {
+            "estimate": 0.1228631123245015,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.029577538366845787,
+            "lower": 0.07328111884934539
+          },
+          {
+            "estimate": 0.28727051265180076,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.059155076733691574,
+            "lower": 0.20811098080979884
+          }
+        ],
+        [
+          {
+            "estimate": 0.13078517814787752,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.026449969591688334,
+            "lower": 0.08433075344787885
+          },
+          {
+            "estimate": 0.30432979638219143,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05289993918337667,
+            "lower": 0.23142540209050444
+          }
+        ]
+      ]
+    },
+    {
+      "id": "694a99098f2989897ecabf52e3088a18225966a415f5c360315f6a4785fa8393",
+      "halves": [
+        [
+          {
+            "estimate": 0.14664797727871448,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.02544642882574615,
+            "lower": 0.101197093344658
+          },
+          {
+            "estimate": 0.3155545647908705,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.0508928576514923,
+            "lower": 0.2446572520310679
+          }
+        ],
+        [
+          {
+            "estimate": 0.14509344322698714,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.022072398357464204,
+            "lower": 0.1030165897612126
+          },
+          {
+            "estimate": 0.32086681818637697,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04414479671492841,
+            "lower": 0.25671756636313825
+          }
+        ]
+      ]
+    },
+    {
+      "id": "80d152fa9e336909a2ebfb8d3fe1e07a4b519188ec4af6809bcdd552598eaedd",
+      "halves": [
+        [
+          {
+            "estimate": 0.1828812356252738,
+            "w": 0.9453125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.035950880103437666,
+            "lower": 0.1269259004135258
+          },
+          {
+            "estimate": 0.3652023924237201,
+            "w": 0.9453125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.07190176020687533,
+            "lower": 0.27329617710853443
+          }
+        ],
+        [
+          {
+            "estimate": 0.16410213561563983,
+            "w": 0.9453125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.032995060600665836,
+            "lower": 0.11110261990666367
+          },
+          {
+            "estimate": 0.32470418490226505,
+            "w": 0.9453125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06599012120133167,
+            "lower": 0.23870960859262302
+          }
+        ]
+      ]
+    },
+    {
+      "id": "829e6f4301e7177ccbbd652cefbf7d0beb7aa323f319845c4511db9938591eaa",
+      "halves": [
+        [
+          {
+            "estimate": 0.10497296025976469,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.023274283358926593,
+            "lower": 0.06169422179252777
+          },
+          {
+            "estimate": 0.23510058506194162,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.046548566717853186,
+            "lower": 0.16854756323577813
+          }
+        ],
+        [
+          {
+            "estimate": 0.10620900493900697,
+            "w": 0.8671875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.021024363973473528,
+            "lower": 0.06518018585722311
+          },
+          {
+            "estimate": 0.23803297064076162,
+            "w": 0.8828125,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.042048727946947057,
+            "lower": 0.17597978758550423
+          }
+        ]
+      ]
+    },
+    {
+      "id": "8395fc315d3ad28c77c40e3d3c1d07bf94d8e6f042d223b459a84cafbfef4153",
+      "halves": [
+        [
+          {
+            "estimate": 0.0038004577916942684,
+            "w": 0.9453125,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.010139408572167942,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.014095565686345922,
+            "w": 0.9453125,
+            "bin_count": 35,
+            "analytic_interpolation_slack": 0.020278817144335885,
+            "lower": 0.0
+          }
+        ],
+        [
+          {
+            "estimate": 0.003924106112175803,
+            "w": 0.9453125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.009507380435920032,
+            "lower": 0.0
+          },
+          {
+            "estimate": 0.015040651093012194,
+            "w": 0.9453125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.019014760871840064,
+            "lower": 0.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "8a95e384bfd6cfff1250f74133823c9b49fb78185322ae0916de553682f977b6",
+      "halves": [
+        [
+          {
+            "estimate": 0.15838442883967369,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.031098776838523787,
+            "lower": 0.10728119689283956
+          },
+          {
+            "estimate": 0.3444146176771352,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06219755367704757,
+            "lower": 0.26221260889177733
+          }
+        ],
+        [
+          {
+            "estimate": 0.16569911981346624,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02722189650162071,
+            "lower": 0.1184727682035352
+          },
+          {
+            "estimate": 0.3504203247044989,
+            "w": 0.90625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.05444379300324142,
+            "lower": 0.27597207659294715
+          }
+        ]
+      ]
+    },
+    {
+      "id": "9124e5bd2e1b75834ef3bdc2eb25a13ae6966b34bdddb73950ae47aeef03c890",
+      "halves": [
+        [
+          {
+            "estimate": 0.18647015246773546,
+            "w": 0.9375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.037892632607629755,
+            "lower": 0.12857306475179536
+          },
+          {
+            "estimate": 0.370057482528948,
+            "w": 0.9453125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.07578526521525951,
+            "lower": 0.27426776220537813
+          }
+        ],
+        [
+          {
+            "estimate": 0.19200966683401716,
+            "w": 0.9375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03401168552100301,
+            "lower": 0.13799352620470381
+          },
+          {
+            "estimate": 0.377473361823505,
+            "w": 0.9453125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06802337104200602,
+            "lower": 0.28944553567318865
+          }
+        ]
+      ]
+    },
+    {
+      "id": "91839ffc25ddd53171da57a1dda4cc8c053a8aa758b974b6c9d7569d5ebaa96b",
+      "halves": [
+        [
+          {
+            "estimate": 0.08747600184556614,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.019885392065195635,
+            "lower": 0.047586154672060184
+          },
+          {
+            "estimate": 0.2041507373692914,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03977078413039127,
+            "lower": 0.1443754981305898
+          }
+        ],
+        [
+          {
+            "estimate": 0.08928592054766178,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.018550740183960992,
+            "lower": 0.05073072525539046
+          },
+          {
+            "estimate": 0.20400261959786103,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.037101480367921984,
+            "lower": 0.1468966841216287
+          }
+        ]
+      ]
+    },
+    {
+      "id": "932e98f7c0270e3046dfa14c157736c483f35aaf3d391c46d2a97a32a8203e63",
+      "halves": [
+        [
+          {
+            "estimate": 0.11676120781323465,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.021673491411613635,
+            "lower": 0.0750832612933107
+          },
+          {
+            "estimate": 0.25471430869123857,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04334698282322727,
+            "lower": 0.19136287075970096
+          }
+        ],
+        [
+          {
+            "estimate": 0.11499320309567403,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.0197554494174146,
+            "lower": 0.0752332985699491
+          },
+          {
+            "estimate": 0.24854901771447238,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.0395108988348292,
+            "lower": 0.18903366377133288
+          }
+        ]
+      ]
+    },
+    {
+      "id": "96d904c65ddbd70287b4d83dded470d26d9417dcb3a8858e29a54d4c55bc2a31",
+      "halves": [
+        [
+          {
+            "estimate": 0.14898563221041167,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.027438474353139276,
+            "lower": 0.10154270274896206
+          },
+          {
+            "estimate": 0.33264994643676116,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05487694870627855,
+            "lower": 0.25776854262217225
+          }
+        ],
+        [
+          {
+            "estimate": 0.14507232949745197,
+            "w": 0.875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02373000593947707,
+            "lower": 0.10133786844966455
+          },
+          {
+            "estimate": 0.3277116712686452,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.04746001187895414,
+            "lower": 0.2602472042813807
+          }
+        ]
+      ]
+    },
+    {
+      "id": "9be215b1723c8cf27848de9bab2547acd9a4b76868a720056e4655ff6f374355",
+      "halves": [
+        [
+          {
+            "estimate": 0.11898506784047612,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.026917282703100804,
+            "lower": 0.072063330029065
+          },
+          {
+            "estimate": 0.27632114891475346,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05383456540620161,
+            "lower": 0.20248212840024152
+          }
+        ],
+        [
+          {
+            "estimate": 0.12179827869181355,
+            "w": 0.875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02357910749317231,
+            "lower": 0.07821471609033091
+          },
+          {
+            "estimate": 0.2833023873536209,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.04715821498634462,
+            "lower": 0.21613971725896594
+          }
+        ]
+      ]
+    },
+    {
+      "id": "a5457c4a8b74f3631f728442c581a83a6a5b6d67955689adc1eaca53ad8c036e",
+      "halves": [
+        [
+          {
+            "estimate": 0.07268165143899971,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.02769797374868742,
+            "lower": 0.02497922258200197
+          },
+          {
+            "estimate": 0.18384168387893676,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.05539594749737484,
+            "lower": 0.10844128127325162
+          }
+        ],
+        [
+          {
+            "estimate": 0.0674486968075636,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.024581552718775015,
+            "lower": 0.022862688980478264
+          },
+          {
+            "estimate": 0.17085921885657498,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.04916310543755003,
+            "lower": 0.10169165831071464
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02b719d2220cf3f990dd0bb1acf5d0f850204feca9ed6bde7bf3a29fac1fd47",
+      "halves": [
+        [
+          {
+            "estimate": 0.09352357577844099,
+            "w": 0.875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.01992095097742406,
+            "lower": 0.0535981696927066
+          },
+          {
+            "estimate": 0.21585583254881288,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03984190195484812,
+            "lower": 0.15600947548565444
+          }
+        ],
+        [
+          {
+            "estimate": 0.09075483400615139,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.01794774262502568,
+            "lower": 0.05280263627281539
+          },
+          {
+            "estimate": 0.21117077720738442,
+            "w": 0.890625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03589548525005136,
+            "lower": 0.1552708368490227
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b7843caca2ea40a5340b6ed1b672c9dda1d3f7e88aa616906a3f40be338d0899",
+      "halves": [
+        [
+          {
+            "estimate": 0.1601150056080717,
+            "w": 0.90625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04025002037009628,
+            "lower": 0.09986053012966511
+          },
+          {
+            "estimate": 0.3460781287411683,
+            "w": 0.9296875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.08050004074019255,
+            "lower": 0.24557363289266537
+          }
+        ],
+        [
+          {
+            "estimate": 0.16948025608288722,
+            "w": 0.9140625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.035755508849610707,
+            "lower": 0.1137202921249662
+          },
+          {
+            "estimate": 0.3545029159044999,
+            "w": 0.9375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.07151101769922141,
+            "lower": 0.26298744309696814
+          }
+        ]
+      ]
+    },
+    {
+      "id": "bebe3d06042b6bd44a5fcd8acd339d5bc67a6ddf6603502b5374a84dcd7ce646",
+      "halves": [
+        [
+          {
+            "estimate": 0.038445465994394704,
+            "w": 0.875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.013315244234642348,
+            "lower": 0.005125766651442033
+          },
+          {
+            "estimate": 0.1044164446813049,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.026630488469284695,
+            "lower": 0.05778150110370988
+          }
+        ],
+        [
+          {
+            "estimate": 0.044166584208909065,
+            "w": 0.8671875,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.012739463782054048,
+            "lower": 0.011422665318544694
+          },
+          {
+            "estimate": 0.11228936230078584,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.025478927564108095,
+            "lower": 0.06680597962836743
+          }
+        ]
+      ]
+    },
+    {
+      "id": "c67980fa31f14b28801110cc35dec63c4ce233cb440a4dc8efff3a6d9882f0b7",
+      "halves": [
+        [
+          {
+            "estimate": 0.15003597455788578,
+            "w": 0.8515625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.026547406345873922,
+            "lower": 0.10348411310370155
+          },
+          {
+            "estimate": 0.3399625241863176,
+            "w": 0.8671875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.053094812691747845,
+            "lower": 0.2668632563862594
+          }
+        ],
+        [
+          {
+            "estimate": 0.1514435950463888,
+            "w": 0.8515625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.023424099414492743,
+            "lower": 0.10801504052358574
+          },
+          {
+            "estimate": 0.33946756924135524,
+            "w": 0.875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.046848198828985485,
+            "lower": 0.2726149153040594
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ce38622f07bade58762f709d145f5d1ec868bf8b8e382830665278fa026e37b8",
+      "halves": [
+        [
+          {
+            "estimate": 0.13846275106235545,
+            "w": 0.859375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.021087319477989717,
+            "lower": 0.09737097647605542
+          },
+          {
+            "estimate": 0.3030300503701752,
+            "w": 0.8828125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.042174638955979435,
+            "lower": 0.24085095630588543
+          }
+        ],
+        [
+          {
+            "estimate": 0.13683783768219385,
+            "w": 0.859375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.019385117623819597,
+            "lower": 0.09744826495006392
+          },
+          {
+            "estimate": 0.299394043973888,
+            "w": 0.8828125,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.038770235247639194,
+            "lower": 0.2406193536179385
+          }
+        ]
+      ]
+    },
+    {
+      "id": "d39b3512e33ce1395cc45f0477319de837f6b591758355a43cbe0f2b530c071b",
+      "halves": [
+        [
+          {
+            "estimate": 0.1321695138023168,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.024356890813848054,
+            "lower": 0.08780816788015844
+          },
+          {
+            "estimate": 0.29539532679171143,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.04871378162769611,
+            "lower": 0.226677090055705
+          }
+        ],
+        [
+          {
+            "estimate": 0.13214655416062857,
+            "w": 0.875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02165125582784736,
+            "lower": 0.09049084322447087
+          },
+          {
+            "estimate": 0.300075794356227,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.04330251165569472,
+            "lower": 0.23676882759222195
+          }
+        ]
+      ]
+    },
+    {
+      "id": "d90f5b2513673f186f61d60dffb11fecdd07d4f6f1d53102d7c513122969f2c5",
+      "halves": [
+        [
+          {
+            "estimate": 0.1781135765302763,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03237323291818062,
+            "lower": 0.12573588850378536
+          },
+          {
+            "estimate": 0.38319720344031427,
+            "w": 0.921875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06474646583636123,
+            "lower": 0.2984462824956427
+          }
+        ],
+        [
+          {
+            "estimate": 0.1678912991966045,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.028526271962771122,
+            "lower": 0.11936057212552305
+          },
+          {
+            "estimate": 0.3574618987770687,
+            "w": 0.921875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.057052543925542244,
+            "lower": 0.2804048997432161
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dc26d7063b15260d6d58b83dff10b6870d3d728c18441a3fbae817b74ede1970",
+      "halves": [
+        [
+          {
+            "estimate": 0.14895998438748242,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.030051150378519534,
+            "lower": 0.09890437890065255
+          },
+          {
+            "estimate": 0.32877432485098246,
+            "w": 0.9140625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06010230075703907,
+            "lower": 0.24866756898563305
+          }
+        ],
+        [
+          {
+            "estimate": 0.13837536490986452,
+            "w": 0.890625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.026649903734692504,
+            "lower": 0.09172100606686169
+          },
+          {
+            "estimate": 0.31104220017426815,
+            "w": 0.9140625,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.05329980746938501,
+            "lower": 0.2377379375965728
+          }
+        ]
+      ]
+    },
+    {
+      "id": "e402dce526019797c4fa79e23204270d4dbc53e58a19f935cbf5851372de901f",
+      "halves": [
+        [
+          {
+            "estimate": 0.13255994405976396,
+            "w": 0.875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.027165030679070598,
+            "lower": 0.08539045827238304
+          },
+          {
+            "estimate": 0.3027021283576407,
+            "w": 0.8984375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.054330061358141196,
+            "lower": 0.22836761189118918
+          }
+        ],
+        [
+          {
+            "estimate": 0.13137575164828924,
+            "w": 0.875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.02464110033897178,
+            "lower": 0.08673019620100714
+          },
+          {
+            "estimate": 0.29980843606628893,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.04928220067794356,
+            "lower": 0.23052178028003503
+          }
+        ]
+      ]
+    },
+    {
+      "id": "f2355995c8f73c659d17aed838b36caf9eaf0db2188812a6a0c2d3b115393bd4",
+      "halves": [
+        [
+          {
+            "estimate": 0.07877022479958037,
+            "w": 0.921875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03463290468719809,
+            "lower": 0.02413286500407196
+          },
+          {
+            "estimate": 0.18149440625763077,
+            "w": 0.921875,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.06926580937439618,
+            "lower": 0.09222414177492429
+          }
+        ],
+        [
+          {
+            "estimate": 0.06887723026749429,
+            "w": 0.8984375,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.03220500207803034,
+            "lower": 0.016667773081153622
+          },
+          {
+            "estimate": 0.16562257067712258,
+            "w": 0.921875,
+            "bin_count": 38,
+            "analytic_interpolation_slack": 0.06441000415606069,
+            "lower": 0.08120811141275158
+          }
+        ]
+      ]
+    },
+    {
+      "id": "f81e631fdad08a73eabd012b524ff26bd93465747d78234fc2c982f77c700f1a",
+      "halves": [
+        [
+          {
+            "estimate": 0.08939741152834622,
+            "w": 0.8359375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.015385915226819936,
+            "lower": 0.05400704119321596
+          },
+          {
+            "estimate": 0.20261834676857915,
+            "w": 0.84375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.030771830453639872,
+            "lower": 0.15184206120662894
+          }
+        ],
+        [
+          {
+            "estimate": 0.08784598015444055,
+            "w": 0.8359375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.013973061575629718,
+            "lower": 0.053868463470500505
+          },
+          {
+            "estimate": 0.1971442514373422,
+            "w": 0.84375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.027946123151259435,
+            "lower": 0.14919367317777243
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fd4b48e44e5050f081175ea3e3f0a5eaa8413d66e7e5fab798c9e203a2dcf93d",
+      "halves": [
+        [
+          {
+            "estimate": 0.10745021862071405,
+            "w": 0.84375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.01597272039956149,
+            "lower": 0.07147304311284224
+          },
+          {
+            "estimate": 0.2364558867451996,
+            "w": 0.8515625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03194544079912298,
+            "lower": 0.1845059908377663
+          }
+        ],
+        [
+          {
+            "estimate": 0.10731357709733177,
+            "w": 0.84375,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.01514323643996502,
+            "lower": 0.07216588554905642
+          },
+          {
+            "estimate": 0.23501006888995973,
+            "w": 0.8515625,
+            "bin_count": 37,
+            "analytic_interpolation_slack": 0.03028647287993004,
+            "lower": 0.18471914090171937
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fe1a9dfcce010a9b27e63ae4ec7ef88fe7effdf38c405797cd2851eaa2d2b1a7",
+      "halves": [
+        [
+          {
+            "estimate": 0.14144337404603788,
+            "w": 0.890625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.021740339651701555,
+            "lower": 0.099698579286026
+          },
+          {
+            "estimate": 0.31100306075696826,
+            "w": 0.90625,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.04348067930340311,
+            "lower": 0.24751792634525482
+          }
+        ],
+        [
+          {
+            "estimate": 0.14565212223043406,
+            "w": 0.8828125,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.019580701191393764,
+            "lower": 0.10606696593072995
+          },
+          {
+            "estimate": 0.30549372712233563,
+            "w": 0.8984375,
+            "bin_count": 36,
+            "analytic_interpolation_slack": 0.03916140238278753,
+            "lower": 0.24632786963123776
+          }
+        ]
+      ]
+    }
+  ]
+}

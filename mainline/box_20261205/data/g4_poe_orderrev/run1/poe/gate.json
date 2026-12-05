@@ -1,0 +1,10 @@
+{
+  "aligned_sha256": "b6a1226f480452a46542050dcad837e92d465ff7fd2eb0c36d5b2e5792a5f21c",
+  "domains": true,
+  "dropped_mass_max": 1.8814806618895796e-07,
+  "ids": true,
+  "panel_sha256": true,
+  "src1p5b_sha": "5b78c174cbba3a54100cf8d5e1797f7060e4d35575b6cd834ed21e65aad03d22",
+  "src7b_sha": "d5e8cb08fe7ba873e5d11c3b12991e367fe510c44316462af75f835db5b13e2e",
+  "token_sha256": true
+}

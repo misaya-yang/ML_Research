@@ -1,0 +1,6 @@
+{"alpha": 1.5, "K": 3, "H": 36, "ng": 300, "opt": 2.9980249284725335, "status": 0, "sec": 100.3, "LW": 3.0, "UB": 4.732050807568878}
+{"alpha": 1.5, "K": 3, "H": 30, "ng": 300, "nref": 40, "ref": "LW", "pmin": 0.08, "minimax": null, "status": 4, "sec": 362.9, "cftp_max_ratio": 1.577350269189626, "cftp_ratio_at_uniform": 1.577350269189626, "lw_over_ub_min": 0.6339745962155613}
+{"alpha": 1.25, "K": 3, "H": 36, "ng": 300, "opt": 3.448273186900918, "status": 0, "sec": 10.7, "LW": 3.500000000000001, "UB": 4.316074012952493}
+{"alpha": 1.25, "K": 3, "H": 30, "ng": 300, "nref": 40, "ref": "LW", "pmin": 0.08, "minimax": 0.9990133676904331, "status": 0, "sec": 205.7, "cftp_max_ratio": 1.2331640037007119, "cftp_ratio_at_uniform": 1.2331640037007119, "lw_over_ub_min": 0.8109221457965127}
+Terminated
+{"alpha": 1.75, "K": 3, "H": 30, "ng": 300, "nref": 40, "ref": "LW", "pmin": 0.08, "minimax": 1.5191276484568834, "status": 0, "sec": 256.7, "cftp_max_ratio": 2.111802822781911, "cftp_ratio_at_uniform": 2.111802822781911, "lw_over_ub_min": 0.473529057359003}

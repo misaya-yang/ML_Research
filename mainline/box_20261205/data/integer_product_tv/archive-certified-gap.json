@@ -1,0 +1,20 @@
+{
+  "32": {
+    "coverage": 0.95,
+    "cap": 32768,
+    "trials": 384,
+    "misses": 26,
+    "integer_hull_average_tv_lower": 0.07695997453285815,
+    "fallback_upper": 0.13701366109301946,
+    "gap_lower": -0.060053686560161315
+  },
+  "128": {
+    "coverage": 0.95,
+    "cap": 131072,
+    "trials": 576,
+    "misses": 32,
+    "integer_hull_average_tv_lower": 0.1974093786990089,
+    "fallback_upper": 0.11214311871141469,
+    "gap_lower": 0.08526625998759421
+  }
+}
