@@ -1,0 +1,64 @@
+{
+  "paper_goal": "80: submission-ready, audited theory and matched native evidence; Oral is a separate stretch goal",
+  "new_g4": {
+    "session": "a1-calm-g4-3ade0321",
+    "uuid": "GPU-7b9ee600-dc36-e1a6-8918-a87de91050e8",
+    "boot": "d5b3c7cb-0b26-4852-9d37-0cf6a5926309",
+    "p4_stage": "/content/p4_general/STAGE",
+    "root": "/content/xl80-paper-20261205",
+    "bundle_sha256": "2e3e8b41d4742e6b6f4a8864a72d424e9a4b07d9d129f5287d2d2bbdf4a44748",
+    "panel_sha256": "d278f87cc68174d2eff75a0e71a4a9f1a7092bad309a7e62d91f7a3899476b94",
+    "progress": "results/local_runs/oral-joint-handoff/new-card-20261205/redo/xl80-pipeline/verified",
+    "stages": {
+      "smoke": 1,
+      "dev": 16,
+      "confirm": 64,
+      "scale": 48
+    },
+    "revision": "script/gpu/xl80-v2",
+    "scope": "serial exact FIFO vs approximate tail event; scale is not evidence of an independent joint-amortization theorem"
+  },
+  "old_g4": {
+    "session": "a1-calm-g4",
+    "uuid": "GPU-778138f2-a081-b357-e466-003c5496cab7",
+    "boot": "a5923f7b-3fa1-4a96-bb71-59baef11c581",
+    "root": "/content/m128-fidelity-holdout-778138f2",
+    "progress": "results/local_runs/oral-joint-handoff/new-card-20261205/redo/m128-fidelity/native-holdout-receipts",
+    "stages": {
+      "confirm": 32
+    },
+    "revision": "script/gpu/m128-l-v1"
+  },
+  "cpu": {
+    "near_two": {
+      "session": "a1-calm-g4",
+      "root": "/content/paper-cpu-near-two-20261205",
+      "dispatch": "script/near_two/dispatch_cpu.py",
+      "command": "python3 script/near_two/cpu_crossover.py --workers N --out plan/.state/cpu/near-two",
+      "purpose": "audited near-two crossover, oracle draws, honest constants",
+      "seal_local": "result/near-two-opaque-cost.json",
+      "remote_seal": "receipts/complete.json",
+      "seal_sha256": "b5b5ca91c9437284a948d540c77bbf37351473ea0a518b14461e69ffa4a0c241"
+    },
+    "known_tail": {
+      "session": "a1-calm-g4",
+      "root": "/content/paper-cpu-known-tail-20261205",
+      "dispatch": "script/cpu/dispatch_known_tail.py",
+      "primary_local": "result/confirm_joint_tail.json",
+      "reps_per_source_budget": 32768,
+      "purpose": "five known-law controls and six fair approximations; test calibrated tail-event certificates",
+      "seal_local": "result/known-tail-g4.json",
+      "mixture_local": "result/known-tail-g4-mixture.json",
+      "remote_seal": "complete.json",
+      "seal_sha256": "4745e458dec283f2a5f91a6fdc522f15ef97f4be6c33ac3bd281e084d55a9f46",
+      "mixture_sha256": "748ba1b97e5fc44d1a6f6e9738c901d310b9eb1c6f412724cdf9a12f345adf0e"
+    },
+    "poisson_dev": {
+      "status": "STOP_DO_NOT_SCALE",
+      "mode": "archived CALM dev finite law; not a native run",
+      "seal_local": "result/poisson-dev-seal.json",
+      "summary_local": "result/poisson-dev-summary.json",
+      "seal_sha256": "3e8641a6081e7fce50e35cbbacfc0939ea748492489bcef767b568d52eca8869"
+    }
+  }
+}

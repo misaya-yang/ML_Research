@@ -1,0 +1,145 @@
+{
+  "input_sha256": "4745e458dec283f2a5f91a6fdc522f15ef97f4be6c33ac3bd281e084d55a9f46",
+  "rows": [
+    {
+      "budget": 65536,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0,
+      "point_projected_tv": 0.00077320552305991,
+      "point_weights": {
+        "paid_switch": 0.9897388752617021,
+        "pooled_tail_chao": 0.010261124738298016
+      },
+      "source": "dense64"
+    },
+    {
+      "budget": 131072,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0,
+      "point_projected_tv": 0.00037708745792024715,
+      "point_weights": {
+        "factorial_split4": 0.0005494550399908147,
+        "paid_switch": 0.9994505449600093
+      },
+      "source": "dense64"
+    },
+    {
+      "budget": 65536,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0,
+      "point_projected_tv": 0.002147973590596414,
+      "point_weights": {
+        "factorial": 0.02053257426288983,
+        "paid_switch": 0.9794674257371102
+      },
+      "source": "mid4096"
+    },
+    {
+      "budget": 131072,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0,
+      "point_projected_tv": 0.0009902303431866724,
+      "point_weights": {
+        "factorial": 0.0049185132641342555,
+        "paid_switch": 0.9950814867358657
+      },
+      "source": "mid4096"
+    },
+    {
+      "budget": 65536,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.02577797235389472,
+      "point_projected_tv": 0.029657291648945188,
+      "point_weights": {
+        "jackknife": 0.8484058455104599,
+        "paid_switch": 0.15159415448954008
+      },
+      "source": "ragged65536"
+    },
+    {
+      "budget": 131072,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.004185055925179824,
+      "point_projected_tv": 0.006914286151900868,
+      "point_weights": {
+        "factorial": 0.08832834927100847,
+        "paid_switch": 0.9116716507289915
+      },
+      "source": "ragged65536"
+    },
+    {
+      "budget": 65536,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.11647387800300014,
+      "point_projected_tv": 0.12184568629114703,
+      "point_weights": {
+        "paid_switch": 0.04609274580232358,
+        "pooled_tail_chao": 0.9539072541976764
+      },
+      "source": "sparse65536"
+    },
+    {
+      "budget": 131072,
+      "cuts": [
+        13,
+        18
+      ],
+      "oracle_mix_joint_tv_lower95": 0.05477811048138627,
+      "point_projected_tv": 0.05968745558744506,
+      "point_weights": {
+        "factorial": 0.04667232757467471,
+        "pooled_tail_chao": 0.9533276724253252
+      },
+      "source": "sparse65536"
+    },
+    {
+      "budget": 65536,
+      "cuts": [
+        64,
+        72
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0003208797664138313,
+      "point_projected_tv": 0.0018700315361761394,
+      "point_weights": {
+        "factorial_split4": 1.0
+      },
+      "source": "uniform64"
+    },
+    {
+      "budget": 131072,
+      "cuts": [
+        64,
+        72
+      ],
+      "oracle_mix_joint_tv_lower95": 0.0,
+      "point_projected_tv": 0.0008429295006260745,
+      "point_weights": {
+        "factorial_split4": 1.0
+      },
+      "source": "uniform64"
+    }
+  ],
+  "scope": "fixed per-source whole-group mixtures of tested arms, NOT adaptive policies seeing the drawn bank or per-output adaptive mixtures",
+  "simultaneous_level": 0.95
+}
