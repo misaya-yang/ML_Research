@@ -5,12 +5,14 @@
 从此目录执行：
 
 ```sh
-for f in colab_pipeline/*SHA256SUMS; do shasum -a 256 -c "$f" || exit 1; done
+python3 -B run_frozen.py check
 python3 -B -m unittest -q test_native_binary_275_three_wall_trial test_native_binary_275_hybrid_wall_trial
-python3 -B native_binary_275_three_wall_trial.py --help
-python3 -B native_binary_275_hybrid_wall_trial.py --help
+python3 -B run_frozen.py three --help
+python3 -B run_frozen.py hybrid --help
 ```
 
-前两项检查产物字节及 CPU 模拟流程，不生成任何 G4 结果。实机复跑需准备相同 CALM-L 版本和 CUDA 环境、按公开 BoolQ ID 重建带文字的面板并检查摘要、使用新输出目录。沿用已封存的抽样顺序与配对设计。带既有 owner 路径的 shell 脚本仅留作当时调用证据，不能在普通克隆直接运行；直接用上述 Python 入口。结果口径、硬件限制和区间出处见 [主线报告](../../mainline/EXPERIMENTS.md)。
+`run_frozen.py` 把签定源码原样放进临时的历史目录布局，并复制仓库内 CALM 后端；不改动四份签定表。第一条核对表、导入实际后端、检查两个运行入口用的实现，不加载模型、不调用 GPU。相对路径从调用目录解释，输出不会随临时源码目录清理。
+
+历史 GPU 入口还严格绑定已登记的 owner、模型和 runtime receipt；**新机器不能拿历史回执直接复跑。** 同配置在新 GPU 做独立复验，需要重新登记对应的上游原生回执和无评分预飞，另写新输出，不能用旧回执冒充新环境。公开 BoolQ 面板需按提示 ID 重建并检查摘要。带原 owner 路径的 shell 脚本仅作当时调用证据。结果口径见 [主线报告](../../mainline/EXPERIMENTS.md)。
 
 源快照：`615c4a7dba87fc0d057475d84fd7cf102b734796`。四份 SHA-256 表覆盖当时的运行入口和配置，完整性检查在新克隆不需要该源分支。
