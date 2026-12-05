@@ -19,7 +19,7 @@
 卡已分配并授权后，在卡现有 Python 环境、该试验的独立输出目录执行。代码由仓库同步，活跃的现有队列不要重复部署。显式输入冻结 panel/历史；不可在运行中重选。
 
 ```sh
-P=experiments/a1_fractional/budget_hull/colab_pipeline/launch.py
+P=scripts/a1_fractional/budget_hull/colab_pipeline/launch.py
 python -Bu "$P" g4 --panel "$CALM_FRESH_PANEL" --history "$PANEL_HISTORY" --out "$CALM_RUN"
 python -Bu "$P" a100 --panel "$QWEN_288_JSONL" --out "$QWEN_RUN" --micro 4
 python -Bu "$P" cpu --npz "$QWEN_RUN/npz" --out "$CPU_RUN" --reps 128

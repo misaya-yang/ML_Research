@@ -1,9 +1,11 @@
 # FINDINGS — 论文能站住的东西 vs 已被杀掉的东西（2026-12-05；含 11:02 EST 快照及之后的 Air 补证）
-详细数字与来源见 [THEORY](THEORY.md) / [EXPERIMENTS §7–8](EXPERIMENTS.md)（12-04 及以前的主线结论见两文件前几节和 [CORE](../experiments/a1_fractional/budget_hull/CORE_20261205.md)）；源文件副本在 [box_20261205/data/](box_20261205/data/)；所有"已证"均为作者推导、未经外部复核。
+
+> 原始数据：不入 Git。Air 本机 `results/local_runs/`、box `/workspace/icml_audit/`；待上传 Google Drive，暂存清单 `~/a1_runs/raw_for_drive_20261205/README.md`。
+详细数字与来源见 [THEORY](../theory/THEORY.md) / [EXPERIMENTS §7–8](EXPERIMENTS.md)（12-04 及以前的主线结论见两文件前几节和 [CORE](../scripts/a1_fractional/budget_hull/CORE_20261205.md)）；源文件副本在 [box_20261205/data/](../assistant_workspace/grok_workspace/results/box_20261205/)；所有"已证"均为作者推导、未经外部复核。
 
 ## A. 可以立论的 solid results
 1. **停时门硬币（interleaved_image_wald）精确且直接回应 ICLR #31517 的开放问题。** ICLR §8 L534 把"分数幂的碰撞尺度"列为开放问题，C.1 L1426 称分数幂没有类似停止规则。均匀输入 α=2.75：Image/§8 = 0.151/0.085/0.040（n=10³/10⁴/10⁵），Image Θ(n) 与 Lemma W 同阶（常数约 10×），§8 为 n^1.25。精确性 proved（P7 关闭 H1）+ χ² 全过。**限制**：只有均匀输入的阶匹配；α∈(1,2) 上该门反而劣于直接 Mendo（THEORY A10）。
-2. **真机 P4（CALM-L 词级，α=2.75，M=1）**：64 个冻结留出前缀×8 次/臂；Image 13.781 ms、512/512 交付，本地 ICLR §8 为 50.787 ms、509/512（平均耗时快 3.69×，中位数快 2.5×）。内部 Prechecked 是 14.514 ms、512/512，未达比它快 10% 的门槛。四臂预取均为 256（[确认集封存数表](box_20261205/data/p4_verify/native_receipts/p4-m1-confirm/complete.json)）。该回执未存输出标签，不验证原生输出律；P7 论证的是未封顶算法。只主张此单模型单指数上的墙钟结果，不外推到整段、多输出或近似法。
+2. **真机 P4（CALM-L 词级，α=2.75，M=1）**：64 个冻结留出前缀×8 次/臂；Image 13.781 ms、512/512 交付，本地 ICLR §8 为 50.787 ms、509/512（平均耗时快 3.69×，中位数快 2.5×）。内部 Prechecked 是 14.514 ms、512/512，未达比它快 10% 的门槛。四臂预取均为 256（[确认集封存数表](../assistant_workspace/grok_workspace/results/box_20261205/p4_verify/native_receipts/p4-m1-confirm/complete.json)）。该回执未存输出标签，不验证原生输出律；P7 论证的是未封顶算法。只主张此单模型单指数上的墙钟结果，不外推到整段、多输出或近似法。
 3. **α∈(1,2) 的结构性理解（下界 + 上界两线一致）**：
    - 定理 A（THEORY B3，与 A7 的"定理 A/A'"重名，正文须改名）：Lemma W = 单标签松弛的最优值 ⇒ 1/d 缺口只能来自跨标签自归一化；
    - CALM/Mendo（k=1）在独立重启类中最优是证明草图（THEORY A8），不是全部精确算法的最优性结论，其与 LW 的差额 ≈ 被拒门扫描成本；
@@ -14,7 +16,7 @@
 6. **整数幂 k 的交叉点（CALM-L/XL）**：在测试的 k=2、3 上 CFTP 少抽，k=4、5、6、8 上 LeaveOut 少抽；k=8 时两模型的 10 秒交付率分别为 82.6% 对 39.6%、78.6% 对 36.7%。18,432 是重复、配置与方法均计入后的试验数，前缀每模型 96 个。
 7. **RC**：每次扫描的新抽数逐路径不超过其模拟扫描长度，因此每输出的**期望**代价 ≤UB，而非每条轨迹都不超过常数 UB；批量下小谱 M=128 为 0.58–0.83×UB（描述性旁证），回应 ICLR L534 "跨输出共享样本"开放问题（X1 规模未测）。
 
-8. **固定整数混合的批量局限（48 个 CALM-L 经验词谱，非原生模型判定）**：α=2.75、M=128、上限 131,072 抽，整数幂独立混合的平均联合 TV 至少 19.74%，带回退算法至多 11.21%，差值下界 **8.53 个百分点**（条件于归档谱，联合置信度至少 95%）。M=32 尚无分离，也没有排除自适应近似。见[可复算证书](box_20261205/data/integer_product_tv/archive-certified-gap.json)。
+8. **固定整数混合的批量局限（48 个 CALM-L 经验词谱，非原生模型判定）**：α=2.75、M=128、上限 131,072 抽，整数幂独立混合的平均联合 TV 至少 19.74%，带回退算法至多 11.21%，差值下界 **8.53 个百分点**（条件于归档谱，联合置信度至少 95%）。M=32 尚无分离，也没有排除自适应近似。见[可复算证书](../assistant_workspace/grok_workspace/theory/box_20261205/integer_product_tv/archive-certified-gap.json)。
 
 ## B. 已杀 / 降级
 - X1 路由（α<2 增益 0%，α≥2 ≤5.7%）：KILL。α=1.5 主判据 INCONCLUSIVE。
@@ -26,7 +28,7 @@
 - D7 原结论 o(M)：撤回，换 D7′ Θ(M)。
 - P1 R3 指数尾：降级为引用 ICLR Lemma 10。L1 不可能性：非新（Dots 优先）。
 
-## C. 新颖性表摘要（[NOVELTY](box_20261205/data/theory_gemini_align/NOVELTY.md)，已按 ICLR 全文更新）
+## C. 新颖性表摘要（[NOVELTY](../assistant_workspace/grok_workspace/theory/box_20261205/theory_gemini_align/NOVELTY.md)，已按 ICLR 全文更新）
 | 结果 | 判定 |
 |---|---|
 | cftp 对 q_k 精确 | 已知（ICLR Thm 1/Lemma 6–7，Lean） |

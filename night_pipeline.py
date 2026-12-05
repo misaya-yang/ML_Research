@@ -510,7 +510,7 @@ def plan_entries(card):
 
 def zone_candidates(store, model, datasets, from_block):
     """Gated or borderline questions on this card's verified block `from_block` (frozen screen.py gate)."""
-    sys.path.insert(0, str(REPO / "experiments/a1_fractional"))
+    sys.path.insert(0, str(REPO / "scripts/a1_fractional"))
     from screen import metrics, good
     picked = []
     for dataset in datasets:

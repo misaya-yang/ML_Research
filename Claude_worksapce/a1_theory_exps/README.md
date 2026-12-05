@@ -4,7 +4,7 @@
 
 采样器全部直接导入仓库里的参考实现，没有改写：
 `Claude_worksapce/A_STAR_Long/calm_quality/{fractional_power,collision_power,calibrated_power}.py`、
-`experiments/pro_screen/theory_review_20261130/exact_monomial_sampler.py`。
+`theory/pro_screen_20261130/exact_monomial_sampler.py`。
 唯一的新实现是 `common.batch_sample`：与仓库倍增批次采样器相同，只是用哈希计数代替线性扫描（`test_smoke.py` 里与参考实现做了对照）。成本一律是 oracle 调用数（含所有被拒的尝试）。
 
 ## 快速开始
@@ -46,7 +46,7 @@ python run_all_cpu.py --out ~/a1_runs/full --max_hours 10   # 完整网格；停
 from google.colab import drive; drive.mount('/content/drive')
 !git clone -b claude/polish-plan-20261203 https://github.com/misaya-yang/ML_Research.git /content/repo   # 私有仓库需带 token
 %cd /content/repo/Claude_worksapce/a1_theory_exps
-!pip -q install vllm==0.12.0 transformers==4.57.3 datasets   # 与 experiments/a1_colab/requirements.txt 的版本一致
+!pip -q install vllm==0.12.0 transformers==4.57.3 datasets   # 与 scripts/a1_colab/requirements.txt 的版本一致
 OUT = "/content/drive/MyDrive/a1_theory_exps"
 ```
 

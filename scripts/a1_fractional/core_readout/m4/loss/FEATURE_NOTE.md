@@ -20,3 +20,5 @@ cd "$HOME/a1_runs/dots-m4-night/loss"
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 "$HOME/miniconda3/bin/python" -B verify_feature.py \
   --repo "$HOME/paper_project/ICML_2027" --in full --out full/feature_receipt.json
 ```
+
+> 注（2026-12-05 整理）：`manifest.json` 记录的 `Claude_worksapce/a1_theory_exps/common.py` sha256 是 `ab27eac3…`，对应整理前的版本；整理时为适应新位置在其中加了一行 `sys.path`（`theory/pro_screen_20261130`），现在的 sha256 是 `085228e3…`。manifest 未改。`wald_loss.py` 遇到 out 目录里已有不同 manifest 会拒绝续跑，同目录重跑需用新 out 目录；旧版 common.py 可从整理前的提交取回。

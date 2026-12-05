@@ -7,7 +7,7 @@
 ## 命令
 
 ```bash
-cd duet/cross_tokenizer/m4_gap
+cd archive/duet/cross_tokenizer/m4_gap
 python3 -m venv .venv && source .venv/bin/activate
 pip install torch transformers numpy scipy
 

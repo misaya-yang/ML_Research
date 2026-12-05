@@ -15,7 +15,7 @@
 
 ### 1. 整数：从“最终会抽对”升级为“在预算内返回也正确”
 
-这里的单批留出包络及其条件精确性是[我们仓内的既有构造](../../../experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md)，且该稿已讨论与 [Ensemble Rejection Sampling](https://arxiv.org/abs/2001.09188) 的关系。新增的是对**任意**有界预算条件精确算法的交付上界、同尺度的逐实例可达性、所有有限 n 策略的逆向刻画和 packing 改进，不把既有原语算为新贡献。
+这里的单批留出包络及其条件精确性是[我们仓内的既有构造](../../../theory/pro_screen_20261130/exact_powering_complete_theorem.md)，且该稿已讨论与 [Ensemble Rejection Sampling](https://arxiv.org/abs/2001.09188) 的关系。新增的是对**任意**有界预算条件精确算法的交付上界、同尺度的逐实例可达性、所有有限 n 策略的逆向刻画和 packing 改进，不把既有原语算为新贡献。
 
 固定 n 个 IID 标签，W(c)=sum_i binom(c_i,k)。任选一个匹配的 k 元子集，删掉其位置得到残余计数 r；令 D(r)=max_x W(r+k e_x)。按 W(c)/D(r) 接收。某匹配位置子集的最终权重恰为 1/D(r)，D 与被删 k 个位置的标签独立。故
 `P(output=i)=binom(n,k) p_i^k E[1/D(R)]`，其中 R 来自 n−k 个 IID 样本。返回时严格精确，不依赖已知谱。

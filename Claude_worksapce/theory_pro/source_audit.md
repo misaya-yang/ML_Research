@@ -26,7 +26,7 @@ This follows by conditioning the leave-out formula on the number of heads in the
 
 ## C2 and C4
 
-The source is experiments/a1_fractional/THEOREM.md. Its opening line 5 expressly requires $0<\beta<1$; it is the broader interpretation of the prompt that fails at integers.
+The source is scripts/a1_fractional/THEOREM.md. Its opening line 5 expressly requires $0<\beta<1$; it is the broader interpretation of the prompt that fails at integers.
 
 | Source lines | Verdict and reason |
 |---|---|

@@ -17,7 +17,7 @@
 cd ~/paper_project/ICML_2027 &&
 mkdir -p results/local_runs &&
 run_dir=$(mktemp -d results/local_runs/a1-colab-standard-XXXXXX) &&
-rustc --edition=2021 -O experiments/a1_colab/claim_gpu.rs -o "$run_dir/claim_gpu" &&
+rustc --edition=2021 -O scripts/a1_colab/claim_gpu.rs -o "$run_dir/claim_gpu" &&
 printf '日志 %s/%s\n' "$PWD" "$run_dir/claim.log" &&
 "$run_dir/claim_gpu" 2>&1 | tee "$run_dir/claim.log"
 ```
@@ -28,7 +28,7 @@ printf '日志 %s/%s\n' "$PWD" "$run_dir/claim.log" &&
 cd ~/paper_project/ICML_2027 &&
 mkdir -p results/local_runs &&
 run_dir=$(mktemp -d results/local_runs/a1-colab-premium-XXXXXX) &&
-rustc --edition=2021 -O experiments/a1_colab/claim_gpu_premium.rs -o "$run_dir/claim_gpu" &&
+rustc --edition=2021 -O scripts/a1_colab/claim_gpu_premium.rs -o "$run_dir/claim_gpu" &&
 printf '日志 %s/%s\n' "$PWD" "$run_dir/claim.log" &&
 "$run_dir/claim_gpu" 2>&1 | tee "$run_dir/claim.log"
 ```

@@ -1,5 +1,7 @@
 # 核心实验报告：Wald-Stopped 精确幂采样
 
+> 原始数据：不入 Git。Air 本机 `results/local_runs/`、box `/workspace/icml_audit/`；待上传 Google Drive，暂存清单 `~/a1_runs/raw_for_drive_20261205/README.md`。
+
 2026-12-05：§7 收录 11:02 EST 的 box 快照；§8 单列之后可在 Air 复算的归档证书。原生实验、经验谱回放、数学推导和在途任务分开列示。
 
 - `evidence/…` 是 Git 内的精简回执。
@@ -7,19 +9,19 @@
 - 判定只写 **PASS / KILL / FRAGILE / INCONCLUSIVE / UNFINISHED**；没有预注册判据的描述性结果记为 **DESCRIPTIVE（no preregistered verdict）**。
 
 简称：
-- `S` = [evidence/20261204_summary.json](../experiments/a1_fractional/budget_hull/evidence/20261204_summary.json)
-- `G4` = [box_20261205/data/g4_calm/RESULTS.md](box_20261205/data/g4_calm/RESULTS.md)
+- `S` = [evidence/20261204_summary.json](../scripts/a1_fractional/budget_hull/evidence/20261204_summary.json)
+- `G4` = [grok_workspace/results/box_20261205/g4_calm/RESULTS.md](../assistant_workspace/grok_workspace/results/box_20261205/g4_calm/RESULTS.md)
 
 ## 原生实验：有序整组交付
 
-- **α=2.75 三阶段 vs 串行精确，原生 G4。** 32 个新 CALM-L 二选一语境、每臂 384 次。192 抽前交付 142/384 vs 44/384（+25.52 pp，95% 区间 [13.80, 36.46]）；256 抽时 +26.82 pp [10.42,42.45]。全体平均 4.477 vs 4.465 ms，没有墙钟优势。[回执与分析](../experiments/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_NATIVE_RESULT.md)
-- **可修订预览 vs 固定近似，独立原生 G4。** 24 个语境、每臂 288 次。平均首答 3.618 vs 4.072 ms，p95 4.164 vs 4.142 ms；288/288 最终有序标签与精确对照相同，18 个真正预览全修订，没有可复用的整组提前量。[原生回执](../experiments/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_HYBRID_HOLDOUT_RECEIPT.json)
-- **不能外推的部分。** 这些实验限制在固定前缀的二元标签，并不证明整段自由生成更好。Joint90 对强自适应近似的原生试验未封存；目前只有 [CPU 证书](../experiments/a1_fractional/budget_hull/adaptive_approx_275/README.md)。完整决策与复跑入口见 [CORE](../experiments/a1_fractional/budget_hull/CORE_20261205.md)。
+- **α=2.75 三阶段 vs 串行精确，原生 G4。** 32 个新 CALM-L 二选一语境、每臂 384 次。192 抽前交付 142/384 vs 44/384（+25.52 pp，95% 区间 [13.80, 36.46]）；256 抽时 +26.82 pp [10.42,42.45]。全体平均 4.477 vs 4.465 ms，没有墙钟优势。[回执与分析](../scripts/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_NATIVE_RESULT.md)
+- **可修订预览 vs 固定近似，独立原生 G4。** 24 个语境、每臂 288 次。平均首答 3.618 vs 4.072 ms，p95 4.164 vs 4.142 ms；288/288 最终有序标签与精确对照相同，18 个真正预览全修订，没有可复用的整组提前量。[原生回执](../scripts/a1_fractional/budget_hull/colab_pipeline/ORAL_ALPHA275_HYBRID_HOLDOUT_RECEIPT.json)
+- **不能外推的部分。** 这些实验限制在固定前缀的二元标签，并不证明整段自由生成更好。Joint90 对强自适应近似的原生试验未封存；目前只有 [CPU 证书](../scripts/a1_fractional/budget_hull/adaptive_approx_275/README.md)。完整决策与复跑入口见 [CORE](../scripts/a1_fractional/budget_hull/CORE_20261205.md)。
 
 ## 整组服务外推：强基线没有被击败
 
-- **H1，CALM 原生 48 个语境，4 秒且 65,536 物理抽上限。** Simple 73/192、加权前缀 81/192、CFTP-Mendo 对照 40/192。Simple 对最强对照为 −4.17 pp [−11.46,+3.13]（逐比较配对 95% 区间），不能用打赢 Mendo 代替打赢调好的对照。[封存回执](../experiments/a1_fractional/budget_hull/evidence/calm-native-unrestricted/h1.json)
-- **Domain-L，WikiText 的 48 篇文章、每篇 6 次。** Simple 185/288、加权前缀 175/288、Mendo 139/288；预注册判定未建立跨域迁移。这不是整段语义质量评估。[封存回执](../experiments/a1_fractional/budget_hull/evidence/calm-native-unrestricted/domain-l.json)
+- **H1，CALM 原生 48 个语境，4 秒且 65,536 物理抽上限。** Simple 73/192、加权前缀 81/192、CFTP-Mendo 对照 40/192。Simple 对最强对照为 −4.17 pp [−11.46,+3.13]（逐比较配对 95% 区间），不能用打赢 Mendo 代替打赢调好的对照。[封存回执](../scripts/a1_fractional/budget_hull/evidence/calm-native-unrestricted/h1.json)
+- **Domain-L，WikiText 的 48 篇文章、每篇 6 次。** Simple 185/288、加权前缀 175/288、Mendo 139/288；预注册判定未建立跨域迁移。这不是整段语义质量评估。[封存回执](../scripts/a1_fractional/budget_hull/evidence/calm-native-unrestricted/domain-l.json)
 
 ## 1 同等逻辑抽数下，Wald-Stopped 对 CFTP+Mendo：PASS
 
@@ -45,9 +47,9 @@ CALM 原生四 token，旧 A100 归档按 32,768 次逻辑抽样重切，每臂 
 
 ## 4 实用性边界
 
-**墙钟。** 旧词级 A100 上，纯 Wald 对 factorial-640 的全请求 pooled p95 为 155.24 对 61.22 ms。在 50 ms 截止下，交付率为 60.55% 对 0%。精确法在尾延迟上不占优，不能写成全面赢近似。来源：[FOLLOWUP_REPORT](../experiments/a1_fractional/budget_hull/FOLLOWUP_REPORT.md)。
+**墙钟。** 旧词级 A100 上，纯 Wald 对 factorial-640 的全请求 pooled p95 为 155.24 对 61.22 ms。在 50 ms 截止下，交付率为 60.55% 对 0%。精确法在尾延迟上不占优，不能写成全面赢近似。来源：[FOLLOWUP_REPORT](../scripts/a1_fractional/budget_hull/FOLLOWUP_REPORT.md)。
 
-**Slack-Wald：数学成立，不作 GPU 主张。** 在 32 个旧 Qwen 谱上，TV 保证 0.03 时的付费自校准平均比 Wald 多花约 1.1%，0/32 个语境预测更便宜。来源：[SLACK_DECISION](../experiments/a1_fractional/budget_hull/colab_pipeline/SLACK_DECISION_20261204.md)。
+**Slack-Wald：数学成立，不作 GPU 主张。** 在 32 个旧 Qwen 谱上，TV 保证 0.03 时的付费自校准平均比 Wald 多花约 1.1%，0/32 个语境预测更便宜。来源：[SLACK_DECISION](../scripts/a1_fractional/budget_hull/colab_pipeline/SLACK_DECISION_20261204.md)。
 
 **不主张答题正确率提升。** 数学任务没有打赢同预算多数票，见 [A100 历史报告](../Claude_worksapce/A_STAR_Long/A100_RESULTS_20261203.md)。
 
@@ -64,24 +66,24 @@ CALM 原生四 token，旧 A100 归档按 32,768 次逻辑抽样重切，每臂 
 | N7 终判（嵌套抽稀 2^20→2^26，PRED_N7_v3 sha 129375dd 预注册） | 比值（ratio of sums）2^20→2^26：α=1.25 时 0.083→0.277；α=1.5 时 0.281→0.993（mean-of-ratios 1.168）；预注册拟合 100% 落在边界 | **KILL（NO_CONVERGENCE）**：CALM 上“击穿 floor”是截断伪影 |
 | S11：Qwen 精确 logits，α=1.5 | 对 floor 为 1.80 / 1.59 / 1.42（M=8/128/256）；对精确 CFTP-Mendo 为 0.90 → 0.71 | 对 floor KILL，对 Mendo PASS |
 
-**解释。** 有限直方图上观察到的成本优势随深度缩小；这与 D1/D2 的条件性预测一致。若源确为满足 θ>b 的无限支持谱，任何精确算法的期望成本无穷。CALM 拟合本身不证明此条件。原始 JSON 留在 box 和 G4 上，路径见 `G4` 各节。N7 v3 预注册在 [PRED_N7_v3](box_20261205/data/oral_review/phase/K/PRED_N7_v3_20261204_211652.md)，终判拟合在 [n7final/](box_20261205/data/g4_calm/n7final/)；v1/v2 预注册随旧快照在 `archive/superseded/box_g4_20261204/prereg/`。CALM floor 比值有两种口径：per-context 均值 0.145/0.46 与 ratio of sums 0.083/0.278（`G4` §28 已调和），引用须写明口径。
+**解释。** 有限直方图上观察到的成本优势随深度缩小；这与 D1/D2 的条件性预测一致。若源确为满足 θ>b 的无限支持谱，任何精确算法的期望成本无穷。CALM 拟合本身不证明此条件。原始 JSON 留在 box 和 G4 上，路径见 `G4` 各节。N7 v3 预注册在 [PRED_N7_v3](../assistant_workspace/grok_workspace/results/box_20261205/oral_review/phase/K/PRED_N7_v3_20261204_211652.md)，终判拟合在 [n7final/](../assistant_workspace/grok_workspace/results/box_20261205/g4_calm/n7final/)；v1/v2 预注册随旧快照在 `archive/superseded/box_g4_20261204/prereg/`。CALM floor 比值有两种口径：per-context 均值 0.145/0.46 与 ratio of sums 0.083/0.278（`G4` §28 已调和），引用须写明口径。
 
 ## 6 仍需完成
 
-N7 已终判 KILL（§5）。Joint90 对强自适应近似的原生验证仍未完成，不列为结果。12-05 新的在跑项见 §7 末尾与 [NEXT](NEXT.md)。
+N7 已终判 KILL（§5）。Joint90 对强自适应近似的原生验证仍未完成，不列为结果。12-05 新的在跑项见 §7 末尾与 [NEXT](../plans/NEXT.md)。
 
-更细的逐项索引：[EXPERIMENT_INDEX_20261204](../experiments/a1_fractional/budget_hull/EXPERIMENT_INDEX_20261204.md) · [INTEGRATED_EMPIRICAL](../experiments/a1_fractional/budget_hull/INTEGRATED_EMPIRICAL_20261204.md)。
+更细的逐项索引：[EXPERIMENT_INDEX_20261204](../scripts/a1_fractional/budget_hull/EXPERIMENT_INDEX_20261204.md) · [INTEGRATED_EMPIRICAL](../scripts/a1_fractional/budget_hull/INTEGRATED_EMPIRICAL_20261204.md)。
 
 ## 7 2026-12-05 新增（box 快照）
 
-判定按各自 PREREG。G4 N5/N6/N7 已并入 §5，此处不重复。来源列路径相对 [box_20261205/data/](box_20261205/data/)（与 box 上 `/workspace/icml_audit/` 同构），sha256 见 [MANIFEST](box_20261205/MANIFEST.md)。
+判定按各自 PREREG。G4 N5/N6/N7 已并入 §5，此处不重复。来源列路径相对 [box_20261205/data/](../assistant_workspace/grok_workspace/results/box_20261205/)（与 box 上 `/workspace/icml_audit/` 同构），sha256 见 [MANIFEST](../assistant_workspace/grok_workspace/results/box_20261205/MANIFEST.md)。
 
 | # | 实验 | 判定 | 协议要点 | 关键数字 | 来源 |
 |---|---|---|---|---|---|
 | E1 | **CALM all-k v3（LeaveOut vs CFTP，整数指数 k）** | **DESCRIPTIVE（no preregistered verdict）**；已完成，交叉点 k=3→4 | 历史面板每模型 96 前缀×6 个指数×2 模型×4 臂×4 重复 = 18,432 次计分，不是 18,432 个独立前缀；G4，09:29 EST 结束；ledger sha 9a4f770c… | 付费抽数 LO−CFTP（L）：k2 +2539 [1685,3509]、k3 +4331（CFTP 便宜）；k4 −12725、k5 −42763、k6 −55456、k8 −79435（LO 便宜，CI 均不含 0）；XL 同号。10 s 交付率 k8：L 上 82.6% 对 39.6%，XL 上 78.6% 对 36.7%。k≥5 的 CFTP/BR 均值受 262144 截断，是下界 | g4_calm/allk_v3/RESULTS_allk_v3.md |
 | E2 | **PoE Qwen7B×Qwen1.5B（词表对齐）** | Gate A PASS；(2,2) PASS 2.2×；(1,2) PASS 小；(2,1) INCONCLUSIVE；(1,1) KILL | 64 ctx×512 reps，cap 2^18，0% 截断，G4 CPU；PREREG sha 867d487d… | mono/naive：(1,1) 1.27、(2,1) 0.96、(1,2) 0.89、(2,2) 0.447（差值 95% CI [−72.1,−26.1]）。只比 naive 拒绝，无实用胜出主张；单项式采样器精确性未重测 | g4_poe_orderrev/RESULTS.md |
 | E3 | **U_N 顺序反转（M≤8192）** | KILL（范围内无反转） | N∈{64,256,1024}，M∈{512..8192}，48 reps/格 | r=cost(α=1.5 joint)/cost(k=2 CFTP) 最小 1.50（CI 下界 1.36），从不 <1；非单调 | 同上 |
-| E4 | **P4 iclr-m1 复核（Image vs 本地 ICLR §8 复现，CALM-L，α=2.75，M=1）** | **FRAGILE**（数字 PASS，头条有条件） | dev 16/confirm 64 前缀，预注册，共同随机数配对，同卡 RTX PRO 6000；原始回执 sha 全部吻合 | 512 次/臂，Image 512 次交付、13.781 ms、506 行；本地 §8 为 509 次、50.787 ms、2,517 行。全尝试平均耗时比 0.271（前缀配对单侧 95% 上界 0.316）；仅双方交付 0.286，失败罚满 SLA 0.234，中位数比 0.399；集中/弥散层 0.549/0.226。内部 Prechecked 为 512 次、14.514 ms、546 行，**未达对它快 10% 的门槛**。各臂独立选出的预取都是 256。15 个模拟分布 χ² 未发现偏差；原生时延回执未记录输出标签 | [封存数表](box_20261205/data/p4_verify/native_receipts/p4-m1-confirm/complete.json) · [复核报告](box_20261205/data/p4_verify/VERIFY_REPORT.md) |
+| E4 | **P4 iclr-m1 复核（Image vs 本地 ICLR §8 复现，CALM-L，α=2.75，M=1）** | **FRAGILE**（数字 PASS，头条有条件） | dev 16/confirm 64 前缀，预注册，共同随机数配对，同卡 RTX PRO 6000；原始回执 sha 全部吻合 | 512 次/臂，Image 512 次交付、13.781 ms、506 行；本地 §8 为 509 次、50.787 ms、2,517 行。全尝试平均耗时比 0.271（前缀配对单侧 95% 上界 0.316）；仅双方交付 0.286，失败罚满 SLA 0.234，中位数比 0.399；集中/弥散层 0.549/0.226。内部 Prechecked 为 512 次、14.514 ms、546 行，**未达对它快 10% 的门槛**。各臂独立选出的预取都是 256。15 个模拟分布 χ² 未发现偏差；原生时延回执未记录输出标签 | [封存数表](../assistant_workspace/grok_workspace/results/box_20261205/p4_verify/native_receipts/p4-m1-confirm/complete.json) · [复核报告](../assistant_workspace/grok_workspace/results/box_20261205/p4_verify/VERIFY_REPORT.md) |
 | E5 | **均匀输入 α=2.75：Image vs §8 标度** | proved-order + numeric（回执 C++） | n=10³/10⁴/10⁵ | Image/§8 = **0.151 / 0.085 / 0.040**；§8 ≈3.4–3.7·n^1.25，Image ≈2.5–3.1·n（Θ(n)，与 LW≈0.25n 同阶，常数约 10×） | theory_gemini_align/numeric/p7/uniform_frac_scale.json；ICLR_FULLTEXT_CHECK.md §2 |
 | E6 | **联合 TV 同等-TV 曲线（纯 Wald vs plugin 族）** | **FRAGILE** | α=2.75，3 个已存全词表谱家族×各 64 前缀；M=32/128；比较预设抽数网格。Monte Carlo，Hoeffding 99% 族内、Bonferroni K=2607 | ε=0.5%：6/6 PASS，点比 3.3–5.5×、认证 1.6–3.1×；ε=1%：点比 1.7–2.8×，认证 4/6（Granite 0.91/0.99）；ε=2% 打平；ε=5% plugin 更省。交叉点 n*≈2.6–3.6×E[T_M]。"4.3–7.2×"不成立。CFTP+Mendo 在 ε=1% 无联合 TV 卖点（0.96–1.50） | jointtv_equal/RESULTS.md、tables.md |
 | E7 | **Wald+plugin 补齐 hybrid** | 点估计强，**未认证**（UNFINISHED：TV 上界在做） | 同上 | 同等 TV 下近似/hybrid：ε=0.5% 7.1–9.3×、1% 4.3–5.4×、2% 2.6–3.4×、5% 1.45–1.9×；ε=1% 只需 1.37–1.52×E[T]。点估计比较的是 top-1 计数投影，不能充当全联合 TV 上界。另一个预留新样本的 H2 设计有 Proposition 1；toy 200/200 成立，朴素 H1 66/200 失败，不追认用全部 n 条计数补齐的旧实验 | jointtv_equal/RESULTS.md；hybrid_bound/PROPOSITION.md |
@@ -101,7 +103,7 @@ N7 已终判 KILL（§5）。Joint90 对强自适应近似的原生验证仍未�
 - 对称化 LP（PREREG_SYM ~11:00）：探针 K=4 α=1.75 LP 4.185（LW 2.75，E J_2 3.219，UB 6.828，对偶界吻合）；K=3 α=1.9 4.426；K=4 α=1.9 4.990。**探针数字，未过 H 收敛检查** — lower/sym/probe.jsonl
 - hybrid TV 认证上界 — jointtv_equal/hybrid_bound/
 - 校准 P2（TriviaQA 语义熵，新 G4，PREREG 10:40）— calib_uq_scan/p2/
-- P4 跨模型/指数推广（PREREG 10:40）见 [冻结设计](box_20261205/data/p4_general/PREREG.md)。不要混同旧 G4 单独的 M=32 批量实验：后者 8 s/131,072 行，[旧卡开发集封存](box_20261205/data/p4_verify/native_receipts/p4-m32-dev/complete.json)：Image、Prechecked、§8、pair 交付 32/32、32/32、30/32、11/32。Air 留存状态已进入 confirm；截至 16:20 UTC 本机尚无该实验的 confirm 封存件。以上不是确认集成绩，也不是另一份 2 s/32,768 行开发集。
+- P4 跨模型/指数推广（PREREG 10:40）见 [冻结设计](../assistant_workspace/grok_workspace/results/box_20261205/p4_general/PREREG.md)。不要混同旧 G4 单独的 M=32 批量实验：后者 8 s/131,072 行，[旧卡开发集封存](../assistant_workspace/grok_workspace/results/box_20261205/p4_verify/native_receipts/p4-m32-dev/complete.json)：Image、Prechecked、§8、pair 交付 32/32、32/32、30/32、11/32。Air 留存状态已进入 confirm；截至 16:20 UTC 本机尚无该实验的 confirm 封存件。以上不是确认集成绩，也不是另一份 2 s/32,768 行开发集。
 
 ## 8 12-05 补充：何时只混合整数幂不够（CPU 归档，非真机）
 
@@ -112,4 +114,4 @@ N7 已终判 KILL（§5）。Joint90 对强自适应近似的原生验证仍未�
 | 32 / 32,768 | 0.07696 | 0.13701（26/384 超限） | −0.06005：未建立分离 |
 | 128 / 131,072 | 0.19741 | 0.11214（32/576 超限） | **+0.08527** |
 
-置信度对每个比较至少 95%，条件是这些存档谱固定；不是新前缀或原模型真实词分布的置信度。M=128 确认的是这类混合的保真上限，不能推出墙钟更快、生成更好，或击败自适应近似。见[适用范围与推导](box_20261205/data/integer_product_tv/PRODUCT_TV_PROJECTION.md)、[数值证书](box_20261205/data/integer_product_tv/archive-certified-gap.json)。从仓库根目录复算：`python3 mainline/box_20261205/data/integer_product_tv/recompute_gap.py`。
+置信度对每个比较至少 95%，条件是这些存档谱固定；不是新前缀或原模型真实词分布的置信度。M=128 确认的是这类混合的保真上限，不能推出墙钟更快、生成更好，或击败自适应近似。见[适用范围与推导](../assistant_workspace/grok_workspace/theory/box_20261205/integer_product_tv/PRODUCT_TV_PROJECTION.md)、[数值证书](../assistant_workspace/grok_workspace/theory/box_20261205/integer_product_tv/archive-certified-gap.json)。从仓库根目录复算：`python3 assistant_workspace/grok_workspace/theory/box_20261205/integer_product_tv/recompute_gap.py`。

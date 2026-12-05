@@ -25,6 +25,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 for p in (REPO / "Claude_worksapce/A_STAR_Long/calm_quality",
+          REPO / "theory/pro_screen_20261130",  # moved 2026-12-05 from experiments/pro_screen/theory_review_20261130
           REPO / "experiments/pro_screen/theory_review_20261130"):
     sys.path.insert(0, str(p))
 

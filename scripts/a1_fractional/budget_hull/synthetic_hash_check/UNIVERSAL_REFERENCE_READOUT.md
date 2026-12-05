@@ -13,7 +13,7 @@ double-precision random variates give exact continuous arithmetic.
 Usage, from the repository root:
 
 ```sh
-python3 -B experiments/a1_fractional/budget_hull/synthetic_hash_check/test_universal_one_log_reference.py
+python3 -B scripts/a1_fractional/budget_hull/synthetic_hash_check/test_universal_one_log_reference.py
 ```
 
 The nine CPU tests include ordered tensors with 2,600 groups at α=1.5/M=3

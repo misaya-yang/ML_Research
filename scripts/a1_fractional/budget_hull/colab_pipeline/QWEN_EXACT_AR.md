@@ -3,7 +3,7 @@
 Use this only after the existing corrected selective smoke has a receipt or is rejected in development. Do not replace the protected Qwen dual-temperature process or launch two versions concurrently. No fitting on confirm. The initial native smoke is two already-frozen fresh prompts, with physical 32-row prefetch on both arms, same horizon, same total and per-step allowance. It uses the existing pinned Qwen revision. Requires the pre-existing CUDA Python environment.
 
 ```sh
-B=experiments/a1_fractional/budget_hull
+B=scripts/a1_fractional/budget_hull
 python -Bu "$B/qwen_exact_ar_match.py" --panel "$FROZEN_TWO_PROMPTS" --out "$AR_MATCH_SMOKE" --horizon 32 --alpha 2.75 --raw 16384 --per-token 640 --seconds 60
 ```
 

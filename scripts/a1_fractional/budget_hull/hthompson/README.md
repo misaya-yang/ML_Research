@@ -48,7 +48,7 @@ Across all 18 frozen empirical-ensemble histories at h=2.75, the conservative no
 The CPU script reads an in-memory release of the public data ([loader provenance](https://github.com/maks-sh/scikit-uplift/blob/master/sklift/datasets/datasets.py)), checks its SHA-256, never sends email, and never persists customer records. Existing NumPy/SciPy, no model or accelerators.
 
 ```sh
-cd experiments/a1_fractional/budget_hull/hthompson
+cd scripts/a1_fractional/budget_hull/hthompson
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -B run_hillstrom_cpu.py --out /tmp/hillstrom_recheck.json
 python3 -B -c "import json, sys; a,b=(json.load(open(p)) for p in sys.argv[1:]); print(a['panels']['2.75']['methods']['joint90_first']['all18_primary_max'], b['panels']['2.75']['methods']['joint90_first']['all18_primary_max'])" HILLSTROM_CPU_RECEIPT.json /tmp/hillstrom_recheck.json
 ```

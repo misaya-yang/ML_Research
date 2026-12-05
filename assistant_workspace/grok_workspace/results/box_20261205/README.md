@@ -1,8 +1,14 @@
 # box 快照 2026-12-05 11:02 EST（只读）
 
+> 2026-12-05 整理：本快照从 `mainline/box_20261205/` 移到 Grok 工作区。`data/` 下的理论类目录（theory_alpha12、theory_gemini_align、local_global_reference、integer_product_tv、jointtv_equal）在 [../../theory/box_20261205/](../../theory/box_20261205/)，其余实验类目录与本文件同级。下文和 MANIFEST 中的 `data/<名>` 按此对应。
+>
+> 原始数据：box `/workspace/icml_audit/` 原件与 Air `results/local_runs/`，不入 Git，待上传 Google Drive（暂存清单 `~/a1_runs/raw_for_drive_20261205/README.md`）。
+>
+> 勘误（12-05 整理后）：`theory/box_20261205/local_global_reference/ORAL_RAW_RATE_STRONG_CONVERSE.md` 里有 2 处相对链接已断（层级加深两级；该文件受 MANIFEST sha256 保护，不改）：`../../../../Claude_worksapce/theory_extension_20261204/CONDITIONAL_INFORMATION.md` 应为仓库根的 `Claude_worksapce/theory_extension_20261204/CONDITIONAL_INFORMATION.md`；`../../../../experiments/pro_screen/theory_review_20261130/exact_powering_complete_theorem.md` 应为 `theory/pro_screen_20261130/exact_powering_complete_theorem.md`。
+
 来源：box `/workspace/icml_audit/` 的精选副本。原始日志、检查点和直方图不入 Git。
 
-**正式文档是上级目录的 [THEORY](../THEORY.md)、[EXPERIMENTS](../EXPERIMENTS.md)、[FINDINGS](../FINDINGS.md)、[NEXT](../NEXT.md)（mainline/*.md）。** 打包时的同名冻结副本（T#/L# 旧编号，对应正式文档 §5 的 A#/B#）已在复审后删除。
+**正式文档是上级目录的 [THEORY](../../../../theory/THEORY.md)、[EXPERIMENTS](../../../../results/EXPERIMENTS.md)、[FINDINGS](../../../../results/FINDINGS.md)、[NEXT](../../../../plans/NEXT.md)（results/*.md）。** 打包时的同名冻结副本（T#/L# 旧编号，对应正式文档 §5 的 A#/B#）已在复审后删除。
 - data/：源文件快照（路径与 /workspace/icml_audit/ 相同；均 <5 MB，无原始日志/检查点/直方图）
 - MANIFEST.md：每个快照的源路径、大小、sha256、mtime；标注 UNFINISHED 的目录在打包时仍有进程在写
 

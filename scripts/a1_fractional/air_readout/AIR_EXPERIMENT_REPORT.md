@@ -38,7 +38,7 @@ MATH500 的 7B 答卷来自正式池 block 1，1.5B 与 Granite 来自 block 0�
 
 复跑：在集成工作树将 POOL_DIR 指向 Air 发布快照的 publish/results/pools，再运行：
 
-    D=experiments/a1_fractional/air_readout
+    D=scripts/a1_fractional/air_readout
     python3 -B "$D/analyze.py" "$POOL_DIR" /tmp/air-readout.json --manifests "$D/manifests" --reps 128
 
 全模型 × 单数据集 × 深度及逐题结果在同目录 readout.json.gz，不含答卷正文。

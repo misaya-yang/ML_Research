@@ -4,7 +4,7 @@
 
 Local check:
 ```sh
-cd experiments/a1_fractional/gpu
+cd scripts/a1_fractional/gpu
 python3 -B test_protocol.py
 ```
 Verified: FIFO, overshot deadline → censored, unused physical queries, equal-budget dev selector, 8/128/768 unique canary/dev/holdout cells, and restricted-mean accounting. This is not an inference test.

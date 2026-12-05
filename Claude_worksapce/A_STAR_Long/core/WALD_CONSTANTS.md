@@ -23,7 +23,7 @@ Wald's identity then gives E[#calls] >= u^(beta−1), which Mendo attains.
 This architectural fact is not a lower bound for full-label redesigns.
 
 The existing conditional change-of-measure argument in
-[the fractional theorem](../../../experiments/a1_fractional/THEOREM.md)
+[the fractional theorem](../../../scripts/a1_fractional/THEOREM.md)
 actually gives the following universal lower bound after averaging;
 do not drop its second term:
 

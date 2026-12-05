@@ -11,15 +11,15 @@
 从仓库根目录运行以下命令。默认会话为 `a1-math`；另一个已经分配的研究会话可用 `--session NAME` 指定。`status` 仅查分配，输出硬件和忙闲标记。生成前检查唯一匹配的空闲 GPU，识别到忙会话时会退出。GPU 按实际 BF16 运算、可用显存和固定权重预算验收，可使用兼容的 A100、H100、G4 或 L4。首次 L4 smoke 的系统 venv 初始化失败已在新入口修复；真实 A100 已完成模型加载和生成。[实际运行回执](../../results/local_runs/a1-colab-ready-goal-20261202/actual-smoke-and-pilot.json)
 
 ```sh
-python3 -B experiments/a1_colab/ready.py status
-python3 -B experiments/a1_colab/ready.py pilot --shard 1 --dry-run
+python3 -B scripts/a1_colab/ready.py status
+python3 -B scripts/a1_colab/ready.py pilot --shard 1 --dry-run
 ```
 
 若第 0 分片已有操作者，等它完成并按研究决议选择接续范围。获准运行第 1 个后续分片时，去掉 `--dry-run`。启动、恢复和下载都用同一命令；结果写到 `results/local_runs/a1-colab-ready-goal-20261202/runs/`。完整 raw 可以用 `--import-raw PATH --output NEW_PATH` 本地验证并导入，已经完成的真实 smoke 已如此入库。一次调用最多四道题，`--count` 显式增加分片数。评分和分析使用下文同一套 `score_pool.py`、`analyze.py` 和 `cost.py`，分析必须传入与生成相同的 `--shard` 和 `--count`。
 
 每个完成块立即按 SHA-256 镜像回工作站。挂载 Drive 可额外保存一份；未挂载时直接在 VM 工作，恢复至新 VM 只传本地已确认的块哈希。服务器返回码和末尾完成标志都通过后才交付整个分片。新入口使用 uv 构建独立环境，能复用当前 A100 上已经核验版本的环境。无需在别人正在执行的会话旁再启动 smoke。[恢复、环境和三种批宽的 CPU 对照](../../results/local_runs/a1-colab-ready-goal-20261202/cpu-check.json)
 
-同卡、同提交批宽的实际计时命令为 `python3 -B experiments/a1_colab/ready.py live-smoke --width 4`。每种方法分别向同一个 vLLM 一次提交 4 条独立提议；最后一批尚未使用的完整生成同样计费。方法使用同题、同提议序号的种子；每个提交批次记录宽度、耗时、实际生成的 token 数以及消费/剩余数。这里测单次目标输出的等待时间。每次提交 B 条；逐解码步的设备活跃数取决于调度和提前结束。通用字段 `calls/generated_tokens` 均按真实整批计费，`logical_draws` 单列已消费数。并行服务多个独立请求时的吞吐需另外测量。可选提交宽度为 1、4、8，宽度 1 为串行。live-smoke 在每种方法的原始上限 12 次上向上取整到整批；B=4 最多 36 次正式生成 + 4 次 1-token 热身，B=8 最多 48 + 8。live-pilot 每种方法每题每重复的上限 32，三题三重复、三种方法最多 864 次正式生成 + 3B 次热身。单独报告未返回和所有消耗。
+同卡、同提交批宽的实际计时命令为 `python3 -B scripts/a1_colab/ready.py live-smoke --width 4`。每种方法分别向同一个 vLLM 一次提交 4 条独立提议；最后一批尚未使用的完整生成同样计费。方法使用同题、同提议序号的种子；每个提交批次记录宽度、耗时、实际生成的 token 数以及消费/剩余数。这里测单次目标输出的等待时间。每次提交 B 条；逐解码步的设备活跃数取决于调度和提前结束。通用字段 `calls/generated_tokens` 均按真实整批计费，`logical_draws` 单列已消费数。并行服务多个独立请求时的吞吐需另外测量。可选提交宽度为 1、4、8，宽度 1 为串行。live-smoke 在每种方法的原始上限 12 次上向上取整到整批；B=4 最多 36 次正式生成 + 4 次 1-token 热身，B=8 最多 48 + 8。live-pilot 每种方法每题每重复的上限 32，三题三重复、三种方法最多 864 次正式生成 + 3B 次热身。单独报告未返回和所有消耗。
 
 ## 首版安装和兼容入口
 
@@ -28,7 +28,7 @@ Google 官方稳定版 0.8.0 已装到 `~/.local/bin/colab`。新登录 zsh 实�
 在仓库根目录运行。第一段是纯本地计划，可以随时复核。
 
 ```sh
-app=experiments/a1_colab
+app=scripts/a1_colab
 prep=results/local_runs/a1-colab-prep-20261202
 run=results/local_runs/a1-colab-first-rental
 python3 -B "$app/cloud.py" smoke --session a1-math --bundle "$prep/a1-colab.zip" --output "$run/smoke.raw.jsonl" --dry-run
@@ -69,4 +69,4 @@ python3 -B "$app/cloud.py" live-smoke --session a1-math --bundle "$prep/a1-colab
 - **价值。** 原始末个非空 boxed 字符串决定标签，原 math-verify 0.9.0 决定数学对错。无共同答案全题计零，单列覆盖。主要读出 `pq_minus_best_degree_two` 是两源乘积与全题较强 $p^2,q^2$ 的差，`paired_same_degree95` 是题级配对区间。更严的 `pq_minus_best_fixed_single` 对比两源全部 $k=2,4,6,8$ 的最强固定单源，重抽时重新选胜者。另报原始单抽、64 抽众数、同样 4 次调用的单源/2+2 投票、配对返回和正确交付。任何 64 抽经验支持都可能遗漏真实模型的低概率答案。预定价值门槛 +2 个百分点。
 - **成本与扩跑。** 固定 $k=8$，对相同新源的非空经验答案分布，比较逐题较低的完整 CFTP / 早停拒绝与前缀算法，每题 2,304 次 CFTP、每个有限积分层 3,072 次。报告原始空返回成本敏感性、截尾界及题级配对重抽。每题数值相对半宽超 3% 或有未定义 oracle 时标为未达精度。开发门槛是中位成本改善至少 1.5 倍。先用开发题估计 $D_i$ 的配对方差，按目标半宽 $h$ 计算建议样本量 $(1.96s_D/h)^2$，并用配对重抽检验 250 题是否足以区分价值门槛。样本不足时保留不确定性，再决定扩跑开发还是修改确认设计。墙钟、原始生成数和经验 oracle 次数分别汇报。
 
-重新打包的本地命令为 `python3 -B experiments/a1_colab/prepare.py results/local_runs/a1-colab-prep-20261202/math500.public.jsonl /tmp/a1-colab-rebuilt.zip`，目标路径须未占用。上传包只含已列出的运行脚本、纯算法、依赖清单、ID 设置及公开题面。评分、答案、旧轨迹和凭据留在本机。
+重新打包的本地命令为 `python3 -B scripts/a1_colab/prepare.py results/local_runs/a1-colab-prep-20261202/math500.public.jsonl /tmp/a1-colab-rebuilt.zip`，目标路径须未占用。上传包只含已列出的运行脚本、纯算法、依赖清单、ID 设置及公开题面。评分、答案、旧轨迹和凭据留在本机。

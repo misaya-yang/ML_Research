@@ -148,7 +148,7 @@ normalized residual on a miss. This is existence, not fast repair.
 A concrete three-label example is strictly feasible in the
 interior but not on one open boundary edge, so an interior-only
 test cannot decide attainment. See the [categorical proof and
-counterexample](ORAL_FINITE_DEADLINE_TRANSPORT.md#zero-slack-attainment-on-a-finite-categorical-alphabet).
+counterexample](../scripts/a1_fractional/budget_hull/ORAL_FINITE_DEADLINE_TRANSPORT.md#zero-slack-attainment-on-a-finite-categorical-alphabet).
 
 ## 3. An always-return first block, then an exact final block
 
@@ -217,7 +217,7 @@ the leading cost-times-revision constant is
 optimum is local at the fair law, while the construction's exact
 marginals hold globally. It is not a claim about the specific
 bounded-TV group implementation. [Revision proofs and
-reproducible integration](ORAL_CAUSAL_REVISION_COUPLING.md).
+reproducible integration](../scripts/a1_fractional/budget_hull/ORAL_CAUSAL_REVISION_COUPLING.md).
 
 ## 4. Native service evaluation
 
@@ -238,7 +238,7 @@ labels, elapsed time and joint-TV certificates separately.
 | Hybrid first vs fixed-budget approximation | 24 | 224.44 vs 256.00 | 3.618 vs 4.072 ms | Wall ratio .888 [ .863, .914 ] |
 | Hybrid final vs exact-only | 24 | 246.89 vs 246.89 | 3.976 vs 3.984 ms | Same final marked word and paid path for all 288 pairs |
 
-![Native exact delivery and hybrid timing on disjoint panels](figures/native_deadline_and_revision.svg)
+![Native exact delivery and hybrid timing on disjoint panels](../scripts/a1_fractional/budget_hull/figures/native_deadline_and_revision.svg)
 
 The full-panel exact result improves deadline delivery even without a
 mean win. At 192 paid labels the fraction delivered increases from
@@ -271,7 +271,7 @@ Multi policy did not reliably beat Global at concurrency four:
 throughput ratio 1.052 [ .998, 1.118 ]. Thus admission and paid-row
 policy are different levers; the throughput gain is not an algorithm
 win against the scalar method at matched concurrency. [Independent
-service receipt](colab_pipeline/ORAL_NATIVE_SERVICE_RESULT.md).
+service receipt](../scripts/a1_fractional/budget_hull/colab_pipeline/ORAL_NATIVE_SERVICE_RESULT.md).
 
 ### Stronger first-only comparator and the next service contract
 
@@ -303,7 +303,7 @@ frozen pair. These are different contracts. The new native
 comparison tests Joint90, not the law-only or fixed-stopping
 construction.
 
-![First-response cost, and label stability on separately calibrated sources](figures/causal_stability_tradeoff.svg)
+![First-response cost, and label stability on separately calibrated sources](../scripts/a1_fractional/budget_hull/figures/causal_stability_tradeoff.svg)
 
 Against a stronger common-quantile count coupling, the optimal
 fiber coupling reduces the chance of a label edit by 1.02–1.91
@@ -366,7 +366,7 @@ adaptive approximation gives certified TV ≤1.171% and uses at least
 in expectation for every p in [.33,.67]. It has not been timed on
 the device. The differentiator is the later exact result on the
 same request, not a first-only efficiency claim. [Control and
-certificate](adaptive_approx_275/README.md).
+certificate](../scripts/a1_fractional/budget_hull/adaptive_approx_275/README.md).
 
 The finite transport program also does not establish a cheap solver
 at growing alphabets, or an efficient zero-slack residual repair.

@@ -12,20 +12,20 @@ and its A smoke does not justify allocating the only GPU. No raw runs or credent
 From the repository root on Air:
 
 ```bash
-python3 -B duet/cross_tokenizer/m4_gap/selftest.py
-python3 -B duet/cross_tokenizer/m4_gap/measure_gap.py --help
+python3 -B archive/duet/cross_tokenizer/m4_gap/selftest.py
+python3 -B archive/duet/cross_tokenizer/m4_gap/measure_gap.py --help
 ```
 
 ## First real run: pair A on the device already allocated
 
 Pick one host. On Air use `device=mps` (or `cpu` if MPS is unsuitable).
-In Colab upload this branch's `duet/cross_tokenizer/m4_gap` directory, install
+In Colab upload this branch's `archive/duet/cross_tokenizer/m4_gap` directory, install
 the dependencies from README, and use `device=cuda` only on an active GPU
 runtime. Set the output location to a mounted Drive directory before running
 in Colab. Do not reuse the same run directory for a different device.
 
 ```bash
-src=duet/cross_tokenizer/m4_gap
+src=archive/duet/cross_tokenizer/m4_gap
 device=mps   # or cuda on Colab
 out="results/local_runs/duet-cross-tokenizer-$(date +%Y%m%d-%H%M%S)-$device"
 mkdir -p "$out"

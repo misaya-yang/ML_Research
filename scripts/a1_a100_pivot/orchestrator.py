@@ -28,7 +28,7 @@ OUT_DIR = ROOT / "results/local_runs/a1-pivot-20261202"
 FRAC_SRC = Path("/Users/misaya.yanghejazfs.com.au/paper_project/archive/worktrees/a1-fractional-20261203/experiments/a1_fractional")
 FRAC_OUT_DIR = ROOT / "results/local_runs/a1-fractional-confirm-20261203"
 MATH500_PATH = ROOT / "results/local_runs/a1-colab-prep-20261202/math500.public.jsonl"
-OLD_PANEL_PATH = ROOT / "experiments/a1_colab/panel.json"
+OLD_PANEL_PATH = ROOT / "scripts/a1_colab/panel.json"
 
 QWEN_MODEL = "Qwen/Qwen2.5-7B-Instruct"
 QWEN_REV = "a09a35458c702b33eeacc393d103063234e8bc28"

@@ -128,7 +128,7 @@ over unrelated fixed prompts. See the result note for the numerical verdict.
 Reproduce on M4 with Python+NumPy:
 
 ```sh
-P=experiments/a1_fractional/budget_hull/deadline_residual_replay.py
+P=scripts/a1_fractional/budget_hull/deadline_residual_replay.py
 D=results/local_runs/a1-deadline-residual-20261204
 I=results/local_runs/a1-critical-frontier-20261204-y4ag2myo/calm_counts.json.gz
 python "$P" --input "$I" --out "$D/dev_strong.json" --split dev --reps 192

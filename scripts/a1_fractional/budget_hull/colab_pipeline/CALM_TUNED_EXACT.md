@@ -9,7 +9,7 @@
 使用同一已冻结的原生 CALM fresh panel，默认 8 块（32 tokens）、共 32,768 物理抽、3 秒整段截止；固定每步额度以隔离 batch，结转效果由上一项实验独立回答。本轮纯精确臂不上经验回退，超时和抽数截尾都算未交付，分开记录原因，并统计整段交付率、受限时间均值/p95、物理样本和按语境配对区间。运行在空闲的同一 GPU，不与另一工作负载混算论文墙钟。p95 到截止即明确说截止内无法识别更大的真实 p95；不要只按成功样本算。两边无截止都精确，不代表按时完成的条件分布仍精确。不加新近似臂或 EOS 条件。
 
 ```sh
-B=experiments/a1_fractional/budget_hull
+B=scripts/a1_fractional/budget_hull
 python -Bu "$B/calm_tuned_exact.py" --mode native --panel "$CALM_PANEL" --out "$TUNED_EXACT" --split dev
 python -Bu "$B/calm_tuned_exact.py" --mode native --panel "$CALM_PANEL" --out "$TUNED_EXACT" --split holdout
 ```

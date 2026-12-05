@@ -65,8 +65,34 @@ results/model_cache/
 archive/first_answer/panels/*.json
 archive/first_answer_localized/dev24.json
 
-# Local inference artifacts. Keep compact JSON/JSONL and evidence logs eligible.
+# Local inference artifacts. Keep compact JSON summaries and evidence logs eligible; JSONL is raw (ignored below).
 *.gguf
 *.gguf.part
 *.safetensors.part
 .ruff_cache/
+
+# Raw data never goes to git; upload to Google Drive (see AGENTS.md).
+# results/ (top level and per-assistant) holds summaries and reports only.
+results/**/raw/
+assistant_workspace/*/results/**/raw/
+assistant_workspace/*/result/**/raw/
+raw_for_drive*/
+# Raw-data file types: only inside results/ trees (small fixtures elsewhere stay committable).
+results/**/*.jsonl
+results/**/*.jsonl.gz
+results/**/*.npy
+results/**/*.tgz
+results/**/*.tar
+results/**/*.tar.gz
+results/**/*.parquet
+results/**/*.pkl
+results/**/*.h5
+assistant_workspace/*/results/**/*.jsonl
+assistant_workspace/*/results/**/*.jsonl.gz
+assistant_workspace/*/results/**/*.npy
+assistant_workspace/*/results/**/*.tgz
+assistant_workspace/*/results/**/*.tar
+assistant_workspace/*/results/**/*.tar.gz
+assistant_workspace/*/results/**/*.parquet
+assistant_workspace/*/results/**/*.pkl
+assistant_workspace/*/results/**/*.h5

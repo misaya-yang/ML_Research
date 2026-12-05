@@ -1,6 +1,6 @@
 """Advantage-zone screen over exp5 answer shards. CPU only, no model calls.
 
-Gate is the one frozen in experiments/a1_fractional/screen.py and used by the 16:05 UTC readout
+Gate is the one frozen in scripts/a1_fractional/screen.py and used by the 16:05 UTC readout
 (results/local_runs/next-claim-gates-20261203/wald_answer_gate.py): on the empirical answer law with
 '<none>' dropped, raw top1 <= .30, raw top2 <= .40, alpha=2.75 powered top2 >= .80.
 "Stable" means the gate also holds on each of the two disjoint halves (first/second half of the sorted
@@ -26,7 +26,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "experiments/a1_fractional"))
+sys.path.insert(0, str(ROOT / "scripts/a1_fractional"))
 sys.path.insert(0, str(HERE))
 from screen import metrics, good  # noqa: E402  frozen gate
 from answer_label import normalize, NONE  # noqa: E402

@@ -16,7 +16,7 @@ Native append uses token IDs, preserves the original prompt padding layout, and 
 
 Example when an enabled, idle G4 has the pinned source/weights and compatible environment:
 ```sh
-P=experiments/a1_fractional/budget_hull
+P=scripts/a1_fractional/budget_hull
 python -Bu "$P/calm_chunk_rollover.py" --mode native --panel "$CALM_PANEL" --split smoke --out "$ROLLOVER_SMOKE" --horizon 8 --reps 2 --total-raw 32768 --deadline 3.0
 ```
 Actual verified so far: the mock backend ran 5 contexts × 24 repetitions × 5 arms = 600 trajectories with all physical limits respected. A separate CPU budget stress test covered 811,008 integer allocation transitions with a 128-row reserve per future step. These are simulated clocks, not GPU timings or real CALM completion. First real microbatch must validate token/padding semantics against the native model prior to scaling. Existing G4 queue is not replaced.

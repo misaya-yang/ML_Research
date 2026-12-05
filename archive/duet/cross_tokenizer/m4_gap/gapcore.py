@@ -1,6 +1,6 @@
 """Model-agnostic core: single-step optimal cross-tokenizer acceptance vs SLRS/TLI.
 
-Definitions follow duet/cross_tokenizer/THEORY.md (sections 1-6):
+Definitions follow archive/duet/cross_tokenizer/THEORY.md (sections 1-6):
   Qbar(s)  = P(draft continuation string starts with bytes s)
   QtildeK  = Qbar(z) - sum of Qbar over z's children in the K-trie   (Prop 6)
   alphaK   = bottom-up greedy on the K-trie (Thm 2 / Prop 6): a lossless,

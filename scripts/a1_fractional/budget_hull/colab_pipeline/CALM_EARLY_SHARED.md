@@ -33,7 +33,7 @@ Couple by assigning independent infinite tapes to the proposal maps and each chr
 The follow-up is a request-budget repair, not another isolated next-token tune. Compare exact Wald fixed vs same Wald pooled vs interleaved-image Wald pooled, and apply the same shared budget to CFTP+Mendo. Use the already frozen native CALM panel, no overlapping strata. If the independently tuned prefetch receipt exists, use it via `--frozen`; otherwise this is the same-prefetch mechanism comparison, not a claim against tuned serving. At 8 chunks, keep same 3s cutoff and measure matched raw ceilings 32,768 and 262,144 for both algorithms; the larger is a separate matched operating point, not an equal-compute comparison against the smaller one. All arms abstain instead of changing the target. Report whole-request completion, all paid rows, restricted times, abort reason, and paired intervals by prompt. Running the wider envelope cannot extend an individual 3s request except an unavoidable in-flight microbatch. For confirmation, dev must show ≥5 pp pooling/interleaved-image exact delivery gain or ≥5% interleaved-image physical savings without decreased delivery at the wider envelope; otherwise stop. Compare the stronger tuned/rollover systems separately before claiming real deployment superiority.
 
 ```sh
-B=experiments/a1_fractional/budget_hull
+B=scripts/a1_fractional/budget_hull
 # Run only after the existing G4 queue returns a compatible native smoke and releases CUDA.
 python -Bu "$B/calm_exact_shared.py" --mode native --panel "$CALM_PANEL" --out "$EXACT_SHARED" --split smoke
 python -Bu "$B/calm_exact_shared.py" --mode native --panel "$CALM_PANEL" --out "$EXACT_SHARED" --split dev
